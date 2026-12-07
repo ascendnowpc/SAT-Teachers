@@ -77,13 +77,18 @@ export function Onboarding({
       return
     }
     if (step === 0 && fullName.trim() !== name.trim()) {
+      const clean = fullName.trim().replace(/\s+/g, ' ')
+      if (clean.length < 2 || clean.length > 80 || !/\p{L}/u.test(clean)) {
+        setError('Your name is 2 to 80 characters, with letters in it.')
+        return
+      }
       setBusy(true)
       try {
-        setFullName(await onName(fullName))
-      } catch (e) {
-        setError(e instanceof Error ? e.message : String(e))
-        setBusy(false)
-        return
+        setFullName(await onName(clean))
+      } catch {
+        // Not saved (the server may not have it yet): carry on with the name
+        // they had — it can be changed in Settings — rather than stop here.
+        setFullName(name)
       }
       setBusy(false)
     }
