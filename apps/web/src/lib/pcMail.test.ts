@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { appBase, escapeHtml, inviteEmail, parentReportEmail, reportEmail, retentionNoticeEmail } from './pcMail'
+import { appBase, escapeHtml, inviteEmail, parentReportEmail, pcReminderEmail, reportEmail, retentionNoticeEmail } from './pcMail'
 
 describe('inviteEmail', () => {
   const input = {
@@ -179,6 +179,30 @@ describe('retentionNoticeEmail', () => {
 
   it('escapes the name in the HTML', () => {
     expect(mail.html).toContain('Amarra &lt;Test&gt;')
+    expect(mail.html).not.toContain('<Test>')
+  })
+})
+
+describe('pcReminderEmail', () => {
+  const mail = pcReminderEmail({
+    pcName: 'Priya Coach',
+    month: 'December 2026',
+    base: 'https://sat-teachers.vercel.app',
+    students: [
+      { id: 's1', name: 'Amarra <Test>', displayId: '0067', lastSent: '2026-11-03T09:00:00Z' },
+      { id: 's2', name: 'Bilal Khan', displayId: null, lastSent: null },
+    ],
+  })
+
+  it('names the month and each student, with when the report last went', () => {
+    expect(mail.subject).toBe('Parent reports for December 2026')
+    expect(mail.text).toContain('Hello Priya,')
+    expect(mail.text).toContain('- Amarra <Test> (0067) — last sent 3 Nov 2026: https://sat-teachers.vercel.app/students/s1/section-report')
+    expect(mail.text).toContain('- Bilal Khan — not sent yet: https://sat-teachers.vercel.app/students/s2/section-report')
+  })
+
+  it('escapes the names in the HTML', () => {
+    expect(mail.html).toContain('Amarra &lt;Test&gt; (0067)')
     expect(mail.html).not.toContain('<Test>')
   })
 })

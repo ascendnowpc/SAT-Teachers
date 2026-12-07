@@ -291,3 +291,49 @@ export function retentionNoticeEmail(input: RetentionNoticeInput): Email {
     `Both open My students on Ascend Now, where you confirm. Keeping them gives another ${input.days} days.\n`
   return { subject, html, text }
 }
+
+// --------------------------------------------------- the monthly reminder --
+
+export interface PcReminderInput {
+  pcName: string | null
+  /** "December 2026". */
+  month: string
+  students: { id: string; name: string; displayId: string | null; lastSent: string | null }[]
+  /** The app's address, no trailing slash. */
+  base: string
+}
+
+/**
+ * The PC's monthly reminder (0110): each of their students who has done a
+ * check-in, with when the Section Progress Report last went to the parent and
+ * a link straight to it.
+ */
+export function pcReminderEmail(input: PcReminderInput): Email {
+  const first = input.pcName?.trim().split(/\s+/)[0] || 'there'
+  const subject = `Parent reports for ${input.month}`
+  const lead = `A reminder to send this month's Section Progress Report to the parents of your students.`
+  const rows = input.students.map((s) => ({
+    who: `${s.name}${s.displayId ? ` (${s.displayId})` : ''}`,
+    when: s.lastSent ? `last sent ${longDay(s.lastSent)}` : 'not sent yet',
+    link: `${input.base}/students/${encodeURIComponent(s.id)}/section-report`,
+  }))
+
+  const html = frame(`
+    <p style="margin:0 0 14px">Hello ${escapeHtml(first)},</p>
+    <p style="margin:0 0 14px">${escapeHtml(lead)}</p>
+    <ul style="margin:0 0 18px;padding-left:18px">${rows
+      .map(
+        (r) =>
+          `<li style="margin:0 0 6px"><a href="${escapeHtml(r.link)}" style="color:${INK};font-weight:600">${escapeHtml(r.who)}</a>` +
+          ` <span style="color:${MUTED}">— ${escapeHtml(r.when)}</span></li>`,
+      )
+      .join('')}</ul>
+    <p style="margin:0 0 10px">${button(`${input.base}/students`, 'Open My students')}</p>
+    <p style="margin:18px 0 0;color:${FAINT};font-size:13px">Each name opens that student's report, with Download PDF and Email to parent.</p>
+  `)
+  const text =
+    `Hello ${first},\n\n${lead}\n\n` +
+    rows.map((r) => `- ${r.who} — ${r.when}: ${r.link}`).join('\n') +
+    `\n\nMy students: ${input.base}/students\n`
+  return { subject, html, text }
+}

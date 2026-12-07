@@ -1565,6 +1565,16 @@ result beside the goal, asks three short questions and whether they will retake 
 and the PC adds one summary line. One reflection per SAT date (`reflection.sql`). `0108` also drops
 `0101`'s four- and five-argument goal savers.
 
+**The student's own name, and the monthly reminder** (`0110`). A student sets their own name at the
+first login and in Settings (`student_set_name`); their Student ID never changes. On the 1st of each
+month every active PC whose students have done a check-in is emailed the list, with when each parent
+report was last sent and a link to it (`pc_report_reminder`, once a month per PC; on by default, the
+admin's switch is in Settings → Clean-up & reminders) (`name_and_reminder.sql`).
+
+```bash
+supabase functions deploy pc_report_reminder --no-verify-jwt
+```
+
 **Fixed sets** (`0109`, F3). Staff → Fixed sets: Sets A–D per domain, drafted from the bank (3 easy,
 3 medium, 4 hard, easiest first, spread over the skills, no question in two sets of a domain), then
 swapped and approved by Malya and the tutors; an approved set is locked. A targeted test on a whole

@@ -35,6 +35,7 @@ import {
   readScorePicture,
   saveReflection,
   saveStudentGoal,
+  setStudentName,
 } from '../lib/studentApi'
 import { rememberEntry } from '../lib/studentEntry'
 import type { StudentReportEntry } from '../lib/studentReports'
@@ -150,6 +151,11 @@ export function StudentHome() {
             initial={goal}
             scores={scores}
             readPicture={readPicture}
+            onName={async (n) => {
+              const saved = await setStudentName(key, n)
+              setHome((h) => (h ? { ...h, student: { ...h.student, full_name: saved } } : h))
+              return saved
+            }}
             onSave={async (g) => setGoalState(await saveStudentGoal(key, g))}
             onFinish={async () => {
               setGoalState(await finishOnboarding(key))

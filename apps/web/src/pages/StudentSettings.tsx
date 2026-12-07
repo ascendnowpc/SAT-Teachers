@@ -4,7 +4,7 @@ import { StudentShell } from '../components/StudentShell'
 import { PinInput } from '../components/PinInput'
 import { Notice } from '../components/ui'
 import { storeStudentKey, storedStudentKey } from '../lib/studentAccount'
-import { changeStudentPin, loadStudentReports } from '../lib/studentApi'
+import { changeStudentPin, loadStudentReports, setStudentName } from '../lib/studentApi'
 import { formatUtc } from '../lib/time'
 
 /**
@@ -43,13 +43,25 @@ export function StudentSettings() {
             </div>
             <dl className="settings-facts">
               <dt>Name</dt>
-              <dd>{me?.full_name ?? '…'}</dd>
+              <dd>
+                {me ? (
+                  <NameEdit
+                    name={me.full_name}
+                    onSave={async (n) => {
+                      const saved = await setStudentName(key, n)
+                      setMe({ ...me, full_name: saved })
+                    }}
+                  />
+                ) : (
+                  '…'
+                )}
+              </dd>
               <dt>Student ID</dt>
               <dd className="num">{me?.display_id ?? '…'}</dd>
               <dt>PC</dt>
               <dd>{me ? (me.pc ?? 'Not assigned yet') : '…'}</dd>
             </dl>
-            <p className="settings-note">To change your name or PC, ask your teacher.</p>
+            <p className="settings-note">Your Student ID stays the same. To change your PC, ask your teacher.</p>
           </section>
 
           <ChangePin pinKey={key} />
@@ -137,5 +149,57 @@ function PinField({ label, hint, children }: { label: string; hint?: string; chi
       {children}
       {hint && <span className="hint">{hint}</span>}
     </div>
+  )
+}
+
+/** Their name, and an Edit that turns it into a box (0110). */
+function NameEdit({ name, onSave }: { name: string; onSave: (name: string) => Promise<void> }) {
+  const [editing, setEditing] = useState(false)
+  const [value, setValue] = useState(name)
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+
+  if (!editing) {
+    return (
+      <span className="name-edit">
+        {name}{' '}
+        <button
+          type="button"
+          className="link-btn"
+          onClick={() => {
+            setValue(name)
+            setEditing(true)
+          }}
+        >
+          Edit
+        </button>
+      </span>
+    )
+  }
+
+  async function save(e: FormEvent) {
+    e.preventDefault()
+    setBusy(true)
+    setError(null)
+    try {
+      await onSave(value)
+      setEditing(false)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : String(err))
+    }
+    setBusy(false)
+  }
+
+  return (
+    <form className="name-edit-form" onSubmit={save}>
+      <input className="input" maxLength={80} autoComplete="name" aria-label="Your name" value={value} onChange={(e) => setValue(e.target.value)} />
+      <button type="submit" className="btn btn-primary btn-sm" disabled={busy}>
+        {busy ? 'Saving…' : 'Save'}
+      </button>
+      <button type="button" className="btn btn-ghost btn-sm" disabled={busy} onClick={() => setEditing(false)}>
+        Cancel
+      </button>
+      {error && <Notice kind="error">{error}</Notice>}
+    </form>
   )
 }

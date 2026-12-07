@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
+import { PcReminderSettings } from '../components/PcReminderSettings'
 import { RetentionSettings } from '../components/RetentionSettings'
 import { Input, Notice } from '../components/ui'
 import { SUBJECTS } from '../lib/constants'
@@ -70,11 +71,18 @@ export function AdminSettings() {
           className={`tab ${cleanup ? 'on' : ''}`}
           onClick={() => setParams({ tab: 'cleanup' }, { replace: true })}
         >
-          Data clean-up
+          Clean-up &amp; reminders
         </button>
       </div>
 
-      {cleanup ? <RetentionSettings /> : <SubjectSettings key={subject} subject={subject} label={label} />}
+      {cleanup ? (
+        <>
+          <PcReminderSettings />
+          <RetentionSettings />
+        </>
+      ) : (
+        <SubjectSettings key={subject} subject={subject} label={label} />
+      )}
     </div>
   )
 }

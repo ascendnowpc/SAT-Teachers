@@ -95,6 +95,13 @@ export async function finishOnboarding(key: string): Promise<GoalState> {
   return data as GoalState
 }
 
+/** The student's own name (0110); their Student ID does not change. Returns the name as saved. */
+export async function setStudentName(key: string, name: string): Promise<string> {
+  const { data, error } = await supabase.rpc('student_set_name', { p_key: key, p_name: name })
+  if (error) throw new Error(error.message)
+  return (data as { full_name: string }).full_name
+}
+
 /** Every reflection of theirs on a real SAT, newest first (0108). */
 export async function loadReflections(key: string): Promise<Reflection[]> {
   const { data, error } = await supabase.rpc('student_reflections', { p_key: key })

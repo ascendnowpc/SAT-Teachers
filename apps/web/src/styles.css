@@ -4464,3 +4464,10 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 .fs-stem { color: var(--ink); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .fs-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
 .fs-pick > span { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+
+/* ------------------------------------------- their own name (0110) --- */
+.onboard-name { max-width: 360px; margin: 2px 0 0; }
+.name-edit .link-btn { margin-left: 6px; font-size: 13px; }
+.name-edit-form { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.name-edit-form .input { flex: 1 1 180px; min-width: 0; }
+.name-edit-form .notice { flex-basis: 100%; }

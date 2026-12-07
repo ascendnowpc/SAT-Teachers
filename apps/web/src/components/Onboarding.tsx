@@ -30,6 +30,7 @@ export function Onboarding({
   initial,
   scores,
   readPicture,
+  onName,
   onSave,
   onFinish,
 }: {
@@ -38,6 +39,8 @@ export function Onboarding({
   /** Their own door for SAT scores, for "taken it before". */
   scores: BluebookApi
   readPicture: (file: File) => Promise<BluebookReading>
+  /** Saves their own name (0110); returns it as saved. */
+  onName: (name: string) => Promise<string>
   /** Saves the goal as it stands. */
   onSave: (g: StudentGoal) => Promise<void>
   /** Done, or skipped: on to the dashboard. */
@@ -53,7 +56,8 @@ export function Onboarding({
   const [college, setCollege] = useState(initial?.college_note ?? '')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
-  const first = name.split(' ')[0]
+  const [fullName, setFullName] = useState(name)
+  const first = fullName.trim().split(/\s+/)[0] || name.split(' ')[0]
   const last = STEPS.length - 1
   const target = parseTotal(total)
 
@@ -71,6 +75,17 @@ export function Onboarding({
     if (step === 3 && target === undefined) {
       setError('A target is 400 to 1600, in tens — or leave it for later.')
       return
+    }
+    if (step === 0 && fullName.trim() !== name.trim()) {
+      setBusy(true)
+      try {
+        setFullName(await onName(fullName))
+      } catch (e) {
+        setError(e instanceof Error ? e.message : String(e))
+        setBusy(false)
+        return
+      }
+      setBusy(false)
     }
     if (step === 1 || step === 3) {
       setBusy(true)
@@ -124,6 +139,16 @@ export function Onboarding({
           <>
             <h2>Hi {first}, welcome!</h2>
             <p>Four quick questions, then your dashboard. Skip any of them.</p>
+            <label className="field onboard-name">
+              <span className="label">Your name</span>
+              <input
+                className="input"
+                maxLength={80}
+                autoComplete="name"
+                value={fullName}
+                onChange={(e) => setFullName(e.target.value)}
+              />
+            </label>
             <ul className="onboard-preview">
               {STEPS.slice(1, last).map((st, i) => (
                 <li key={st.label} style={{ ['--i' as string]: i } as CSSProperties}>
