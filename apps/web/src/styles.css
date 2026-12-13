@@ -3758,22 +3758,43 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 .signout-btn .icon { transition: transform .3s var(--spring); }
 .signout-btn:hover .icon { transform: translateX(3px); }
 
-/* On a phone the four places sit along the bottom, in reach of a thumb. */
+/* A tab's short name is for the phone's bottom bar alone. */
+.student-nav-link .nav-short { display: none; }
+
+/* On a phone the places sit along the bottom, in reach of a thumb: one column each, however many. */
 @media (max-width: 760px) {
   /* A blurred bar would hold the fixed tabs inside it; plain white lets them reach the bottom. */
   .student-bar { flex-wrap: nowrap; -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; }
   .student-nav {
     position: fixed; z-index: 40; left: 10px; right: 10px; bottom: max(10px, env(safe-area-inset-bottom));
     order: 0; width: auto; margin: 0; overflow: visible;
-    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
     background: rgba(255, 255, 255, .94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
     border: 1px solid var(--border); border-radius: 18px; padding: 6px;
     box-shadow: 0 16px 36px -14px rgba(16, 20, 43, .4);
   }
-  .student-nav-link { flex-direction: column; justify-content: center; gap: 3px; padding: 7px 2px; font-size: 11px; border-radius: 12px; }
+  .student-nav-link { flex-direction: column; justify-content: center; gap: 3px; padding: 7px 2px; font-size: 11px; border-radius: 12px; white-space: nowrap; }
+  /* A tab's short name, where its whole one would not fit a fifth of a phone. */
+  .student-nav-link .nav-long { display: none; }
+  .student-nav-link .nav-short { display: inline; }
   .student-main { padding-bottom: 112px; }
   .signout-btn span { display: none; }
   .student-chip-id { display: none; }
+}
+
+/* Between a phone and a wide screen the bar keeps all five tabs by giving up words
+   elsewhere: the chip shows initials (the name is its tooltip), Sign out its icon,
+   and on the narrowest the tabs drop their icons. */
+@media (min-width: 761px) and (max-width: 1180px) {
+  .student-bar { padding-left: 18px; padding-right: 18px; }
+  .student-nav { margin-left: 12px; }
+  .student-nav-link { padding: 8px 11px; }
+  .student-chip { padding-right: 5px; }
+  .student-chip-name, .student-chip-id { display: none; }
+  .signout-btn span { display: none; }
+}
+@media (min-width: 761px) and (max-width: 940px) {
+  .student-nav-link .icon { display: none; }
 }
 
 /* One heading face across the student's pages; the report itself keeps the PDF's serif. */
@@ -4471,3 +4492,6 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 .name-edit-form { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .name-edit-form .input { flex: 1 1 180px; min-width: 0; }
 .name-edit-form .notice { flex-basis: 100%; }
+
+/* About the SAT in the student's account: the student's heading, then the staff page's guide. */
+.student-main.sat-guide .sg-greet { margin-bottom: 26px; }

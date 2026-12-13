@@ -7,9 +7,9 @@ import { Logo } from './Logo'
 
 /**
  * The frame of every page in a student's own account (0067, 0070, 0098): the
- * bar with who is signed in, and the three places a student or a parent goes —
- * the tests, every report the teachers have written, the progress card, and
- * their settings.
+ * bar with who is signed in, and the places a student or a parent goes — the
+ * tests, what the SAT is, every report the teachers have written, the progress
+ * card, and their settings.
  */
 export function StudentShell({
   student,
@@ -41,15 +41,26 @@ export function StudentShell({
               to={p.to}
               end={p.end}
               className={({ isActive }) => `student-nav-link${isActive ? ' on' : ''}`}
+              // Whichever of the two names is showing, it is called by its whole one.
+              aria-label={p.short ? p.label : undefined}
             >
               <Icon name={p.icon} size={17} />
-              <span>{p.label}</span>
+              {p.short ? (
+                <>
+                  <span className="nav-long">{p.label}</span>
+                  <span className="nav-short" aria-hidden="true">
+                    {p.short}
+                  </span>
+                </>
+              ) : (
+                <span>{p.label}</span>
+              )}
             </NavLink>
           ))}
         </nav>
         <div className="student-bar-who">
           {student && (
-            <span className="student-chip">
+            <span className="student-chip" title={`${student.full_name} · ${student.display_id}`}>
               <span className="student-avatar" aria-hidden="true">
                 {initials(student.full_name)}
               </span>
@@ -58,7 +69,14 @@ export function StudentShell({
             </span>
           )}
           {actions}
-          <button type="button" className="btn btn-ghost btn-sm signout-btn" onClick={() => void signOut()}>
+          {/* Named here too: where the bar is short of room, only its icon shows. */}
+          <button
+            type="button"
+            className="btn btn-ghost btn-sm signout-btn"
+            aria-label="Sign out"
+            title="Sign out"
+            onClick={() => void signOut()}
+          >
             <Icon name="logout" size={16} />
             <span>Sign out</span>
           </button>
@@ -69,8 +87,17 @@ export function StudentShell({
   )
 }
 
-const PLACES: { to: string; label: string; icon: IconName; end: boolean }[] = [
+const PLACES: {
+  to: string
+  label: string
+  /** What the tab says in the phone's bottom bar, when the label is too long for it. */
+  short?: string
+  icon: IconName
+  end: boolean
+}[] = [
   { to: '/student', label: 'My tests', icon: 'home', end: true },
+  // Second, as on the staff side: what the SAT is comes before the tests on it.
+  { to: '/student/about-sat', label: 'About the SAT', short: 'The SAT', icon: 'book', end: true },
   { to: '/student/reports', label: 'Reports', icon: 'reports', end: false },
   { to: '/student/report', label: 'Progress', icon: 'chart', end: true },
   { to: '/student/settings', label: 'Settings', icon: 'sliders', end: true },

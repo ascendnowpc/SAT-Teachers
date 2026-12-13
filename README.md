@@ -17,7 +17,7 @@ npm run dev                                    # http://localhost:5173
 
 | | |
 | --- | --- |
-| **About the SAT** | A page in the app, before any test: the day, how the adaptive modules work, and what English and Math each ask — for a student new to the SAT, ahead of their diagnostic |
+| **About the SAT** | A page in the app, before any test: the day, how the adaptive modules work, and what English and Math each ask — for a student new to the SAT, ahead of their diagnostic. The staff have it in their menu, and the student has the same page as a tab of their own account (`/student/about-sat`), drawn by the same component (`components/SatGuide.tsx`) so the two cannot differ |
 | **Signup** | Teachers only, and a new teacher is in at once — nobody approves it; the admins are emailed and see it on their dashboard |
 | **Login** | Two tabs. **Staff** — teachers, admins and PCs — sign in with email + password. **Student** signs in with their student ID and a 4-digit PIN, and lands on their own page of tests (`0067`) |
 | **The admin portal** | One seat that sees every teacher, every session, every form and every report — and can do to any session what its teacher can: run it, write it up, generate the report and publish it |
@@ -1013,8 +1013,8 @@ registration deadline, the goal (and whether it waits for the PC to confirm), th
 the points to go, and the domains improving and stuck — from the same functions as every
 progress page. Soonest SAT first, with a search (`students_overview.sql`).
 
-**Every report, for the family** (`0098`, `/student/reports`). The student's account has three tabs
-now — **My tests**, **Reports** and **Progress** — and Reports lists every report written for the
+**Every report, for the family** (`0098`, `/student/reports`). The student's account has tabs —
+**My tests**, **About the SAT**, **Reports**, **Progress** and **Settings** — and Reports lists every report written for the
 student: a lesson's or diagnostic's once the teacher or an admin has generated it (or published
 it), which is the moment the PC is emailed it, and a targeted test's once the test is over. Each
 opens in full at `/student/reports/:id` and saves as a PDF from the browser. It is the PC's report,
