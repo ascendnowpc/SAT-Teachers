@@ -25,6 +25,7 @@ import { SessionRoom } from './pages/SessionRoom'
 import { Sessions } from './pages/Sessions'
 import { Signup } from './pages/Signup'
 import { ParentReport } from './pages/ParentReport'
+import { StudentAboutSat } from './pages/StudentAboutSat'
 import { StudentHome } from './pages/StudentHome'
 import { StudentLink } from './pages/StudentLink'
 import { StudentProgress } from './pages/StudentProgress'
@@ -61,6 +62,8 @@ export function App() {
   if (location.pathname === '/student') return <StudentHome />
   // The parent report, from the same account (0070).
   if (location.pathname === '/student/report') return <ParentReport />
+  // What the SAT is: the staff's About the SAT, in their own account.
+  if (location.pathname === '/student/about-sat') return <StudentAboutSat />
   // Their settings: a new PIN (0100).
   if (location.pathname === '/student/settings') return <StudentSettings />
   // Every report the staff have written for them, and each one (0098).
