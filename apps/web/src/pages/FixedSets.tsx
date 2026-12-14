@@ -27,6 +27,13 @@ interface FixedSet {
   questions: SetQuestion[]
 }
 
+/** One swap: which place, the question it took out and the one it put in. */
+interface Move {
+  position: number
+  from: string
+  to: string
+}
+
 type PoolSizes = Record<string, { easy: number; medium: number; hard: number }>
 
 /** The scope's "done when": at least three approved sets in every domain. */
@@ -160,7 +167,49 @@ function SetCard({
   const [open, setOpen] = useState(set.status === 'draft')
   // The one question opened in full, by its place in the set.
   const [shown, setShown] = useState<number | null>(null)
+  // The swaps made on this page, so Undo and Redo can put a question back
+  // (0111). Kept while the page is open; a reload starts afresh.
+  const [past, setPast] = useState<Move[]>([])
+  const [future, setFuture] = useState<Move[]>([])
   const draft = set.status === 'draft'
+
+  async function swap(position: number, from: string) {
+    let to: string | null = null
+    await act(`swap/${set.id}/${position}`, async () => {
+      const r = await supabase.rpc('swap_fixed_set_question', { p_set: set.id, p_position: position })
+      if (!r.error) to = r.data as string
+      return r
+    })
+    if (to) {
+      setPast((p) => [...p, { position, from, to: to! }])
+      setFuture([])
+    }
+  }
+
+  // Undo puts back what the last swap took out; redo puts the swap back in.
+  async function step(dir: 'undo' | 'redo') {
+    const stack = dir === 'undo' ? past : future
+    const move = stack[stack.length - 1]
+    if (!move) return
+    let ok = false
+    await act(`${dir}/${set.id}`, async () => {
+      const r = await supabase.rpc('put_fixed_set_question', {
+        p_set: set.id,
+        p_position: move.position,
+        p_question: dir === 'undo' ? move.from : move.to,
+      })
+      ok = !r.error
+      return r
+    })
+    if (!ok) return
+    if (dir === 'undo') {
+      setPast((p) => p.slice(0, -1))
+      setFuture((f) => [...f, move])
+    } else {
+      setFuture((f) => f.slice(0, -1))
+      setPast((p) => [...p, move])
+    }
+  }
   return (
     <article className={`fs-set${draft ? '' : ' is-approved'}`}>
       <header className="fs-set-head">
@@ -172,6 +221,24 @@ function SetCard({
         <div className="fs-set-act">
           {draft ? (
             <>
+              <button
+                type="button"
+                className="btn btn-ghost btn-sm"
+                disabled={busy !== null || past.length === 0}
+                title={past.length ? `Put back question ${past[past.length - 1].position}` : 'Nothing to undo'}
+                onClick={() => void step('undo')}
+              >
+                {busy === `undo/${set.id}` ? 'Undoing…' : 'Undo'}
+              </button>
+              <button
+                type="button"
+                className="btn btn-ghost btn-sm"
+                disabled={busy !== null || future.length === 0}
+                title={future.length ? `Swap question ${future[future.length - 1].position} again` : 'Nothing to redo'}
+                onClick={() => void step('redo')}
+              >
+                {busy === `redo/${set.id}` ? 'Redoing…' : 'Redo'}
+              </button>
               <button type="button" className="btn btn-primary btn-sm" disabled={busy !== null} onClick={() => void act(`ok/${set.id}`, () => supabase.rpc('approve_fixed_set', { p_set: set.id, p_approve: true }))}>
                 Approve
               </button>
@@ -230,7 +297,7 @@ function SetCard({
                   type="button"
                   className="link-btn"
                   disabled={busy !== null}
-                  onClick={() => void act(`swap/${set.id}/${q.position}`, () => supabase.rpc('swap_fixed_set_question', { p_set: set.id, p_position: q.position }))}
+                  onClick={() => void swap(q.position, q.question_id)}
                 >
                   {busy === `swap/${set.id}/${q.position}` ? 'Swapping…' : 'Swap'}
                 </button>

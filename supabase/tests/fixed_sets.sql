@@ -9,6 +9,8 @@
 --      easiest first, and no two sets of a domain share a question
 --    * drafting again fills only the labels missing
 --    * a swap keeps the difficulty and takes a question no set holds
+--    * undo and redo put a named question back (0111): only one of the
+--      domain's at that difficulty, and only one no set holds
 --    * an approved set is locked: no swap, no delete — until it is put back
 --    * a targeted test records the approved set it was booked from; a draft
 --      is refused, and so is another teacher's session
@@ -100,6 +102,26 @@ begin
     from fixed_set_items i join fixed_sets s on s.id = i.set_id where s.section = dom;
   return query select '3 swap'::text, 'still no question in two sets'::text, '0'::text, n::text, __verdict(n = 0);
 
+  -- ============ 3b. undo and redo (0111) ============
+  perform put_fixed_set_question(a, 10, q_before);
+  select (i.question_id = q_before)::text into txt from fixed_set_items i where i.set_id = a and i.position = 10;
+  return query select '3b undo'::text, 'undo puts the swapped-out question back'::text, 'true'::text, txt, __verdict(txt = 'true');
+  perform put_fixed_set_question(a, 10, q_after);
+  select (i.question_id = q_after)::text into txt from fixed_set_items i where i.set_id = a and i.position = 10;
+  return query select '3b undo'::text, 'redo puts the swap back'::text, 'true'::text, txt, __verdict(txt = 'true');
+  -- A question another position already holds is refused.
+  begin perform put_fixed_set_question(a, 10, (select question_id from fixed_set_items where set_id = a and position = 9)); txt := 'put';
+  exception when others then txt := 'refused'; end;
+  return query select '3b undo'::text, 'not a question the domain already holds'::text, 'refused'::text, txt, __verdict(txt = 'refused');
+  -- An easy question in a hard place is refused.
+  begin perform put_fixed_set_question(a, 10, q_before); perform put_fixed_set_question(a, 10,
+          (select fp.question_id from fixed_set_pool('english', dom) fp where fp.difficulty = 'easy'
+              and not exists (select 1 from fixed_set_items i join fixed_sets o on o.id = i.set_id
+                               where o.section = dom and i.question_id = fp.question_id) limit 1)); txt := 'put';
+  exception when others then txt := 'refused'; end;
+  return query select '3b undo'::text, 'only at the difficulty it replaces'::text, 'refused'::text, txt, __verdict(txt = 'refused');
+  perform put_fixed_set_question(a, 10, q_after);
+
   -- ============ 4. approved: locked ============
   perform approve_fixed_set(a, true, 'Checked by Malya');
   begin perform swap_fixed_set_question(a, 1); txt := 'swapped';
@@ -108,6 +130,9 @@ begin
   begin perform delete_fixed_set(a); txt := 'deleted';
   exception when others then txt := 'refused'; end;
   return query select '4 approved'::text, 'no delete either'::text, 'refused'::text, txt, __verdict(txt = 'refused');
+  begin perform put_fixed_set_question(a, 10, q_before); txt := 'put';
+  exception when others then txt := 'refused'; end;
+  return query select '4 approved'::text, 'no undo on an approved set'::text, 'refused'::text, txt, __verdict(txt = 'refused');
   j := fixed_sets_overview('english');
   select e->>'status' || ', ' || (e->>'approved_by') || ', ' || jsonb_array_length(e->'questions') into txt
     from jsonb_array_elements(j) e where (e->>'id')::uuid = a;
