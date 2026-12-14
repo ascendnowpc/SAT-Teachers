@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useState } from 'react'
+import { Explanation } from '../components/Explanation'
+import { QuestionView } from '../components/QuestionView'
 import { Notice } from '../components/ui'
 import { SECTIONS, skillLabel } from '../lib/constants'
 import { SAT_DOMAINS } from '../lib/bluebook'
 import { supabase } from '../lib/supabase'
-import type { Subject } from '../lib/types'
+import type { Question, Subject } from '../lib/types'
 
 interface SetQuestion {
   position: number
@@ -156,6 +158,8 @@ function SetCard({
   act: (key: string, call: () => PromiseLike<{ error: { message: string } | null }>) => Promise<void>
 }) {
   const [open, setOpen] = useState(set.status === 'draft')
+  // The one question opened in full, by its place in the set.
+  const [shown, setShown] = useState<number | null>(null)
   const draft = set.status === 'draft'
   return (
     <article className={`fs-set${draft ? '' : ' is-approved'}`}>
@@ -207,12 +211,20 @@ function SetCard({
       {open && (
         <ol className="fs-questions">
           {set.questions.map((q) => (
-            <li key={q.position}>
+            <li key={q.position} className={shown === q.position ? 'is-open' : ''}>
               <span className={`fs-diff is-${q.difficulty}`}>{q.difficulty}</span>
-              <div className="fs-q">
+              {/* The row shows two lines of the question; a click opens all of it. */}
+              <button
+                type="button"
+                className="fs-q"
+                aria-expanded={shown === q.position}
+                title={shown === q.position ? 'Hide the question' : 'See the whole question'}
+                onClick={() => setShown((p) => (p === q.position ? null : q.position))}
+              >
                 <span className="fs-skill">{q.skill ? skillLabel(q.skill) : '—'}</span>
                 <span className="fs-stem">{q.stem}</span>
-              </div>
+                <span className="fs-more">{shown === q.position ? 'Hide' : 'See whole question'}</span>
+              </button>
               {draft && (
                 <button
                   type="button"
@@ -223,10 +235,47 @@ function SetCard({
                   {busy === `swap/${set.id}/${q.position}` ? 'Swapping…' : 'Swap'}
                 </button>
               )}
+              {shown === q.position && <FullQuestion id={q.question_id} />}
             </li>
           ))}
         </ol>
       )}
     </article>
+  )
+}
+
+/** One question of a set, whole: passage, choices, the key and why. */
+function FullQuestion({ id }: { id: string }) {
+  const [question, setQuestion] = useState<Question | null>(null)
+  const [error, setError] = useState<string | null>(null)
+
+  useEffect(() => {
+    let active = true
+    supabase
+      .from('questions')
+      .select('*, question_options(*), question_keys(*)')
+      .eq('id', id)
+      .single()
+      .then(({ data, error: err }) => {
+        if (!active) return
+        if (err) setError(err.message)
+        else setQuestion(data as Question)
+      })
+    return () => {
+      active = false
+    }
+  }, [id])
+
+  return (
+    <div className="fs-full">
+      {error && <Notice kind="error">{error}</Notice>}
+      {!question && !error && <p className="muted">Loading the question…</p>}
+      {question && (
+        <QuestionView
+          question={question}
+          footer={<Explanation text={question.question_keys?.explanation} math={question.subject === 'mathematics'} />}
+        />
+      )}
+    </div>
   )
 }
