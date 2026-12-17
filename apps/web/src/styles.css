@@ -3892,6 +3892,7 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 
 .dash-top { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: start; }
 @media (min-width: 900px) { .dash-top { grid-template-columns: 1fr 1fr; } }
+.dash-col { display: grid; gap: 18px; align-content: start; min-width: 0; }
 
 .card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; min-width: 0; }
 .card-head > div { min-width: 0; }
@@ -4126,6 +4127,7 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 /* The upload and the tests. */
 .dash-bottom { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: start; }
 @media (min-width: 900px) { .dash-bottom { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .dash-bottom.is-single { grid-template-columns: 1fr; } }
 .upload-card { display: grid; gap: 12px; }
 .upload-card .card-head { margin-bottom: 0; }
 .upload-card .bluebook-add .grid-2 { grid-template-columns: 1fr; }

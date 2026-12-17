@@ -184,6 +184,23 @@ export function StudentHome() {
     )
   }
 
+  const tests = home && (
+    <YourTests
+      tests={home.sessions}
+      reportFor={reportFor}
+      onOpen={open}
+      footer={reportFor.size > 0 ? <Link to="/student/reports">All reports</Link> : null}
+    >
+      {practice && practice.topics.length > 0 && (
+        <PractiseOwn
+          menu={practice}
+          onContinue={(id) => navigate(`/student/practice/${id}`)}
+          onStart={async (pick) => navigate(`/student/practice/${await startPractice(key, pick)}`)}
+        />
+      )}
+    </YourTests>
+  )
+
   return (
     <StudentShell student={home?.student}>
       <main className="student-main dashboard blueprint">
@@ -231,7 +248,12 @@ export function StudentHome() {
               />
             ) : (
               <div className="dash-top">
-                <AimingFor goal={goal} sat={latest} onEdit={() => setEditing(true)} tests={home.sessions} />
+                {/* The teacher's tests sit under the goal, high on the page,
+                    where a student looks first (Arianna). */}
+                <div className="dash-col">
+                  <AimingFor goal={goal} sat={latest} onEdit={() => setEditing(true)} tests={home.sessions} />
+                  {tests}
+                </div>
                 <Guidance
                   daysToExam={days}
                   focus={focusFrom(measures)}
@@ -263,7 +285,7 @@ export function StudentHome() {
             />
             <ColourKey />
 
-            <div className="dash-bottom">
+            <div className={`dash-bottom${editing ? '' : ' is-single'}`}>
               <UploadCard open={uploading} onOpen={() => setUploading(true)}>
                 {scores && (
                   <BluebookAdd
@@ -280,20 +302,7 @@ export function StudentHome() {
                   />
                 )}
               </UploadCard>
-              <YourTests
-                tests={home.sessions}
-                reportFor={reportFor}
-                onOpen={open}
-                footer={reportFor.size > 0 ? <Link to="/student/reports">All reports</Link> : null}
-              >
-                {practice && practice.topics.length > 0 && (
-                  <PractiseOwn
-                    menu={practice}
-                    onContinue={(id) => navigate(`/student/practice/${id}`)}
-                    onStart={async (pick) => navigate(`/student/practice/${await startPractice(key, pick)}`)}
-                  />
-                )}
-              </YourTests>
+              {editing && tests}
             </div>
 
             <nav className="practice-line" aria-label="More practice">
