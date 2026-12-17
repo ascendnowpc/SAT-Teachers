@@ -959,7 +959,14 @@ total is de-emphasised — the platform lives in the two sections, the domains a
   and checks it against the SAT's scale (`lib/scoreReader.ts`) — off-scale numbers dropped, three
   that do not add up flagged, a PSAT refused. Either way it lands in the form, checked, and is saved
   only when they press Save. Nothing is kept but the scores.
-- **Your tests** — what is booked and the latest scores, both subjects.
+- **Teacher target tests** — what the teacher booked and the latest scores, both subjects; with
+  nothing booked, *All good, no test assigned*.
+- **Practise on your own** (`0112`) — under it: a subject, a topic (a domain or one skill) and a
+  level, then ten questions on the exam's own screen, each marked when checked with the answer
+  and why, and a score at the end. From the practice pool only — never a level test's, a fixed
+  set's, or one of a target test booked for them — unseen first. It counts toward no progress
+  line or report; a practised question counts as seen, so the teacher's next target test draws
+  fresh ones. A set left half done is offered to carry on.
 
 **The teacher sees the same view**: the staff progress page opens on the student's own dashboard —
 goal, *What should they do?*, the timeline and the two boxes — with *Book a check-in* on a domain

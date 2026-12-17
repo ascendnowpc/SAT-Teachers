@@ -3,6 +3,8 @@ import type { Reflection } from './afterExam'
 import type { BluebookReading } from './bluebook'
 import { callFunction } from './functions'
 import type { GoalState, StudentGoal } from './goal'
+import type { Level, PracticeItem, PracticeMenu, PracticeSet } from './practice'
+import type { Subject } from './types'
 import { MAX_READ_BYTES } from './scoreReader'
 import type { Horizon, StudyPlan } from './studyPlan'
 import type { StudentReport } from './parentReport'
@@ -153,6 +155,54 @@ export async function askForPlan(input: { key?: string; studentId?: string; hori
     horizon: input.horizon,
   })
   return r.plan
+}
+
+/** What there is to practise on their own, and the set they left half done (0112). */
+export async function loadPracticeMenu(key: string): Promise<PracticeMenu> {
+  const { data, error } = await supabase.rpc('student_practice_menu', { p_key: key })
+  if (error) throw new Error(error.message)
+  return data as PracticeMenu
+}
+
+/** A new practice set on a domain, or one skill of it, at one level; returns its id. */
+export async function startPractice(
+  key: string,
+  topic: { subject: Subject; section: string; skill: string | null; level: Level },
+): Promise<string> {
+  const { data, error } = await supabase.rpc('student_practice_start', {
+    p_key: key,
+    p_subject: topic.subject,
+    p_section: topic.section,
+    p_skill: topic.skill,
+    p_level: topic.level,
+  })
+  if (error) throw new Error(error.message)
+  return data as string
+}
+
+/** One practice set; throws "no such practice set" for one that is not theirs. */
+export async function loadPractice(key: string, id: string): Promise<PracticeSet> {
+  const { data, error } = await supabase.rpc('student_practice_set', { p_key: key, p_set: id })
+  if (error) throw new Error(error.message)
+  return data as PracticeSet
+}
+
+/** Marks one answer, once; the item comes back with the right answer and why. */
+export async function answerPractice(
+  key: string,
+  id: string,
+  position: number,
+  answer: { option: string | null; entered: string | null },
+): Promise<PracticeItem> {
+  const { data, error } = await supabase.rpc('student_practice_answer', {
+    p_key: key,
+    p_set: id,
+    p_position: position,
+    p_option: answer.option,
+    p_entered: answer.entered,
+  })
+  if (error) throw new Error(error.message)
+  return data as PracticeItem
 }
 
 export async function studentSignOut(key: string): Promise<void> {

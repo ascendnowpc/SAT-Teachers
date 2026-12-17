@@ -4165,6 +4165,32 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 .test-main span { font-size: 12.5px; color: var(--muted); }
 .state-pill { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 999px; background: var(--page); color: var(--ink-2); font-size: 12px; font-weight: 700; }
 .state-pill.is-soon { background: var(--navy-50); color: var(--navy-600); }
+
+/* Nothing booked, and practising on your own (0112). */
+.tests-clear {
+  display: flex; align-items: center; gap: 10px; margin: 0 0 6px; padding: 10px;
+  border-radius: 14px; background: var(--ok-bg); color: var(--ok-fg); font-size: 14px; font-weight: 650;
+  animation: rise-in .45s var(--ease) both;
+}
+.tests-clear-tick { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--ok-fg); color: #fff; flex: none; }
+.tests-own { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-strong); }
+.own-icon { --tone: var(--ok-fg); --tone-tile: var(--ok-bg); }
+.own-pick { display: grid; gap: 12px; animation: rise-in .35s var(--ease) both; }
+.own-pick-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.own-pick-head strong { font-size: 14.5px; font-weight: 650; color: var(--ink); }
+.own-x {
+  width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center;
+  border: 0; background: transparent; color: var(--muted); cursor: pointer;
+  transition: background var(--t), color var(--t);
+}
+.own-x:hover { background: var(--page); color: var(--ink); }
+.own-x:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.own-field { display: grid; gap: 6px; }
+.own-field > span { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.own-seg .conf-btn { padding: 8px; }
+.own-seg .conf-btn:disabled { opacity: .4; cursor: not-allowed; }
+.own-error { margin: 0; font-size: 13px; color: var(--danger); }
+.own-go { justify-self: start; }
 @media (max-width: 520px) {
   .blueprint .dash-panel, .blueprint .section-box { padding: 16px; border-radius: 18px; }
   .test-rows li {
@@ -4504,3 +4530,18 @@ tr.row-link:hover .cell-link-name { color: var(--sky-dark); }
 
 /* About the SAT in the student's account: the student's heading, then the staff page's guide. */
 .student-main.sat-guide .sg-greet { margin-bottom: 26px; }
+
+/* ------------------------------------------- practise on your own (0112) */
+.practice .exam-after .q-note { margin-top: 18px; }
+.practice-next { margin-top: 18px; }
+.practice-done .score-card { align-items: center; }
+.practice-mark { width: 30px; height: 30px; border-radius: 50%; flex: none; display: grid; place-items: center; background: currentColor; }
+.verdict .practice-mark svg { width: 16px; height: 16px; border-radius: 0; background: none; color: #fff; }
+.practice-dots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 32px); gap: 6px; }
+.practice-dots li {
+  width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center;
+  font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums;
+}
+.practice-dots li.is-right { background: var(--ok-bg); color: var(--ok-fg); }
+.practice-dots li.is-wrong { background: var(--danger-bg); color: var(--danger); }
+.practice-done-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }

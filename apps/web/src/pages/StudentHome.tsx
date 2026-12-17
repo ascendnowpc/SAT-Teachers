@@ -4,6 +4,7 @@ import { AfterExam } from '../components/AfterExam'
 import { BluebookAdd } from '../components/BluebookScores'
 import { Icon } from '../components/Icon'
 import { Onboarding } from '../components/Onboarding'
+import { PractiseOwn } from '../components/PractiseOwn'
 import {
   ColourKey,
   focusFrom,
@@ -22,11 +23,13 @@ import { byDay, type BluebookRow } from '../lib/bluebook'
 import { studentBluebook } from '../lib/bluebookApi'
 import { daysUntil, latestSat, localToday, type GoalState } from '../lib/goal'
 import { asProgress, type StudentReport } from '../lib/parentReport'
+import type { PracticeMenu } from '../lib/practice'
 import { PRACTICE_RESOURCES } from '../lib/satGuide'
 import { storeStudentKey, storedStudentKey, type StudentHome as Home, type StudentTest } from '../lib/studentAccount'
 import {
   askForPlan,
   finishOnboarding,
+  loadPracticeMenu,
   loadStudentGoal,
   loadStudentHome,
   loadStudentReport,
@@ -36,6 +39,7 @@ import {
   saveReflection,
   saveStudentGoal,
   setStudentName,
+  startPractice,
 } from '../lib/studentApi'
 import { rememberEntry } from '../lib/studentEntry'
 import type { StudentReportEntry } from '../lib/studentReports'
@@ -66,6 +70,7 @@ export function StudentHome() {
   const [editing, setEditing] = useState(false)
   const [uploading, setUploading] = useState(false)
   const [reflections, setReflections] = useState<Reflection[]>([])
+  const [practice, setPractice] = useState<PracticeMenu | null>(null)
 
   const scores = useMemo(() => (key ? studentBluebook(key) : null), [key])
 
@@ -106,6 +111,18 @@ export function StudentHome() {
       }
     }
   }, [key, loadScores])
+
+  // Once, not on the 30-second refresh: what there is to practise barely moves.
+  useEffect(() => {
+    if (!key) return
+    let active = true
+    loadPracticeMenu(key)
+      .then((m) => active && setPractice(m))
+      .catch(() => undefined)
+    return () => {
+      active = false
+    }
+  }, [key])
 
   useEffect(() => {
     void load()
@@ -268,7 +285,15 @@ export function StudentHome() {
                 reportFor={reportFor}
                 onOpen={open}
                 footer={reportFor.size > 0 ? <Link to="/student/reports">All reports</Link> : null}
-              />
+              >
+                {practice && practice.topics.length > 0 && (
+                  <PractiseOwn
+                    menu={practice}
+                    onContinue={(id) => navigate(`/student/practice/${id}`)}
+                    onStart={async (pick) => navigate(`/student/practice/${await startPractice(key, pick)}`)}
+                  />
+                )}
+              </YourTests>
             </div>
 
             <nav className="practice-line" aria-label="More practice">

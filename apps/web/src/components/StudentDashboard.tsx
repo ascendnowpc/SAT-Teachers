@@ -516,28 +516,37 @@ export function YourTests({
   reportFor,
   onOpen,
   footer,
+  children,
 }: {
   tests: StudentTest[]
   reportFor: Set<string>
   onOpen: (t: StudentTest) => void
   footer?: ReactNode
+  /** Practise on your own, under the teacher's tests. */
+  children?: ReactNode
 }) {
   const { ahead, done } = splitTests(tests)
-  const rows = [...ahead.slice(0, 3), ...done.slice(0, 4)]
+  const rows = [...ahead.slice(0, 3), ...done.slice(0, 3)]
   return (
-    <section className="dash-panel tests-card" aria-label="Your tests">
+    <section className="dash-panel tests-card" aria-label="Teacher target tests">
       <header className="card-head">
         <span className="card-icon">
           <Icon name="reports" />
         </span>
         <div>
-          <h2>Your tests</h2>
+          <h2>Teacher target tests</h2>
         </div>
         {footer && <span className="card-head-end">{footer}</span>}
       </header>
-      {rows.length === 0 ? (
-        <p className="dash-empty">Check-ins show here once your teacher books them.</p>
-      ) : (
+      {ahead.length === 0 && (
+        <p className="tests-clear">
+          <span className="tests-clear-tick">
+            <Icon name="check" size={14} />
+          </span>
+          All good, no test assigned
+        </p>
+      )}
+      {rows.length > 0 && (
         <ul className="test-rows">
           {rows.map((t, i) => {
             const s = standingOf(t)
@@ -588,6 +597,7 @@ export function YourTests({
           })}
         </ul>
       )}
+      {children && <div className="tests-own">{children}</div>}
     </section>
   )
 }

@@ -28,6 +28,7 @@ import { ParentReport } from './pages/ParentReport'
 import { StudentAboutSat } from './pages/StudentAboutSat'
 import { StudentHome } from './pages/StudentHome'
 import { StudentLink } from './pages/StudentLink'
+import { StudentPractice } from './pages/StudentPractice'
 import { StudentProgress } from './pages/StudentProgress'
 import { StudentsOverview } from './pages/StudentsOverview'
 import { FixedSets } from './pages/FixedSets'
@@ -66,6 +67,15 @@ export function App() {
   if (location.pathname === '/student/about-sat') return <StudentAboutSat />
   // Their settings: a new PIN (0100).
   if (location.pathname === '/student/settings') return <StudentSettings />
+  // Practising on their own: a topic, a level, ten questions (0112).
+  if (location.pathname.startsWith('/student/practice/')) {
+    return (
+      <Routes>
+        <Route path="/student/practice/:id" element={<StudentPractice />} />
+        <Route path="*" element={<Navigate to="/student" replace />} />
+      </Routes>
+    )
+  }
   // Every report the staff have written for them, and each one (0098).
   if (location.pathname.startsWith('/student/reports')) {
     return (
