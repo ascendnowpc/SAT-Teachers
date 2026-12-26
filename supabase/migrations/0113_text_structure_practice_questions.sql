@@ -2008,7 +2008,7 @@ D: The text does not say why the Australian scientists began their study.',
 -- Q90 · Aerographene
 perform seed_bank_item(
   'ENG-PRACTICE-TSP-Q90', 'craft_and_structure',
-  'When researchers at Zhejiang University discovered aerographene in 2013, they uncovered a substance of remarkable intrinsic properties. Aerographe is technically an extreme low-density solid, one with high air content and high resilience when compressed. Currently, aerographene enjoys a measure of fame as the least dense substance on Earth, yet engineers envision a variety of uses for this remarkable substance. With its high absorbency, aerographene could be instrumental in cleaning up oceanic oil spills. With its relatively high electrical conductivity, it could become a lightweight component of batteries.',
+  'When researchers at Zhejiang University discovered aerographene in 2013, they uncovered a substance of remarkable intrinsic properties. Aerographene is technically an extreme low-density solid, one with high air content and high resilience when compressed. Currently, aerographene enjoys a measure of fame as the least dense substance on Earth, yet engineers envision a variety of uses for this remarkable substance. With its high absorbency, aerographene could be instrumental in cleaning up oceanic oil spills. With its relatively high electrical conductivity, it could become a lightweight component of batteries.',
   null,
   'Which choice best describes the structure of the text as a whole?',
   'medium', 'OnePrep rates this medium: 86% of its users answer it correctly, in 53s on average; the middle half of correct answers take 33s to 1:21.',
