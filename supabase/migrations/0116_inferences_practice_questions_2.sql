@@ -7,7 +7,7 @@
 --  WHERE THEY COME FROM. Screenshots and the Info panel text of OnePrep's
 --  question bank, Reading & Writing → Information and Ideas → Inferences,
 --  108 questions, sent in December 2026. This batch is Q23–Q108, numbered as
---  OnePrep numbers them. Q11 has still not been sent.
+--  OnePrep numbers them. Q11 is locked on OnePrep, so it is left out.
 --
 --  WHAT GOES WHERE (as in 0113).
 --    * passage      the text, with the blank written as six underscores.
