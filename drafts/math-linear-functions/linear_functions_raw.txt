@@ -583,3 +583,129 @@ C: 40
 D: 51
 #100|easy|96|16s|11s|25s|key 51|typed-in answer, no choices
 The function f is defined by the equation f(x) = 4x + 15. What is the value of f(x) when x = 9?
+#101|easy|73|35s|20s|1:01|key A
+A hiking trail begins at a high altitude and descends into a valley. The function E(t) = 4200 - 350t estimates the elevation of the trail, in feet, t hours after a hiker begins walking down from the trailhead. Which of the following is the best interpretation of 4200 in this context?
+A: The estimated elevation, in feet, of the trail at the trailhead
+B: The estimated elevation, in feet, of the trail at the bottom of the valley
+C: The estimated number of hours it takes to hike to the bottom of the valley
+D: The estimated decrease in elevation, in feet, for each hour of hiking
+#102|medium|91|33s|21s|59s|key 4|typed-in answer, no choices
+A model predicts that a certain bamboo plant was 64 inches tall when it was first studied and that the plant grew 4 inches per day during a growth spurt. This model is defined by an equation in the form f(x) = a + bx, where f(x) is the predicted height, in inches, of the plant x days after the study began, and a and b are constants. What is the value of b?
+#103|easy|93|22s|12s|46s|key C|choices are tables, x|h(x)
+For the linear function h(x) = 8x + 3, which table shows three values of x and their corresponding values of h(x)?
+A: 0|0; 2|6; 4|12
+B: 0|0; 2|16; 4|32
+C: 0|3; 2|19; 4|35
+D: 0|8; 2|14; 4|20
+#104|easy|96|12s|8s|20s|key D
+The function f is defined by f(x) = -3x + 17. What is the value of f(4)?
+A: 12
+B: 17
+C: 29
+D: 5
+#105|easy|94|13s|8s|24s|key 7|typed-in answer, no choices
+The function f is defined by f(x) = 6x. For what value of x does f(x) = 42?
+#106|easy|97|18s|11s|30s|key A|graph above the question: straight line from (0, 0) to (600, 120); x axis "Temperature (K)" labelled 100 to 600 by 100, y axis "Pressure (kPa)" labelled 20 to 120 by 20. OnePrep's grid has three squares for every 100 K; redraw with a line every 50 K and every 10 kPa.
+Nitrogen gas is sealed in a rigid container. The graph shows the estimated pressure y, in kilopascals (kPa), of the nitrogen at different temperatures x, in kelvins.
+
+What is the estimated pressure, in kPa, of the nitrogen when its temperature is 400 kelvins?
+A: 80
+B: 0.2
+C: 400
+D: 5
+#107|easy|53|51s|30s|1:27|key D|graph BETWEEN the two paragraphs ("below"): straight line from (0, 50) to (7.5, 275); x axis "Time (hours)" labelled 1 to 7, grid every 0.5; y axis "Total cost (dollars)" labelled 50 to 250 by 50, grid every 25.
+The line graphed in the xy-plane below models the total cost, in dollars, for a computer repair service, y, based on the number of hours worked, x.
+
+According to the graph, what is the cost for each additional hour of labor, in dollars, for the repair service?
+A: $50
+B: $40
+C: $80
+D: $30
+#108|medium|58|46s|29s|1:13|key C
+A large swimming pool is being drained for maintenance. The equation below models the approximate volume of water in gallons, y, that remains in the pool x hours after the draining process began.
+
+y = 10,800 - 450x
+
+The graph of this equation in the xy-plane is a line. What is the best interpretation of the x-intercept in this context?
+A: The pool started with 10,800 gallons of water.
+B: The water is draining at a rate of 450 gallons per hour.
+C: The pool will be completely drained in 24 hours.
+D: The water is draining at a rate of 24 gallons per hour.
+#109|medium|86|37s|23s|1:04|key 9|typed-in answer, no choices
+In the xy-plane, line p has a slope of -8 and a y-intercept of (0, 72). What is the x-coordinate of the x-intercept of line p?
+#110|easy|92|19s|12s|34s|key B
+A computer repair shop charges a onetime diagnostic fee of 65 dollars and an hourly labor fee of 55 dollars. Which equation represents this situation, where C is the total cost, in dollars, of a repair job that takes x hours?
+A: C = 65x + 55
+B: C = 55x + 65
+C: C = x/55 + 65
+D: C = x/65 + 55
+#111|hard|76|1:27|52s|2:18|key A
+The function C(w) = (13/4)(w - 10.5) + 20 gives the total shipping cost C(w), in dollars, for a package with a weight of w pounds. If the weight of a package increases by 6.4 pounds, by how much does the shipping cost increase, in dollars?
+A: $20.80
+B: $6.40
+C: $40.80
+D: $26.40
+#112|medium|90|1:02|35s|1:47|key A
+A shipping company charges a flat handling fee of 8.40 dollars per package. For each pound the package weighs, an additional shipping cost of 0.65 dollars is added to the fee. What is the total cost, in dollars, to ship a package that weighs 42 pounds?
+A: 35.70
+B: 8.40
+C: 27.30
+D: 0.65
+#113|medium|96|21s|15s|33s|key B
+The function f is defined by f(x) = 4x - 68. What is the x-intercept of the graph of y = f(x) in the xy-plane?
+A: (-4, 0)
+B: (17, 0)
+C: (4, 0)
+D: (-17, 0)
+#114|medium|91|40s|28s|1:03|key C|table above the question: Weight (pounds)|Cost (dollars): 0.25|15; 0.45|27; 0.80|48
+The table gives the cost C, in dollars, for purchasing a certain weight w, in pounds, of a specialty spice blend. Which equation could represent this linear relationship?
+A: C = 15w
+B: C = (1/60)w
+C: C = 60w
+D: C = 0.6w
+#115|medium|90|37s|26s|1:00|key 14|typed-in answer, no choices; table above the question, two rows: x: 6, 9, 12, 15; f(x): 72, 114, 156, 198
+The table shows four values of x and their corresponding values of f(x). There is a linear relationship between x and f(x) that is defined by the equation f(x) = mx - 12, where m is a constant. What is the value of m?
+#116|hard|51|54s|29s|1:46|key C|graph above the question: rising straight line, x axis -10 to 10 and y axis -4 to 10, labelled by 2, grid every 1; the line crosses the x-axis just left of -8 and the y-axis just above 9 (OnePrep's line covers the labels -8 and 8; redraw clean)
+The graph of the linear function y = h(x) + 25 is shown. If a and b are positive constants, which equation could define h?
+A: h(x) = -a - bx
+B: h(x) = a + bx
+C: h(x) = -a + bx
+D: h(x) = a - bx
+#117|hard|73|1:05|44s|1:38|key C|table above the question, x|f(x): -3|0; -17/6|1; -8/3|2
+For the linear function f, the table shows three values of x and their corresponding values of f(x). If k(x) = f(x) - 15, which equation defines k?
+A: k(x) = 6x + 33
+B: k(x) = 6x - 3
+C: k(x) = 6x + 3
+D: k(x) = 6x + 18
+#118|medium|71|53s|34s|1:23|key C|graph above the question: straight line through (1, 100) and (4, 225), meets the y-axis at about 58.33, ends at about (5.5, 287.5); x axis labelled 1 to 6, grid every 0.5; y axis labelled 50 to 250 by 50, grid every 25; axes have no titles. FIX: choice A "$57.5" -> "$57.50"
+The graph of the function g, where y = g(x), gives the total cost y, in dollars, for renting a pressure washer for x hours. What is the best interpretation of the slope of the graph in this context?
+A: The pressure washer rental costs $57.50 per hour.
+B: The initial deposit for the rental is $60.
+C: The pressure washer rental costs $41.67 per hour.
+D: The initial deposit for the rental is $45.33.
+#119|easy|90|16s|10s|31s|key B
+For the linear function f, the graph of y = f(x) in the xy-plane has a slope of -3 and has a y-intercept at (0, 8). Which equation defines f?
+A: f(x) = (1/3)x + 8
+B: f(x) = -3x + 8
+C: f(x) = -(1/3)x + 8
+D: f(x) = 3x + 8
+#120|medium|92|28s|19s|42s|key 5700|typed-in answer, no choices
+g(x) = 110x + 2400
+
+The function g gives the total charge g(x), in dollars, a landscaping company bills to plant x mature trees in a commercial park. What is the total charge, in dollars, the company bills to plant 30 trees?
+#121|easy|97|13s|9s|19s|key A
+The function f is defined by f(x) = 140 - 12x. What is the value of f(5)?
+A: 80
+B: 15
+C: 133
+D: 128
+#122|hard|86|59s|42s|1:27|key -40|typed-in answer, no choices
+The functions f and g are defined as f(x) = (3/8)x - 14 and g(x) = (5/8)x + 54. If the function h is defined as h(x) = f(x) + g(x), what is the x-coordinate of the x-intercept of the graph of y = h(x) in the xy-plane?
+#123|easy|93|26s|15s|47s|key B|graph BETWEEN the two paragraphs: straight line from (0, 0) through (2, 150) and (4, 300), ending at about (4.33, 325); x axis "Time (seconds)" labelled 1 to 5, y axis "Requests processed" labelled 50 to 300 by 50. OnePrep's grid has three squares for every second; redraw with a line every 0.5 second and every 25 requests.
+The graph shown models the number of server requests a cloud computing system processes in x seconds.
+
+According to the graph, what is the estimated number of requests the system processes per second?
+A: 300
+B: 75
+C: 2
+D: 150

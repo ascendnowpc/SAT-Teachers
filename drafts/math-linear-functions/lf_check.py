@@ -84,4 +84,33 @@ assert Q['97'][key['97']]=='(0, 4)' and -F(4,6)*6+4==0
 only('98',[(0,53),(10,63)],'x')
 assert Q['99'][key['99']]==str(8*5-11) and 8*9-11==61 and 40+11==51
 assert 4*9+15==int(key['100']) and 4*9==36
+# Q101-Q109
+E=lambda t:4200-350*t; assert E(0)==4200 and E(1)-E(0)==-350 and key['101']=='A' and Q['101']['A'].endswith('at the trailhead')
+assert key['102']=='4'
+T={c:[tuple(map(int,r.split('|'))) for r in o.split('; ')] for c,o in Q['103'].items()}
+assert [c for c in T if all(y==8*x+3 for x,y in T[c])]==[key['103']] and T['A']==[(x,3*x) for x in (0,2,4)] and T['B']==[(x,8*x) for x in (0,2,4)] and T['D']==[(x,3*x+8) for x in (0,2,4)]
+assert Q['104'][key['104']]==str(-3*4+17) and 3*4+17==29
+assert F(42,6)==F(key['105']) and 6*42==252
+assert Q['106'][key['106']]==str(400*120//600) and F(80,400)==F('0.2') and 400//80==5
+m=F(275-50)/F('7.5'); assert m==30 and Q['107'][key['107']]=='$30' and m*5+50==200 and 200/5==40 and m+50==80
+assert 10800//450==24 and 10800%450==0 and Q['108'][key['108']]=='The pool will be completely drained in 24 hours.'
+assert F(-72,-8)==F(key['109']) and -8*9+72==0
+# Q110-Q123
+assert Q['110'][key['110']]=='C = 55x + 65'
+d=F(13,4)*F('6.4'); assert Q['111'][key['111']]=='$%.2f'%float(d) and d==F('20.8') and d+20==F('40.8') and F('6.4')+20==F('26.4') and F(13,4)==F('3.25')
+w=F('0.65')*42; assert Q['112'][key['112']]=='%.2f'%float(w+F('8.4')) and w==F('27.3')
+g=lambda x:4*x-68; z={c:int(o.strip('()').split(',')[0]) for c,o in Q['113'].items()}
+assert [c for c in z if g(z[c])==0]==[key['113']] and g(-4)==-84 and g(4)==-52 and g(-17)==-136
+T=[(F('0.25'),15),(F('0.45'),27),(F('0.80'),48)]; m={'A':F(15),'B':F(1,60),'C':F(60),'D':F('0.6')}
+assert [c for c in m if all(m[c]*x==y for x,y in T)]==[key['114']] and 15*F('0.25')==F('3.75') and F('0.6')*F('0.25')==F('0.15')
+assert all(int(key['115'])*x-12==y for x,y in [(6,72),(9,114),(12,156),(15,198)]) and (72-12)/6==10
+assert Q['116'][key['116']]=='h(x) = -a + bx'
+T=[(F(-3),0),(F(-17,6),1),(F(-8,3),2)]; b={'A':33,'B':-3,'C':3,'D':18}
+assert [c for c in b if all(6*x+b[c]==y-15 for x,y in T)]==[key['117']] and all(Q['117'][c]=='k(x) = 6x %s %d'%('-+'[b[c]>0],abs(b[c])) for c in b) and 6*-3-3==-21
+s=F(225-100,3); assert round(float(s),2)==41.67 and '$41.67 per hour' in Q['118'][key['118']] and round(float(100-s),2)==58.33
+assert Q['119'][key['119']]=='f(x) = -3x + 8'
+assert 110*30+2400==int(key['120'])
+assert Q['121'][key['121']]==str(140-12*5) and 140-125==15 and 140-12+5==133 and 140-12==128
+assert F(3,8)+F(5,8)==1 and -(-14+54)==int(key['122'])
+assert F(300,4)==int(Q['123'][key['123']]) and 75*2==150
 print('ok',len(ex))
