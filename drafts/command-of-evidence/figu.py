@@ -27,17 +27,17 @@ for n,(t,h,r) in T3.items():
     w=max(420,170*len(h))
     N[n]=f"<div class=t style='max-width:{w-40}px'>{t}</div><table style='width:{w}px'><tr>"+''.join(f'<th>{x}</th>' for x in h)+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in y)+'</tr>' for y in r)+'</table>'
 # 173 line chart
-XT=[15,17.5,20,22.5,25,27.5,30,32.5]; XX=[105+66*i for i in range(8)]
-Y,s=axes(80,585,370,30,10,2,'','',vert=XX)
+XT=[15,17.5,20,22.5,25,27.5,30,32.5]; XX=[121+66*i for i in range(8)]
+Y,s=axes(96,601,370,30,10,2,'','',vert=XX)
 s=_r.sub(r"(text-anchor=end font-size=17>)(\d+)<",lambda m:m.group(1)+("0" if m.group(2)=="0" else f"{int(m.group(2))/10:.1f}")+"<",s)
 L=[('Psychrophile','stroke=#1a1a1a',[.80,.28,.20,.10,.08,.07,.07,.05],'t'),('Mesophile','stroke=#1a1a1a stroke-dasharray=14,8',[.20,.36,.66,1,1,.67,.34,.20],'s'),('Thermophile','stroke=#1a1a1a stroke-dasharray=3,6',[.06,.06,.10,.18,.22,.26,.42,.53],'c')]
 for nm,st,v,k in L: s+=f"<polyline points='{' '.join(f'{x},{Y(a*10)}' for x,a in zip(XX,v))}' fill=none stroke-width=3 {st} />"
 for nm,st,v,k in L: s+=''.join(m83(x,Y(a*10),k) for x,a in zip(XX,v))
 s+=''.join(f"<text x={x} y=398 text-anchor=middle font-size=17>{t}</text>" for x,t in zip(XX,XT))
 s+="<text transform='translate(18 200) rotate(-90)' text-anchor=middle font-size=17>Relative growth rate</text><text transform='translate(38 200) rotate(-90)' text-anchor=middle font-size=14>(0 = no growth; 1 = highest growth)</text>".replace('translate(38','translate(36')
-s+="<text x=335 y=430 text-anchor=middle font-size=17>Temperature (degrees Celsius)</text><rect x=225 y=450 width=220 height=100 fill=none stroke='#000'/>"
-for j,(nm,st,v,k) in enumerate(L): y=471+29*j; s+=f"<line x1=240 x2=310 y1={y} y2={y} stroke-width=3 {st} />"+m83(275,y,k)+f"<text x=325 y={y+6} font-size=17>{nm}</text>"
-N[173]=f"<div class=t style='width:600px'>Growth Rates for Microorganism Types</div><svg width=600 height=558>{s}</svg>"
+s+="<text x=351 y=430 text-anchor=middle font-size=17>Temperature (degrees Celsius)</text><rect x=241 y=450 width=220 height=100 fill=none stroke='#000'/>"
+for j,(nm,st,v,k) in enumerate(L): y=471+29*j; s+=f"<line x1=256 x2=326 y1={y} y2={y} stroke-width=3 {st} />"+m83(291,y,k)+f"<text x=341 y={y+6} font-size=17>{nm}</text>"
+N[173]=f"<div class=t style='width:616px'>Growth Rates for Microorganism Types</div><svg width=616 height=558>{s}</svg>"
 # 190 bar chart
 bars(190,'Pest and Pollinator Insects for Marigolds<br>and for Three Groups of Basil and Parsley Plants',['marigolds','10 basil,','15 basil,','20 basil,'],[('Pest insects observed',D,[57,126,61,29]),('Pollinator insects observed',G,[292,218,274,116])],300,50,'Insect visitors in 10 days','',W=640,bw=52)
 g=(625-90)/4
