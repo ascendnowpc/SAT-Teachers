@@ -1,0 +1,1 @@
+select count(*), min(i.position), max(i.position), md5(string_agg(q.source_ref||':'||i.position||':'||q.target_seconds,',' order by i.position)) from question_set_items i join question_sets s on s.id=i.set_id join questions q on q.id=i.question_id where s.subject='english' and s.kind='practice' and s.is_active and q.source_ref like 'ENG-PRACTICE-COE-Q%';

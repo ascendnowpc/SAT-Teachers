@@ -38,6 +38,7 @@ head=f'''-- ====================================================================
 --
 --  WHAT IS LEFT OUT.
 --    * Q11, Q21, Q31, Q41 have not been sent; Q52 is incomplete.
+--    * Q139 onward have not been sent yet and go in a later migration.
 --
 --  WHAT GOES WHERE (as in 0113).
 --    * passage      the text, with a break after an introduction.
