@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q83. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q90. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -390,3 +390,32 @@ Y: When the budget goes up by 50,000 - 30,000 = 20,000 dollars, the sales go dow
 #83|28.5
 Y: The slope is (10 - 46)/(5 - (-4)) = -36/9 = -4, so y = -4x + b. Put in (5, 10): -20 + b = 10, so b = 30 and y = -4x + 30. When x = 3/8, k = -4(3/8) + 30 = -1.5 + 30 = 28.5.
 Common slip: 31.5 comes from adding 1.5 to 30. The slope is negative, so subtract 1.5.
+#84|B
+Y: Put p = 120 into the equation. B = 60 - 120/5 = 60 - 24 = 36, so the balance is 36 dollars.
+-A: 0 is the balance after 300 pages, because 60 - 300/5 = 0.
+-C: 24 is 120/5, the amount spent on the 120 pages. The question asks for the amount left.
+-D: 60 is the balance before any pages are printed.
+#85|B
+Y: The first day costs 350 dollars. The days after that number x - 1, and each one costs 175 dollars. So y = 350 + 175(x - 1) = 350 + 175x - 175 = 175x + 175.
+-A: This charges 350 for every day. For 1 day it gives 525 dollars, not 350.
+-C: For 1 day this gives 175 dollars, not 350. It also charges 350 for each additional day.
+-D: This adds the 175 for the first day too. For 1 day it gives 525 dollars, not 350.
+#86|C
+Y: The drone starts at 120 feet, so a = 120 when t = 0. It rises 18 feet each second, so after t seconds it has risen 18t feet. The altitude is a = 18t + 120.
+-A: This swaps the two numbers. It has the drone start at 18 feet and rise 120 feet each second.
+-B: 138 comes from adding 18 to 120. When t = 0, the altitude is 120 feet, not 138.
+-D: This uses 120 as the rate. The drone rises 18 feet each second and starts at 120 feet.
+#87|5.2
+Y: The model multiplies the age by 2.5 and then adds 1.2. For a trout that is 1.6 years old, the length is 2.5(1.6) + 1.2 = 4 + 1.2 = 5.2 inches.
+Common slip: 5.92 comes from adding 1.2 and 2.5 first and then multiplying by 1.6. Only the 2.5 is multiplied by the age.
+#88|36
+Y: Put x = 45 into the function. f(45) = (2/5)(45) + 18 = 18 + 18 = 36.
+Common slip: 18 is only (2/5)(45). The 18 at the end still has to be added.
+#89|B
+Y: Put x = 4 into the function. g(4) = (5(4) + 4)/6 = 24/6 = 4.
+-A: 24 is the top of the fraction, 5(4) + 4. It still has to be divided by 6.
+-C: 17/3 is g(6). The question asks for g(4), so x is 4, not 6.
+-D: 8/3 comes from subtracting 4 instead of adding it: (20 - 4)/6 = 16/6 = 8/3.
+#90|79
+Y: First use g(2) = 46 to find c. g(2) = 5(2) + c(2 + 4) = 10 + 6c, so 10 + 6c = 46 and c = 6. Then g(5) = 5(5) + 6(5 + 4) = 25 + 54 = 79.
+Common slip: 54 is only 6(5 + 4). The 5x part, which is 25, still has to be added.

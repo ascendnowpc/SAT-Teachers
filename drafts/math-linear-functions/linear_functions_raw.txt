@@ -488,3 +488,35 @@ D: 10,000
 The table shows two values of x and their corresponding values of y. The graph of the linear equation representing this relationship passes through the point (3/8, k).
 
 What is the value of k?
+#84|easy|94|31s|20s|50s|key B
+B = 60 - p/5
+
+The equation shown gives the estimated balance B, in dollars, remaining on a university copy card after p pages have been printed, where 0 ≤ p ≤ 300. What is the estimated balance, in dollars, on the copy card when p = 120?
+A: 0
+B: 36
+C: 24
+D: 60
+#85|hard|56|51s|29s|1:25|key B
+The cost to lease a forklift for up to 8 days is $350 for the first day and $175 for each additional day. Which of the following equations gives the cost y, in dollars, of leasing the forklift for x days, where x is a positive integer and x ≤ 8?
+A: y = 350x + 175
+B: y = 175x + 175
+C: y = 350x - 175
+D: y = 175x + 350
+#86|easy|91|25s|15s|44s|key C
+A drone is launched from a rooftop that is 120 feet above the ground. If the drone ascends at a constant rate of 18 feet per second, which of the following equations gives the altitude a, in feet, of the drone t seconds after it starts ascending?
+A: a = 120t + 18
+B: a = 18t + 138
+C: a = 18t + 120
+D: a = 120t + 138
+#87|medium|80|49s|31s|1:30|key 5.2|typed-in answer, no choices; also accept 26/5
+According to a model, the length, in inches, of a specific species of trout can be estimated by adding 1.2 to 2.5 times the age of the trout, in years. According to the model, what would be the length, in inches, of a trout that is 1.6 years old?
+#88|easy|94|21s|14s|36s|key 36|typed-in answer, no choices
+The function f is defined by f(x) = (2/5)x + 18. What is the value of f(45)?
+#89|easy|97|16s|10s|27s|key B|FIX: OnePrep prints "defined by (5x + 4)/6"; added the missing "g(x) =", as in the matching question CB-06fc1726
+If g is the function defined by g(x) = (5x + 4)/6, what is the value of g(4)?
+A: 24
+B: 4
+C: 17/3
+D: 8/3
+#90|PENDING|?|?|?|?|key 79|typed-in answer, no choices; Info tab (difficulty, accuracy, times) not received yet
+The function g is defined by g(x) = 5x + c(x + 4), where c is a constant, and g(2) = 46. What is the value of g(5)?
