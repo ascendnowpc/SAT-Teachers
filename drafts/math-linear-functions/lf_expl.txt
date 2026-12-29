@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q15. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q53. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -72,3 +72,177 @@ Y: The repair takes 3 hours, so put 3 in for x: y = 85(3) = 255.
 #15|165
 Y: First find k. A 10-pound package costs 120, so k(10 + 5) + 3(10) = 120. That is 15k + 30 = 120, so 15k = 90 and k = 6. Now use w = 15: D(15) = 6(15 + 5) + 3(15) = 120 + 45 = 165.
 Common slip: 180 comes from treating the fee as proportional to the weight, 120(15/10). The function has a constant part, 5k, so that does not work.
+#16|C
+Y: The y-intercept is the value of h when t = 0, which is the moment the candle is lit. h(0) = -1.2(0) + 14 = 14. So the candle was about 14 inches tall when it was first lit.
+-A: This describes the slope, -1.2, not the y-intercept.
+-B: 1.2 is how much the height drops each hour. It is not a starting height.
+-D: 14 is the starting height, not the drop each hour. The drop each hour is 1.2 inches.
+#17|67
+Y: Put 9 in for d: A = 175 - 12(9) = 175 - 108 = 67. There are 67 dollars left on the card.
+Common slip: 108 is the amount spent in 9 days, not the amount left.
+#18|29
+Y: Put 6 in for x: y = 7(6) - 13 = 42 - 13 = 29.
+Common slip: 55 comes from adding 13 instead of subtracting it.
+#19|7
+Y: The total charge is 105, so 15x = 105. Divide both sides by 15: x = 7. The company mowed 7 lawns.
+Common slip: 1,575 comes from putting 105 in for x. The 105 is the total charge, f(x), not the number of lawns.
+#20|A
+Y: When x = 0, y = 100, so the fixed fee is 100. Each extra hour adds 125 - 100 = 25, so the hourly rate is 25. The equation is y = 25x + 100. Check: 25(2) + 100 = 150, which matches the table.
+-B: This gives y = 125 when x = 0. The table shows 100.
+-C: This gives y = 225 when x = 1. 125 is the total for 1 hour, not the hourly rate.
+-D: The rate is right, but 125 is the total for 1 hour. The fixed fee is 100.
+#21|B
+Y: The pump is turned on at x = 0. The curve starts on the y-axis halfway between 100 and 200, so the volume was 150 gallons.
+-A: 310 is about the volume 2 minutes after the pump is turned on.
+-C: 400 is the greatest volume, which the tank reaches at x = 5.
+-D: 500 is the highest number on the y-axis. The curve never reaches it.
+#22|B
+Y: From 100 to 150 miles, the fuel goes from 45 to 35 gallons. The slope is (35 - 45)/(150 - 100) = -10/50 = -0.2. Now use G(100) = 45: -0.2(100) + b = 45, so -20 + b = 45 and b = 65. The equation is G(d) = -0.2d + 65.
+-A: The slope is upside down: -5 is 50/(-10). This equation gives G(100) = -435.
+-C: This gives G(100) = 45, but it gives G(150) = -205, not 35. The slope should be -0.2.
+-D: The slope is right, but this gives G(100) = 525, not 45.
+#23|C
+Y: Put 9 in for x: C(9) = 7(9) + 12 = 63 + 12 = 75.
+-A: 51 comes from subtracting the 12 instead of adding it: 63 - 12.
+-B: 63 is only the monthly fees, 7(9). The registration fee is left out.
+-D: 115 comes from swapping the two fees: 12(9) + 7.
+#24|A
+Y: Each pound costs $2.49, so p pounds cost 2.49 times p. The function is C(p) = 2.49p.
+-B: Dividing by the price gives the number of pounds you can buy for p dollars, not the cost.
+-C: This adds the price once. It gives $4.49 for 2 pounds, but 2 pounds cost $4.98.
+-D: This subtracts the price. It gives a negative cost for 1 or 2 pounds.
+#25|B
+Y: The 45 dollars is paid every month, so m months cost 45m. The 75 dollars is paid only once, so it is added once. The total is T = 45m + 75.
+-A: This swaps the two fees. It charges 75 dollars every month and 45 dollars once.
+-C: This adds the fees and charges 120 dollars every month, but the registration fee is paid only once.
+-D: This multiplies the registration fee by 45. The 75 should be added once, outside the parentheses.
+#26|A
+Y: In B(h) = 450 - 15h, the number multiplied by h shows the change for each hour. The balance goes down by 15 each hour, so 15 dollars are spent for each hour of labor.
+-B: 30 is the number of hours until the budget runs out, 450/15.
+-C: 450 is the budget at the start, before any labor.
+-D: 0.067 is about 1/15, the hours of labor for each dollar.
+#27|A
+Y: In 85j + 155s = 5,400, each number in front of a letter is an hourly rate: 85 dollars for a junior decorator and 155 dollars for a senior decorator. The difference is 155 - 85 = 70.
+-B: 85 is the junior decorator's rate, not the difference.
+-C: 155 is the senior decorator's rate, not the difference.
+-D: 240 comes from adding the two rates instead of subtracting.
+#28|A
+Y: The y-intercept is the point where the line crosses the y-axis, so x is 0 there. The line crosses the y-axis at -4, so the point is (0, -4).
+-B: (2, 0) is where the line crosses the x-axis. That is the x-intercept.
+-C: This switches the two coordinates. On the y-axis, the x-coordinate is 0.
+-D: This is a point on the y-axis, but the line crosses the y-axis at -4, not 2.
+#29|A
+Y: The car uses the same amount of fuel, 0.05 gallon, for every mile. A constant change means the function is linear. The fuel in the tank goes down as the car drives, so the function is decreasing.
+-B: The amount of fuel left goes down, not up.
+-C: In an exponential function, the amount changes by the same percent each time. Here it changes by the same number of gallons.
+-D: The amount of fuel left goes down, and it changes by the same number of gallons per mile, not the same percent.
+#30|A
+Y: Put each x into g(x) = 24 - 4x. When x = 1, g(x) = 24 - 4 = 20. When x = 2, g(x) = 24 - 8 = 16. When x = 3, g(x) = 24 - 12 = 12. Only table A shows 20, 16, and 12.
+-B: These values fit 24 + 4x. The tank is being drained, so the amount must go down.
+-C: These values fit 24 - x. The tank loses 4 gallons each minute, not 1.
+-D: These values fit 4x, the amount drained, not the amount left in the tank.
+#31|B
+Y: The point (0, 9) shows that f(0) = 9, so the constant is 9. The slope is (39 - 9)/(5 - 0) = 30/5 = 6. The equation is f(x) = 6x + 9.
+-A: 5 is the change in x, not the slope. This gives f(5) = 34, not 39.
+-C: 30 is the change in y. It still has to be divided by the change in x, 5.
+-D: The slope is right, but 39 is the value at x = 5. The value at x = 0 is 9.
+#32|D
+Y: When x = 0, the balance is 60, so the constant is 60. After 8 coffees the balance is 36, so it dropped by 60 - 36 = 24. Each coffee costs 24/8 = 3 dollars, so the slope is -3. The equation is y = -3x + 60.
+-A: The slope is upside down: 8/24 is 1/3. The balance drops 3 dollars per coffee, not 1/3 of a dollar.
+-B: This gives y = -3 when x = 0, but the starting balance is 60.
+-C: The balance goes down as coffees are bought, so the slope must be negative.
+#33|20
+Y: The line passes through (-16, 0). From x = -16 to x = 0, x goes up by 16. The slope is 5/4, so y goes up by (5/4)(16) = 20. That makes g(0) = 0 + 20 = 20.
+Common slip: -20 comes from multiplying 5/4 by -16. Going from -16 to 0 is a move to the right, so y goes up.
+#34|D
+Y: The $20 fee is paid every month, so m months cost 20m. The $35 fee is paid once, so it is added once. The total is $175, so 20m + 35 = 175.
+-A: This swaps the two fees. It charges $35 every month and $20 once.
+-B: This adds the registration fee to the total. The monthly fees equal 175 - 35, not 175 + 35.
+-C: This multiplies the two fees. They should be added, and only the monthly fee is multiplied by m.
+#35|35
+Y: Use any row. For 3 hours the cost is 150, so 3k + 45 = 150. Subtract 45: 3k = 105. Divide by 3: k = 35. Check with another row: 35(5) + 45 = 220, which matches the table.
+Common slip: 50 comes from 150/3. That forgets to subtract the 45 first.
+#36|B
+Y: Put 80 in for g: C(80) = 45(80) + 1,500 = 3,600 + 1,500 = 5,100.
+-A: 3,600 is only the cost for the guests, 45(80). The 1,500 is left out.
+-C: 1,580 comes from adding 80 to 1,500. The 80 guests have to be multiplied by 45.
+-D: 123,600 comes from adding 45 and 1,500 first and then multiplying by 80. Only the 45 is multiplied by the number of guests.
+#37|D
+Y: The labor rate is paid for every hour, so h hours cost 45h. The 150 dollars is paid once, so it is added once. The total is C = 45h + 150.
+-A: This charges 150 dollars for every hour and also multiplies the 45 by 150.
+-B: This multiplies the fixed fee by 45. The 150 should be added once, outside the parentheses.
+-C: This swaps the two numbers. It charges 150 dollars per hour and 45 dollars once.
+#38|C
+Y: In B(n) = 120 - 12n, the number multiplied by n shows the change for each car wash. The balance goes down by 12 dollars each time.
+-A: 120 is the balance on the card before any car washes.
+-B: 10 is the number of car washes the card can pay for, 120/12.
+-D: 108 is the balance left after 1 car wash, 120 - 12.
+#39|C
+Y: The hourly rate is 45, so the slope is 45. For 5 hours, the labor costs 45(5) = 225. The total is 315, so the consultation fee is 315 - 225 = 90. The equation is y = 45x + 90.
+-A: 5 is the number of hours in the example, and 315 is the total for that project. Neither is a rate or a fixed fee.
+-B: 315 is the total for 5 hours, not the fixed fee. This gives 540 dollars for 5 hours.
+-D: This uses 5 as the hourly rate and 45 as the fixed fee. 45 is the hourly rate.
+#40|C
+Y: In V(t) = 240 - 1.5t, the number multiplied by t shows the change each minute. The volume goes down by 1.5 cubic feet each minute.
+-A: 240 is the volume in the tank at the start.
+-B: 238.5 is the volume left after 1 minute, 240 - 1.5.
+-D: 160 is the number of minutes until the tank is empty, 240/1.5.
+#41|D
+Y: Put 5 in for x: h(5) = 11(5) + 7 = 55 + 7 = 62.
+-A: h(x) is not 0 when x = 5. At x = 5, 11x + 7 is 62.
+-B: 5 is the value of x, not the value of h(x).
+-C: 11 is the number multiplied by x, not the value of h(x).
+#42|D
+Y: Put 4 in for n and 103 in for the total: 12(4) + k = 103. That is 48 + k = 103, so k = 103 - 48 = 55.
+-A: 12 is the fee for each session.
+-B: 4 is the number of sessions.
+-C: 48 is the cost of the 4 sessions, 12(4). The membership fee is the rest of the 103.
+#43|C
+Y: The account starts at 0 dollars, so the constant is 0. Each month 12 dollars come out, so the balance changes by -12 each month. The equation is f(x) = -12x. The balance is below 0 because money is taken out and none is put in.
+-A: This balance goes up by 12 dollars each month. The money is being taken out, not put in.
+-B: This takes out only 1/12 of a dollar each month.
+-D: This starts at -12 dollars and goes up by 1 dollar each month.
+#44|885
+Y: Put 8 in for x: f(8) = 95(8) + 125 = 760 + 125 = 885. The charge is 885 dollars.
+Common slip: 760 is only the hourly charge. The flat fee of 125 dollars must be added.
+#45|B
+Y: The tank starts with 60 gallons, so y = 60 when x = 0. It loses 1/2 gallon each minute, so the slope is -1/2. The equation is y = -(1/2)x + 60.
+-A: This amount goes up each minute. The tank is being drained, so it must go down.
+-C: This switches the two numbers. It starts at -1/2 gallon and gains 60 gallons each minute.
+-D: This starts at -60 gallons. A tank cannot hold a negative amount of water.
+#46|B
+Y: The first 30 people pay $18 each: 30(18) = 540. The other n - 30 people pay $12 each: 12(n - 30) = 12n - 360. The total is 540 + 12n - 360 = 12n + 180. Check with 40 people: 540 + 10(12) = 660, and 12(40) + 180 = 660.
+-A: This charges everyone $18. After the first 30 people, the price is $12.
+-C: This charges everyone $18 and then adds 360 more. The later people pay less, not more.
+-D: This charges $12 for all n people and also adds the 540. The first 30 people are charged twice.
+#47|D
+Y: When x = 0, f(x) = 12.0, so the flat fee is 12.0. Each extra pound adds 15.5 - 12.0 = 3.5. The equation is f(x) = 3.5x + 12.0. Check: 3.5(2) + 12.0 = 19.0, which matches the table.
+-A: 15.5 and 19.0 are total costs from the table. This gives 19.0 when x = 0, not 12.0.
+-B: 12.0 is the flat fee, not the fee per pound. This gives 15.5 when x = 0.
+-C: 19.0 is the total cost for 2 pounds, not the fee per pound. This gives 31.0 when x = 1.
+#48|A
+Y: The slope is 9/4, so the cost goes up by 9/4 dollars for each extra hour. For 6.40 more hours, the cost goes up by (9/4)(6.40) = 14.40 dollars. The 50.2 and the 75 do not change, so they do not affect the increase.
+-B: 89.40 comes from adding 75 to 14.40. The question asks only for the increase.
+-C: 187.95 is (9/4)(50.2) + 75. It does not use the 6.40 hours at all.
+-D: 321.28 comes from multiplying 50.2 by 6.40. The rate is 9/4, not 50.2.
+#49|90
+Y: The repair takes 2 hours and costs 210 dollars, so 60(2) + b = 210. That is 120 + b = 210, so b = 90. The service fee is 90 dollars.
+Common slip: 150 comes from 210 - 60. The repair takes 2 hours, so subtract 120.
+#50|30
+Y: The flat service fee is the cost when no time has been spent painting, so look at x = 0. The line starts at 30 on the y-axis. The fee is 30 dollars.
+Common slip: 10 is how much the cost goes up each hour, not the flat fee.
+#51|C
+Y: y is the number of oversized crates, and it is multiplied by 105. So 105y is the total charge for the oversized crates, and 105 is the charge for each one.
+-A: The number multiplied by x, the standard crates, is 40. The company charges $40 per standard crate.
+-B: The number of oversized crates is y, not 105.
+-D: The number of standard crates is x, not 105.
+#52|A
+Y: Each time one book is added, n goes up by 1 and the height goes up by 1.5 inches. So 1.5 is the thickness of each book, in inches.
+-B: The height of the table is 28 inches. That is the height when there are no books, H(0) = 28.
+-C: The number of books is n, not 1.5.
+-D: The height for 1.5 books would be H(1.5) = 1.5(1.5) + 28 = 30.25, not 1.5.
+#53|D
+Y: x is the number of adult tickets, and each one costs 14 dollars. The price times the number of tickets, 14x, is the total amount collected from adult tickets.
+-A: The price of one adult ticket is 14, not 14x.
+-B: The number of adult tickets is x, not 14x.
+-C: The amount collected from student tickets is 9y.

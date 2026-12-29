@@ -95,3 +95,208 @@ D: 340
 A delivery service calculates the fee D(w), in dollars, for a package weighing w pounds using the function D(w) = k(w + 5) + 3w, where k is a constant.
 [new paragraph]
 If the delivery fee for a 10-pound package is 120, what is the delivery fee, in dollars, for a 15-pound package?
+#16|medium|75|32s|19s|59s|key C
+The height h, in inches, of a decorative candle t hours after it is lit is modeled by the function h(t) = -1.2t + 14. Which statement is the best interpretation of the y-intercept of the graph of y = h(t) in the ty-plane in this context?
+A: The height of the candle decreases by approximately 1.2 inches every hour.
+B: The height of the candle was approximately 1.2 inches when it was first lit.
+C: The height of the candle was approximately 14 inches when it was first lit.
+D: The height of the candle decreases by approximately 14 inches every hour.
+#17|easy|92|25s|17s|39s|key 67|typed-in answer, no choices
+The total amount A, in dollars, remaining on a gift card after d days of use is modeled by the equation A = 175 - 12d. What is the amount, in dollars, remaining on the gift card after 9 days of use?
+#18|easy|94|16s|11s|24s|key 29|typed-in answer, no choices
+If y = 7x - 13, what is the value of y when x = 6?
+#19|easy|86|27s|16s|47s|key 7|typed-in answer, no choices
+A lawn care company charges a fixed rate for each lawn mowed. The function f is defined by f(x) = 15x, where f(x) represents the total amount, in dollars, the company charges for mowing x lawns. If the company charged a total of $105 for a set of lawns, how many lawns were mowed?
+#20|easy|93|27s|16s|46s|key A|table in the question: x|y: 0|100; 1|125; 2|150
+A landscaping company charges a fixed daily fee for equipment transport plus a constant hourly rate for labor. The table below shows the total daily charges y, in dollars, for x hours of labor.
+[table]
+There is a linear relationship between x and y. Which of the following equations represents this relationship?
+A: y = 25x + 100
+B: y = 100x + 125
+C: y = 125x + 100
+D: y = 25x + 125
+#21|easy|67|24s|13s|43s|key B|graph above the question: curve through (0, 150), (5, 400), (10, 150), dots at those points; x axis 0 to 10 labelled by 2, y axis 0 to 500 labelled by 100, grid 0.5 by 50
+The graph models the volume of water, in gallons, in a storage tank x minutes after a pump is turned on, where 0 ≤ x ≤ 10. According to the model, what was the predicted volume of water in the tank when the pump was turned on?
+A: 310
+B: 150
+C: 400
+D: 500
+#22|medium|86|53s|32s|1:34|key B
+For the linear function G, G(d) represents the volume of fuel remaining in a truck, in gallons, after the truck has traveled d miles. If G(100) = 45 and G(150) = 35, which equation defines G?
+A: G(d) = -5d + 65
+B: G(d) = -0.2d + 65
+C: G(d) = -5d + 545
+D: G(d) = -0.2d + 545
+#23|easy|97|18s|12s|32s|key C
+A fitness club charges a one-time registration fee of 12 dollars and a monthly fee of 7 dollars. The total cost C(x), in dollars, for x months of membership is given by the function C(x) = 7x + 12. What is the value of C(9)?
+A: 51
+B: 63
+C: 75
+D: 115
+#24|easy|93|18s|11s|32s|key A
+A grocery store sells bulk organic walnuts for $2.49 per pound. Which function C models the total cost, in dollars, to purchase p pounds of walnuts at this price?
+A: C(p) = 2.49p
+B: C(p) = p/2.49
+C: C(p) = p + 2.49
+D: C(p) = p - 2.49
+#25|easy|92|18s|11s|33s|key B
+A boutique fitness center charges its members a one-time registration fee of 75 dollars and a monthly membership fee of 45 dollars. Which of the following equations represents the total cost T, in dollars, for a membership that lasts m months?
+A: T = 75m + 45
+B: T = 45m + 75
+C: T = 120m
+D: T = 45(m + 75)
+#26|easy|78|22s|12s|47s|key A
+B(h) = 450 - 15h
+The function B models the remaining balance, in dollars, of a construction budget after h hours of labor have been performed. According to the model, how many dollars of the budget are spent for each hour of labor?
+A: 15
+B: 30
+C: 450
+D: 0.067
+#27|easy|83|35s|20s|1:06|key A
+An interior design firm employs junior decorators and senior decorators. For a specific project, the firm billed for j hours of work by junior decorators and s hours of work by senior decorators. The total amount billed for these hours was 5,400 dollars. The equation 85j + 155s = 5,400 represents this situation. According to the equation, how many more dollars per hour is the billing rate of a senior decorator than the billing rate of a junior decorator?
+A: 70
+B: 85
+C: 155
+D: 240
+#28|easy|88|16s|10s|31s|key A|graph above the question: line through (0, -4) and (2, 0), that is y = 2x - 4, drawn across the grid; x axis -10 to 10 labelled by 2. FIX: OnePrep's y axis is unevenly numbered (10, 8, 6, 2, -4, -6, -10 on equal squares, so one square is worth 1 or 2 depending on where it is). Redraw with an even y axis, -10 to 10 labelled by 2.
+The graph shows the total profit y, in dollars, for a school fundraiser based on the number of items sold, x, for 0 ≤ x ≤ 7. What is the y-intercept of the graph?
+A: (0, -4)
+B: (2, 0)
+C: (-4, 0)
+D: (0, 2)
+#29|easy|81|26s|15s|47s|key A
+A commuter's car has a 16-gallon gas tank that is full at the start of a long trip. The car consumes fuel at a constant rate of 0.05 gallons per mile driven. Which of the following function types best models the relationship between the amount of fuel remaining in the tank, in gallons, and the distance driven, in miles?
+A: Decreasing linear
+B: Increasing linear
+C: Decreasing exponential
+D: Increasing exponential
+#30|easy|92|27s|15s|48s|key A|choices are tables, x|g(x)
+A storage tank initially contains 24 gallons of water. Water is being drained from the tank at a constant rate of 4 gallons per minute. The function g(x) = 24 - 4x models the number of gallons of water remaining in the tank after x minutes of draining.
+Which table shows three values of x and their corresponding values of g(x) for the given function?
+A: 1|20; 2|16; 3|12
+B: 1|28; 2|32; 3|36
+C: 1|23; 2|22; 3|21
+D: 1|4; 2|8; 3|12
+#31|easy|87|30s|19s|57s|key B
+In the xy-plane, the graph of the linear function f contains the points (0, 9) and (5, 39). Which equation defines f, where y = f(x)?
+A: f(x) = 5x + 9
+B: f(x) = 6x + 9
+C: f(x) = 30x + 9
+D: f(x) = 6x + 39
+#32|medium|81|55s|34s|1:32|key D
+A gift card for a coffee shop has an initial balance. After buying 8 coffees, the remaining balance on the card is 36 dollars. The balance y, in dollars, after buying x coffees is modeled by a linear equation in the xy-plane. When 0 coffees have been purchased, the balance is 60 dollars.
+Which equation defines the relationship between the number of coffees purchased, x, and the remaining balance, y?
+A: y = -(1/3)x + 60
+B: y = x - 3
+C: y = 3x + 60
+D: y = -3x + 60
+#33|easy|84|1:05|41s|1:47|key 20|typed-in answer, no choices
+In the xy-plane, the graph of the linear function g has a slope of 5/4 and an x-intercept of (-16, 0). What is the value of g(0)?
+#34|easy|86|20s|12s|35s|key D
+A fitness club charges a one-time registration fee of $35 plus a monthly fee of $20. If a member's total cost for m months of membership is $175, which of the following equations models this relationship?
+A: 35m + 20 = 175
+B: 20m = 175 + 35
+C: (20)(35)m = 175
+D: 20m + 35 = 175
+#35|easy|93|45s|30s|1:13|key 35|typed-in answer, no choices|table above the question: Hours (h)|Total cost (C), in dollars: 3|150; 5|220; 7|290; 9|360
+The table shows the total cost C, in dollars, for a landscaping job that takes h hours. The relationship between the number of hours and the total cost is linear and is defined by the equation C = kh + 45, where k is a constant. What is the value of k?
+#36|easy|96|32s|20s|52s|key B
+The total cost C(g), in dollars, for a catering company to provide food and a venue for a private event is modeled by the function C(g) = 45g + 1,500, where g is the number of guests attending the event. What is the total cost, in dollars, for an event with 80 guests?
+A: 3,600
+B: 5,100
+C: 1,580
+D: 123,600
+#37|easy|92|18s|11s|32s|key D
+A landscaping company charges a fixed fee of 150 dollars to haul equipment to a job site plus a labor rate of 45 dollars per hour. Which equation represents the total charge C, in dollars, for a job that requires h hours of labor?
+A: C = 150(h + 45)
+B: C = 45(h + 150)
+C: C = 150h + 45
+D: C = 45h + 150
+#38|easy|76|21s|12s|41s|key C
+B(n) = 120 - 12n
+The function B models the remaining balance, in dollars, on a car wash loyalty card after n premium car washes have been purchased. According to the model, what is the predicted decrease in the card balance, in dollars, for each premium car wash purchased?
+A: 120
+B: 10
+C: 12
+D: 108
+#39|medium|72|55s|33s|1:32|key C
+A local landscaping company charges a fixed consultation fee plus a constant hourly rate for labor. For a project that requires 5 hours of labor, the total cost is 315 dollars. The company's hourly rate is 45 dollars per hour. If y represents the total cost, in dollars, for a project that requires x hours of labor, which equation represents the relationship between x and y?
+A: y = 5x + 315
+B: y = 45x + 315
+C: y = 45x + 90
+D: y = 5x + 45
+#40|easy|78|23s|12s|46s|key C
+V(t) = 240 - 1.5t
+The function V models the volume of nitrogen, in cubic feet, remaining in a storage tank t minutes after a technician begins using it for an experiment. According to the model, what is the predicted volume of nitrogen, in cubic feet, that is used each minute?
+A: 240
+B: 238.5
+C: 1.5
+D: 160
+#41|easy|95|13s|9s|23s|key D|FIX: OnePrep prints "hx" twice for h(x); brackets put back
+The function h is defined by h(x) = 11x + 7. What is the value of h(x) when x = 5?
+A: 0
+B: 5
+C: 11
+D: 62
+#42|easy|93|32s|18s|57s|key D
+A fitness center charges a monthly membership fee plus a fee for each personal training session attended. The total monthly cost C, in dollars, for a member who attends n sessions is modeled by the function C(n) = 12n + k, where k is the constant monthly membership fee. If a member attends 4 sessions and their total cost for the month is $103, what is the value of k?
+A: 12
+B: 4
+C: 48
+D: 55
+#43|easy|58|31s|17s|55s|key C
+A linear function f models the balance of a bank account x months after it was opened with an initial balance of 0 dollars. Each month, 12 dollars are automatically withdrawn from the account to pay for a subscription service. No other deposits or withdrawals are made. Which of the following equations defines f?
+A: f(x) = 12x
+B: f(x) = -(1/12)x
+C: f(x) = -12x
+D: f(x) = x - 12
+#44|easy|92|26s|18s|42s|key 885|typed-in answer, no choices
+A technician charges a flat fee plus an hourly rate for service calls. The function f(x) = 95x + 125 represents the total charge, in dollars, for a service call that takes x hours. Based on this function, what is the total charge, in dollars, for a service call that takes 8 hours?
+#45|easy|73|20s|12s|37s|key B
+A storage tank initially contains 60 gallons of water. The water is being drained from the tank at a constant rate of 1/2 gallon per minute. If y is the number of gallons of water in the tank after x minutes of draining, which equation models the relationship between x and y?
+A: y = (1/2)x + 60
+B: y = -(1/2)x + 60
+C: y = 60x - 1/2
+D: y = -(1/2)x - 60
+#46|easy|38|46s|23s|1:27|key B
+For groups of 40 or more people, a museum charges $18 per person for the first 30 people and $12 for each additional person. Which function f gives the total charge, in dollars, for a tour group with n people, where n ≥ 40?
+A: f(n) = 18n
+B: f(n) = 12n + 180
+C: f(n) = 18n + 360
+D: f(n) = 12n + 540
+#47|easy|93|29s|18s|54s|key D|table above the question: x|f(x): 0|12.0; 1|15.5; 2|19.0
+A shipping service charges a flat fee to process a package plus a constant fee per pound. The total cost f(x), in dollars, for a package weighing x pounds is a linear function. The table shows three values of x and their corresponding values of f(x). Which equation defines f(x)?
+A: f(x) = 15.5x + 19.0
+B: f(x) = 12.0x + 15.5
+C: f(x) = 19.0x + 12.0
+D: f(x) = 3.5x + 12.0
+#48|medium|84|1:43|55s|2:42|key A
+f(h) = (9/4)(h - 50.2) + 75
+The function f gives the total operating cost, in dollars, for a machine that has been running for h hours. If the number of operating hours increases by 6.40 hours, by how much does the predicted operating cost increase, in dollars?
+A: 14.40
+B: 89.40
+C: 187.95
+D: 321.28
+#49|easy|87|27s|16s|51s|key 90|typed-in answer, no choices
+f(x) = 60x + b
+A technician charges a one-time service fee plus an hourly rate for repairs. The total charge f(x), in dollars, for a repair that takes x hours is modeled by the function above, where b is a constant. If the total charge for a 2-hour repair is 210, what is the value of b?
+#50|easy|85|25s|13s|52s|key 30|typed-in answer, no choices|graph above the question: straight line from (0, 30) through (2, 50), (4, 70), (6, 90), (8, 110), ending just past x = 8; x axis "Time (hours)" labelled 2 to 10 by 2, y axis "Total Cost (dollars)" labelled 10 to 120 by 10. FIX: OnePrep's squares are uneven near x = 9 and the 110 grid line is missing; redraw evenly.
+A painting company charges a flat service fee to visit a job site plus a constant hourly rate for the time spent painting. The graph shows the total cost y, in dollars, of a painting job as a function of the time x, in hours, the painters work. What is the painting company's flat service fee, in dollars?
+#51|medium|79|30s|19s|51s|key C
+A logistics company charges a total of 2,100 dollars to ship x standard crates and y oversized crates. The equation 40x + 105y = 2,100 represents this situation. Which of the following is the best interpretation of 105 in this context?
+A: The company charges $105 per standard crate.
+B: The company shipped 105 oversized crates.
+C: The company charges $105 per oversized crate.
+D: The company shipped 105 standard crates.
+#52|easy|69|33s|18s|57s|key A
+A bookstore manager is creating a display by stacking identical copies of a hardcover book on a table. The function H defined by H(n) = 1.5n + 28 models the height, in inches, of the top of the stack above the floor, where n is the number of books in the stack. Which of the following is the best interpretation of 1.5 in this context?
+A: The thickness, in inches, of each book.
+B: The height, in inches, of the table.
+C: The total number of books in the stack.
+D: The height, in inches, of the top of the stack when there are 1.5 books.
+#53|medium|51|29s|17s|47s|key D|FIX: OnePrep prints "was 1,200" with no unit; dollar sign added
+A community theater sold x adult tickets and y student tickets for a performance. The total amount collected from these ticket sales was $1,200. The equation 14x + 9y = 1,200 represents this situation. Which of the following is the best interpretation of 14x in this context?
+A: The price, in dollars, of one adult ticket
+B: The number of adult tickets sold
+C: The total amount, in dollars, collected from student tickets
+D: The total amount, in dollars, collected from adult tickets
