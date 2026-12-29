@@ -1,0 +1,221 @@
+#139|Disraeli's early novels|easy|84|43s|27s|1:09|B
+P: Benjamin Disraeli was both Prime Minister of England and a published novelist. Some literary critics have argued that the content of the early novels is at best loosely related to Disraeli's political ambitions; as these critics note, some of the novels were published well before Disraeli held British Parliamentary office.
+S: Which finding, if true, would most directly support the argument of the literary critics?
+A: Two of Disraeli's somewhat better-known novels, Sybil and Coningsby, were published in the 1840s, when Disraeli was serving in Parliament.
+B: Disraeli's first novel, Vivian Grey, was published in 1826 and addresses political themes in passing, yet Disraeli was first elected to Parliament in 1837.
+C: Disraeli served as Prime Minister for two non-consecutive terms, publishing the political satire Lothair (1870) shortly after his first term came to an end.
+D: Disraeli's final novel, Endymion, appeared in 1880, only one year before his death.
+Y: The critics say that the early novels have only a loose link to Disraeli's political ambitions. Choice B gives an early novel that touches on politics only "in passing" and that came out 11 years before he entered Parliament.
+-A: These novels came out while Disraeli was already in Parliament. They are not the early novels that the critics describe.
+-C: This is about a later novel, written after Disraeli had been Prime Minister. It is also a political satire, which suggests a close link to politics.
+-D: This is about Disraeli's last novel, so it says nothing about the early ones.
+#140|Exhibitions of Chinese art in Europe|medium|46|1:23|53s|2:05|D|fig
+P: From the 1840s onwards, European audiences gravitated to exhibitions of Chinese painting, sculpture, furniture, and artisanal crafts. Exhibitions dedicated to these different cultural artifacts were held throughout major cities—London, Paris, and Vienna among them—with hundreds to thousands of individual items on display for any given showcase. Surveying information about such exhibitions, one art historian has argued that the emphasis of these exhibitions underwent a gradual but thorough shift from Chinese everyday goods (household objects, textiles) to Chinese "fine arts" items (paintings, statues) between 1842 and 1878.
+S: Which choice most effectively uses accurate information from the table to challenge the art historian's argument?
+A: Household objects played a significant role in Nathan Dunn's 1842 "Chinese Collection" showcase.
+B: It is unclear whether the artistic media emphasized in the 1867 Exposition Universelle are better classified as everyday objects or "fine arts" objects.
+C: The 1851 Great Exhibition prioritized the industrial and decorative arts while evidently placing less emphasis on painting and sculpture.
+D: Chinese statues were prominent in both Nathan Dunn's "Chinese Collection" showcase and the 1878 Exposition Universelle.
+Y: The art historian says that exhibitions moved from everyday goods in 1842 to fine arts such as statues by 1878. Choice D shows that statues were already important in 1842. If fine arts were there from the start, there was no thorough shift.
+-A: This fits the argument. The art historian expects household objects to be important at the start, in 1842.
+-B: This says only that the 1867 items are hard to classify. An unclear case does not show that the argument is wrong.
+-C: This also fits the argument. An early exhibition with little painting or sculpture is what the art historian would expect.
+#141|Lisbeth Bede's love for Adam|easy|86|48s|28s|1:15|A
+P: Adam Bede is an 1859 novel by George Eliot. In the novel, Eliot's narrator describes the intense affection that Adam Bede's mother, Lisbeth, feels for Adam:
+S: Which quotation from Adam Bede most effectively illustrates the claim?
+A: "She has been watching with dim eyes the gradually enlarging speck which for the last few minutes she has been quite sure is her darling son Adam. Lisbeth Bede loves her son with the love of a woman to whom her first-born has come late in life."
+B: "Lisbeth is tall, and in other points too there is a strong likeness between her and her son Adam. Her dark eyes are somewhat dim now—perhaps from too much crying—but her broadly marked eyebrows are still black, her teeth are sound, and as she stands knitting rapidly and unconsciously with her work-hardened hands, she has as firmly upright an attitude as when she is carrying a pail of water on her head from the spring."
+C: "The night was very still: when Adam opened the door to look out at twelve o'clock, the only motion seemed to be in the glowing, twinkling stars; every blade of grass was asleep."
+D: "Lisbeth heard the heavy 'thud' of a running footstep on the turf, and, turning quickly towards the door, she saw Adam enter, looking so pale and overwhelmed that she screamed aloud and rushed towards him before he had time to speak."
+Y: The claim is about how strongly Lisbeth loves Adam. Choice A says this directly: he is her "darling son," and she loves him as a mother loves a first child who "has come late in life."
+-B: This describes how Lisbeth looks and how she resembles Adam. It does not describe her feelings for him.
+-C: This describes a quiet night. Lisbeth is not mentioned.
+-D: This is a tempting choice because Lisbeth rushes to Adam. However, it shows her alarm at how he looks at one moment, not the deep affection that she feels for him.
+#142|The Musgroves in Persuasion|hard|90|59s|37s|1:34|C
+P: Persuasion is an 1818 novel by Jane Austen. At one point, Austen's narrator describes the Musgroves, a family whose activities are central to the social life of one of the villages where the action of the novel is set:
+S: Which quotation from Persuasion most effectively illustrates the claim?
+A: "The Musgroves, like their houses, were in a state of alteration, perhaps of improvement. The father and mother were in the old English style, and the young people in the new."
+B: "Mr and Mrs Musgrove were a very good sort of people; friendly and hospitable, not much educated, and not at all elegant. Their children had more modern minds and manners."
+C: "The neighbourhood was not large, but the Musgroves were visited by everybody, and had more dinner-parties, and more callers, more visitors by invitation and by chance, than any other family. They were more completely popular."
+D: "There was a family of cousins within a walk of Uppercross, in less affluent circumstances, who depended on the Musgroves for all their pleasures: they would come at any time, and help play at anything, or dance anywhere."
+Y: The claim says that the Musgroves are at the center of local social life. Choice C shows this: they were "visited by everybody" and had more dinner parties and visitors "than any other family."
+-A: This compares the parents with their children. It says nothing about the family's place in local social life.
+-B: This describes the parents as friendly but does not say that the neighborhood's social life centers on them.
+-D: This is a tempting choice because it shows people who depend on the Musgroves for fun. However, it is about one family of cousins, not the neighborhood as a whole.
+#143|Finding Sloane's viperfish|medium|44|1:10|43s|1:44|C|fig
+P: Dmitry V. Artemenkov, Alexandr N. Benzik, and colleagues constructed a detailed model of the lifecycle of Sloane's viperfish (Chauliodus sloani), drawing upon specimens of this deep-sea species gathered between 2003 and 2021. Although Sloane's viperfish lives much of its life in ocean regions where sunlight does not reach, the researchers were able to gather some specimens in areas with sunlight penetration; apparently, ______
+S: Which choice effectively uses relevant information from the table to complete the statement?
+A: Sloane's viperfish can be found at depths of 200 m.
+B: the largest populations of Sloane's viperfish are found at 1,000 m to 4,000 m below the surface of the ocean.
+C: it is not necessary to go 1,000 m or more below the surface of the ocean to find Sloane's viperfish.
+D: Sloane's viperfish cannot tolerate pressures above 1,100 atm.
+Y: Some of the fish were caught where there is sunlight. The table shows that sunlight reaches only the two highest zones, which end at 1,000 m. So at least some of these fish can be found less than 1,000 m down.
+-A: This is a tempting choice because there is some sunlight at 200 m. However, the sunlit zones cover every depth from 0 to 1,000 m, and the passage does not say that any fish were caught at exactly 200 m.
+-B: The passage says that the fish spends much of its life in the dark, but it does not say which dark zone has the most fish.
+-D: The passage says nothing about how much pressure the fish can survive.
+#144|Emerson's "Friendship"|hard|70|1:11|46s|1:44|D
+P: "Friendship" is an 1841 essay by Ralph Waldo Emerson. In the essay, Emerson explains that his past experiences encompass both a spirit of self-reliance and an awareness of exceptional people: ______
+S: Which quotation from "Friendship" most effectively illustrates the claim?
+A: "We have a great deal more kindness than is ever spoken. Barring all the selfishness that chills like east winds the world, the whole human family is bathed with an element of love like a fine ether."
+B: "Our intellectual and active powers increase with our affection. The scholar sits down to write, and all his years of meditation do not furnish him with one good thought or happy expression; but it is necessary to write a letter to a friend, and, forthwith, troops of gentle thoughts invest themselves, on every hand, with chosen words."
+C: "Let the soul be assured that somewhere in the universe it should rejoin its friend, and it would be content and cheerful alone for a thousand years."
+D: "I chide society, I embrace solitude, and yet I am not so ungrateful as not to see the wise, the lovely, and the noble-minded, as from time to time they pass my gate."
+Y: The claim has two parts: self-reliance and noticing exceptional people. Choice D has both. Emerson says "I embrace solitude," but he also sees "the wise, the lovely, and the noble-minded" who pass his gate.
+-A: This is about kindness among all people. It mentions neither self-reliance nor exceptional people.
+-B: This says that thinking of a friend helps a person write. It is not about being self-reliant.
+-C: This is a tempting choice because it mentions both being alone and having a friend. However, it describes what a soul would feel, not Emerson's own past, and it does not mention exceptional people.
+#145|Speeds of space probes|easy|96|38s|25s|59s|B|fig
+P: Missions that involve launching robotic probes from Earth have been a central part of space exploration. To reach their destinations in different areas of the Solar System, these probes must move at speeds of tens of thousands or hundreds of thousands of kilometers per hour. Helios 2, which traveled to the environs of the Sun, reached 252,800 kilometers per hour, roughly the same speed as another probe, ______
+S: Which choice effectively uses relevant information from the table to complete the example?
+A: the Parker Solar Probe.
+B: Juno, a probe sent to Jupiter.
+C: Cassini-Huygens, a probe sent to Saturn.
+D: Mariner 10, which explored both Mercury and Venus.
+Y: The blank needs the probe whose speed is closest to 252,800 kilometers per hour. Juno's speed is 265,000, a difference of only about 12,000.
+-A: The Parker Solar Probe reached 692,000 kilometers per hour, more than twice the speed of Helios 2.
+-C: Cassini-Huygens reached 70,200 kilometers per hour, less than a third of the speed of Helios 2.
+-D: Mariner 10 reached 190,800 kilometers per hour. That is about 62,000 slower than Helios 2, so Juno is a much closer match.
+#146|Fossils in sedimentary rock|easy|83|33s|22s|51s|C
+P: Three major types of rock—igneous, sedimentary, and metamorphic—are found in the geologic record. Of the three, sedimentary rock contains the most fossils, for good reason. Produced by the movements of superheated minerals, igneous and metamorphic rock easily break down plant and animal remains. By contrast, sedimentary rock covers biological remains without damaging them and keeps fossils safe from disruption.
+U: sedimentary rock contains the most fossils, for good reason.
+S: Which finding, if true, would most directly support the underlined claim?
+A: Some fossils have been found preserved in igneous rock and metamorphic rock.
+B: Compared to sedimentary and igneous rock, metamorphic rock resists breakage to a greater degree.
+C: Scientists can easily discern small details of the fossilized animal remains preserved in sedimentary rock.
+D: Sand and gravel combine to form some types of sedimentary rock.
+Y: The "good reason" is that sedimentary rock protects remains and does not damage them. If scientists can still see small details in these fossils, the rock has preserved them very well.
+-A: This says that the other two types of rock can also hold fossils. That does not explain why sedimentary rock has the most.
+-B: This compares how hard it is to break each rock. It says nothing about fossils.
+-D: This tells what some sedimentary rock is made of. It does not mention fossils or how they are preserved.
+#147|Oedipus fears a curse|medium|90|47s|26s|1:31|D
+P: Oedipus the King is a circa 429 BCE tragic drama by the Greek playwright Sophocles, translated into English by Gilbert Murray. In the text, King Oedipus speculates that he has unknowingly brought misfortune upon himself: ______
+S: Which quotation from Oedipus the King most effectively illustrates the claim?
+A: "My poor, poor children! Surely long ago / I have read your trouble. Stricken, well I know, / Ye all are, stricken sore."
+B: "Many tears these days / For [my city's] sake I have wept, and many ways / Have wandered on the beating wings of thought."
+C: "When he is swift who steals against my reign / With plots, then swift am I to plot again."
+D: "I much fear that I have wrought / A curse on mine own head, and knew it not."
+Y: The claim has two parts: Oedipus has harmed himself, and he did not know it. Choice D has both. He fears that he has put "a curse on mine own head," and he "knew it not."
+-A: Here Oedipus feels sorry for his people's suffering. He does not speak about harming himself.
+-B: Here Oedipus says that he has cried and worried about his city. He does not say that he caused his own misfortune.
+-C: Here Oedipus says that he acts fast against people who plot against him. He sees the danger as coming from others.
+#148|Goat landscaping services|medium|73|59s|38s|1:29|D|fig
+P: Because goats will readily consume a large number of different types of plants, landscaping services that utilize goats to clear unwanted vegetation have gained popularity. Services of this sort vary considerably in terms of pricing and speed of completion: ______
+S: Which choice uses relevant and accurate information from the table to complete the statement?
+A: one acre in a residential area can be cleared with roughly 25 goats, while 40 goats are needed for standard brush clearing within the same timeframe.
+B: the number of goats involved in a project differs depending on whether a "small residential," "standard brush clearing," or "rapid clearing" landscaping service is being hired.
+C: under some circumstances, 40 goats can clear an acre of land in five to seven days.
+D: "rapid clearing" goat landscaping can cost three times as much as "small residential" services and can involve more than five times as many goats.
+Y: The blank must show how much these services vary. Choice D compares two services: rapid clearing costs $3,000 or more, which can be three times the $800 to $1,200 for a small residential job. It also uses 100 or more goats, not 20 to 25, which helps explain its much faster speed.
+-A: The timeframes are not the same. A small residential job takes 10 to 14 days per acre, but standard brush clearing takes 5 to 7 days.
+-B: This is true, but it covers only the number of goats. It does not mention price or speed.
+-C: This matches the table, but it describes only one service. It does not show that services vary.
+#149|Lizzie and Laura in "Goblin Market"|medium|85|43s|28s|1:06|C
+P: In the narrative poem "Goblin Market," Christina Rossetti presents various contrasts between her two primary characters, Lizzie and Laura. A notable contrast of this sort occurs when the two women ______
+S: Which choice most effectively completes the text with evidence supporting the writer's claim?
+A: awaken for a new day of household work: "Neat like bees, as sweet and busy, / Laura rose with Lizzie."
+B: work on various chores: "Fed their poultry, sat and sew'd; / Talk'd as modest maidens should."
+C: make an excursion to a "reedy brook": "Lizzie most placid in her look, / Laura most like a leaping flame."
+D: try to locate the otherworldly "market" alluded to in the poem's title: "Listening ever, but not catching / The customary cry."
+Y: The claim needs a contrast between the two women. Choice C gives one: Lizzie looks "most placid" (calm), but Laura is "most like a leaping flame."
+-A: This shows the two women as alike. They get up together, and both are "neat like bees."
+-B: This shows the two women doing the same chores in the same way. There is no contrast.
+-D: This describes listening for a cry that does not come. It does not show how Lizzie and Laura differ.
+#150|Wheatley on a hurricane|medium|63|57s|36s|1:28|C
+P: "To a Lady on Her Remarkable Preservation in a Hurricane in North Carolina" is a 1773 poem by Phillis Wheatley. In the text, the speaker recounts how the experience of a catastrophe led another individual—the "lady" of the title—to deep reflections on life and existence: ______
+S: Which choice from "To a Lady on Her Remarkable Preservation in a Hurricane in North Carolina" most effectively illustrates the claim?
+A: "Though thou did'st hear the tempest from afar, / And felt'st the horrors of the wat'ry war, / To me unknown, yet on this peaceful shore / Methinks I hear the storm tumultuous roar."
+B: "The billows rave, the wind's fierce tyrant roars, / And with his thund'ring terrors shakes the shores: / Broken by waves the vessel's frame is rent, / And strows with planks the wat'ry element."
+C: "And sure some heav'nly oracle design'd / At that dread crisis to instruct thy mind / Things of eternal consequence to weigh."
+D: "Thy daughter blooming with superior grace / Again thou see'st, again thine arms embrace."
+Y: The claim says that a disaster made the lady think deeply about life. In choice C, the "dread crisis" taught her mind to weigh (think carefully about) "things of eternal consequence."
+-A: This contrasts the lady, who lived through the storm, with the speaker, who only imagines it. It does not describe the lady's thoughts.
+-B: This describes the storm and the broken ship. It says nothing about the lady's reflections.
+-D: This describes the lady's happy reunion with her daughter, not deep thoughts about life.
+#151|Brutalist buildings|easy|79|53s|33s|1:21|A
+P: As a style of design and construction, the Brutalist architecture that flourished from the 1950s to the 1970s prioritized the use of industrial materials (particularly concrete) to create stark geometric forms. A student writing a paper on the history of architecture claims that Brutalist architects devised buildings that were visually striking but ultimately inefficient in terms of daily practical use.
+S: Which quotation from an essay by an architecture historian would best illustrate the student's claim?
+A: "Daring uses of sharp angles, as a feature of Brutalism, were not among its failings. Confusing walkways, dangerously low ceilings, and hopelessly inept floorplans were."
+B: "In the work of some Brutalists, practical concerns outweighed expressive flourishes."
+C: "With concrete, Brutalists transformed buildings into laboratories of shape and contrast. Libraries, for instance, became testing grounds for concrete curves, towers, spikes, and ramps."
+D: "Generally, Brutalists resided in one of two camps: those who saw Brutalism as a departure from the past and those who prized continuity with earlier architecture."
+Y: The claim has two parts: Brutalist buildings look striking, but they do not work well in daily use. Choice A has both. It praises the "daring" angles and then lists practical problems, such as confusing walkways and low ceilings.
+-B: This says the opposite. It says that some Brutalists cared more about practical use than about style.
+-C: This supports only half of the claim. It shows that the buildings looked striking, but it does not say that they were hard to use.
+-D: This is about how Brutalists saw the past. It does not say how their buildings looked or worked.
+#152|Video arcades in Japan|easy|91|44s|28s|1:10|C|fig
+P: During the 1980s, video arcades became particularly popular in Japan. These venues remained popular among gamers in the decades that followed. By the late 2000s, Japan's video arcade industry was considerably smaller; the number of arcades dropped from 26,000 in 1986 to ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: approximately 128 by 2009.
+B: approximately 127 by 2019.
+C: 12,000 in 2009.
+D: 8,000 in 2019.
+Y: The sentence is about the number of arcades by the late 2000s. The table shows 12,000 arcades in 2009.
+-A: The number 128 comes from the wrong column. It is Japan's population in millions, not the number of arcades.
+-B: This also uses the population column. In addition, 2019 is not in the late 2000s.
+-D: The table shows 4,000 arcades in 2019, not 8,000, and 2019 is not in the late 2000s.
+#153|Astronomy research in Ghana|easy|75|26s|16s|48s|D
+P: Planetary scientist Marian Selorm Sapah acknowledges that African countries such as Morocco and Senegal host robust research communities in astrophysics but asserts that her own home country, Ghana, has much room for progress. Here, awareness becomes essential: a 2023 article by Sapah portrays Ghanaian research and resources in astronomy, astrophysics, and related fields as impressive though lacking in publicity.
+S: Which piece of evidence, if true, would best support Sapah's portrayal of astronomy and astrophysics research in Ghana?
+A: In the recent past, Ghana has promoted research through organizations modeled on astrophysics societies in the US and the UK.
+B: Senegal spreads awareness of astronomy and astrophysics through programs such as the Spacebus, an informal traveling showcase that introduces nonspecialists to astronomy research.
+C: Ghana's Lake Bosumtwi was created by the impact of a large meteorite over one million years ago.
+D: Ghana is home to the only research planetarium in West Africa, a fact insufficiently acknowledged by international publications.
+Y: Sapah's portrayal has two parts: Ghana's resources are impressive, but few people know about them. Choice D has both. Ghana has the only research planetarium in West Africa, and international publications do not say enough about it.
+-A: This says that Ghana promotes research. It does not show that the research is impressive or that it lacks publicity.
+-B: This is about Senegal, not Ghana.
+-C: This describes how a lake was formed. It does not say anything about research or publicity.
+#154|Adjusting the Reynolds Number|hard|60|2:00|1:26|2:40|D|fig
+P: In 1883, Osborne Reynolds performed an experiment meant to determine the conditions under which a liquid transitions from one flow regime to another. Since then, Reynolds's demonstration (consisting of dyed water flowing through a cylinder of clear water) has served as the basis of the Reynolds Number—a quantity that decreases at higher liquid viscosities and increases at higher liquid velocities and cylinder diameters. Thus, to adjust the flow regime of a dyed liquid from turbulent to transitional, but without altering the diameter of the cylinder through which the dyed liquid is flowing, a student could ______
+S: Which choice uses relevant and accurate information from the table to complete the statement?
+A: decrease the velocity of the dyed liquid in order to achieve a Reynolds Number of 2,000 or lower.
+B: alter the conditions under which the dyed liquid is flowing in order to ensure a lower viscosity and a correspondingly higher velocity.
+C: achieve a Reynolds Number slightly greater than 3,000 by increasing the velocity of the liquid.
+D: lower the velocity of the dyed liquid until the associated Reynolds Number is slightly above 2,300.
+Y: Turbulent flow has a Reynolds Number above 4,000, and transitional flow is between 2,300 and 4,000, so the number must go down. Lowering the velocity lowers the number, and a number slightly above 2,300 is in the transitional range.
+-A: Lowering the velocity is the right kind of change, but a Reynolds Number of 2,000 is too low. Below 2,300, the flow is laminar, not transitional.
+-B: A lower viscosity and a higher velocity would both raise the Reynolds Number. The flow would stay turbulent.
+-C: A number slightly above 3,000 is in the transitional range, but increasing the velocity raises the number. It cannot bring the number down from above 4,000.
+#155|Dmitri Karamazov's confession|hard|51|1:11|47s|1:44|D
+P: The Brothers Karamazov is an 1880 novel by Fyodor Dostoevsky, here translated from the Russian original by Constance Garnett. Significant portions of the text depict Dmitri Karamazov, a young man who is accused of several crimes; he both acknowledges his misdeeds and attempts to justify his conduct, as is evident when ______
+S: Which choice most effectively uses a quotation from The Brothers Karamazov to illustrate the claim?
+A: Karamazov exclaims that a condemnation of him by another character is "false, it's false! It can't be so! He's slandering me from spite."
+B: Karamazov, presented with evidence that could prove incriminating, states that "I've never seen it. This is the first time I've looked at it."
+C: Karamazov declares to a group of court officials that "I will tell you my secret. I'll tell you where I got the money! . . . I'll reveal my shame, that I may not have to blame myself or you hereafter."
+D: Karamazov, asked whether he is guilty of theft, replies that "That money was my own, my own, that is, stolen by me . . . not mine, I mean, but stolen by me."
+Y: The claim has two parts: Karamazov admits that he did wrong, and he tries to justify it. Choice D has both. He admits that the money was "stolen by me," but he first defends himself by calling it "my own."
+-A: Here Karamazov says that the accusation is a lie. He does not admit to doing anything wrong.
+-B: Here Karamazov says that he has never seen the evidence. This is a denial, not an admission.
+-C: This is a tempting choice because he promises to reveal his "shame." However, he has not yet said what he did, and he does not try to justify it.
+#156|Lawrence on American literature|medium|76|1:01|39s|1:32|C
+P: Studies in Classic American Literature is a 1923 book by D. H. Lawrence. In the critical essays that form his book, Lawrence claims that innovative writing from the United States has not been sufficiently appreciated:
+S: Which quotation from Studies in Classic American Literature most effectively illustrates the claim?
+A: "Listen to the States asserting: 'The hour has struck! Americans shall be American. The U.S.A. is now grown up artistically. It is time we ceased to hang on to the skirts of Europe, or to behave like schoolboys let loose from European schoolmasters.'"
+B: "The Russians are explicit and hate eloquence and symbols, seeing in these only subterfuge, whereas the Americans refuse everything explicit and always put up a sort of double meaning. They revel in subterfuge."
+C: "It is hard to hear a new voice, as hard as it is to listen to an unknown language. We just don't listen. There is a new voice in the old American classics. The world has declined to hear it, and has blabbed about children's stories."
+D: "Let us look at this American artist first. How did he ever get to America, to start with? Why isn't he a European still, like his father before him?"
+Y: The claim has two parts: American writing is innovative, and it is not appreciated. Choice C has both. There is "a new voice" in the American classics, and the world "has declined to hear it."
+-A: This gives the view that American art should be independent of Europe. It does not say that readers have failed to appreciate American writing.
+-B: This compares the styles of Russian and American writers. It does not say how their work was received.
+-D: This asks why an American artist left Europe. It does not mention new writing or a lack of appreciation.
+#157|Dominant traits in cats|easy|91|49s|33s|1:11|A|fig
+P: Geneticists distinguish between dominant and recessive genes, which can lead to different physical traits when inherited by an organism. Among domestic cats, a cat with dominant gene expression for both coat length and hair type would exhibit ______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: short hair that is also straight.
+B: a full tail and long hair.
+C: wavy hair that is short and dense.
+D: curly hair with dense coloration.
+Y: The question asks about two traits: coat length and hair type. In the table, the dominant expression is short hair for coat length and a normal straight coat for hair type.
+-B: Long hair is the recessive expression for coat length. The tail is also not one of the two traits in the question.
+-C: Short hair is the dominant expression, but wavy hair is recessive. A dominant hair type would be straight.
+-D: Curly hair is the recessive expression for hair type. This choice also gives color density instead of coat length.
+#158|Why Coelophysis wagged its tail|medium|87|1:05|43s|1:34|C
+P: Presumably, dinosaurs of various species had long tails to counterbalance the weight of their necks and heads. This logic may hold true primarily for slow-moving herbivorous dinosaurs, but research published in 2021 by Peter J. Bishop, Antoine Falisse, and colleagues suggests that tails served more dynamic purposes for fast-moving, two-legged theropod dinosaurs. Largely by studying fossil evidence and computer simulations of the ground-based theropod Coelophysis, the researchers concluded that Coelophysis wagged its tail to better regulate its high-speed movements.
+S: Which finding, if true, would support the conclusion reached by Bishop, Falisse, and colleagues?
+A: Coelophysis was one of many theropod dinosaurs that could have realistically wagged its tail while moving its legs.
+B: When Coelophysis was standing upright, its tail would have jutted directly backward in order to help Coelophysis balance its overall body mass.
+C: Coelophysis coordinated wags of its tail with leg movements in order to maintain a steady clip when running as well as to handle sharp turns.
+D: A relatively small theropod, Coelophysis exhibited hunting behaviors recognizable among much larger theropods.
+Y: The researchers say that Coelophysis wagged its tail to control its fast movements. Choice C describes this: the tail moved together with the legs to keep a steady speed and to handle sharp turns.
+-A: This is a tempting choice because it links tail wagging with leg movement. However, it says only that this was possible, not that it helped control fast movement.
+-B: This is about keeping balance while standing still. The conclusion is about moving at high speed.
+-D: This is about hunting. It does not mention the tail.

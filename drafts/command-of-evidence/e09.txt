@@ -80,7 +80,7 @@ P: "Human Pleasure or Pain" is a 1797 poem by Matilda Betham. In the poem, Betha
 S: Which quotation from "Human Pleasure or Pain" most effectively illustrates the claim?
 A: "Loud beats the rain! The hollow groan / Of rushing winds I hear, / That with a deep and sullen moan, / Pass slowly by the ear."
 B: "There will, at some far-distant spot, / A streak of light appear, / Or, when the sullen vapours break, / The ether will be clear."
-C: "If the sun illumes the east, / And sheds his gladsome ray, / Some boding mist, or passing cloud / Will threaten the rising day."
+C: "If the sun illumes the east, / And sheds his gladsome ray, / Some boding mist, or passing cloud / Will threat the rising day."
 D: "The heart rejoicing in the view, / And dancing with delight, / Oft feels the touch of palsied fear, / And sinks at thought of night."
 Y: The claim says that bad conditions are expected to get better. In choice B, the narrator predicts that "a streak of light" will appear and that the sky will be "clear" once the "sullen vapours break."
 -A: This describes the storm as it is now. It gives no sign that the weather will improve.
@@ -92,7 +92,7 @@ S: Which quotation from Wuthering Heights most effectively illustrates the claim
 A: "Wuthering Heights is the name of Mr. Heathcliff's dwelling. 'Wuthering' being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather."
 B: "Possibly, some people might suspect [Heathcliff] of a degree of under-bred pride; I have a sympathetic chord within that tells me it is nothing of the sort: I know, by instinct, his reserve springs from an aversion to showy displays of feeling."
 C: "I'm running on too fast: I bestow my own attributes over-liberally on him. Mr. Heathcliff may have entirely dissimilar reasons for keeping his hand out of the way when he meets a would-be acquaintance, to those which actuate me."
-D: "My landlord [Heathcliff] halloed for me to stop before I reached the bottom of the garden, and offered to accompany me across the moor. It was well he did, for the whole hill-back was one billowy, white ocean."
+D: "My landlord [Heathcliff] halloed for me to stop ere I reached the bottom of the garden, and offered to accompany me across the moor. It was well he did, for the whole hill-back was one billowy, white ocean."
 Y: The claim says that Lockwood is sure he understands Heathcliff's personality. In choice B, he says "I know, by instinct" and explains why Heathcliff is so reserved.
 -A: This explains the name of Heathcliff's house. It says nothing about his personality.
 -C: This shows the opposite of confidence. Lockwood admits that he may be wrong and that Heathcliff may have quite different reasons.
@@ -101,8 +101,8 @@ Y: The claim says that Lockwood is sure he understands Heathcliff's personality.
 P: The Winter's Tale is a circa 1611 play by William Shakespeare. In the play, Polixenes, the king of Bohemia, finds that he is confronted with doubt, as is evident when ______
 S: Which quotation from The Winter's Tale most effectively illustrates the claim?
 A: he muses to another character that "I am question'd by my fears, of what may chance / Or breed upon our absence."
-B: he urges another character to "Press me not, beseech you, so, / There is no tongue that moves, none, none in the world."
-C: a group of characters confront him and he asserts that "we knew not / The doctrine of ill-doing, nor dream'd / That any did."
+B: he urges another character to "Press me not, beseech you, so, / There is no tongue that moves, none, none i' th' world."
+C: another character questions him and he asserts that "we knew not / The doctrine of ill-doing, nor dream'd / That any did."
 D: his observations turn to another character, leading him to tell this companion that "Your chang'd complexions are to me a mirror / Which shows me mine chang'd too."
 Y: Doubt means being unsure or worried about what is true or what will happen. In choice A, Polixenes says that his "fears" question him about what may happen while he is away from home.
 -B: Here he firmly asks someone to stop pressing him. He sounds certain, not doubtful.
@@ -133,8 +133,8 @@ Y: The combination must give the same results as marigolds for both pests and po
 #191|Doubt in "Crossing Brooklyn Ferry"|hard|84|47s|31s|1:12|C
 P: "Crossing Brooklyn Ferry" is a poem by Walt Whitman. In this text, Whitman occasionally deviates from a celebratory tone to express personal doubts.
 S: Which choice from "Crossing Brooklyn Ferry" best illustrates this claim?
-A: "It avails not, time nor place—distance avails not, / I am with you, you men and women of a generation, or ever so many generations hence"
-B: "These and all else were to me the same as they are to you, / I loved well those cities, loved well the stately and rapid river"
+A: "It avails not, time nor place—distance avails not, / I am with you, you men and women of a generation, or ever so many generations hence."
+B: "These and all else were to me the same as they are to you, / I loved well those cities, loved well the stately and rapid river."
 C: "The best I had done seem'd to me blank and suspicious, / My great thoughts as I supposed them, were they not in reality meagre?"
 D: "Sound out, voices of young men! loudly and musically call me by my nighest name! / Live, old life! play the part that looks back on the actor or actress!"
 Y: The claim is about personal doubts. In choice C, the speaker questions his own work and ideas: his best seemed "blank and suspicious," and he asks whether his "great thoughts" were really "meagre."
@@ -147,7 +147,7 @@ S: Which quotation from "The Cloud" most effectively illustrates the claim?
 A: "I bring fresh showers for the thirsting flowers, / From the seas and the streams; / I bear light shade for the leaves when laid / In their noonday dreams."
 B: "I wield the flail of the lashing hail, / And whiten the green plains under, / And then again I dissolve it in rain, / And laugh as I pass in thunder."
 C: "I sift the snow on the mountains below, / And their great pines groan aghast; / And all the night 'tis my pillow white, / While I sleep in the arms of the blast."
-D: "That orbèd maiden with white fire laden, / Whom mortals call the Moon, / Glides glimmering o'er my fleece-like floor, / By the midnight breezes strewn"
+D: "That orbèd maiden with white fire laden, / Whom mortals call the Moon, / Glides glimmering o'er my fleece-like floor, / By the midnight breezes strewn."
 Y: The claim has two parts: the cloud helps, and it is connected to the rest of nature. In choice A, it brings rain to thirsty flowers and shade to leaves, and the water comes from "the seas and the streams."
 -B: This connects the cloud to nature, but it shows the cloud beating the plains with hail and laughing. That is forceful, not helpful.
 -C: Here the cloud drops snow, and the pine trees "groan aghast." This does not show the cloud doing good.

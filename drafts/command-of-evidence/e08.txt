@@ -1,0 +1,221 @@
+#159|Mountains in A Hero of Our Time|medium|78|56s|36s|1:23|A
+P: A Hero of Our Time is an 1840 novel by Mikhail Lermontov, translated by J. H. Wisdom and Marr Murray. In the text, the narrator travels through a mountainous region, comparing some non-living elements of nature to living beings: ______
+S: Which choice from A Hero of Our Time most effectively illustrates the claim?
+A: "To right and left loomed grim and mysterious chasms, and masses of mist, eddying and coiling like snakes, were creeping thither along the furrows of the neighbouring cliffs, as though sentient and fearful of the approach of day."
+B: "A certain rapturous sensation was diffused throughout my veins and I felt a species of delight at being so high up above the world."
+C: "When we retire from the conventions of society and draw close to nature, we involuntarily become as children: each attribute acquired by experience falls away from the soul, which becomes anew such as it was once and will surely be again."
+D: "He whose lot it has been, as mine has been, to wander over the desolate mountains, long, long to observe their fantastic shapes, greedily to gulp down the life-giving air diffused through their ravines—he, of course, will understand my desire to communicate, to narrate, to sketch those magic pictures."
+Y: The claim needs something non-living in nature that is compared to a living being. In choice A, the mist coils "like snakes" and creeps along "as though sentient and fearful" (as if it could feel and be afraid).
+-B: This describes the narrator's own joy at being high in the mountains. It makes no comparison.
+-C: This does make a comparison, but it compares people to children. It does not compare a non-living part of nature to a living being.
+-D: This describes the mountains and their air, but it does not compare them to living beings.
+#160|Counting lines in a sonnet|easy|94|29s|18s|49s|B|fig
+P: Traditional rhymed poems normally feature regularities in number of lines (total) and number of groupings of lines that rhyme. For a typical English sonnet, there are ______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: fourteen lines and five groups of rhymes.
+B: fourteen lines and seven groups of rhymes.
+C: five lines and fourteen groups of rhymes.
+D: seven lines and fourteen groups of rhymes.
+Y: The row for the English sonnet shows 14 total lines and 7 rhymed groupings.
+-A: This is the row for the Italian sonnet, which has 14 lines and 5 rhymed groupings.
+-C: This uses the numbers for the Italian sonnet and also switches them.
+-D: This uses the correct numbers for the English sonnet but switches them. There are 14 lines and 7 groupings.
+#161|Front Office in Saturday's Child|hard|47|1:23|53s|2:00|D
+P: Saturday's Child is a 1914 novel by Kathleen Norris. In the novel, Norris's narrator describes a company that relies largely on traveling salesmen and handles their workings through a department known as Front Office; this company's workings are meant to be extremely transparent to its employees:
+S: Which quotation from Saturday's Child most effectively illustrates the claim?
+A: "Afternoons, from one o'clock until half-past five, seemed endless in Front Office. Mornings, beside being exactly one hour shorter by the clock, could be still more abbreviated by the few moments gained by the disposal of hats and wraps, the dusting of desks, sharpening of pencils, and filling of ink-wells."
+B: "The work in Front Office was entirely with bills. These bills were of the sales made in the house itself the day before, and those sent by mail from the traveling salesmen, and were accompanied by duplicate bills, on thin yellow sheets."
+C: "The entire stock was divided into ten of these departments, and there were ten great ledgers in which to make entries for each one. And for every one of a hundred salesmen a separate great sheet was kept for the record of sales, all marked with the rubber stamp 'B. O.,' or the number of a department in red ink."
+D: "This whole involved and intricate system had originated, years before, in the brain of one of the younger members of the firm, whose theory was that it would enable everyone concerned to tell 'at a glance' just where the firm stood, just where profits and losses lay."
+Y: The claim says that the company's workings are meant to be transparent, or easy for its employees to see. Choice D gives this purpose: the system should let "everyone concerned" tell "at a glance" how the firm is doing.
+-A: This describes how long the workday feels. It does not say that the company's workings are easy to see.
+-B: This tells what kind of work Front Office does. It does not say that the work is meant to be clear to employees.
+-C: This is a tempting choice because it describes careful records. However, it does not say why they are kept, and so many ledgers and sheets could be hard to follow.
+#162|Unwise ambition in Lady Susan|hard|53|1:04|40s|1:35|B
+P: Lady Susan is a 1794 novel by Jane Austen. In the novel, Lady Susan herself calls attention to a form of ambition that she sees as inadvisable: ______
+S: Which quotation from Lady Susan most effectively illustrates the claim?
+A: "I was so much indulged in my infant years that I was never obliged to attend to anything, and consequently am without the accomplishments which are now necessary."
+B: "Not that I am an advocate for the prevailing fashion of acquiring a perfect knowledge of all languages, arts, and sciences. It is throwing time away."
+C: "If I am vain of anything, it is of my eloquence. Consideration and esteem as surely follow command of language as admiration waits on beauty, and here I have opportunity enough for the exercise of my talent, as the chief of my time is spent in conversation."
+D: "I cannot bear reproaches: my spirits are not so high as to need being repressed. I must endeavour to seek amusement, and fortunately many of my friends are in town."
+Y: The claim needs an ambition that Lady Susan thinks is a bad idea. In choice B, the ambition is to have "a perfect knowledge of all languages, arts, and sciences," and she calls it "throwing time away."
+-A: Here Lady Susan says that she never learned certain skills. She calls these skills "necessary," so she is not advising against them.
+-C: Here Lady Susan is proud of how well she speaks. She sees this as a strength, not as an unwise ambition.
+-D: Here Lady Susan says that she dislikes criticism and wants to have fun. She does not name an ambition that people should avoid.
+#163|Properties of insulators|medium|88|54s|35s|1:20|A|fig
+P: Insulators inhibit the flow of heat and electricity. As electrical resistivity increases, thermal conductivity might be expected to decrease. For instance, compared to polyethylene, ______
+S: Which choice most effectively uses data from the table to complete the example?
+A: teflon has higher electrical resistivity and lower thermal conductivity.
+B: hard rubber has lower electrical resistivity and lower thermal conductivity.
+C: silica aerogel has much higher electrical resistivity.
+D: silica aerogel has lower electrical resistivity and lower thermal conductivity.
+Y: The example must show resistivity going up while thermal conductivity goes down. Compared with polyethylene, teflon has a much higher resistivity (10 to the 24th power, not 10 to the 15th power) and a lower thermal conductivity (0.25, not 0.33 to 0.51).
+-B: This matches the table, but both values are lower. The example needs one value to go up and the other to go down.
+-C: This does not match the table. Silica aerogel has a lower electrical resistivity than polyethylene.
+-D: This matches the table, but both values are lower, so it does not show the expected pattern.
+#164|Monarchs and court masques|hard|79|1:21|47s|2:00|A
+P: Prominent in early seventeenth-century England, court masques were performances of an intensely hierarchical nature. Often the product of the joint efforts of a dramatist, a set designer, and a troupe of actors and musicians, such a spectacle would ultimately center on an aristocratic or royal patron. The staging of a court masque would emphasize this framework of authority—with a personage such as the presiding noble or king occupying a central seat and, thus, the best view of the action—though a patron's prerogatives could be even more pronounced: literary scholar Thierry Demaubus has observed that it was possible for an English monarch to shape a court masque's reputation both during and after a performance.
+S: Which fact about the performance of court masques, if true, best supports Demaubus's observation?
+A: England's King James I was known to interrupt court masques that he found tedious, and both he and his successor Charles I mandated editorial changes to the scripts of court masques that they had watched.
+B: Traditionally, a court masque's background scenery and the movements of its performers would be arranged to provide the most aesthetically pleasing view to the aristocratic or royal personage seated in a middle position directly in front of the stage.
+C: Court masques tended to result from collaborations comparable to those occurring in seventeenth-century English theater, though with more emphasis on song, dance, and costuming.
+D: King James I was not the first British monarch to view court masques but was the intended audience of several that comment at least implicitly on public morals and political power.
+Y: Demaubus says that a monarch could shape a masque's reputation both during and after the performance. Choice A covers both times: James I interrupted masques while they were going on, and both kings ordered changes to the scripts after they had watched.
+-B: This shows that the staging was planned for the king's view. It does not show the king affecting a masque's reputation.
+-C: This is about how masques were made and what they included. It does not mention the monarch.
+-D: This says that some masques were written for James I. It does not say that he did anything to affect their reputations.
+#165|Stevenson on the art of writing|easy|74|35s|23s|1:02|A
+P: Essays in the Art of Writing is a 1905 book by Robert Louis Stevenson. In the text, Stevenson argues that most readers prefer a superficial view of literature, since thinking critically about literary techniques can make reading less satisfying.
+S: Which quotation from Essays in the Art of Writing most effectively illustrates the claim?
+A: "There is nothing more disenchanting to man than to be shown the springs and mechanism of any art. All our arts and occupations lie wholly on the surface; it is on the surface that we perceive their beauty, fitness, and significance; and to pry below is to be appalled by their emptiness."
+B: "Literature, although it stands apart by reason of the great destiny and general use of its medium in the affairs of men, is yet an art like other arts."
+C: "The profession of letters has been lately debated in the public prints; and it has been debated, to put the matter mildly, from a point of view that was calculated to surprise high-minded men, and bring a general contempt on books and reading."
+D: "There are two duties incumbent upon any man who enters on the business of writing: truth to the fact and a good spirit in the treatment. In every department of literature, though so low as hardly to deserve the name, truth to the fact is of importance to the education and comfort of mankind."
+Y: The claim says that looking closely at how literature works makes it less enjoyable. Choice A says this: seeing the "springs and mechanism" of an art is "disenchanting," and we find its beauty "on the surface."
+-B: This says that literature is one of the arts. It does not say how readers feel when they study its techniques.
+-C: This is about a public debate over writing as a job. It is not about how readers prefer to see literature.
+-D: This is about what writers must do. It does not discuss readers or their enjoyment.
+#166|Millay's "Ashes of Life"|hard|54|1:06|44s|1:38|B
+P: "Ashes of Life" is a selection from Edna St. Vincent Millay's 1917 collection Renascence and Other Poems. In "Ashes of Life" itself, a narrator who has been abandoned by a loved one finds that life has become disorienting despite moments of predictability:
+S: Which choice from "Ashes of Life" best illustrates this claim?
+A: "Love has gone and left me and the days are all alike; / Eat I must, and sleep I will,—and would that night were here!"
+B: "Love has gone and left me and I don't know what to do; / This or that or what you will is all the same to me."
+C: "But all the things that I begin I leave before I'm through,— / There's little use in anything as far as I can see."
+D: "And to-morrow and to-morrow and to-morrow and to-morrow / There's this little street and this little house."
+Y: The claim has two parts: life is disorienting (confusing), and it is also predictable. Choice B has both. The narrator says "I don't know what to do," but also that everything is "all the same to me."
+-A: This is a tempting choice because it mentions lost love and shows that life is predictable: the days are "all alike." However, it does not show that the narrator feels confused.
+-C: This shows that the narrator gives up on things and sees little use in them. It does not show that life is predictable.
+-D: This shows only the predictable part: the same street and house every day. It does not show confusion.
+#167|Strings, pitch, and material|hard|53|1:53|1:18|2:31|D|fig
+P: No keen observer of popular instruments would attest that a guitar (known for its more mellow sustained notes) and a banjo (known for its more twangy fleeting notes) would produce sound of precisely the same quality. This variation from instrument to instrument has led one music student to claim that changing the material of a string for a single instrument type leads to pronounced differences in sound, namely distinctions that are quantitatively based on the pitch for a single note rather than being qualitatively based on perceptions of a note's mellow or twangy effects.
+S: Which choice best uses relevant and accurate information from the table to challenge the music student's claim?
+A: For a guitar and a banjo, nylon strings that produce the notes of the same pitch will be roughly the same thickness, but a steel guitar string must be thicker than a nylon guitar string to achieve a comparable pitch.
+B: Despite being used for different instruments, a nylon high E banjo string and a nylon high E guitar string produce notes that, at slightly over 329 Hz, are nearly identical in pitch.
+C: Unlike a nylon high E guitar string, a steel high E guitar string can produce notes of a pitch significantly above 329 Hz.
+D: A steel high E guitar string has a thickness that is about one third the thickness of a nylon high E guitar string, but each string produces sound at nearly the same pitch.
+Y: The student says that, for one type of instrument, a different string material gives a clearly different pitch. Choice D compares steel and nylon strings on guitars. Their pitches are almost the same (329.65 and 329.63 Hz), so the change of material did not change the pitch much.
+-A: This does not match the table. The steel guitar string is thinner (0.009 inches), not thicker, than the nylon guitar string (0.028 inches).
+-B: This matches the table, but it compares two instruments with the same string material. The claim is about one instrument with different materials.
+-C: This does not match the table. Both strings are only slightly above 329 Hz, and they differ by just 0.02 Hz.
+#168|Cognitive overload in surgeons|hard|78|1:25|59s|2:02|D
+P: Heightened attention to detail enables high-stakes specialists such as surgeons to perform their jobs well, yet such keen observation must not be allowed to mutate into cognitive overload, an excessive level of mental activity that itself becomes a source of stress and distraction. Recently, surgeons themselves began participating in a cognitive overload assessment at Imperial College London. Using a headgear apparatus that records a surgeon's mental activity, researcher Daniel Leff aims to better understand how cognitive overload arises; with such knowledge, Leff claims, new ways of decreasing a surgeon's stress level and increasing a surgeon's performance become plausible.
+S: Which finding, if true, would most effectively support Leff's claim?
+A: Cognitive overload is associated with the presence of too many stimuli in a single location, but Leff's research indicates that the type of stimulus may be more important than the number of stimuli.
+B: Music is one stimulus that can typically be used to decrease cognitive overload, though some surgeons report that musical stimuli are as likely to become distracting as to mitigate stress.
+C: The apparatus used by Leff revealed how surgeons respond to multiple forms of stimuli, particularly visual and auditory stimuli, in the course of an individual surgery.
+D: Leff's research indicates that some types of music, if played during surgery, increase a surgeon's focus by decreasing activity in brain areas associated with cognitive overload.
+Y: Leff claims that understanding overload can lead to new ways to lower stress and improve performance. Choice D gives one such way: the research shows that some music calms the brain areas linked to overload and helps surgeons focus.
+-A: This is about what may cause overload. It does not give a way to lower stress or improve performance.
+-B: This is a tempting choice because it says that music can reduce overload. However, it adds that music is just as likely to distract surgeons, so it does not clearly help.
+-C: This says that the headgear recorded how surgeons respond. It does not say that this led to less stress or better performance.
+#169|Cycling in Bogota|easy|73|22s|12s|44s|D
+P: During the 2020 global pandemic, cycling proliferated as a form of leisure and exercise. Now, alerted to the logistical (reduced traffic) and environmental (reduced carbon emissions) benefits of widespread cycling for recreation and transportation, cities worldwide aspire to promote robust bicycling communities. Bogota, Colombia, offers an example of how new building projects contribute to such initiatives.
+U: Bogota, Colombia, offers an example of how new building projects contribute to such initiatives.
+S: Which finding, if true, would most directly support the underlined claim?
+A: By some estimates, 9% or more of all individual trips within Bogota involve bicycling activity of some sort.
+B: Along with Bogota, the Colombian cities of Cali and Medellin are often cited as friendly to cyclists.
+C: The creation of new bicycle infrastructure rarely occurred during the 2020 pandemic.
+D: In the years after the 2020 pandemic, Bogota constructed approximately 53 miles of paths designated specifically for cyclists.
+Y: The claim is about new building projects in Bogota that help cycling. Choice D names one: about 53 miles of new paths built for cyclists.
+-A: This shows that many people in Bogota cycle. It does not mention anything that was built.
+-B: This says that Bogota and two other cities are friendly to cyclists. It does not mention new building projects.
+-C: This says that new cycling projects were rare in 2020. It gives no example from Bogota.
+#170|Luther Hamilton's satisfaction|hard|89|1:10|48s|1:39|C
+P: "A Council of State" is a 1900 story by Paul Laurence Dunbar. In the story, Luther Hamilton is a powerful political figure who takes satisfaction in removing obstacles to his plans, even when others suffer as a result of his actions:
+S: Which quotation from "A Council of State" most effectively illustrates the claim?
+A: "Luther Hamilton was a great political power. He was neither representative in Congress, senator nor cabinet minister. When asked why he aspired to none of these places of honor and emolument he invariably shrugged his shoulders and smiled inscrutably. In fact, he found it both more pleasant and more profitable simply to boss his party."
+B: "As he sat in his private office this particular morning there was a smile upon his face, and his little eyes looked out beneath the heavy grey eyebrows and the massive cheeks with gleams of pleasure. His whole appearance betokened the fact that he was feeling especially good. Even his mail lay neglected before him, and his eyes gazed straight at the wall."
+C: "What wonder that he should smile and dream. Had he not just the day before utterly crushed a troublesome opponent? Had he not ruined the career of a young man who dared to oppose him, driven him out of public life and forced his business to the wall? If this were not food for self-congratulation pray what is?"
+D: "Mr. Hamilton turned to the desk and made out a check. He handed it to [his ally] Miss Kirkman, saying, 'Cash this, and pack that convention for the administration. I look to you and the people you may have behind you to check any rash resolutions they may attempt to pass. I want you to be there every day and take notes of the speeches made, and their character and tenor.'"
+Y: The claim says that Hamilton is pleased to remove obstacles even when other people suffer. In choice C, he smiles because he has "utterly crushed" an opponent and "ruined the career of a young man" who opposed him.
+-A: This shows that Hamilton is powerful and enjoys running his party. It does not show him removing an obstacle or hurting anyone.
+-B: This is a tempting choice because it shows that Hamilton is very pleased. However, it does not say why, so there is no link to the suffering of others.
+-D: This shows Hamilton making plans to control a meeting. It does not show satisfaction or anyone's suffering.
+#171|Radio in Indigenous languages|medium|79|53s|31s|1:24|D|fig
+P: Nonprofit organizations and donations from the general public currently sustain a range of radio stations featuring broadcasts in the languages specific to groups of Native Americans. Several of these programs are tailored to speakers fluent in an Indigenous language such as Lakota or Iñupiaq, though others can be accessible to people who speak multiple languages and might be learning individual new words. For instance, ______
+S: Which choice most effectively uses data from the table to complete the example?
+A: KTNN (660 AM) broadcasts programming under the moniker "Voice of the Navajo Nation."
+B: KILI (90.1 FM) serves at least two Lakota reservations.
+C: KBRW (680 AM) airs Iñupiaq-language news broadcasts.
+D: KUYI (88.1 FM) broadcasts bilingual programming and a "Hopi Word of the Day" feature.
+Y: The example must show programs for people who speak more than one language and may be learning new words. KUYI fits both: it has bilingual programs and teaches a "Hopi Word of the Day."
+-A: This gives only the station's nickname. It does not show that the programs help people who are learning a language.
+-B: This tells where the station's listeners live. It does not say who can understand the programs.
+-C: News in Iñupiaq is for people who already speak the language well. The example needs programs for people who may be learning.
+#172|"Buy less" movements|easy|55|52s|30s|1:29|B
+P: Recently, trends and movements encouraging consumers to limit their spending, whether for a few days or for more extended periods, have arisen. Such tendencies target the overconsumption of goods such as clothing, gadgets, and digital entertainment, often with the complementary goal of reducing frivolous spending. Nonetheless, critics of such initiatives assert that "buy less" movements, which in this view fail to create sustainable changes in consumer behavior, ultimately prove ineffective.
+S: Which quotation from a recent editorial would best support the assertion of the critics of "buy less" movements?
+A: "Initiatives that limit consumption can lead consumers to buy more conscientiously, making selective purchases that avoid cluttering homes and, most likely, landfills."
+B: "Rather than creating better long-term shopping habits, movements to buy less simply inspire needless guilt among consumers."
+C: "The task of reducing consumption is treated as a game-like challenge by some 'buy less' initiatives; though appealing, game-like features can diminish the seriousness of today's problems with overconsumption."
+D: "Among advocates of buying less, the goal of leading consumers to more deeply appreciate their current possessions is inherently worthwhile."
+Y: The critics say that these movements fail because they do not create lasting change. Choice B says the same thing: the movements do not create "better long-term shopping habits" and only make people feel guilty.
+-A: This says that the movements work, because they lead people to buy more carefully. The critics believe the opposite.
+-C: This is a tempting choice because it criticizes some of these movements. However, it says that they make a serious problem seem less serious, not that they fail to change people's habits.
+-D: This gives a positive goal held by people who support buying less. It does not support the critics.
+#173|Microorganism growth and temperature|easy|70|55s|34s|1:22|C|fig
+P: Microorganisms reach their optimal growth rates at different temperatures, and these differences provide some basis for microorganism classifications. Thermophiles grow fastest at relatively high temperatures, mesophiles at medium temperatures (including room temperature, roughly 22 degrees Celsius), and psychrophiles at relatively low temperatures. One instance of a bacterial group reaching its fastest growth rate could involve ______
+S: Which choice most effectively uses information from the graph to complete the statement?
+A: a psychrophile at 15 degrees Celsius.
+B: a mesophile at 15 degrees Celsius.
+C: a mesophile at 25 degrees Celsius.
+D: either a mesophile or a thermophile at 30 degrees Celsius.
+Y: On the graph, a growth rate of 1 is the highest growth. The line for mesophiles reaches 1 at 25 degrees Celsius.
+-A: This is a tempting choice because 15 degrees is the best temperature shown for psychrophiles. However, their growth rate there is about 0.8, which is below the highest rate of 1.
+-B: At 15 degrees Celsius, mesophiles have a growth rate of only about 0.2.
+-D: At 30 degrees Celsius, both groups are well below 1. The rate is about 0.35 for mesophiles and about 0.4 for thermophiles.
+#174|Coleridge's lime-tree bower|medium|27|59s|36s|1:30|C
+P: Samuel Taylor Coleridge's 1797 poem "This Lime-Tree Bower My Prison" revolves around a narrator who has been separated from a group of friends. Nonetheless, this narrator feels a fulfilling emotional bond with these distant companions:
+S: Which quotation from "This Lime-Tree Bower My Prison" most effectively illustrates this claim?
+A: "I have lost / Beauties and feelings, such as would have been / Most sweet to my remembrance."
+B: "They, meanwhile, / Friends, whom I never more may meet again, / On springy heath, along the hill-top edge, / Wander in gladness."
+C: "A delight / Comes sudden on my heart, and I am glad / As I myself were there!"
+D: "Henceforth I shall know / That Nature ne'er deserts the wise and pure."
+Y: The claim says that the narrator feels happily connected to his friends even though they are far away. In choice C, he feels sudden delight and is as glad as if he "were there" with them.
+-A: This shows what the narrator feels he has lost by staying behind. It does not show a happy connection with his friends.
+-B: This is a tempting choice because it describes the friends and their gladness. However, the gladness is theirs, and the narrator worries that he may never see them again.
+-D: This is about nature being present for good people. It does not mention the friends.
+#175|Space and visitors in Roman buildings|medium|77|1:00|35s|1:36|B|fig
+P: The Roman Empire witnessed the creation of a series of massive public works projects, with several of the resulting structures serving different purposes—from hosting public spectacles (the Colosseum) to offering opportunities for leisure and socializing (the Forum of Trajan, the Baths of Caracalla). Varying purposes of this sort appear to explain some of the differences in occupancy—or the number of visitors per square meter of space—since ______
+S: Which choice most effectively uses accurate information from the table to complete the statement?
+A: at least 1,000 people could visit the Colosseum, the Forum of Trajan, or the Baths of Caracalla at any one time.
+B: the Colosseum could host many more visitors than the Baths of Caracalla could, despite covering less than half the area of the latter site.
+C: the Baths of Caracalla were constructed more than a century after the Colosseum was completed but could host 1,500 visitors at most.
+D: the Forum of Trajan had a maximum capacity of 9,000 visitors, and the Colosseum had a maximum capacity of 80,000 visitors.
+Y: Occupancy means the number of visitors per square meter, so the answer must use both visitors and area. Choice B does. The Colosseum held at least 50,000 visitors in 24,000 square meters, but the baths held 1,500 in 110,000 square meters.
+-A: This gives a number that all three places could reach. It shows no difference between them and does not mention area.
+-C: This gives the building dates and the number of visitors. Dates do not help to explain visitors per square meter.
+-D: This is a tempting choice because it compares two capacities correctly. However, it leaves out the area, so it does not show visitors per square meter.
+#176|When bird tails became short|medium|77|1:08|42s|1:46|B
+P: Zoologists concur that birds evolved their present feathered tails of large feathers from long, bony tails covered with relatively small feathers. When this change occurred has been the less settled issue, though new information offers a convincing timeline. In 2025, a research team publicized the discovery of Baminornis zhenghensis, a prehistoric bird species with a very short bony tail that most likely supported relatively long feathers. On the basis of this fossil finding, team lead Min Wang concluded that the evolution of a shortened tail structure could have occurred 20 million years earlier than was once assumed.
+S: Which finding, if true, would best support Min Wang's conclusion?
+A: It is plausible that the entire body of B. zhenghensis was covered in feathers.
+B: While B. zhenghensis lived 149 million years ago, most estimates issued before 2025 trace the emergence of short bird tails with long feathers to roughly 129 million years ago.
+C: At the time when B. zhenghensis was alive, some prehistoric birds and related species still exhibited long bony tails with large numbers of small feathers.
+D: Previous studies of the evolution of feathers in prehistoric birds have focused largely on the development of wing feathers, with tail feathers mostly of interest as helping birds to maneuver in flight.
+Y: Wang says that short tails appeared 20 million years earlier than people thought. Choice B gives the two dates: this short-tailed bird lived 149 million years ago, and older estimates put short tails at about 129 million years ago. The difference is 20 million years.
+-A: This is about feathers on the whole body. It does not say when short tails appeared.
+-C: This says that some birds still had long tails at that time. It does not show that short tails appeared earlier than people thought.
+-D: This tells what earlier studies looked at. It gives no dates for the change in tails.
+#177|A serious schoolmaster|medium|77|1:09|39s|1:48|A
+P: "The Schoolmaster's Progress" is an 1844 short story by Caroline M. S. Kirkland. In the story, Kirkland's narrator describes how a schoolmaster named William Horner, upon taking up a teaching post in a countryside village, was determined to convey an air of seriousness:
+S: Which quotation from "The Schoolmaster's Progress" most effectively illustrates the claim?
+A: "Master Horner knew well what belonged to the pedagogical character, and that facial solemnity stood high on the list of indispensable qualifications. He had made up his mind before he left his father's house how he would look during the term. He had not planned any smiles."
+B: "The boys—and girls too—were glad when working time came round again, and the master went home to help his father on the farm. But with the autumn came Master Horner again, dropping among us as quietly as the faded leaves, and awakening at least as much serious reflection."
+C: "Our law prescribes examinations, but forgets to provide for the competency of the examiners; so that few better farces offer than the course of question and answer on these occasions. We know not precisely what were Master Horner's trials."
+D: "Poor Master Horner's distress may hardly be imagined. Disappointed, bewildered, cut to the quick, yet as much in love as ever, he could only in bitter silence turn over in his thoughts the issue of his cherished dream."
+Y: The claim says that Horner was determined to look serious. In choice A, he believes that a teacher needs "facial solemnity" (a serious face), and he decides before he arrives that he will not smile.
+-B: This is a tempting choice because it includes the word "serious." However, it describes how his return affected other people, not his own plan to look serious.
+-C: This criticizes the tests that teachers had to take. It does not describe how Horner wanted to appear.
+-D: This shows Horner's sadness over love. It is not about how he planned to act as a teacher.
+#178|Sea urchin population trends|easy|86|28s|15s|55s|A|fig
+P: While some sea urchin species have recently experienced significant growth, other species of these marine invertebrates have witnessed drastic population declines. Surveying population trends for 2025, one ecologist observes that sea urchin species inhabiting the same areas recently exhibited contrasting population trends.
+S: Which choice most effectively uses data from the table to support the ecologist's observation?
+A: Along the Pacific Coast, S. purpuratus experienced robust numbers, but S. franciscanus experienced declining numbers.
+B: S. purpuratus and S. droebachiensis both experienced recent population growth.
+C: T. ventricosus populations in the tropical Western Atlantic have recently declined.
+D: S. droebachiensis and T. ventricosus can be found in different regions, and only T. ventricosus experienced a population decline.
+Y: The observation needs two species in the same area with opposite trends. S. purpuratus and S. franciscanus both live along the Pacific Coast of North America. The first is hyper-abundant, and the second is declining.
+-B: These two species live in different regions, and this choice describes the same trend for both. The observation needs one region and opposite trends.
+-C: This is about only one species, so it cannot show a contrast.
+-D: This is a tempting choice because it shows opposite trends. However, the two species live in different regions, and the ecologist is talking about species in the same area.
