@@ -1,0 +1,2 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const F=JSON.parse(fs.readFileSync('figs.json'));const out='/home/user/SAT-Teachers/apps/web/public/question-figures/eng/';fs.mkdirSync(out,{recursive:true});
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:1000,height:900},deviceScaleFactor:1.5});for(const k in F){await p.setContent(F[k]);await p.locator('#f').screenshot({path:out+'ENG-PRACTICE-COE-Q'+k+'.png'})}await b.close()})()

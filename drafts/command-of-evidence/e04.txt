@@ -1,0 +1,165 @@
+#65|Confirmed and candidate exoplanets|hard|76|1:41|1:12|2:20|A|fig
+P: Exoplanets, or planetary bodies orbiting stars other than our Sun, currently fall into a few categories. Many exoplanets have been initially detected by indirect means (signals as they transit in front of their parent stars) that have then been verified, though others that have been "detected" indirectly and could represent false signals are classified as TESS candidates. Currently, there are more confirmed Neptune-like exoplanets than confirmed gas giant exoplanets, though this situation would change if ______
+S: Which choice most effectively uses accurate information from the chart to complete the statement?
+A: roughly 500 of the TESS candidate gas giant exoplanets and none of the TESS candidate Neptune-like exoplanets are later classified as confirmed exoplanets.
+B: some of the confirmed Earth-like exoplanets are later reclassified as either gas giants or Neptune-like exoplanets.
+C: the number of TESS candidate gas giant exoplanets continues to exceed the number of TESS candidate Neptune-like exoplanets, as well as the number of TESS candidate super-Earth exoplanets.
+D: no further TESS candidates are detected in either the Neptune-like category or the super-Earth category.
+Y: The chart shows about 1,950 confirmed gas giants and about 2,150 confirmed Neptune-like planets. Adding roughly 500 gas giants would bring them to about 2,450. If no Neptune-like candidates were confirmed, gas giants would then be the larger confirmed group.
+-B: This does not say how many planets would move to each group, so it does not show that gas giants would pull ahead.
+-C: This is not accurate. The chart shows far fewer gas giant candidates than Neptune-like candidates.
+-D: Finding no new candidates would not change the number of confirmed planets in either group.
+#66|Edmonia Lewis's sculptures|hard|62|1:13|50s|1:46|D
+P: Born in 1844, Edmonia Lewis was a sculptor of Black and Native American descent. One art historian claims that Lewis's mature works from the 1860s and 1870s simultaneously exhibit mastery of prominent sculptural techniques and depict subjects that other sculptors of her generation typically overlooked.
+S: Which finding, if true, would most directly support the art historian's claim?
+A: When Lewis worked in marble, she took control of all stages of the creative process, from creating prototypes to carving the final sculpture itself; other sculptors who specialized in marble typically created prototypes and then relied on assistants or craftsmen to complete much of the actual carving.
+B: In a creatively fertile period in the 1870s, Lewis often worked in marble, a material long associated with the sculptures of classical antiquity.
+C: Lewis's sculptures from the 1870s included The Old Arrow Maker, one of several Lewis compositions that rendered Native Americans in marble.
+D: Lewis's marble sculptures from the 1860s and 1870s displayed expert command of the sculptural techniques used by her contemporaries while depicting Native American subjects that those contemporaries rarely selected.
+Y: The claim has two parts: Lewis mastered prominent techniques, and she chose subjects that others overlooked. Choice D supports both. It mentions "expert command" of her contemporaries' techniques and subjects that they "rarely selected."
+-A: This is about how Lewis worked. It says nothing about her subjects.
+-B: This names the material she used. It does not show mastery or unusual subjects.
+-C: This names a subject, but it does not say that other sculptors overlooked it, and it does not mention her mastery of technique.
+#67|The 30-30-30 Rule for restaurants|medium|85|1:11|49s|1:41|D|fig
+P: Restaurants sometimes operate according to the "30-30-30 Rule," a precept indicating how a restaurant should allocate its expenses. By this principle, thirty percent of a restaurant's budget should be dedicated to overhead (facilities, insurance, and other operational costs), thirty percent to food purchases, and thirty percent to wages. Four restaurants in a large city display departures from this principle, yet a closer alignment with the recommended proportions would occur if ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: the Greek carry-out restaurant allocated more of its budget to food and less of its budget to wages.
+B: the Turkish carry-out restaurant allocated more of its budget to food and less of its budget to wages.
+C: the Turkish carry-out restaurant allocated more of its budget to food and less of its budget to overhead.
+D: the Italian fast-casual restaurant allocated more of its budget to overhead and less of its budget to food.
+Y: The target for each category is 30 percent. The Italian restaurant spends 27 percent on overhead, which is too low, and 33 percent on food, which is too high. Raising the first and lowering the second moves both toward 30.
+-A: The Greek restaurant already spends more than 30 percent on food (32) and less than 30 on wages (25). Both changes would move it further from the rule.
+-B: The Turkish restaurant already spends more than 30 percent on food (33) and less than 30 on wages (27). Both changes would move it further from the rule.
+-C: Spending less on overhead (36) would help, but the Turkish restaurant already spends too much on food (33).
+#68|The Terra Cotta Army debate|medium|48|1:27|58s|2:08|A
+P: The meticulous sculptures of the Terra Cotta Army have long been considered marvels of ancient Chinese art and, recently, have inspired controversy. In a 2016 interview, archaeologist Li Xiuzhen cited the third-century BCE Army as proof of a longstanding relationship between China and European civilizations. However, classicists Johanna Hanink and Felipe Rojas Silva point out that Li's thesis is premised on an unfortunate "Eurocentric logic" that depicts the achievements of Asian cultures as mere offshoots of those of Europe.
+S: Which piece of information, if true, would most clearly weaken Hanink and Rojas Silva's claim?
+A: In a 2010 publication, Li argued that the realistic style of the Terra Cotta Army inspired freestanding sculptures in Renaissance Europe.
+B: Li's work around 2016 increasingly centered on questions of cultural exchange, with art historical inquiries as only one aspect of a larger project.
+C: Scholars other than Li have emphasized the stylistic features of the Terra Cotta Army, with frequent emphasis on the realistic proportions of each sculpture.
+D: Another scholar, Wu Hung, has posited that the Terra Cotta Army was produced with systematic assembly of standardized units, raising a possible parallel with European ideas about mass production.
+Y: Hanink and Rojas Silva say that Li's thinking treats Asian achievements as offshoots of European ones. If Li had argued that the Army inspired sculpture in Europe, then Li saw influence running from Asia to Europe. That is the opposite of Eurocentric logic.
+-B: An interest in cultural exchange does not tell us which culture Li thought was the source, so the criticism still stands.
+-C: This is about other scholars and about style. It says nothing about Li's reasoning.
+-D: This is about another scholar's theory of how the Army was made, not about Li's thesis.
+#69|Barrett Browning's "My Heart and I"|medium|39|59s|39s|1:26|A
+P: "My Heart and I" by Elizabeth Barrett Browning was published in 1862. In this poem, the narrator traces profound feelings of isolation back to specific causes:
+S: Which quotation from "My Heart and I" most effectively illustrates the claim?
+A: "We walked too straight for fortune's end, / We loved too true to keep a friend; / At last we're tired, my heart and I."
+B: "So tired, so tired, my heart and I! / It was not thus in that old time / When Ralph sat with me 'neath the lime / To watch the sunset from the sky."
+C: "Tired out we are, my heart and I. / Suppose the world brought diadems / To tempt us, crusted with loose gems / Of powers and pleasures?"
+D: "Yet who complains? My heart and I? / In this abundant earth no doubt / Is little room for things worn out"
+Y: The claim needs feelings of isolation and their causes. In choice A the narrator has no friend left and gives reasons: "We walked too straight" and "We loved too true to keep a friend."
+-B: This compares a tired present with a happier past, when Ralph was there. It does not say what caused the change.
+-C: The narrator is tired and asks about being tempted by riches. There is no cause of isolation here.
+-D: The narrator feels worn out and out of place, but gives no specific cause in her own life.
+#70|Jean in Against the Grain|hard|65|1:03|37s|1:38|A
+P: Against the Grain is an 1884 novel by Joris-Karl Huysmans. In the text, a young man named Jean finds that his private thoughts have caused him to become more rebellious: ______
+S: Which choice from Against the Grain most effectively illustrates the claim?
+A: "Immersed in solitude, he would dream or read far into the night. By protracted contemplation of the same thoughts, his mind grew sharp, his vague, undeveloped ideas took on form. After each vacation, Jean returned to his [teachers] more reflective and headstrong."
+B: "[Jean] gradually forsook [his teachers] to make the acquaintance of literary men, in whom he thought he might find more interest and feel more at ease. This, too, proved disappointing; he was revolted by their rancorous and petty judgments, their conversation as obvious as a church door."
+C: "Certainly, [Jean] could not hope to discover in others aspirations and aversions similar to his own, could not expect companionship with an intelligence exulting in a studious decrepitude, nor anticipate meeting a mind as keen as his among the writers and scholars."
+D: "[Jean] would fly into a rage when he read the patriotic and social balderdash retailed daily in the newspapers, and would exaggerate the significance of the plaudits which a sovereign public always reserves for works deficient in ideas and style."
+Y: The claim links two things: private thinking and growing rebellion. In choice A, Jean thinks alone, "Immersed in solitude," and as a result he comes back to his teachers "more reflective and headstrong."
+-B: Jean changes the people he spends time with and is disappointed. His private thoughts are not the cause of any rebellion here.
+-C: This says that Jean expects no one to share his views. It shows loneliness, not growing rebellion.
+-D: Jean is angry here, but at what he reads in the newspapers. His own private thoughts are not the cause.
+#71|Sedimentation in three African lakes|hard|40|2:00|1:21|2:46|A|fig
+P: Geomorphologists study the dynamics of natural formations such as lakes, sometimes with particular attention to gradual changes in sediment composition and sediment deposition rates. Considering three lakes in Africa, one geomorphologist has observed variations in sedimentation rates (that is, the thickness of fine mineral particles accruing on a lake bottom in a given year). This geomorphologist hypothesizes that the minimum recent sedimentation rate achieved by a lake is best explained by factors other than that lake's relative depth.
+S: Which choice best uses relevant and accurate information from the table to support the geomorphologist's hypothesis?
+A: Lake Malawi and Lake Victoria both have recent sedimentation rates of at least 1.0 millimeters per year.
+B: Lake Bosumtwi's recent sedimentation rate is consistently lower than Lake Malawi's, even though Lake Bosumtwi has experienced the deposition of more sediment in a shorter period of time.
+C: Lake Victoria and Lake Malawi were formed by different geological processes, and the oldest sediment in Lake Victoria formed 3.75 million years before the oldest sediment in Lake Malawi formed.
+D: The recent sedimentation rate for Lake Victoria has fluctuated more than the recent rate for either Lake Malawi or Lake Bosumtwi.
+Y: Lake Malawi is deep and Lake Victoria is shallow, yet both have the same minimum rate, 1.0 millimeter per year. If depth set the minimum, these two lakes should differ. So something other than depth must explain it.
+-B: The table does not say how much sediment each lake has received in total, so the second half has no support.
+-C: This reverses the ages. Lake Malawi's oldest sediment (4.50 million years) is older than Lake Victoria's (0.75). It also says nothing about sedimentation rates.
+-D: This is about how widely the rate ranges, not about the minimum rate, and it does not mention depth.
+#72|The price of oil paints|easy|91|34s|21s|51s|C|fig
+P: To complete a project (a canvas in the landscape genre), a graduate student in a studio art program needs to buy a set of oil paints marketed to professional artists. This student should expect to spend ______
+S: Which choice most effectively uses relevant and accurate information from the graph to complete the statement?
+A: less than $30.
+B: between $30 and $80.
+C: between $100 and $180.
+D: more than $180.
+Y: The student needs a set for professional artists. In the graph, the bars for the professional artist set show a minimum of about $100 and a maximum of about $180.
+-A: This is below the minimum price of even the amateur and beginner set.
+-B: This is the price range for the amateur and beginner set, not the professional one.
+-D: This is above the maximum price of the professional artist set.
+#73|Influences on Byzantine culture|easy|64|43s|25s|1:14|B
+P: The Byzantine Empire, which lasted from roughly 350 to 1450 C.E., included significant portions of modern-day Italy, Greece, and Turkey over the course of its existence. In large part, this Mediterranean-based Empire relied on overseas trade for the flow of goods and luxuries. A scholar claims that Byzantine culture was meaningfully influenced by art and design from other regions of Europe, including regions without Mediterranean seaports.
+S: Which finding, if true, would most directly support the scholar's assertion?
+A: The ivory that Byzantine artisans used in their carvings most likely moved north through Africa before being transported over the Mediterranean.
+B: Some substantial mosaics found in Byzantine territory originated in the Ukrainian city of Kyiv, which is entirely landlocked.
+C: Ravenna, which served as a Byzantine cultural center and trading hub, is located in northern Italy.
+D: Byzantine manuscript illustrations were influenced by Asian and African cultures, particularly highly urbanized Islamic civilizations.
+Y: The claim is about art from other parts of Europe, including places without Mediterranean seaports. Choice B gives exactly that: mosaics (art) in Byzantine territory that came from Kyiv, a landlocked European city.
+-A: This is about a raw material from Africa, not about art or design from Europe.
+-C: Ravenna was itself a Byzantine center, so it does not show influence from another region.
+-D: This shows influence from Asia and Africa, not from other parts of Europe.
+#74|Trust in the US government|hard|56|2:05|1:24|2:52|A|fig
+P: By 2020, trends in political polarization led James N. Druckman, Samara Klar, and colleagues to declare that distrust of those with ideological beliefs that contrast with one's own—a phenomenon known as "affective polarization"—had escalated to an extent formerly unseen in US politics. This trend, measurable in terms of an increasing partisan trust gap, continued beyond 2020 and was to some extent correlated with increasing distrust of the US government as well, though other political commentators have observed there are temporary deviations from these overall tendencies.
+S: Which choice most effectively uses relevant and accurate information to support the observation of political commentators other than Druckman, Klar, and colleagues?
+A: While the government trust level was higher in 2001 than in 1980, the partisan trust gap diminished between the same two years.
+B: The partisan trust gap can be understood using qualitative ratings of severity, but no comparable ratings appear to exist for the government trust level.
+C: The government trust level decreased between 1958 and 1964, and the partisan trust gap exhibited the opposite tendency during the same period.
+D: Between 2023 and 2025, the partisan trust gap changed by a measurably smaller percentage than the government trust level did.
+Y: The overall tendencies are falling trust in government and a growing partisan gap. The other commentators say that there are temporary exceptions. From 1980 to 2001, trust rose (25% to 54%) and the gap shrank (12% to 8%), so both went against the trend for a time.
+-B: This is about how the table labels its numbers. It does not point to any exception to the trends.
+-C: This is not accurate. Trust rose from 73% in 1958 to 77% in 1964.
+-D: In these years trust fell and the gap grew, which fits the overall tendencies. It is not an exception.
+#75|Planet HD 63433-d|hard|78|1:28|1:03|2:01|A
+P: Early in 2024, NASA astrophysicists and astronomers detected Planet HD 63433-d. The available evidence indicates that this rocky planet is significantly closer to its star than Mercury is to the Sun, that it most likely does not have an atmosphere, and that it thus experiences a superheating that has resulted in unique geological features. Some NASA scientists hypothesize that HD 63433-d has a surface with consistent hotter and colder zones, with the hotter zone exhibiting the most extreme effects of the planet's intense heat exposure.
+S: Which finding, if true, would most effectively support the NASA scientists' hypothesis?
+A: Rather than rotating in a manner that would give all areas of its surface equal exposure to its star, HD 63433-d always has the same region of its surface facing the star, and this constant exposure has created an ocean of lava that covers exactly half of the planet.
+B: HD 63433-d is roughly the same size as Earth, but HD 63433-d is so close to its star that it cannot form an atmosphere, since much of the atmospheric gas on the surface of HD 63433-d would be broken down into elements light enough to escape the planet's gravity.
+C: Any areas of HD 63433-d that receive relatively little exposure to the heat of the planet's star could exhibit stable geological features but would still be much too hot to sustain life.
+D: Some of the superheated rocky planets that were discovered before HD 63433-d are believed to be "lava worlds" that are covered by oceans of lava, and these other planets would not have differentiated expanses of molten rock and solid rock.
+Y: The hypothesis is that the planet always has a hotter zone and a colder zone, with extreme effects in the hotter one. If the same side always faces the star, that side stays hotter. An ocean of lava covering just that half is the extreme effect.
+-B: This explains why the planet has no atmosphere. It does not show that one zone is hotter than another.
+-C: This says only what cooler areas "could" be like if there are any. It does not show that such zones exist.
+-D: This is about other planets, and they do not have separate zones.
+#76|Inequality in four empires|hard|74|1:47|1:10|2:29|B|fig
+P: Gini coefficients have historically been assigned to various societies in order to gauge the extent of a nation's wealth inequality, with a coefficient of 0.0 representing a perfectly equitable society and a coefficient of 1.0 signifying a society with the most unequal dispersion of wealth deemed logically possible. Assigning an extremely high Gini coefficient to an empire or dynasty—which would not normally place the erasure of wealth inequality among its overt goals—would seem logical. By contrast, the actual Gini coefficients assigned to Postclassical world powers suggest that ______
+S: Which choice best uses relevant and accurate information from the table to complete the statement?
+A: the coefficients of individual empires mostly stabilized above 0.50 between 1500 CE and 1600 CE as some extreme forms of wealth inequality diminished.
+B: multiple empires achieved middle-range Gini coefficients of 0.50 and lower, indicating social structures that did not fully entrench wealth inequality.
+C: efforts to counteract wealth inequality among these nations were prominent within the Ottoman Empire, though this empire's initiatives did not last beyond 1550 CE.
+D: relatively small empires by population could best address wealth inequality, as indicated by a direct correlation between a given empire's population and Gini coefficient.
+Y: "By contrast" tells us that the real numbers were not extremely high. Three of the four empires had coefficients of 0.50 or lower: the Ottoman Empire (0.42), Ming China (0.48), and the Aztec Empire (0.50). These are in the middle of the scale.
+-A: Only one empire, the Mughal Empire (0.60), was above 0.50. The table also gives one year for each empire, so it cannot show numbers settling over time.
+-C: The table gives the Ottoman coefficient for one year. It says nothing about any efforts to reduce inequality.
+-D: The numbers do not follow population. The smallest empire, the Aztec, had a higher coefficient (0.50) than Ming China (0.48), which had the most people.
+#77|Positive experiences around the world|hard|35|2:01|1:13|2:52|B|fig
+P: Commissioned by the Gallup polling organization and the World Health Summit, the "State of the World's Emotional Health, 2025" report seeks to quantify the frequency of exact positive and negative emotions from one region of the world to the next. Negative emotions appear prominently in the report's analysis. Nonetheless, one student in a course on social science demographics argues that the majority of people in some areas of the world routinely experience positive emotions, with a single region outperforming all others across positive emotion benchmarks.
+S: Which choice most effectively uses relevant and accurate information to challenge the student's argument?
+A: The percentage ratings for Northern Europe consistently exceeded 50% but to varying degrees, with the largest margin for "Treated with Respect" and a significantly smaller margin for "Learned Something Interesting."
+B: Despite underperforming other global regions in most positive emotion categories, Sub-Saharan Africa outperformed other major regions for the "Learned Something Interesting" experience.
+C: While the majority of people in Northern Europe reported positive experiences across four categories, another region reported a higher percentage rating in three of these categories.
+D: Only one positive emotion category yielded a rating below 50%, while ratings for North America and Northern Europe were well in excess of 50% across multiple categories.
+Y: The student says that a single region beats all others across the benchmarks. Choice B shows that this is not so. Sub-Saharan Africa has the lowest ratings in three categories but the highest in "Learned Something Interesting" (58%), so no region leads in everything.
+-A: This is accurate, but it describes one region only. It does not show another region doing better.
+-C: This would challenge the student, but it is not accurate. No region beats Northern Europe in three categories.
+-D: This is accurate, but high ratings fit the first part of the student's argument. It does not test the idea that one region leads all others.
+#78|Parker's "Verse for a Certain Dog"|hard|65|50s|32s|1:15|B
+P: "Verse for a Certain Dog" is a 1926 humorous poem by Dorothy Parker. In the text, a speaker addresses a dog in exalted terms, claiming that the dog itself has an idealized view of its surroundings: ______
+S: Which choice from "Verse for a Certain Dog" most effectively illustrates the claim?
+A: "Such glorious faith as fills your limpid eyes, / Dear little friend of mine, I never knew. / All-innocent are you, and yet all-wise."
+B: "You look about, and all you see is fair; / This mighty globe was made for you alone. / Of all the thunderous ages, you're the heir."
+C: "Lancelike your courage, gleaming swift and strong, / Yours the white rapture of a wingèd soul, / Yours is a spirit like a May-day song."
+D: "You wear your joy of living like a crown. / Love lights your simplest act, your every deed."
+Y: The claim is about how the dog sees the world around it. In choice B the dog looks about, and "all you see is fair." That is an idealized view of its surroundings.
+-A: This praises the dog's faith, innocence, and wisdom. It does not say how the dog sees its surroundings.
+-C: This praises the dog's courage and spirit, not its view of the world.
+-D: This praises the dog's joy and love. Its surroundings are not mentioned.
+#79|Retrofuturism|medium|72|57s|30s|1:31|C
+P: Within contemporary film, television, and comic books, the term "retrofuturism" signals a strategy of combining advanced science fiction potentialities (such as time travel and teleportation) with stylistic and cultural components of earlier eras (such as car detailing, clothing styles, and furniture design). Technically, this approach should provide seemingly endless creative possibilities, but one entertainment critic has recently argued that retrofuturism has become oddly consistent instead.
+S: Which statement, if true, best supports the entertainment critic's argument?
+A: Viewers of retrofuturism do not rigorously seek out all of the movies or television shows that belong within this category.
+B: Although time travel and teleportation have guided the plots of several works of retrofuturist entertainment, these are not the only fantastical technologies that retrofuturist entertainment has envisioned.
+C: Retrofuturist movies and television shows of the last several years almost unvaryingly combine advanced technologies with visual elements highly reminiscent of the 1950s and 1960s.
+D: Although some retrofuturist films embrace a pessimistic view of the world, others that have become extremely popular use a retrofuturistic approach as a source of incidental humor.
+Y: The critic says that retrofuturism has become "oddly consistent." Choice C shows this: recent works "almost unvaryingly" borrow from the same two decades, even though they could use any past era.
+-A: This is about what viewers do, not about whether the works are alike.
+-B: This shows variety in the technologies, which works against the critic's argument.
+-D: This shows variety in tone, which works against the critic's argument.

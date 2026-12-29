@@ -1,0 +1,288 @@
+#113|Insuring oil paintings|medium|45|1:01|39s|1:31|D|fig
+P: To be compensated for artwork holdings in the event that a given work is damaged or destroyed, museums and similar institutions purchase insurance on individual items. Rates for insurance of this sort typically run between 1% and 2% of a single work's value; a total sum for insurance is paid yearly to an insurance provider. Of four oil paintings in the private on-campus museum of a university, the one that involves the greatest insurance rate, as a percentage of the painting's current value, depicts ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: the countryside of France.
+B: a naval battle.
+C: the countryside of Spain.
+D: an 18th-century politician.
+Y: The sentence asks for the highest insurance rate as a percentage of value, which is the last column. The painting of the 18th-century politician has the highest rate, 2.00%.
+-A: This painting costs the most to insure in dollars (3,250), but its rate is only 1.08% of its value.
+-B: This painting has the lowest rate, 0.86%.
+-C: This painting's rate is 1.00%, half the politician's rate.
+#114|Flying squirrel evolution|easy|77|39s|21s|1:06|C
+P: Flying squirrels captivate both casual onlookers and biologists, with the latter group often paying particular attention to the physics of how flying squirrels launch from trees and maneuver through the air. Nonetheless, Isaac Casanovas-Vilar, Joan Garcia-Porta, and colleagues asserted in 2018 research that a different issue—the "evolutionary story" of flying squirrels—had not been thoroughly investigated.
+S: Which finding, if true, would most directly support the assertion by Casanovas-Vilar, Garcia-Porta, and colleagues?
+A: Scientists have determined that specialized bone configurations enable flying squirrels to fly, and the fossil record reveals comparable configurations among extinct flying squirrel species.
+B: Flying squirrels from species that are now extinct grew to much larger sizes than those observed among today's flying squirrels.
+C: Before 2018, scientists were aware of but had not extensively studied the unearthed remains of extinct flying squirrel species.
+D: Scientists closely investigated the fossilized teeth and jaws of extinct flying squirrels before 2018.
+Y: The assertion is that the evolution of flying squirrels had not been studied thoroughly. Fossils of extinct species are key evidence about evolution, so if scientists knew of these remains but had not studied them much, the assertion is supported.
+-A: This describes something scientists have already learned about fossils. It does not show that the topic was neglected.
+-B: This is a fact about the size of extinct species. It says nothing about how much research had been done.
+-D: This says the fossils were studied closely before 2018, which would weaken the assertion.
+#115|T cells and aging|medium|79|1:19|52s|1:56|C
+P: Ensuring health for people of older ages is often a matter of facilitating the effective functioning of immune system responses. To fight pathogens, the body of a mammal (human or otherwise) relies in part upon T cells, which are produced by the thymus gland and for the most part decrease in number over time. However, on the basis of one recent study, neuroscientist Feng Zhang and collaborating researcher Mirco Friedrich claim that T cell counts could be supplemented or at least stabilized by artificially promoting local T cell generation within the bodies of mammals.
+S: Which research finding, if true, best supports the claim by Zhang and Friedrich?
+A: The thymus gland naturally shrinks as a person ages, resulting in a decrease in the body's ability to produce T cells.
+B: While humans and other mammals rely on T cells, most attempts to experimentally increase T cell counts have focused on mammals such as mice.
+C: Delivering messenger RNA to the liver of an aging mouse can stimulate the production of new T cells regardless of the mouse's age.
+D: Generating T cells by injecting messenger RNA into the circulatory system, which spans nearly the entire body of a mammal, has mostly proven unsuccessful.
+Y: The claim is that T cell numbers can be raised or kept steady by artificially causing T cells to form in a particular place in the body. Choice C gives an example: a treatment aimed at one organ, the liver, leads an aging mouse to make new T cells.
+-A: This explains why T cell counts fall with age. It does not show that they can be raised artificially.
+-B: This tells us which animals have been studied, not whether the attempts worked.
+-D: This describes attempts that mostly failed, so it does not support the claim.
+#116|Shipping routes and tolls|medium|71|1:24|51s|2:05|B|fig
+P: Ports located along major shipping routes use any of a few different methods to obtain revenue from vessels that pass through. It might be expected that a particularly high-volume shipping route, as indicated by the number of annual vessel transits for the route in question, would use direct tolls rather than provisioning of transportation services to garner considerable funds. As one statistician observes, though, the opposite appears to be the case for the funds accrued through maritime traffic for three major shipping routes.
+S: Which choice most effectively uses information from the table to support the statistician's observation?
+A: The Panama Canal, the Suez Canal, and the Strait of Malacca all had different levels of annual vessel transit traffic and relied on different main sources of revenue.
+B: Although the Strait of Malacca relied mainly on transportation services, the Suez Canal and the Panama Canal both relied heavily on direct transit tolls despite having fewer annual vessel transits.
+C: Roughly 25 to 40 percent of all global trade moves through the Strait of Malacca, which experienced between 84,000 and 90,000 annual vessel transits.
+D: The Panama Canal and the Suez Canal collectively handle between 17 and 21 percent of all global trade and primarily rely on direct tolls for revenue.
+Y: The statistician observes that the busiest route does not rely on tolls. Choice B links traffic to revenue: the Strait of Malacca has the most transits but earns mainly from transportation services, while the two less busy canals rely on tolls.
+-A: This is not accurate. The Suez Canal and the Panama Canal have the same main source of revenue, direct transit tolls.
+-C: This describes how busy the Strait of Malacca is but does not mention revenue.
+-D: This covers only the two canals. Without the busier Strait of Malacca, there is no comparison to support the observation.
+#117|Don Roderick's plan|medium|31|1:01|39s|1:30|C
+P: The Betrothed is an 1834 English translation of a novel by Alessandro Manzoni. In the text, a young nobleman named Don Roderick sets into motion a plan that could prove harmful to others: ______
+S: Which quotation from The Betrothed most effectively illustrates the claim?
+A: "[Don Roderick] felt his indignation at the insult which had been offered him increase."
+B: "If Don Roderick had no share in creating these misfortunes, he rejoiced in them as if they had been his own work."
+C: "Don Roderick, more than ever determined on the accomplishment of his infamous enterprise, had resolved to seek the assistance of a powerful man."
+D: "Don Roderick liked to play the tyrant, but not openly; tyranny was with him a means, not an end; he wished to live at ease in the city, and enjoy the advantages, pleasures, and honours of civilised life."
+Y: The claim has two parts: a plan that could harm others, and action to start it. Choice C shows both. An "infamous enterprise" is a shameful plan, and Don Roderick has decided to get a powerful man's help to carry it out.
+-A: This shows that he is angry about an insult. It does not mention a plan.
+-B: This says he enjoys other people's misfortunes but had no part in causing them, so it does not show him acting on a plan.
+-D: This describes his character and the life he wants. It does not show him starting a specific plan.
+#118|Dew point in Malabo|medium|61|1:06|38s|1:41|B|fig
+P: Clouds begin to form when the temperature in a region of air cools to a "dew point" temperature, causing water vapor to condense. Recently, on a single day in July, meteorologists recorded air temperatures and dew point temperatures in the African city of Malabo (the capital of Equatorial Guinea). Based on the gathered data, additional clouds could have formed if ______
+S: Which completion of the text is best supported by data from the graph?
+A: the air temperature at ground level had risen by several degrees Celsius.
+B: the air temperature at 1,000 meters above ground level had dropped slightly.
+C: the dew point at 2,000 meters above ground level had dropped below the air temperature at this altitude.
+D: air temperatures at ground level and at 1,000 meters above ground level had simultaneously risen.
+Y: Clouds form when air cools to its dew point. At 1,000 meters the air temperature is less than one degree above the dew point, so a slight drop would bring the air to its dew point and allow clouds to form.
+-A: At ground level the air is already warmer than its dew point. Warming it further would move it away from the dew point.
+-C: At 2,000 meters the air temperature and dew point are equal, so clouds can already form there. A lower dew point would make clouds less likely.
+-D: Warmer air at both heights would be further from the dew point, so clouds would be less likely.
+#119|The Crushed Flower|medium|94|43s|26s|1:09|B
+P: "The Crushed Flower" is a short story by Leonid Andreyev, published in English in 1916. In the story, Yura is a six-year-old boy who is intensely interested in his immediate surroundings:
+S: Which quotation from "The Crushed Flower" most effectively illustrates the claim?
+A: "He did not know the stars so well, for he went to bed early. He knew well and remembered only one star—the green, bright and very attentive star that rises in the pale sky just before you go to bed."
+B: "Everything was enormous to him—the fences, the dogs and the people—but that did not at all surprise or frighten him; that only made everything particularly interesting."
+C: "The grown people behaved so foolishly and asked such absurd, dull questions about things that everybody knew, that it was necessary for him also to make believe that he was foolish."
+D: "He could say with certainty that his father was very great, terribly wise, that he possessed immense power, which made him a person to be feared somewhat."
+Y: The claim is that Yura is very interested in what is around him. Choice B names things around him, the fences, dogs and people, and says their size made everything "particularly interesting."
+-A: This says he does not know the stars well. Stars are also far away, not part of his immediate surroundings.
+-C: This shows that he finds adults foolish and dull, not that he is interested in his surroundings.
+-D: This gives his opinion of his father. It does not show interest in the things around him.
+#120|Han Dynasty government|hard|58|1:20|48s|2:02|A
+P: Han Dynasty China (206 BCE to 220 CE) has been construed as entailing a radical split from the bureaucratic procedures of its immediate predecessor, the Qin Dynasty. Prominent among Han Dynasty innovations were the development of a more hierarchical central government and the use of Confucian texts within testing requirements for entry and advancement in the Chinese Civil Service. Despite these changes, some Han Dynasty standards of governance and administration should be best understood as existing in continuity with earlier practices.
+U: some Han Dynasty standards of governance and administration should be best understood as existing in continuity with earlier practices.
+S: Which quotation from a scholar specializing in the politics of ancient civilizations best supports the underlined claim?
+A: "If anything, reliance upon familial connections to determine government posts was an expectation antecedent to the Qin Dynasty, and Han officials accelerated the Qin-era movement towards a more rigorously merit-based system."
+B: "Within the Han administrative framework, a relatively small number of highest-ranking officials supervised a vast and somewhat less rigorously differentiated bureaucracy."
+C: "Advancement from one government position to the next during the Han Dynasty was contingent upon a knowledge of classical literary and philosophical thought, mostly as embodied in Confucian texts, to an extent unseen earlier in Chinese history."
+D: "Han governance relied upon a degree of economic growth unanticipated by Qin officials, necessitating changes to commercial life that, if only at first, took administrators by surprise."
+Y: The claim is that some Han practices continued earlier ones. Choice A says that Han officials "accelerated the Qin-era movement" toward a merit-based system, so they carried forward something the Qin had begun.
+-B: This describes how the Han government was organized. It makes no comparison with earlier practice.
+-C: This describes something "unseen earlier in Chinese history," which is a change, not continuity.
+-D: This describes conditions that Qin officials had not expected and the changes that followed, so it also shows a break with the past.
+#121|Railroad poems and songs|hard|61|1:38|1:08|2:19|A
+P: During the 1800s, railroads both spanned the United States and intrigued American poets: Henry David Thoreau (in "What's the Railroad to Me?") and Walt Whitman (in "To a Locomotive in Winter") considered the role of the railroad in verse. Railroads also inspired folk songs, some of them sung by the laborers who cleared land, built bridges, and laid tracks for railroad transit. One scholar claims that the direct lines of influence between the poems and folk songs were slim at best, with creators in one medium indifferent to creators in the other.
+S: Which piece of information, if true, would most directly support the scholar's claim?
+A: Whitman's "To a Locomotive in Winter" follows Whitman's other poems in deploying periodic sentences in long lines, echoing neither the rhythmic puffing of a locomotive nor the quick, heady repetitions of railroad songs.
+B: Whitman and Thoreau both celebrated manual labor beyond industrial work: arguably, both men saw farmwork as offering an ennobling access to nature.
+C: Thoreau, who believed that railroads had promoted efficiency in a manner that seemed to collapse time and space, had no personal interest in riding railroads himself, a sentiment that "What's the Railroad to Me?" captures.
+D: Presumably "nature poets," Whitman and Thoreau were in fact surrounded by railroad infrastructure, and even Thoreau's rural retreat at Walden Pond was within easy walking distance of railroad tracks.
+Y: The claim is that the railroad poems and railroad folk songs hardly influenced each other. Choice A compares the two directly: Whitman's poem follows his usual style and does not echo the repetitions of railroad songs.
+-B: This is about the poets' views on farmwork. It does not mention folk songs.
+-C: This is about Thoreau's attitude to riding trains, not about any link between his poem and folk songs.
+-D: This shows that the poets lived near railroads. It does not say whether songs influenced their poems.
+#122|Bouncing balls|medium|61|1:02|36s|1:36|C|fig
+P: To investigate how objects bounce when dropped from a height, students in a physics course released two balls from a height of five meters. Then, the students used a video camera to record the maximum height that each ball reached after a given bounce.\n\nReflecting on the gathered data, one of the students claimed that the maximum height reached by a ball will decrease by a constant amount from one bounce to the next.
+S: Which choice most effectively uses information from the graph to contradict the student's claim about bounce heights?
+A: Between its first bounce and its second bounce, the maximum height reached by the tennis ball decreased by nearly 2.5 meters.
+B: After its third bounce, the golf ball failed to bounce to a height that was large enough for the students to record.
+C: From one bounce to the subsequent bounce, the maximum height reached by the tennis ball decreased between 40 and 50 percent.
+D: The tennis ball consistently registered higher bounce heights than the golf ball did.
+Y: The student says the height falls by the same amount each time. The graph shows the tennis ball losing a similar percentage each time, between 40 and 50 percent. A similar percentage of a smaller and smaller height is a smaller and smaller amount: the drops are about 1.2, 0.7 and 0.4 meters.
+-A: This is not accurate. The height fell from 3.0 meters to about 1.8 meters, a drop of about 1.2 meters.
+-B: This is about one missing measurement. It does not compare the drops from bounce to bounce.
+-D: This compares the two balls with each other. The claim is about how one ball's height changes from bounce to bounce.
+#123|Startup valuation|medium|51|1:01|34s|1:35|C|fig
+P: For a recently founded company that generates enthusiasm, there can be stark differences between the company's actual valuation and the value that investors, journalists, and members of the public attribute (perhaps inaccurately) to the company. Such a startup is likely to see its actual value exceed its perceived value by the greatest percentage of its late-stage valuation during a growth stage involving ______
+S: Which choice uses relevant and accurate information from the graph to complete the text?
+A: initial enthusiasm.
+B: diminished enthusiasm.
+C: product adoption.
+D: product traction.
+Y: We need the stage where the actual value is furthest above the perceived value. At product adoption the actual value is about 56% and the perceived value about 27%, a gap of about 29 points, the largest on the graph.
+-A: At this stage the perceived value is far above the actual value, which is the opposite of what the sentence describes.
+-B: The actual value is higher here, but only by about 19 points.
+-D: The actual value is higher here, but only by about 18 points.
+#124|Asian wild cattle|hard|51|1:34|1:03|2:14|C
+P: Several species of Asian cattle have robust populations today, but some of these species have become extremely rare in the wild, as in the case of the tamaraw (estimated at 500 individuals) and the saola (estimated at under 100 individuals). Given these facts, one environmental scientist has claimed that the survival and proliferation of a given Asian cattle species is largely dependent on the degree of success with which that species has been domesticated.
+S: Which finding, if true, would most effectively challenge the environmental scientist's claim?
+A: Domesticated water buffalo (at 172 million individuals) are much more numerous than wild water buffalo (at a few thousand individuals); nonetheless, a domesticated water buffalo would be sturdy enough to survive in the wild for a moderate amount of time.
+B: Though domesticated, Asia's Bali cattle are not simply raised for meat and are also useful for plowing land, in part because they have a high level of physical endurance closer to that typically expected of wild cattle.
+C: The gaur is a cattle species that to some extent can be found in wilderness preserves; wild gaur populations were at one point classified as highly vulnerable but have exhibited a likely recent increase from 20,000 to 34,000 individuals.
+D: Yaks continue to roam mountainous regions of Asia, yet wild yaks and domesticated yaks are sometimes construed as representing different cattle species and have different counts of surviving individuals: roughly 10,000 wild yaks and over 12 million domestic yaks.
+Y: The claim is that a species thrives mainly because people have domesticated it. Choice C describes wild gaur whose numbers have grown, so a species can increase without being domesticated.
+-A: Domesticated water buffalo far outnumber wild ones, which supports the claim.
+-B: This describes how a domesticated animal is used. It says nothing about whether wild species can survive or increase.
+-D: Domestic yaks far outnumber wild yaks, which also supports the claim.
+#125|Ernest Alembert's view|medium|88|53s|34s|1:23|C
+P: The Adventures of Ernest Alembert is a short novel by Charlotte Brontë, written in 1830 and first published in 1896. At one point in a journey through a rugged landscape, Ernest, the protagonist of the novel, is stunned and pleased by a particular scene:
+S: Which quotation from The Adventures of Ernest Alembert most effectively illustrates the claim?
+A: "The rising dawn found Ernest and his unknown guide wending their way down the long valley. It was a still, gloomy October morning. The sky was obscured by grey clouds."
+B: "The scene was now grand and awful in the extreme. Around lay the dark desert heath, unenlivened by a single streak of verdure; its beautiful pink flowers were withered, and their fragrance had vanished."
+C: "When Ernest emerged from the wood, this view, bursting at once upon his eyes, completely overpowered him. For a long time he stood speechless, gazing intently upon it. His mind seemed to be elevated and enlarged by the resplendency of the vision."
+D: "After a while, when the night had closed in, Ernest came to the brow of a lofty precipice. Overcome with fatigue he cast himself upon the ground and began to gaze into the profound depth beneath him."
+Y: The claim is that a scene both stuns and pleases Ernest. In choice C the view "completely overpowered him" and left him "speechless," and it lifted his mind with its splendor.
+-A: This describes a gloomy morning. It does not give Ernest's reaction.
+-B: This describes a grand but bleak scene. It does not say how Ernest felt about it.
+-D: Ernest is overcome by tiredness here, not by the beauty of what he sees.
+#126|Default settings|hard|70|1:26|48s|2:08|B
+P: Given a range of options, many website and software users nonetheless adhere to default options (including color scheme, font, accessibility features, and automated reminders) even when changing to a new option is possible. This phenomenon has been well documented by behavioral scientists such as Richard Thaler and Cass Sunstein, yet the likelihood that a user accustomed to a default will restore that default, provided that it is temporarily removed or replaced by a new option, has been much less studied. Anecdotal evidence suggests that one of the few instances of concerted effort involving default settings entails reverting back to a default once it has been replaced with a comparable but noticeably different choice.
+U: Anecdotal evidence suggests that one of the few instances of concerted effort involving default settings entails reverting back to a default once it has been replaced with a comparable but noticeably different choice.
+S: Which quotation from a visitor to a personal finance site would best illustrate the underlined claim?
+A: "I am often surprised to find that default options look incredibly convenient in the moment but can be easily replaced with other options that turn out to be much more efficient over the long run."
+B: "Every time I go to the site using a new device, I experience the frustration of having to override randomized features and return to the color scheme that the site was using when I first signed up."
+C: "Some of the features on the site appear to be replaced almost at random, but most of these are items like background wallpapers and color schemes, which I find to be rather unimportant to my overall experience."
+D: "As a frequent visitor to the site, I find myself thinking less and less about which features were on the site when I first signed up and which ones are relatively new."
+Y: The claim is that people make an effort to go back to a default after it has been replaced. In choice B the visitor overrides the new features each time to get back the original color scheme.
+-A: This visitor replaces defaults with better options, which is the opposite of going back to them.
+-C: This visitor notices the changes but does not care about them and makes no effort to undo them.
+-D: This visitor hardly thinks about which features are original, so there is no effort to restore a default.
+#127|Pater on Coleridge|hard|69|1:16|50s|1:54|B
+P: "Coleridge" is an 1865 essay by Walter Pater. In the essay, Pater considers the legacy of British poet Samuel Taylor Coleridge, arriving at the judgment that Coleridge's most remarkable contributions to modern thought are to be found in his interdisciplinary approach to criticism:
+S: Which quotation from "Coleridge" most effectively illustrates Pater's claim about Coleridge's achievement?
+A: "Perhaps the chief offence in Coleridge is an excess of seriousness, a seriousness arising not from any moral principle, but from a misconception of the perfect manner."
+B: "This transcendental philosophy, chiefly as systematised by the mystic Schelling, Coleridge applied with an eager, unwearied subtlety, to the questions of theology, and poetic or artistic criticism. It is in his theory of poetry, of art, that he comes nearest to principles of permanent truth and importance: that is the least fugitive part of his prose work."
+C: "We see [Coleridge] trying to apprehend the 'absolute,' to stereotype forms of faith and philosophy, to attain, as he says, 'fixed principles' in politics, morals, and religion."
+D: "Coleridge, with his passion for the absolute, for something fixed where all is moving, his faintness, his broken memory, his intellectual disquiet, may still be ranked among the interpreters of one of the constituent elements of our life."
+Y: The claim has two parts: Coleridge brought different fields together in his criticism, and this was his most important work. Choice B says he applied philosophy to theology and to poetic and artistic criticism, and that his theory of art comes nearest to "permanent truth and importance."
+-A: This points out a fault, too much seriousness, not an achievement.
+-C: This describes his search for fixed principles in several fields but does not mention criticism or call the work a success.
+-D: This gives him general praise but does not mention criticism or the use of different fields.
+#128|Planting flowering trees|medium|76|1:05|39s|1:43|A
+P: "Planting Flowers on the Eastern Embankment" is a circa 820 CE poem by Bai Juyi, whose works were translated into English by Arthur Waley (1918). In the text, the speaker serves as governor of a province in China; this speaker decides to plant a group of trees based on a specific standard: ______
+S: Which quotation from "Planting Flowers on the Eastern Embankment" most effectively illustrates the claim?
+A: "I took money and bought flowering trees / And planted them out on the bank to the east of the Keep. / I simply bought whatever had most blooms, / Not caring whether peach, apricot, or plum."
+B: "In front there flows an ever-running stream; / Beneath there is built a little flat terrace. / Sometimes I sweep the flagstones of the terrace."
+C: "The flower-branches screen my head from the sun; / The flower-buds fall down into my lap."
+D: "I do not notice that the moon is level with the steps. / The people of Pa do not care for flowers; / All the spring no one has come to look."
+Y: The claim is that the speaker uses one standard to choose the trees. Choice A states it: he bought "whatever had most blooms" and did not care what kind of tree it was.
+-B: This describes the place where he spends his time. It does not mention choosing trees.
+-C: This describes the trees after they are planted, not how they were chosen.
+-D: This says that other people take no interest in the flowers. It does not explain how he chose the trees.
+#129|Mapping the seafloor|hard|65|1:26|1:00|2:03|D
+P: Mapping the entire seafloor would facilitate benefits that extend well beyond the acquisition of somewhat esoteric knowledge about new marine species, asserts marine geographer Dawn Wright. Her work in bathymetry (the creation of topographical maps of deep sea regions) and that of other specialists at the Environmental Systems Research Institute (Esri) might yield the first comprehensive map of the ocean floor by 2030. In particular, by providing more accurate mapping of undersea faultlines, this endeavor could yield information that would help to predict and manage potentially catastrophic events such as tsunamis.
+S: Which fact, if true, would best support the assertion by Dawn Wright?
+A: Prior to the Esri project, much work in bathymetry was meant to account for changes in the topography of the seafloor.
+B: Catastrophic aboveground events such as tsunamis can be caused by undersea activity or by aboveground disruptions such as coastal landslides.
+C: Current bathymetry projects have yielded relatively little information about vulnerable deep sea species.
+D: Increased activity in undersea faultlines correlates directly with an increased likelihood of massive, tsunami-scale waves near oceanside communities.
+Y: Wright says that mapping the seafloor has wider benefits, such as helping to predict tsunamis by mapping faultlines. Choice D supplies the missing link: activity in undersea faultlines goes together with a higher chance of huge waves near coastal communities.
+-A: This describes the purpose of earlier work. It does not show a wider benefit of mapping.
+-B: This says tsunamis can also start aboveground, so seafloor maps would not help with all of them. It does not show that mapping faultlines helps to predict them.
+-C: This is about knowledge of species, which is the benefit Wright wants to go beyond.
+#130|Stellar mergers|hard|53|1:48|1:02|2:41|D|fig
+P: Stars that collide in a stellar merger combine in such a manner that the resulting single star's mass is roughly equivalent to the masses of the two parent stars, though with some exceptions. Certain late-stage stars, particularly white dwarfs, meet in stellar mergers that annihilate both parent stars in a supernova explosion. Under other conditions, a stellar merger could lead to some mass loss but not enough to represent a sharp drop from the sum of the masses of the two parent stars, for example if ______
+S: Which choice most effectively uses accurate information from the table to complete the text?
+A: one MS star and a Red Giant formed a 2 M red giant star, and each parent star had the lowest observed mass for its category of star.
+B: one MS star and a Red Giant formed a 9.5 M red giant star, and each parent star had the highest observed mass for its category of star.
+C: the collision of two massive MS stars formed a 20 M blue supergiant star, and each parent star had the lowest observed mass for a massive MS star.
+D: the collision of two massive MS stars formed a 75 M blue supergiant star, and each parent star had the highest observed mass for a massive MS star.
+Y: The example must show a small loss of mass. Two massive MS stars at the highest mass, 40 M each, add up to 80 M. A resulting star of 75 M has lost 5 M, a small part of the total.
+-A: The lowest masses are 0.5 M and 0.5 M, which add up to 1 M. A 2 M star would have gained mass.
+-B: The highest masses are 1.5 M and 8 M, which add up to exactly 9.5 M, so no mass was lost.
+-C: The lowest masses are 8 M and 8 M, which add up to 16 M. A 20 M star would have gained mass.
+#131|Dean and Gordon in New York|easy|64|28s|16s|56s|B
+P: "May Day" is a 1920 short story by F. Scott Fitzgerald. In the story, Fitzgerald's narrator establishes a contrast between Gordon and Dean, two young men who meet in New York City:
+S: Which quotation from "May Day" most effectively illustrates the claim?
+A: "Fifth Avenue and Forty-fourth Street swarmed with the noon crowd. The wealthy, happy sun glittered in transient gold through the thick windows of the smart shops, lighting upon mesh bags and purses and strings of pearls in gray velvet cases."
+B: "Through this medley Dean and Gordon wandered; the former interested, made alert by the display of humanity at its frothiest and gaudiest; the latter reminded of how often he had been one of the crowd, tired, casually fed, overworked, and dissipated."
+C: "Gordon was to meet Jewel Hudson at eight o'clock—he had promised to have some money for her. Several times he glanced nervously at his wrist watch. At four, to his relief, Dean rose and announced that he was going over to Rivers Brothers to buy some collars and ties."
+D: "Dean was in a jovial mood now, happy, expectant of the evening's party, faintly hilarious. Over in Rivers' he chose a dozen neckties, selecting each one after long consultations with the other man."
+Y: The claim is that the two men are different. Choice B compares how each one reacts to the same crowd: "the former" (Dean) is interested and alert, while "the latter" (Gordon) remembers being tired and overworked.
+-A: This describes the street and the shops. It does not mention either man.
+-C: This shows that Gordon is nervous, but all it says about Dean is that he is going shopping. It does not contrast the two men.
+-D: This describes only Dean's cheerful mood. Without Gordon there is no contrast.
+#132|Shrimp depth ranges|easy|84|37s|25s|56s|B|fig
+P: Shrimp species can inhabit relatively small ranges of depths (in the case of the Orange Shrimp) or relatively large ranges (in the case of the Blue Shrimp). These ranges may indeed overlap: it would be plausible to find Blue Shrimp, Deep-water Shrimp, and Orange Shrimp all inhabiting an ocean depth of ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: 0.08 km.
+B: 0.30 km.
+C: 0.50 km.
+D: 3.00 km.
+Y: The depth must fall inside all three ranges. A depth of 0.30 km is within 0.08–3.00 (Blue Shrimp), 0.17–0.87 (Deep-water Shrimp) and 0.15–0.40 (Orange Shrimp).
+-A: Only the Blue Shrimp is found at 0.08 km. The other two ranges start deeper.
+-C: This is too deep for the Orange Shrimp, whose range ends at 0.40 km.
+-D: Only the Blue Shrimp is found as deep as 3.00 km.
+#133|Thirsis questions Amarillis|medium|74|49s|29s|1:17|C
+P: "Thirsis and Amarillis" is a 1685 narrative poem by Aphra Behn. In the text, Thirsis questions Amarillis, a fellow shepherd, under the assumption that Amarillis has recently found a source of joy: ______
+S: Which quotation from "Thirsis and Amarillis" most effectively illustrates the claim?
+A: "Why, Amarillis, dost thou walk alone, / And the gay pleasures of the Meadows shun?"
+B: "Why to the silent Groves dost thou retire, / When uncompell'd by the Sun's scorching fire?"
+C: "What new-born pleasure can divert you so? / Pray let me hear, that I may wonder too."
+D: "The Sun is hasting on to [the sea's] Bed, / See his faint Beams have streak'd the Sky with Red. / Let's home e'er night approach."
+Y: The claim has two parts: Thirsis asks a question, and he assumes that Amarillis has found a new joy. In choice C he asks what "new-born pleasure" is occupying her. "New-born" matches "recently found," and "pleasure" matches "joy."
+-A: Thirsis asks a question here, but it is about Amarillis avoiding pleasures, not finding one.
+-B: This question asks why Amarillis has gone to the quiet groves. It does not mention joy.
+-D: This is a suggestion to go home before night. It is not a question and does not mention a source of joy.
+#134|Polynesian settlement|hard|47|1:32|48s|2:25|A|fig
+P: Spanning centuries, the transoceanic population movement known as the Great Polynesian Migration involved the dispersal of communities of western Pacific descent. Many of these individuals relocated in discrete stages or from different places of origin. Still, there were some phases of the Migration that can be plausibly understood as ventures by which a single people branched off to settle discrete locations—one of the most likely examples of such a migration tendency being constituted by ______
+S: Which choice uses relevant and accurate information from the table to complete the statement?
+A: the settlement of Hawaii and Easter Island by peoples of Marquesas descent, a movement that involved a stage of overlap between 1000 and 1100 CE.
+B: the arrival of people of Samoan and Tongan descent in the Marquesas Islands, followed by the arrival of the first voyagers of Marquesas descent on Easter Island around 1200 CE.
+C: Lapita Culture's spread to a variety of locations by 800 BCE and the eventual movement of peoples from these locations to the Marquesas Islands.
+D: New Zealand's settlement by people of East Polynesia, a development contemporaneous with multiple other stages of the Great Polynesian Migration.
+Y: The example must show one people branching off to separate places. The table lists the Marquesas as an origin for both Hawaii (900–1100 CE) and Easter Island (1000–1200 CE), and the two date ranges overlap from 1000 to 1100 CE.
+-B: This describes one move followed by another, not one people branching out. It also puts the first arrival on Easter Island around 1200 CE, which is the end of the table's range, not the start.
+-C: The first half describes one culture spreading out, but the second half describes people from several places moving to one destination. That is the opposite of branching off.
+-D: This names only one destination. The table also shows no other stage taking place during 1200–1300 CE.
+#135|Helen Keller's optimism|medium|77|57s|35s|1:29|B
+P: "Optimism" is a 1903 essay written by Helen Keller. In this essay, Keller argues against the idea that a hopeful view of the world is irrational and asserts, instead, that her optimism is grounded in reality:
+S: Which quotation from "Optimism" most effectively illustrates Keller's claim?
+A: "Could we choose our environment, and were desire in human undertakings synonymous with endowment, all men would, I suppose, be optimists. Certainly most of us regard happiness as the proper end of all earthly enterprise."
+B: "My optimism is no mild and unreasoning satisfaction. A poet once said I must be happy because I did not see the bare, cold present, but lived in a beautiful dream. I do live in a beautiful dream; but that dream is the actual, the present."
+C: "We have found that our great philosophers and our great men of action are optimists. So, too, our most potent men of letters have been optimists in their books and in their lives. No pessimist ever won an audience commensurately wide with his genius."
+D: "Optimism is the faith that leads to achievement; nothing can be done without hope. When our forefathers laid the foundation of the American commonwealths, what nerved them to their task but a vision of a free community?"
+Y: The claim has two parts, and choice B covers both. Keller says her optimism is not "unreasoning," and she says that the dream she lives in is "the actual, the present," which means reality.
+-A: This says that people would be optimists if they could choose their circumstances. It does not say that Keller's own optimism is based on reality.
+-C: This says that many great people have been optimists. It does not explain what Keller's optimism rests on.
+-D: This says that optimism helps people achieve things. It calls optimism a "faith" and does not say that it is grounded in reality.
+#136|South American GDP growth|hard|48|1:32|1:01|2:13|B|fig
+P: Decreases in the growth rate of the gross domestic product (GDP) of a country are often indicative of slowing economic activity, though GDP growth would need to reach a baseline of zero or lower in order to be indicative of no growth whatsoever or of an actual decrease in the size (as measured by production) of a country's economy. By this logic, if data involving 2024 projections of GDP growth for four South American countries are correct, then ______
+S: Which choice effectively uses information from the graph to complete the statement?
+A: the size of Ecuador's economy decreased between 2023 and 2024.
+B: Colombia's economy is projected to grow at a higher rate in 2024 than it did in 2023.
+C: Ecuador's economy grew faster in 2023 than Brazil's grew in the same year.
+D: Chile's economy was approximately twice as large as Colombia's by the end of 2024.
+Y: The graph shows growth rates. Colombia's rate rises from about 0.6% in 2023 to a projected 1.0% in 2024, so its economy is projected to grow faster in 2024.
+-A: Ecuador's growth rate falls sharply, but the 2024 projection is still above zero. By the passage's logic, its economy would still grow, only more slowly.
+-C: The graph shows the opposite. In 2023 Brazil grew by 3.0% and Ecuador by about 2.4%.
+-D: Chile's projected growth rate is twice Colombia's, but the graph shows how fast the economies grow, not how large they are.
+#137|Daisy Miller's demeanor|hard|57|1:07|44s|1:40|A
+P: Daisy Miller is a short novel by Henry James. In James's 1878 text, two American travelers, Frederick Winterbourne and Daisy Miller herself, spend time in Rome. As described by James's narrator, Daisy is notable for her vibrant and confident demeanor:
+S: Which quotation from Daisy Miller most effectively illustrates the claim?
+A: "Daisy Miller was extremely animated, she was in charming spirits; but she was apparently not at all excited; she was not fluttered; she avoided neither his eyes nor those of anyone else; she blushed neither when she looked at him nor when she felt that people were looking at her."
+B: "Miss Miller's observations were not remarkable for logical consistency; for anything she wanted to say she was sure to find a pretext. She found a great many pretexts in the rugged embrasures of Chillon for asking Winterbourne sudden questions about himself."
+C: "Daisy evidently had a natural talent for performing introductions; she mentioned the name of each of her companions to the other. She strolled alone with one of them on each side of her."
+D: "Winterbourne wondered how [Daisy] felt about all the cold shoulders that were turned toward her, and sometimes it annoyed him to suspect that she did not feel at all. He said to himself that she was too light and childish, too uncultivated and unreasoning, too provincial, to have reflected upon her ostracism, or even to have perceived it."
+Y: The claim has two parts. In choice A, "extremely animated" and "in charming spirits" show that Daisy is vibrant. She also meets people's eyes and does not blush when they look at her, which shows that she is confident.
+-B: This says that Daisy's remarks are not very logical and that she asks sudden questions. It does not describe her as lively and self-assured.
+-C: This shows that Daisy is good at introductions, which is one social skill. It says nothing about how lively she is.
+-D: This gives Winterbourne's thoughts about why Daisy does not react to being shunned. He sees her as childish, not as vibrant and confident.
+#138|Napoleon's return|easy|40|1:06|41s|1:38|C
+P: The Bronze Eagle is a 1915 novel by Emmuska Orczy. In the novel, Napoleon, the former Emperor of France, returns to his home country in a manner that inspires confidence in the French public:
+S: Which quotation from The Bronze Eagle most effectively illustrates the claim?
+A: "The men laugh and shrug their shoulders: that tale has been told so often in these parts during the past year: the good folk have ceased to believe in it. It has almost become a legend now, that story that the Emperor was coming back."
+B: "A crowd had gathered on the headland now—a crowd made up of bare-footed fisher-folk, men, women, children, and of the labourers from the neighbouring fields and vineyards: they have all come to greet the Emperor."
+C: "Foreign armies joined in coalition against France and forced the people's Emperor to leave his country which he loved so well, had sent him to humiliation and to exile. But he had come back, as all his people had always said that he would!"
+D: "[Napoleon] wears a black bicorne hat, and his grey redingote: he is pacing up and down the deck of the schooner, his hands held behind his back in the manner so familiar to the people of France. And on his hat is pinned the tricolour of France. Everyone on shore who is on the look-out for the schooner now can see the tricolour quite plainly."
+Y: The claim links Napoleon's return to the public's confidence in him. Choice C has both: "he had come back," and his people "had always said that he would." His return proves that their faith in him was right.
+-A: This shows doubt. The people have stopped believing that he will come back.
+-B: This is a tempting choice because a crowd comes to greet him. It shows that people are interested, but it does not say that they trust him or feel confident.
+-D: This describes how Napoleon looks and what people can see from the shore. It does not say how they feel about his return.
