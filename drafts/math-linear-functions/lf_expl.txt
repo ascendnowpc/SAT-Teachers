@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q123. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q140. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -568,3 +568,80 @@ Y: The number of requests per second is the slope of the line. The line passes t
 -A: 300 is the number of requests processed in 4 seconds, not in 1 second.
 -C: 2 is a time in seconds, from the point (2, 150). It is not a number of requests.
 -D: 150 is the number of requests processed in 2 seconds, not in 1 second.
+#124|117
+Y: g(0) means the value of the function when x = 0. Put x = 0 into the function: g(0) = 6(0) + c = c. Since g(0) = 117, c = 117.
+Common slip: 111 comes from taking 6 away from 117. When x = 0, 6x is 0, not 6.
+#125|D
+Y: The y-intercept is the point where the graph crosses the y-axis, so its x-coordinate is 0. The line crosses the y-axis at 2, so the y-intercept is (0, 2).
+-A: (-4, 0) is where the line crosses the x-axis. That is the x-intercept.
+-B: The line is at y = 4 when x = 4, not when x = 0.
+-C: The coordinates are the wrong way round. (2, 0) is on the x-axis, and the line does not pass through it.
+#126|D
+Y: The y-intercept is the value of f(x) when x = 0. Here f(0) = -14(0) + 210 = 210. When x = 0, Maya has not made any bowls yet, so she had about 210 pounds of clay when she began.
+-A: 14 comes from the slope. It is how much clay each bowl uses, not how much she had at the start.
+-B: This is true, but it describes the slope, not the y-intercept.
+-C: 210 is the amount of clay at the start. The clay used for each bowl is about 14 pounds.
+#127|A
+Y: P(m) equals 58.25 when the part 2.40(m - 4) is 0. That happens when m = 4. Four months after March 1 is July 1, so 58.25 is the estimated average price per share, in dollars, on July 1, 2023.
+-B: The price goes down by 2.40 dollars each month for 4 months, so the difference is 2.40(4) = 9.60 dollars.
+-C: The monthly decrease is 2.40 dollars, the number multiplying (m - 4).
+-D: On March 1, m = 0. Then P(0) = 58.25 - 2.40(-4) = 58.25 + 9.60 = 67.85 dollars.
+#128|A
+Y: The slope is (22 - 4)/(3 - 0) = 18/3 = 6. The point (0, 4) is the y-intercept, so the constant is 4. The equation is f(x) = 6x + 4.
+-B: 18 is only the change in y. It has to be divided by the change in x, which is 3.
+-C: 22 is the value of y when x = 3. The constant is the value of y when x = 0, which is 4.
+-D: 3 is the change in x, not the slope. With x = 3, this equation gives 13, not 22.
+#129|C
+Y: From 3 to 6 printers, the pages go up by 225 - 120 = 105, so the slope is 105/3 = 35. Then p = 35n + b, and 120 = 35(3) + b gives b = 15. So p = 35n + 15. Subtract p and 15 from both sides to get 35n - p = -15.
+-A: This has n and p the wrong way round. With n = 3 and p = 120, 35(120) - 3 = 4197, not -15.
+-B: The sign of 15 is wrong. With n = 3 and p = 120, 35(3) - 120 = -15, not 15.
+-D: This has n and p the wrong way round and the wrong sign. With n = 3 and p = 120, 35(120) - 3 = 4197, not 15.
+#130|4
+Y: Put x = 26/7 into the function. f(26/7) = 26/7 + 2/7 = 28/7 = 4.
+Common slip: 2 comes from adding the denominators as well, which gives 28/14. When the denominators are the same, add only the top numbers.
+#131|1008
+Y: Each week Jennifer saves 4/9 of 324 dollars. 324/9 = 36, and 4(36) = 144, so she saves 144 dollars each week. In 7 weeks she saves 7(144) = 1008 dollars.
+Common slip: 144 is what she saves in one week, and 2268 is all the money she earns in 7 weeks.
+#132|C
+Y: One quart covers 300 square feet, so covering x square feet once takes x/300 quarts. Fertilizing the green 3 times takes 3(x/300) = x/100 quarts.
+-A: This multiplies by 300 instead of dividing. A green of 300 square feet would need 90,000 quarts.
+-B: This multiplies the area by 3 and by 300. The area has to be divided by 300.
+-D: This is the amount needed to fertilize the green once, not 3 times.
+#133|B
+Y: The slope is (24 - 15)/(7 - 4) = 9/3 = 3. So k(x) = 3x + b. Use the point (4, 15): 15 = 3(4) + b, so b = 3. The equation is k(x) = 3x + 3.
+-A: This uses the numbers in the point (4, 15) as the slope and the constant. With x = 4, it gives 31, not 15.
+-C: This uses the numbers in the point (7, 24) as the slope and the constant. With x = 7, it gives 73, not 24.
+-D: The slope is upside down. It is the change in y divided by the change in x, which is 9/3 = 3, not 3/9 = 1/3.
+#134|A
+Y: When the kiln is switched on, x = 0. Then f(0) = 25(0) + 70 = 70. So 70 is the estimated temperature, in degrees Fahrenheit, when the kiln was switched on.
+-B: 70 is a temperature, not a time. The number of minutes is x.
+-C: The temperature goes up by 25 degrees Fahrenheit each minute. That is the number multiplying x.
+-D: The temperature rises from 70, so 70 is the lowest estimate, not the highest.
+#135|C
+Y: The rental rate is 18 dollars per hour, so h hours cost 18h dollars. The equipment fee of 25 dollars is added once. The total cost is c = 18h + 25.
+-A: This has the two numbers the wrong way round. It charges 25 dollars per hour and a fee of 18 dollars.
+-B: This equals 18h + 450, so the fee would be 450 dollars instead of 25.
+-D: This equals 25h + 450. The hourly rate and the fee are both wrong.
+#136|C
+Y: The tank starts with 15 gallons. The mower uses 1 gallon every 28 minutes, so in m minutes it uses m/28 gallons. The fuel remaining is F = 15 - m/28.
+-A: This has 15 and 28 the wrong way round. It starts with 28 gallons and uses 1 gallon every 15 minutes.
+-B: This has 15 and 28 the wrong way round, and the fuel goes up instead of down.
+-D: This adds the fuel used, so the amount in the tank would go up while the mower is running.
+#137|A
+Y: When x goes up by 2, f(x) goes up by 12, so the slope is 12/2 = 6. Then f(x) = 6x + b. Use x = 2 and f(x) = 8: 8 = 6(2) + b, so b = -4. The equation is f(x) = 6x - 4.
+-B: With x = 2, this gives 10, not 8.
+-C: With x = 2, this gives 2, not 8.
+-D: The sign of 4 is wrong. With x = 2, this gives 16, not 8.
+#138|13
+Y: The total cost is 110 dollars, so 19 + 7x = 110. Subtract 19 from both sides: 7x = 91. Divide by 7: x = 13. The tool can be rented for 13 hours.
+Common slip: 91 is the cost of the hours alone. It still has to be divided by 7, the cost of each hour.
+#139|B
+Y: Put t = 3 into the equation: d = 80(3) = 240. The train will be 240 feet from the signal light.
+-A: 80 feet is the distance after 1 second.
+-C: 83 comes from adding 80 and 3. The equation multiplies them.
+-D: 320 feet is the distance after 4 seconds.
+#140|C
+Y: Find 30 on the x-axis, go up to the line, and read across to the y-axis. The line is at y = 240 when x = 30, so preparing 30 meals costs 240 dollars.
+-A: 120 is where the line starts, when x = 0.
+-B: The line is at 200 when x = 20.
+-D: The line is at 320 when x = 50.

@@ -113,4 +113,31 @@ assert 110*30+2400==int(key['120'])
 assert Q['121'][key['121']]==str(140-12*5) and 140-125==15 and 140-12+5==133 and 140-12==128
 assert F(3,8)+F(5,8)==1 and -(-14+54)==int(key['122'])
 assert F(300,4)==int(Q['123'][key['123']]) and 75*2==150
+# Q124-Q130
+assert key['124']=='117' and 117-6==111
+g=lambda x:F(x,2)+2; pt=lambda s:tuple(map(int,s.strip('()').split(',')))
+assert [c for c,o in Q['125'].items() if pt(o)[0]==0 and g(0)==pt(o)[1]]==[key['125']] and g(-4)==0 and g(4)==4 and g(-5)==F('-0.5') and g(5)==F('4.5')
+assert -14*0+210==210 and '210 pounds of clay when she began' in Q['126'][key['126']]
+P=lambda m:F('58.25')-F('2.40')*(m-4); assert P(4)==F('58.25') and P(0)==F('67.85') and P(0)-P(4)==F('9.6') and 'on July 1' in Q['127'][key['127']]
+T={'A':(6,4),'B':(18,4),'C':(6,22),'D':(3,4)}
+assert all(Q['128'][c]=='f(x) = %dx + %d'%v for c,v in T.items()) and [c for c,(m,b) in T.items() if b==4 and 3*m+b==22]==[key['128']] and 3*3+4==13
+T=[(3,120),(6,225),(8,295)]; o={'A':lambda n,p:35*p-n==-15,'B':lambda n,p:35*n-p==15,'C':lambda n,p:35*n-p==-15,'D':lambda n,p:35*p-n==15}
+assert [c for c in o if all(o[c](*r) for r in T)]==[key['129']] and 35*120-3==4197
+assert F(26,7)+F(2,7)==int(key['130']) and F(28,14)==2
+# Q131-Q140
+assert F(4,9)*324==144 and 144*7==int(key['131']) and 324*7==2268
+o={'A':lambda x:300*x,'B':lambda x:900*x,'C':lambda x:F(x,100),'D':lambda x:F(x,300)}
+assert [c for c in o if all(o[c](x)==3*F(x,300) for x in (300,900,1234))]==[key['132']] and o['A'](300)==90000
+o={'A':(4,15),'B':(3,3),'C':(7,24),'D':(F(1,3),3)}
+assert [c for c,(m,b) in o.items() if 4*m+b==15 and 7*m+b==24]==[key['133']] and 4*4+15==31 and 7*7+24==73
+assert 25*0+70==70 and '70 degrees Fahrenheit when it was switched on' in Q['134'][key['134']]
+o={'A':lambda h:25*h+18,'B':lambda h:18*(h+25),'C':lambda h:18*h+25,'D':lambda h:25*(h+18)}
+assert [c for c in o if all(o[c](h)==25+18*h for h in range(6))]==[key['135']] and 18*25==25*18==450
+o={'A':lambda m:28-F(m,15),'B':lambda m:28+F(m,15),'C':lambda m:15-F(m,28),'D':lambda m:15+F(m,28)}
+assert [c for c in o if o[c](0)==15 and o[c](28)==14]==[key['136']]
+o={'A':(6,-4),'B':(2,6),'C':(4,-6),'D':(6,4)}
+assert [c for c,(m,b) in o.items() if all(m*x+b==y for x,y in ((2,8),(4,20),(6,32)))]==[key['137']] and [2*m+b for m,b in o.values()]==[8,10,2,16]
+assert 19+7*int(key['138'])==110 and 110-19==91
+assert int(Q['139'][key['139']])==80*3 and 80*4==320 and 80+3==83
+assert int(Q['140'][key['140']])==4*30+120 and [4*x+120 for x in (0,20,50)]==[120,200,320]
 print('ok',len(ex))

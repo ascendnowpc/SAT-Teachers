@@ -709,3 +709,103 @@ A: 300
 B: 75
 C: 2
 D: 150
+#124|medium|93|24s|15s|38s|key 117|typed-in answer, no choices
+g(x) = 6x + c
+
+For the linear function g, c is a constant and g(0) = 117. What is the value of c?
+#125|easy|84|12s|8s|21s|key D|graph above the question ("above"): straight line from (-5, -0.5) to (5, 4.5) through (-4, 0) and (0, 2); x axis labelled -4, -2, 2, 4, y axis labelled 2, 4, grid every 0.5 (OnePrep's line touches the labels -4 and 2; redraw clean)
+The graph of the function g is shown in the xy-plane above, where y = g(x). What is the y-intercept of the graph?
+A: (-4, 0)
+B: (0, 4)
+C: (2, 0)
+D: (0, 2)
+#126|medium|85|31s|19s|53s|key D
+Maya uses clay to make ceramic bowls. The function f(x) = -14x + 210 approximates the weight, in pounds, of clay Maya had remaining after making x bowls. Which statement is the best interpretation of the y-intercept of the graph of y = f(x) in the xy-plane in this context?
+A: Maya had approximately 14 pounds of clay when she began to make the bowls.
+B: Maya used approximately 14 pounds of clay for each bowl.
+C: Maya used approximately 210 pounds of clay for each bowl.
+D: Maya had approximately 210 pounds of clay when she began to make the bowls.
+#127|hard|25|59s|35s|1:35|key A
+According to market analysis, the average price per share of a particular technology stock from March 1, 2023, to July 1, 2023, is modeled by the function P defined below, where P(m) is the average price per share in dollars m months after March 1.
+
+P(m) = 58.25 - 2.40(m - 4)
+
+The constant 58.25 in this function estimates which of the following?
+A: The average price per share on July 1, 2023
+B: The difference in the average price per share from March 1, 2023, to July 1, 2023
+C: The average monthly decrease in the price per share
+D: The average price per share on March 1, 2023
+#128|medium|95|26s|17s|45s|key A
+In the xy-plane, the graph of the linear function f contains the points (0, 4) and (3, 22). Which equation defines f, where y = f(x)?
+A: f(x) = 6x + 4
+B: f(x) = 18x + 4
+C: f(x) = 6x + 22
+D: f(x) = 3x + 4
+#129|medium|56|1:13|48s|1:50|key C|table above the question: Number of printers|Total pages per minute: 3|120; 6|225; 8|295
+The table shows the linear relationship between the number of printers, n, in a publishing office and the maximum number of pages, p, that can be printed per minute. Which equation represents the linear relationship between n and p?
+A: 35p - n = -15
+B: 35n - p = 15
+C: 35n - p = -15
+D: 35p - n = 15
+#130|easy|95|17s|11s|28s|key 4|typed-in answer, no choices
+f(x) = x + 2/7
+
+The function f is defined by the given equation. What is the value of f(x) when x = 26/7?
+#131|medium|91|39s|25s|1:05|key 1008|typed-in answer, no choices
+Jennifer saves 4/9 of the 324 dollars she earns each week from her job. If Jennifer continues to save at this rate, how much money, in dollars, will she save in 7 weeks?
+#132|hard|50|51s|28s|1:28|key C
+One quart of liquid fertilizer covers 300 square feet of lawn. A golf course green has a total area of x square feet. Which equation represents the total amount of fertilizer F, in quarts, needed to fertilize the green 3 times?
+A: F = 300x
+B: F = 900x
+C: F = x/100
+D: F = x/300
+#133|medium|97|25s|17s|42s|key B
+For the linear function k, the graph of y = k(x) in the xy-plane passes through the points (4, 15) and (7, 24). Which equation defines k?
+A: k(x) = 4x + 15
+B: k(x) = 3x + 3
+C: k(x) = 7x + 24
+D: k(x) = (1/3)x + 3
+#134|easy|89|23s|14s|42s|key A
+f(x) = 25x + 70
+
+The function f gives the estimated temperature, in degrees Fahrenheit, of a ceramic kiln x minutes after it was switched on. Which statement is the best interpretation of 70 in this context?
+A: The estimated temperature of the kiln was 70 degrees Fahrenheit when it was switched on.
+B: The kiln will be heated for 70 minutes.
+C: The estimated temperature of the kiln increases by 70 degrees Fahrenheit each minute.
+D: The kiln is estimated to reach a maximum temperature of 70 degrees Fahrenheit.
+#135|easy|96|16s|10s|28s|key C
+A boat rental service charges a one-time equipment fee of $25 plus a rental rate of $18 per hour. Which equation represents the total cost c, in dollars, to rent the boat for h hours?
+A: c = 25h + 18
+B: c = 18(h + 25)
+C: c = 18h + 25
+D: c = 25(h + 18)
+#136|medium|80|39s|24s|1:05|key C
+A landscaper fills a gas tank for a large mower with 15 gallons of fuel. The mower consumes approximately 1 gallon of fuel for every 28 minutes of operation. Which of the following equations represents the amount of fuel F, in gallons, remaining in the tank after m minutes of operation?
+A: F = 28 - m/15
+B: F = 28 + m/15
+C: F = 15 - m/28
+D: F = 15 + m/28
+#137|easy|94|26s|17s|42s|key A|table above the question ("above"): x|f(x): 2|8; 4|20; 6|32
+Some values of the linear function f are shown in the table above. Which of the following defines f?
+A: f(x) = 6x - 4
+B: f(x) = 2x + 6
+C: f(x) = 4x - 6
+D: f(x) = 6x + 4
+#138|easy|89|28s|17s|49s|key 13|typed-in answer, no choices
+f(x) = 19 + 7x
+
+The function f represents the total cost, in dollars, of renting a specialized tool from a hardware store when it is rented for x hours. How many hours can the tool be rented for a total cost of $110?
+#139|easy|99|20s|13s|34s|key B
+A train is traveling at a constant speed along a straight section of track. The equation d = 80t gives the distance d, in feet from a signal light, that the train will be t seconds after passing the light. How many feet from the signal light will the train be 3 seconds after passing the light?
+A: 80
+B: 240
+C: 83
+D: 320
+#140|easy|96|17s|11s|28s|key C|graph between the two paragraphs: line from the y-axis (about 120) to (50, about 320) through (20, 200) and (30, 240); x axis labelled 10-50, y axis labelled 50-400, axes named x and y only. OnePrep's grid has three squares per 10 meals, so x = 30 is easy to read but the squares are uneven; redraw y = 4x + 120 with lines every 5 meals and 20 or 25 dollars
+The cost y, in dollars, for a catering company to prepare x meals is represented by the line shown.
+
+What is the cost, in dollars, for the company to prepare 30 meals?
+A: 120
+B: 200
+C: 240
+D: 320
