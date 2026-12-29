@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q156. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q173. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -723,3 +723,82 @@ Y: The deck has x square feet, and it gets 4 coats, so the sealant must cover 4x
 -A: This multiplies 280 by 4 and then by x. The area must be divided by 280, because one can covers many square feet.
 -C: This multiplies the area by 280 instead of dividing, and it leaves out the 4 coats.
 -D: This is the number of cans for only 1 coat.
+#157|D
+Y: In f(x) = mx + b, m is the slope and b is the value of f(x) when x = 0. The slope is -4, and the graph passes through (0, 9), so b = 9. The equation is f(x) = -4x + 9.
+-A: The constant has the wrong sign. With x = 0, it gives -9, not 9.
+-B: With x = 0, this gives 5, not 9. The slope should not be added to the 9.
+-C: The constant is missing. With x = 0, this gives 0, not 9.
+#158|C
+Y: Put x = 165 into the function. f(165) = 88.50 - 0.42(165) = 88.50 - 69.30 = 19.20. The estimated charge is 19.20 percent.
+-A: -0.42 is how much the charge changes for each minute of riding, not the charge itself.
+-B: 88.50 is the constant in the function. The 69.30 still has to be subtracted.
+-D: -69.30 is only -0.42(165). It leaves out the 88.50. A battery charge cannot be negative.
+#159|C
+Y: In d = 3t, the distance goes up by 3 miles each time t goes up by 1 hour. So 3 is a speed: about 3 miles per hour.
+-A: The time is t, not 3. Liam hiked for 6 hours.
+-B: The distance is d, not 3. After 6 hours, d = 3(6) = 18 miles.
+-D: The equation is about one hike. Nothing in it counts the number of hikes.
+#160|B
+Y: g(x) has the same value, 45, at x = 0 and at x = 2. The slope is (45 - 45)/(2 - 0) = 0, so g(x) does not change. It is always 45, so g(x) = 45.
+-A: This gives 1/45 for every x, but g(0) is 45.
+-C: 2 is one of the values of x, not a value of g(x).
+-D: 90 is 45 + 45. The two values should not be added.
+#161|239
+Y: From 1995 to 2010 is 15 years, and the number of visitors goes up by 196 - 115 = 81 thousand. That is 81/15 = 5.4 thousand each year. From 2010 to 2018 is 8 more years, so k = 196 + 5.4(8) = 196 + 43.2 = 239.2. To the nearest whole number, k is 239.
+Common slip: 277 comes from adding another 81 to 196, but 2018 is only 8 years after 2010, not 15.
+#162|D
+Y: Both points are on the graph of y = 30 - x². When x = 3, r = 30 - 9 = 21. When x = 6, s = 30 - 36 = -6. The slope of the line through (3, 21) and (6, -6) is (-6 - 21)/(6 - 3) = -27/3 = -9.
+-A: The sign is wrong. The y-coordinate goes down from 21 to -6, so the slope is negative.
+-B: -27 is only the change in y. It still has to be divided by the change in x, which is 3.
+-C: 3 is only the change in x, from 3 to 6.
+#163|C
+Y: f(0) = 25, so the constant is 25. From x = 0 to x = 1, f(x) goes from 25 to 10, so the slope is 10 - 25 = -15. The equation is f(x) = -15x + 25.
+-A: This uses f(1) as the constant. With x = 0, it gives 10, not 25.
+-B: This uses f(1) as the slope. With x = 1, it gives 35, not 10.
+-D: The constant is missing. With x = 0, this gives 0, not 25.
+#164|B
+Y: The perimeter of a rectangle is 2 times the width plus 2 times the length. Here 2x is 2 times the width, so 86 is 2 times the length. The length is 86/2 = 43 inches.
+-A: 2 is the number of sides that are x inches long, not the length.
+-C: 86 is the two lengths added together. It still has to be divided by 2.
+-D: 172 is 86 times 2. The 86 has to be divided by 2, not multiplied.
+#165|45
+Y: The y-intercept is the point where x = 0. g(0) = 15(0) + 45 = 45, so the y-coordinate is 45.
+Common slip: 15 is the slope, and -3 is the x-coordinate of the x-intercept. The question asks for the value of y when x = 0.
+#166|C
+Y: In V(t) = 840 - 24t, the volume left goes down by 24 each time t goes up by 1. So 24 liters drain from the reservoir each hour.
+-A: 35 is 840/24, the number of hours until the reservoir is empty.
+-B: 816 is 840 - 24, the volume left after 1 hour, not the volume that drains in 1 hour.
+-D: 840 is the volume at the start, when t = 0.
+#167|1/18
+Y: g(kn) = n + 10 and g(4) = 82. When n + 10 = 82, n = 72. For this value of n, the input kn must be 4, so 72k = 4 and k = 4/72 = 1/18.
+Common slip: 4 is the value of kn, not the value of n. Putting n = 4 into n + 10 gives 14, not 82. Also, k is 4/72, not 72/4 = 18.
+#168|D
+Y: The slope of the function is 5/4, so each extra pound makes the spring 5/4 inches longer. For 6.4 extra pounds, the length increases by (5/4)(6.4) = 8 inches. The 8.4 and the 12 do not change, so they do not affect the increase.
+-A: 26.4 is 8 + 12 + 6.4. Only the 8 is the increase in length.
+-B: 20 is 8 + 12. The 12 is part of the length of the spring, not of the increase.
+-C: 22.5 is (5/4)(8.4) + 12. It uses 8.4 instead of 6.4 and also adds the 12.
+#169|B
+Y: When h = 0, C(0) = 55(0) + 90 = 90. The 90 dollars does not depend on the number of hours, so it is a fixed fee.
+-A: The charge per hour is 55 dollars, the number multiplied by h.
+-C: The number of hours is h. 90 is an amount in dollars.
+-D: 90 dollars is the smallest amount, not the largest. The total goes up as h goes up.
+#170|D
+Y: The pump is turned on at t = 0. P(0) = 850 - 25(0) = 850, so 850 gallons is the volume of water in the pond at the start.
+-A: When the draining is complete, the volume left is 0 gallons.
+-B: The volume goes down by 25 gallons each minute, not 850.
+-C: The pond is empty when 850 - 25t = 0, which is t = 34 minutes.
+#171|A
+Y: Put m = 6 into the equation. C = 50 + 25(6) = 50 + 150 = 200.
+-B: 56 is 50 + 6. The 6 has to be multiplied by 25 first.
+-C: 75 is 50 + 25, the cost for 1 month.
+-D: 50 is only the part of the cost that does not depend on the number of months.
+#172|B
+Y: The total cost is 1,926 dollars, so 750 + 28g = 1,926. Subtract 750 from both sides: 28g = 1,176. Divide by 28: g = 42.
+-A: 84 is 2 times 42. With 84 guests, the cost would be 750 + 28(84) = 3,102 dollars.
+-C: 69 is about 1,926/28. The 750 has to be subtracted first.
+-D: 27 is about 750/28. This uses the rental fee instead of the cost of the guests.
+#173|D
+Y: Put x = 5 into the function: h(5) = 12(5) + c = 60 + c. This is equal to 88, so c = 88 - 60 = 28.
+-A: 76 is 88 - 12. The 12 has to be multiplied by 5 first.
+-B: 148 is 88 + 60. The 60 has to be subtracted, not added.
+-C: 60 is 12 times 5. It still has to be subtracted from 88.

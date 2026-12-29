@@ -173,4 +173,28 @@ o={'A':(16,25),'B':(25,-16),'C':(-16,25),'D':(-16,-25)}
 assert all(Q['155'][c]=='h(x) = %dx %s %d'%(m,'+' if b>0 else '-',abs(b)) for c,(m,b) in o.items()) and [c for c,v in o.items() if v==(-16,25)]==[key['155']]
 o={'A':1120,'B':F(1,70),'C':280,'D':F(1,280)}
 assert [c for c,m in o.items() if m==F(4,280)]==[key['156']] and Q['156']['B']=='C = x/70' and 280*4==1120
+# Q157-Q163
+o={'A':(-4,-9),'B':(-4,5),'C':(-4,0),'D':(-4,9)}
+assert [c for c,v in o.items() if v==(-4,9)]==[key['157']] and Q['157']['D']=='f(x) = -4x + 9'
+f=lambda x:F('88.5')-F('0.42')*x
+assert F(Q['158'][key['158']])==f(165)==F('19.2') and F('0.42')*165==F('69.3') and 60<=165<=180
+assert '3 miles per hour' in Q['159'][key['159']] and 3*6==18
+assert Q['160'][key['160']]=='g(x) = 45'
+m=F(196-115,2010-1995); k=115+m*(2018-1995)
+assert m==F('5.4') and k==196+m*8==F('239.2') and round(k)==int(key['161']) and 196+81==277
+p=lambda x:30-x*x
+assert p(3)==21 and p(6)==-6 and F(p(6)-p(3),6-3)==int(Q['162'][key['162']])==-9 and p(6)-p(3)==-27
+o={'A':(-15,10),'B':(10,25),'C':(-15,25),'D':(-15,0)}
+assert [c for c,(m,b) in o.items() if b==25 and m+b==10]==[key['163']] and Q['163']['C']=='f(x) = -15x + 25' and 10+25==35
+# Q164-Q173
+assert int(Q['164'][key['164']])*2==86 and 86*2==172
+assert int(key['165'])==15*0+45 and F(-45,15)==-3
+assert int(Q['166'][key['166']])==(840-24*0)-(840-24)==24 and F(840,24)==35 and 840-24==816
+assert F(key['167'])*(82-10)==4 and F(82-10,4)==18
+L=lambda x:F(5,4)*(x-F('8.4'))+12
+assert F(Q['168'][key['168']])==L(20+F('6.4'))-L(20)==8 and 8+12+F('6.4')==F('26.4') and F(5,4)*F('8.4')+12==F('22.5')
+assert 'fixed fee' in Q['169'][key['169']] and 'at the start' in Q['170'][key['170']] and F(850,25)==34
+assert int(Q['171'][key['171']])==50+25*6
+assert 750+28*int(Q['172'][key['172']])==1926 and 1926-750==1176 and 750+28*84==3102 and round(F(1926,28))==69 and round(F(750,28))==27
+assert 12*5+int(Q['173'][key['173']])==88 and 88-12==76 and 88+60==148
 print('ok',len(ex))

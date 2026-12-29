@@ -905,3 +905,107 @@ A: C = 1,120x
 B: C = x/70
 C: C = 280x
 D: C = x/280
+#157|easy|93|12s|8s|23s|key D
+For the function f, the graph of y = f(x) in the xy-plane has a slope of -4 and passes through the point (0, 9). Which equation defines f?
+A: f(x) = -4x - 9
+B: f(x) = -4x + 5
+C: f(x) = -4x
+D: f(x) = -4x + 9
+#158|medium|95|40s|27s|1:04|key C
+The function f(x) = 88.50 - 0.42x gives the estimated battery charge f(x), as a percentage, of an electric scooter after being ridden for x minutes, where 60 ≤ x ≤ 180. Based on the model, what is the estimated battery charge, as a percentage, after the scooter is ridden for 165 minutes?
+A: -0.42
+B: 88.50
+C: 19.20
+D: -69.30
+#159|easy|84|26s|15s|44s|key C
+Liam hiked for 6 hours along a mountain trail. The equation below estimates the distance d, in miles, Liam hiked after walking for t hours.
+
+d = 3t
+
+Which of the following does 3 represent in the equation?
+A: It took Liam 3 hours to hike the entire trail.
+B: The total distance of the trail is 3 miles.
+C: Liam hiked at an average speed of about 3 miles per hour.
+D: Liam went on 3 separate hikes.
+#160|easy|89|21s|12s|39s|key B
+For the linear function g, g(0) = 45 and g(2) = 45. Which equation defines g?
+A: g(x) = 1/45
+B: g(x) = 45
+C: g(x) = 2
+D: g(x) = 90
+#161|medium|66|1:51|1:05|2:53|key 239|typed-in answer, no choices
+A linear model estimates the annual number of visitors to a national park from 1995 to 2018. The model estimates the number of visitors was 115 thousand in 1995, 196 thousand in 2010, and k thousand in 2018. To the nearest whole number, what is the value of k?
+#162|hard|87|1:30|1:01|2:15|key D
+In the xy-plane, the graph of y = 30 - x² intersects line t at the points with coordinates (3, r) and (6, s), where r and s are constants. What is the slope of line t?
+A: 9
+B: -27
+C: 3
+D: -9
+#163|medium|89|23s|15s|40s|key C
+In the linear function f, f(0) = 25 and f(1) = 10. Which equation defines f?
+A: f(x) = -15x + 10
+B: f(x) = 10x + 25
+C: f(x) = -15x + 25
+D: f(x) = -15x
+#164|medium|58|35s|21s|1:00|key B
+f(x) = 2x + 86
+
+The function f defined above represents the perimeter, in inches, of a rectangle with a width of x inches and a fixed length. What is the length, in inches, of the rectangle?
+A: 2
+B: 43
+C: 86
+D: 172
+#165|medium|95|20s|12s|34s|key 45|typed-in answer, no choices
+The function g is defined by g(x) = 15x + 45. What is the y-coordinate of the y-intercept of the graph of y = g(x) in the xy-plane?
+#166|medium|81|20s|11s|40s|key C
+V(t) = 840 - 24t
+
+The function V models the volume of oil, in liters, remaining in a reservoir t hours after it begins draining from a release valve. According to the model, what is the predicted volume, in liters, draining from the reservoir each hour?
+A: 35
+B: 816
+C: 24
+D: 840
+#167|hard|70|1:42|1:00|2:50|key 1/18|typed-in answer, no choices
+For the function g, g(kn) = n + 10 for all values of n, where k is a constant. If g(4) = 82, what is the value of k?
+#168|hard|87|1:18|43s|2:07|key D
+L(x) = (5/4)(x - 8.4) + 12
+
+The function L gives the length of a spring, in inches, that corresponds to a weight of x pounds suspended from it. If the weight suspended from the spring increased by 6.4 pounds, by how much did the length of the spring increase, in inches?
+A: 26.4
+B: 20
+C: 22.5
+D: 8
+#169|easy|90|20s|12s|36s|key B
+The function C defined by C(h) = 55h + 90 models the total cost, in dollars, that a computer technician charges for a repair job taking h hours. Which of the following is the best interpretation of 90 in this context?
+A: The technician charges 90 dollars per hour.
+B: The fixed fee for the technician's visit is 90 dollars.
+C: The technician will work for 90 hours.
+D: The maximum amount the technician charges is 90 dollars.
+#170|easy|87|25s|14s|45s|key D
+A landscaping company is draining an ornamental pond for cleaning. The function P(t) = 850 - 25t models the volume of water, in gallons, remaining in the pond t minutes after the pump is turned on. Which of the following is the best interpretation of 850 in this context?
+A: The estimated volume of water, in gallons, remaining in the pond when the draining is complete
+B: The estimated decrease in the volume of water, in gallons, each minute
+C: The estimated number of minutes it takes for the pond to completely drain
+D: The estimated volume of water, in gallons, in the pond at the start of the draining process
+#171|easy|96|16s|11s|25s|key A
+C = 50 + 25m
+
+The equation gives the total cost C, in dollars, of a gym membership for m months. What is the total cost, in dollars, of the membership for 6 months?
+A: 200
+B: 56
+C: 75
+D: 50
+#172|easy|96|35s|22s|56s|key B
+C = 750 + 28g
+
+In the equation above, C represents the total cost, in dollars, for hosting an event at a banquet hall, where g represents the number of guests attending and 750 represents the flat facility rental fee. If the total cost for a specific event was $1,926, how many guests attended the event?
+A: 84
+B: 42
+C: 69
+D: 27
+#173|easy|96|24s|15s|40s|key D
+The function h(x) is defined as h(x) = 12x + c, where c is a constant. If h(5) = 88, what is the value of c?
+A: 76
+B: 148
+C: 60
+D: 28
