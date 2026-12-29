@@ -1,0 +1,61 @@
+OnePrep Math | Algebra | Linear functions (227 in all). Raw text as sent. Header: #number|difficulty|accuracy|average|low|high|key
+#1|easy|94|28s|17s|48s|key C
+A train is moving at a constant speed along a straight track. The equation d = 40t gives the distance d, in feet from a signal light, that the train will be t seconds after passing the light. How many feet from the light will the train be 4 seconds after passing the light?
+A: 40
+B: 44
+C: 160
+D: 200
+#2|easy|93|42s|25s|1:10|key B|options are tables
+An elevator is located 5 floors below ground level (floor -5) and rises at a constant rate of 4 floors per minute. The equation y = 4x - 5 gives the floor y the elevator is on after x minutes. Which table shows three values of x and their corresponding values of y according to the given equation?
+A: x|y: 0|-4; 1|1; 2|6
+B: x|y: 0|-5; 1|-1; 2|3
+C: x|y: 0|5; 1|9; 2|13
+D: x|y: 0|5; 1|1; 2|-3
+#3|easy|95|20s|14s|32s|key B
+The total price, in dollars, of a movie ticket package is given by the expression c + 15, where c is the price of a large popcorn. If the price of a large popcorn is 12 dollars, what is the total price, in dollars, of the movie ticket package?
+A: 15
+B: 27
+C: 3
+D: 39
+#4|easy|89|20s|12s|34s|key A
+A boutique fitness studio charges a one-time enrollment fee of $125 plus a monthly membership fee of $65. Which of the following equations represents the total cost, y, in dollars, for a membership that lasts x months?
+A: y = 65x + 125
+B: y = 125x + 65
+C: y = 190x
+D: y = 65x
+#5|easy|76|43s|26s|1:13|key C
+A service technician's total earnings y, in dollars, for a job lasting x hours is given by the equation y = 25x - 100, where 25x represents the labor charges and 100 is a one-time discount for a new customer.
+[new paragraph]
+If the labor charges for a certain job were 25x = 750, what is the value of y?
+A: 30
+B: 130
+C: 650
+D: 850
+#6|easy|68|32s|19s|56s|key D
+A scientist is cooling a liquid sample in a lab. The initial temperature of the sample is 84 degrees Fahrenheit, and its temperature decreases at a constant rate of 5 degrees Fahrenheit per minute. If y is the temperature of the sample, in degrees Fahrenheit, after x minutes of cooling, which of the following equations represents the relationship between x and y?
+A: y = 5x + 84
+B: y = 84x - 5
+C: y = -5x - 84
+D: y = -5x + 84
+#7|easy|75|35s|20s|1:01|key D
+The graph of the linear function f in the xy-plane passes through the point (0, 5). For every increase in the value of x by 1, the value of f(x) decreases by 2/3. Which equation defines f?
+A: f(x) = (2/3)x + 5
+B: f(x) = -(2/3)x - 5
+C: f(x) = (2/3)x - 5
+D: f(x) = -(2/3)x + 5
+#8|medium|76|1:12|43s|2:01|key A
+A technician charges a fixed base fee plus an hourly rate for service calls. The total charge for a service call that lasts 3 hours is $155, and the total charge for a service call that lasts 8 hours is $380.
+[new paragraph]
+If the total charge C(h), in dollars, is a linear function of the duration of the service call h, in hours, which of the following equations defines C?
+A: C(h) = 45h + 20
+B: C(h) = 45h + 155
+C: C(h) = 5h + 140
+D: C(h) = 225h - 520
+#9|INFO NOT SENT YET (difficulty, accuracy, times)|key C
+A tool rental shop charges a flat fee of $20 plus $15 per hour to rent a power washer.
+[new paragraph]
+The total cost C, in dollars, for renting the power washer for t hours is given by the function C(t) = 15t + 20. What is the total cost, in dollars, for a rental that lasts 6 hours?
+A: 41
+B: 90
+C: 110
+D: 210
