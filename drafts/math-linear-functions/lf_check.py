@@ -231,4 +231,65 @@ assert [h(x) for x in (5,6,7,8)]==[18,24,30,36] and int(Q['189'][key['189']])==h
 assert F(1,4)*0-5==-5 and Q['190'][key['190']]=='(0, -5)'
 f=lambda x:-F(5,2)*x+60
 assert F(Q['191'][key['191']])==f(0)-f(1)==F(5,2) and f(24)==0 and 1/F(5,2)==F(2,5)
+# Q192-Q200
+assert all((12*x+15)-12*x==15 for x in range(9)) and key['192']=='A'
+assert 540-15*36==0 and 540-0==540 and key['193']=='B'
+o={'A':(95,180),'B':(1,180),'C':(95,0),'D':(95,-180)}
+assert [c for c in o if o[c]==(95,180)]==[key['194']]
+o={'A':(3,29),'B':(0,29),'C':(3,0),'D':(29,0)}
+v=lambda c,x:o[c][0]*x+o[c][1]
+assert [c for c in o if v(c,0)==29 and v(c,1)==32]==[key['195']]
+C=lambda m:250+60*m
+assert C(5)-C(4)==60 and C(1)==310 and C(0)==250 and key['196']=='D'
+h=lambda x:9*x+13
+assert h(int(Q['197'][key['197']]))==67 and h(67)==616 and h(9)==94 and 67-13==54
+o={'A':(2,2),'B':(2,-3),'C':(2,-8),'D':(2,8)}
+assert [c for c in o if v(c,0)==-3 and v(c,4)==5 and v(c,-1)==-5]==[key['198']]
+g=lambda x:7*x-23
+assert g(F(23,7))==0 and g(0)==-23 and g(1)-g(0)==7 and g(8)-g(1)==49 and key['199']=='A'
+assert int(Q['200'][key['200']])==40+800 and 40*800==32000 and 40000+800==40800
+# Q201-Q227 (Q209 not sent)
+T={1500:3300,2500:5500,4000:8800}
+o={'A':1650,'B':3300,'C':F('0.45'),'D':F('2.2')}
+assert [c for c in o if all(o[c]*x==y for x,y in T.items())]==[key['201']] and 1650*1500==2475000 and round(1500/3300,2)==0.45
+o={'A':lambda g,f:40-F(3,8)*(g-f),'B':lambda g,f:40+F(3,8)*(g+f),'C':lambda g,f:40-F(3,8)*(g+f),'D':lambda g,f:40+F(8,3)*(g+f)}
+assert [c for c in o if all(3*g+8*o[c](g,f)+3*f==320 for g,f in((8,16),(0,8),(24,1)))]==[key['202']]
+H=lambda n:6+9*n
+assert H(5)-H(4)==9 and H(0)==6 and key['203']=='B'
+g=lambda u:2*F(u,4)+9
+assert g(12)==int(Q['204'][key['204']])==15 and 12+9==21 and 2*12+9==33
+o={'A':lambda y:F(101*y,5)+60,'B':lambda y:F(101*y,5)+3,'C':lambda y:F(21*y,5)+60,'D':lambda y:20*y+60}
+assert [c for c in o if all(o[c](y)-20*(y+3)==F(y,5) for y in(1,5,-7))]==[key['205']]
+assert F(10,9)*int(key['206'])+F(14,9)==6 and F(6-14,10)==F(-8,10)
+Y=lambda x:F('0.85')*x+45
+assert Y(120)==int(Q['207'][key['207']]) and 120+45==165 and F('0.85')*120==102
+o={'A':(F(7,3),5),'B':(3,-5),'C':(3,5),'D':(F(7,3),-5)}
+assert [c for c in o if o[c]==(F(7,3),-5)]==[key['208']]
+assert int(Q['210'][key['210']])==50*5 and 50*4==200 and 50*6==300 and 50*10==500
+h=lambda x:-7*x+45
+assert h(-4)==int(Q['211'][key['211']]) and 45-7==38 and 45-7-4==34 and 45-4==41
+o={'A':(5,27),'B':(5,4),'C':(6,31),'D':(4,7)}
+assert [c for c in o if o[c][0]==4 and o[c][0]*5+o[c][1]==27]==[key['212']] and 4*6+7==31
+m=lambda s:F(s.replace('$',''))
+assert m(Q['213'][key['213']])==35+26*F('4.25') and m(Q['213']['C'])==26*F('4.25') and m(Q['213']['B'])-m(Q['213']['A'])==F('10.25')==m(Q['213']['A'])-m(Q['213']['D'])
+assert key['214']=='8'
+assert F(7,3)*(int(key['215'])-F('24.2'))+F('15.6')==F('250.8') and F('250.8')-F('15.6')==F('235.2') and F('235.2')*3==F('705.6') and F('705.6')/7==F('100.8')
+assert F(24-4,2+3)==int(key['216']) and 4*2+16==24 and 4*-3+16==4
+assert 110+25*4==210 and 2015+4==2019 and key['217']=='D'
+o={'A':(40,55),'B':(40,3300),'C':(40,900),'D':(95,-2400)}
+assert [c for c in o if all(o[c][0]*x+o[c][1]==55*60+40*(x-60) for x in(60,61,100))]==[key['218']]
+assert 8*9+3==int(key['219'])
+o={'A':(125,75),'B':(200,-75),'C':(125,200),'D':(200,125)}
+v=lambda c,d:o[c][0]*d+o[c][1]
+assert [c for c in o if all(v(c,d)==200+125*(d-1) for d in(1,2,3,9))]==[key['220']] and v('B',2)==325 and v('B',3)==525 and 200+250==450 and v('C',1)==325==v('D',1)
+o={'A':lambda t:12400-580*t,'B':lambda t:12400-F('72.5')*t,'C':lambda t:12400+580*(t-2012),'D':lambda t:12400-F('72.5')*(t-2012)}
+assert [c for c in o if o[c](0)==12400 and o[c](8)==11820]==[key['221']]
+o={'A':(35,-160),'B':(35,580),'C':(35,160),'D':(48,0)}
+assert [c for c in o if v(c,12)==580 and v(c,15)==685]==[key['222']] and v('A',12)==260 and v('B',12)==1000 and v('D',12)==576 and v('D',15)==720
+assert F(Q['223'][key['223']])==-52
+assert int(Q['224'][key['224']])==6*9+5
+o={'A':-6,'B':F(-2,3),'C':F(-1,6),'D':6}
+assert [c for c in o if o[c]==-6]==[key['225']]
+assert 11*6+3==int(key['226'])
+assert all(-F(b,a)<0 and F(a,a)>0 for a,b in((1,2),(3,7),(2,9))) and key['227']=='B'
 print('ok',len(ex))

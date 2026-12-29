@@ -1115,3 +1115,205 @@ A: 24
 B: 0.4
 C: 2.5
 D: 60
+#192|hard|65|51s|32s|1:20|key A|FIX: comma added after "purchased" ("that he purchased y, in pounds" -> "that he purchased, y, in pounds")
+Marcus used clay weighing 12 pounds to make each large vase for an art festival. The relationship between the number of vases that Marcus made, x, and the total weight of clay that he purchased, y, in pounds, is represented by the equation y - 12x = 15. What is the best interpretation of 15 in this context?
+A: Marcus purchased 15 pounds more clay than he used to make the vases.
+B: Marcus purchased a total of 15 pounds of clay.
+C: Marcus used a total of 15 pounds of clay to make the vases.
+D: Marcus made 15 vases.
+#193|?|?|?|?|?|key B|Info screenshot (rating, accuracy, times) not sent yet
+The equation y = 540 - 15x represents the height y, in feet, of a freight elevator x seconds after it begins descending from the top floor of a building.
+
+If the equation is graphed in the xy-plane, which of the following is the best interpretation of the x-coordinate of the line's x-intercept in the context of the problem?
+A: The number of feet the elevator descends each second
+B: The number of seconds it takes for the elevator to reach the ground
+C: The height of the elevator, in feet, before it began descending
+D: The total distance, in feet, the elevator travels during its descent
+#194|easy|99|14s|9s|22s|key A
+A landscaping company charges a set equipment fee of $180 plus $95 per hour for labor. Which function f represents the total charge, in dollars, for a project that requires x hours of labor?
+A: f(x) = 95x + 180
+B: f(x) = x + 180
+C: f(x) = 95x
+D: f(x) = 95x - 180
+#195|easy|95|19s|12s|31s|key A
+In the linear function f, f(0) = 29 and f(1) = 32. Which equation defines f?
+A: f(x) = 3x + 29
+B: f(x) = 29
+C: f(x) = 3x
+D: f(x) = 29x
+#196|?|?|?|?|?|key D|Info screenshot (rating, accuracy, times) not sent yet
+Liam pays a one-time initiation fee to join a golf club plus a recurring monthly maintenance fee. The function C(m) = 250 + 60m represents the total amount Liam has paid, in dollars, after m months of membership. What is the best interpretation of 60 in this context?
+A: Liam has been a member of the club for 60 months.
+B: After 1 month of membership, the total amount Liam paid was $60.
+C: Before Liam paid any monthly fees, the amount he paid was $60.
+D: With each month of membership, the total amount Liam has paid increases by $60.
+#197|easy|89|19s|12s|32s|key A
+The function h is defined by h(x) = 9x + 13. For what value of x does h(x) = 67?
+A: 6
+B: 616
+C: 9
+D: 54
+#198|easy|97|17s|10s|34s|key B|graph above the question: straight line y = 2x - 3 from (-1, -5) to (4, 5), through (0, -3); both axes labelled -5 to 5 by 1, grid every 0.5, axes named x and y. The text never says that the graph is the graph of p.
+Which equation defines the linear function p?
+A: p(x) = 2x + 2
+B: p(x) = 2x - 3
+C: p(x) = 2x - 8
+D: p(x) = 2x + 8
+#199|hard|70|52s|34s|1:19|key A
+The function g(x) is defined as 23 less than 7 times a number x. If y = g(x) is graphed in the xy-plane, what is the best interpretation of the x-intercept?
+A: When g(x) = 0, the number is 23/7.
+B: The value of g(x) increases by 1 for each increase of 7 in the value of the number.
+C: When the number is 0, g(x) = -23.
+D: For each increase of 1 in the value of the number, g(x) increases by 7.
+#200|easy|97|9s|6s|14s|key D
+The function g is defined by g(x) = x + 800. What is the value of g(40)?
+A: 32,000
+B: 800
+C: 40,800
+D: 840
+#201|easy|91|40s|25s|1:05|key D|table above the question: Mass of Ore (kilograms) 1,500, 2,500, 4,000; Volume of Solvent (liters) 3,300, 5,500, 8,800
+A chemical processing plant uses a specific solvent to refine raw ore. The table shows the relationship between the mass of raw ore x, in kilograms, and the volume of solvent f(x), in liters, required for processing. Which equation could define f?
+A: f(x) = 1,650x
+B: f(x) = 3,300x
+C: f(x) = 0.45x
+D: f(x) = 2.2x
+#202|hard|65|2:05|1:15|3:05|key C|table above the question: Service Level, Cost ($), Max Weight (lbs): Ground 3.0, 70; Air 8.0, 150; Freight 3.0, 70
+The table above lists the shipping cost per pound, in dollars, for three different service levels offered by a logistics company, along with the maximum weight limit per package. A business spends a total of $320 to ship packages using these services. If the cost comes entirely from g pounds sent via Ground, a pounds sent via Air, and f pounds sent via Freight, which of the following expresses a in terms of g and f?
+A: a = 40 - (3/8)(g - f)
+B: a = 40 + (3/8)(g + f)
+C: a = 40 - (3/8)(g + f)
+D: a = 40 + (8/3)(g + f)
+#203|hard|71|43s|27s|1:08|key B
+A construction crew is assembling a multi-level scaffolding. The equation H = 6 + 9n relates the total height H, in feet, of the scaffolding to the number of levels n installed on top of the base. Which of the following describes the meaning of the number 9 in this context?
+A: The number of levels needed to reach a total height of 6 feet
+B: The increase in the total height, in feet, for each one-level increase in the scaffolding
+C: The height, in feet, of the scaffolding base before any levels are added
+D: The increase in the number of levels for each one-foot increase in the total height
+#204|hard|70|47s|23s|1:32|key B
+For the function g, if g(4x) = 2x + 9 for all values of x, what is the value of g(12)?
+A: 3
+B: 15
+C: 21
+D: 33
+#205|hard|73|2:00|1:16|3:02|key A
+The linear function h is defined by h(x) = p - 20x, where p is a constant. If h(y + 3) = y/5, where y is a constant, which of the following expressions represents the value of p?
+A: 101y/5 + 60
+B: 101y/5 + 3
+C: 21y/5 + 60
+D: 20y + 60
+#206|medium|87|34s|22s|57s|key 4|typed-in answer, no choices
+The function f is defined by f(x) = (10/9)x + 14/9. For what value of x does f(x) = 6?
+#207|medium|88|42s|26s|1:07|key C
+Agricultural scientists studied the effect of a nitrogen-based fertilizer on corn crop yields. For a specific variety of corn, if x pounds of fertilizer are applied per acre, the equation y = 0.85x + 45, where 60 ≤ x ≤ 180, gives the predicted yield y, in bushels per acre. If a farmer applies 120 pounds of fertilizer per acre, which of the following is closest to the predicted yield in bushels per acre?
+A: 165
+B: 102
+C: 147
+D: 88
+#208|easy|92|14s|9s|25s|key D
+The graph of the function g is a line in the xy-plane. If the line has slope 7/3 and g(0) = -5, which of the following defines g?
+A: g(x) = (7/3)x + 5
+B: g(x) = 3x - 5
+C: g(x) = 3x + 5
+D: g(x) = (7/3)x - 5
+#210|easy|97|14s|9s|24s|key A|graph between the two paragraphs: straight line from (0, 0) to (10, 500) with dots at (2, 100), (4, 200), (6, 300), (8, 400), (10, 500); x axis "Voltage (volts)" labelled 2 to 10 by 2, y axis "Speed (rpm)" labelled 100 to 500 by 100; grid every 1 volt and 50 rpm; axes also named x and y
+An electric motor rotates at a speed proportional to the input voltage. The graph shows the estimated speed y, in revolutions per minute (rpm), of the motor when the input voltage is x volts.
+
+What is the estimated speed, in rpm, of the motor when the input voltage is 5 volts?
+A: 250
+B: 200
+C: 5
+D: 300
+#211|?|?|?|?|?|key B|Info screenshot (rating, accuracy, times) not sent yet
+The function h is defined by h(x) = -7x + 45. What is the value of h(x) when x = -4?
+A: 38
+B: 73
+C: 34
+D: 41
+#212|?|?|?|?|?|key D|Info screenshot (rating, accuracy, times) not sent yet
+The relationship between two variables, x and y, is linear. For every increase in the value of x by 1, the value of y increases by 4. When the value of x is 5, the value of y is 27. Which equation represents this relationship?
+A: y = 5x + 27
+B: y = 5x + 4
+C: y = 6x + 31
+D: y = 4x + 7
+#213|easy|95|32s|21s|52s|key A
+Elena ordered custom T-shirts for a company event. She was charged a one-time setup fee of $35.00 plus an additional $4.25 per shirt ordered. If Elena ordered 26 shirts, what was the total amount she was charged?
+A: $145.50
+B: $155.75
+C: $110.50
+D: $135.25
+#214|medium|91|13s|8s|24s|key 8|typed-in answer, no choices
+g(x) = 8x - 15
+
+For the given function g, the graph of y = g(x) in the xy-plane is parallel to line m. What is the slope of line m?
+#215|hard|83|1:10|47s|1:51|key 125|typed-in answer, no choices
+The equation y = 7(x - 24.2)/3 + 15.6 gives the calculated efficiency y of a specialized engine operating at a speed of x radians per second, where x > 30. If an engine has a calculated efficiency of 250.8, what is its operating speed in radians per second?
+#216|medium|92|32s|19s|1:03|key 4|typed-in answer, no choices
+The function f is defined by f(x) = mx + b, where m and b are constants. If f(-3) = 4 and f(2) = 24, what is the value of m?
+#217|easy|88|35s|21s|57s|key D
+The annual cost of membership at a community gym can be modeled by the function C defined by C(x) = 110 + 25x, where C(x) is the cost in dollars x years after 2015.
+
+Of the following, which is the best interpretation of the equation C(4) = 210?
+A: The cost of membership is predicted to be $210 in the year 2023.
+B: The cost of membership is predicted to be $4 in the year 2023.
+C: The cost of membership is predicted to be $4 in the year 2019.
+D: The cost of membership is predicted to be $210 in the year 2019.
+#218|medium|40|1:12|41s|1:58|key C
+For wedding receptions with 60 or more guests, a catering company charges 55 dollars per guest for the first 60 guests and 40 dollars for each additional guest. Which function f gives the total charge, in dollars, for a reception with x guests, where x ≥ 60?
+A: f(x) = 40x + 55
+B: f(x) = 40x + 3300
+C: f(x) = 40x + 900
+D: f(x) = 95x - 2400
+#219|easy|97|12s|8s|18s|key 75|typed-in answer, no choices
+If y = 8x + 3, what is the value of y when x = 9?
+#220|hard|57|31s|18s|55s|key A
+The rental fee for a concrete mixer is $200 for the first day and $125 for each additional day. Which of the following functions gives the total cost C(d), in dollars, of renting the mixer for d days, where d is a positive integer?
+A: C(d) = 125d + 75
+B: C(d) = 200d - 75
+C: C(d) = 125d + 200
+D: C(d) = 200d + 125
+#221|medium|60|58s|34s|1:40|key B|KEY WORKED OUT BY US: the Explanation screenshot was not sent. Table between the two paragraphs: Year 2012, 2020; Population 12,400, 11,820
+The table below shows the population of Silver Lake for the years 2012 and 2020.
+
+If the relationship between population and year is linear, which of the following functions P models the population of Silver Lake t years after 2012?
+A: P(t) = 12,400 - 580t
+B: P(t) = 12,400 - 72.5t
+C: P(t) = 12,400 + 580(t - 2012)
+D: P(t) = 12,400 - 72.5(t - 2012)
+#222|medium|88|50s|31s|1:21|key C
+A linear function f gives a manufacturer's total cost, in dollars, to produce x units of a product. The total cost is $580 to produce 12 units, and the total cost is $685 to produce 15 units. Which equation defines f?
+A: f(x) = 35x - 160
+B: f(x) = 35x + 580
+C: f(x) = 35x + 160
+D: f(x) = 48x
+#223|easy|90|17s|11s|30s|key D
+h(x) = 4x + k
+
+For the linear function h, k is a constant. When x = 0, h(x) = -52. What is the value of k?
+A: 52
+B: 1/52
+C: -1/52
+D: -52
+#224|easy|99|10s|7s|17s|key D
+The function f is defined by f(x) = 6x + 5. What is the value of f(x) when x = 9?
+A: 5
+B: 0
+C: 6
+D: 59
+#225|easy|94|14s|9s|25s|key A
+For the linear function h, the graph of y = h(x) in the xy-plane has a slope of 3/2 and passes through the point (0, -6). Which equation defines h?
+A: h(x) = (3/2)x - 6
+B: h(x) = (3/2)x - 2/3
+C: h(x) = (3/2)x - 1/6
+D: h(x) = (3/2)x + 6
+#226|easy|97|14s|10s|23s|key 69|typed-in answer, no choices
+f(x) = 11x + 3
+
+The function gives the total number of flowers planted in a community garden by a group containing x volunteers. What is the total number of flowers planted by a group with 6 volunteers?
+#227|easy|69|38s|21s|1:04|key B
+The equation bx + ay = a is given, where a and b are constants such that 0 < a < b.
+
+Which of the following statements about the graph of this equation in the xy-plane must be true?
+A: The line has negative slope and negative y-intercept.
+B: The line has negative slope and positive y-intercept.
+C: The line has positive slope and negative y-intercept.
+D: The line has positive slope and positive y-intercept.

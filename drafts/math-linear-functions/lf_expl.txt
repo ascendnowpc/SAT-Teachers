@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q191. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q227 (Q209 not sent yet). Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -886,3 +886,166 @@ Y: Each time x goes up by 1, f(x) changes by -2.5. So the tank loses 2.5 liters 
 -A: 24 is the number of minutes the tank takes to empty: 60 ÷ 2.5 = 24.
 -B: 0.4 is 1 ÷ 2.5, the number of minutes it takes to drain 1 liter.
 -D: 60 is the number of liters in the tank at the start, when x = 0.
+#192|A
+Y: Each vase uses 12 pounds of clay, so x vases use 12x pounds. The amount he purchased is y. So y - 12x is the clay purchased minus the clay used. This equals 15, so Marcus purchased 15 pounds more clay than he used.
+-B: The total weight he purchased is y, not 15.
+-C: The total weight he used to make the vases is 12x, not 15.
+-D: The number of vases he made is x, not 15.
+#193|B
+Y: At the x-intercept, y = 0. Here y is the height of the elevator, so this is when the elevator reaches the ground. The x-coordinate is the time in seconds: 0 = 540 - 15x gives x = 36. So the x-coordinate is the number of seconds it takes to reach the ground.
+-A: The elevator descends 15 feet each second. That is shown by the slope, -15.
+-C: The height before it began descending is 540 feet. That is the y-coordinate of the y-intercept.
+-D: The elevator travels 540 feet in total. That is a distance, but the x-coordinate is a time in seconds.
+#194|A
+Y: The labor costs $95 for each hour, so x hours cost 95x dollars. Add the set equipment fee of $180 to get f(x) = 95x + 180.
+-B: This charges only $1 for each hour of labor. The charge is $95 per hour.
+-C: This leaves out the $180 equipment fee.
+-D: This subtracts the $180 equipment fee. The fee is added to the charge.
+#195|A
+Y: f(0) = 29, so the number added at the end is 29. When x goes from 0 to 1, f(x) goes from 29 to 32, so the slope is 3. This gives f(x) = 3x + 29.
+-B: This gives 29 for every value of x, but f(1) is 32.
+-C: This gives f(0) = 0, but f(0) is 29.
+-D: This gives f(0) = 0 and f(1) = 29, but they should be 29 and 32.
+#196|D
+Y: In C(m) = 250 + 60m, the 60 is multiplied by the number of months, m. Each time m goes up by 1, the total goes up by 60. So the total amount Liam has paid increases by $60 with each month.
+-A: The number of months is m, not 60.
+-B: After 1 month, the total is 250 + 60(1) = 310, so Liam paid $310.
+-C: Before any monthly fees, the total is C(0) = 250, so Liam paid $250.
+#197|A
+Y: Set 9x + 13 equal to 67. Subtract 13 from both sides to get 9x = 54. Divide by 9 to get x = 6.
+-B: 616 is h(67), which puts 67 in place of x. In this question, 67 is the value of h(x).
+-C: 9 is the number that multiplies x. h(9) = 9(9) + 13 = 94, not 67.
+-D: 54 is the value of 9x. It still has to be divided by 9.
+#198|B
+Y: The line crosses the y-axis at (0, -3), so the number at the end of the equation is -3. The line also passes through (1, -1), so y goes up by 2 when x goes up by 1, and the slope is 2. This gives p(x) = 2x - 3.
+-A: This line would cross the y-axis at 2, not at -3.
+-C: This line would cross the y-axis at -8, not at -3.
+-D: This line would cross the y-axis at 8, not at -3.
+#199|A
+Y: "23 less than 7 times a number x" means g(x) = 7x - 23. At the x-intercept, g(x) = 0. So 7x - 23 = 0, which gives x = 23/7. This means that when g(x) = 0, the number is 23/7.
+-B: This is not true for g. When the number goes up by 7, g(x) goes up by 49, not 1.
+-C: This is true, but it describes the y-intercept, where x = 0.
+-D: This is true, but it describes the slope of the line.
+#200|D
+Y: Put x = 40 into the function. g(40) = 40 + 800 = 840.
+-A: 32,000 is 40 times 800. The function adds 800; it does not multiply by 800.
+-B: 800 is g(0). The 40 has not been added.
+-C: 40,800 is 40,000 + 800. The value of x is 40, not 40,000.
+#201|D
+Y: Divide the volume of solvent by the mass of ore in each row: 3,300 ÷ 1,500 = 2.2, 5,500 ÷ 2,500 = 2.2 and 8,800 ÷ 4,000 = 2.2. Each kilogram of ore needs 2.2 liters of solvent, so f(x) = 2.2x.
+-A: For x = 1,500, this gives 2,475,000 liters. The table shows 3,300.
+-B: 3,300 is the volume for the first row, not the volume for each kilogram.
+-C: 0.45 is about 1,500 ÷ 3,300. That is the kilograms of ore for each liter of solvent, which is the wrong way round.
+#202|C
+Y: Ground costs 3g dollars, Air costs 8a dollars and Freight costs 3f dollars. The total is 3g + 8a + 3f = 320. Subtract 3g and 3f to get 8a = 320 - 3g - 3f = 320 - 3(g + f). Divide by 8 to get a = 40 - (3/8)(g + f). The maximum weights are not needed.
+-A: This subtracts the Ground cost but adds the Freight cost. Both must be subtracted.
+-B: This adds the Ground and Freight costs. They must be subtracted from the total.
+-D: This adds instead of subtracting, and the fraction 3/8 is upside down.
+#203|B
+Y: In H = 6 + 9n, the 9 is multiplied by the number of levels, n. Each time n goes up by 1, H goes up by 9. So the total height increases by 9 feet for each level that is added.
+-A: The total height is 6 feet when n = 0, so 0 levels are needed, not 9.
+-C: The height of the base before any levels are added is 6 feet, the value of H when n = 0.
+-D: This is the wrong way round. For each increase of one foot in height, the number of levels increases by 1/9.
+#204|B
+Y: The value inside the brackets must be 12, so 4x = 12 and x = 3. Put x = 3 into 2x + 9: 2(3) + 9 = 15. So g(12) = 15.
+-A: 3 is the value of x, not the value of g(12).
+-C: 21 is 12 + 9. The x must first be found from 4x = 12, then multiplied by 2.
+-D: 33 is 2(12) + 9. This uses x = 12, but it is 4x that equals 12.
+#205|A
+Y: Put y + 3 in place of x: h(y + 3) = p - 20(y + 3) = p - 20y - 60. This equals y/5, so p = y/5 + 20y + 60. Since 20y = 100y/5, the two y terms add to 101y/5. So p = 101y/5 + 60.
+-B: The 3 must also be multiplied by 20, which gives 60, not 3.
+-C: 20y was written as 20y/5. It equals 100y/5, so the total is 101y/5.
+-D: This leaves out the y/5 on the other side of the equation.
+#206|4
+Y: Set (10/9)x + 14/9 equal to 6. Multiply every term by 9 to get 10x + 14 = 54. Subtract 14 to get 10x = 40, so x = 4.
+Common slip: Multiply the 6 by 9 as well. Using 10x + 14 = 6 gives x = -0.8, which is wrong.
+#207|C
+Y: Put x = 120 into the equation: y = 0.85(120) + 45 = 102 + 45 = 147. The predicted yield is 147 bushels per acre.
+-A: 165 is 120 + 45. The 120 was not multiplied by 0.85.
+-B: 102 is 0.85(120). The 45 has not been added.
+-D: 88 is too low. The part 0.85(120) is already 102 before 45 is added.
+#208|D
+Y: The number multiplied by x is the slope, 7/3. The number at the end is g(0), which is -5. So g(x) = (7/3)x - 5.
+-A: This gives g(0) = 5, but g(0) is -5.
+-B: This line has a slope of 3, not 7/3.
+-C: This line has a slope of 3, not 7/3. It also gives g(0) = 5, not -5.
+#210|A
+Y: Find 5 volts on the x-axis, halfway between 4 and 6. The line is at 250 there, halfway between 200 and 300. You can also check that the speed is 50 rpm for each volt, and 50(5) = 250.
+-B: 200 rpm is the speed at 4 volts.
+-C: 5 is the voltage, not the speed.
+-D: 300 rpm is the speed at 6 volts.
+#211|B
+Y: Put x = -4 into the function: h(-4) = -7(-4) + 45. A negative times a negative is positive, so this is 28 + 45 = 73.
+-A: 38 is 45 - 7. The -7 has not been multiplied by -4.
+-C: 34 is 45 - 7 - 4. The -7 and -4 must be multiplied, not added.
+-D: 41 is 45 - 4. The -4 has not been multiplied by -7.
+#212|D
+Y: The value of y goes up by 4 each time x goes up by 1, so the slope is 4 and y = 4x + b. Put in x = 5 and y = 27: 27 = 4(5) + b, so b = 7. The equation is y = 4x + 7.
+-A: The slope here is 5, but y increases by 4. The 5 and 27 are one pair of values, not the slope and the y-intercept.
+-B: The slope here is 5, but y increases by 4. The 4 must be multiplied by x.
+-C: The slope here is 6, but y increases by 4. The values x = 6 and y = 31 are the next pair, not the slope and the y-intercept.
+#213|A
+Y: The shirts cost 26 × $4.25 = $110.50. Add the one-time setup fee of $35.00 to get $145.50.
+-B: This is $10.25 too much. $110.50 + $35.00 is $145.50.
+-C: This is only the cost of the shirts. The $35.00 setup fee has not been added.
+-D: This is $10.25 too little. $110.50 + $35.00 is $145.50.
+#214|8
+Y: In g(x) = 8x - 15, the number multiplied by x is the slope, so the graph has a slope of 8. Parallel lines have the same slope, so the slope of line m is 8.
+Common slip: -15 is the y-intercept of the graph, not the slope. A slope of -1/8 would be for a line perpendicular to the graph, not parallel to it.
+#215|125
+Y: Set 7(x - 24.2)/3 + 15.6 equal to 250.8. Subtract 15.6 to get 7(x - 24.2)/3 = 235.2. Multiply by 3 to get 7(x - 24.2) = 705.6. Divide by 7 to get x - 24.2 = 100.8. Add 24.2 to get x = 125.
+Common slip: 100.8 is the value of x - 24.2. Remember to add 24.2 at the end.
+#216|4
+Y: m is the slope. When x goes from -3 to 2, it goes up by 5. f(x) goes from 4 to 24, so it goes up by 20. The slope is 20/5 = 4.
+Common slip: The change in x is 2 - (-3) = 5, not 2 - 3 = -1. Also, 16 is the value of b, not of m.
+#217|D
+Y: In C(4) = 210, the 4 is the value of x, the number of years after 2015. So the year is 2015 + 4 = 2019. The 210 is the value of C(x), the cost in dollars. So the cost is predicted to be $210 in 2019.
+-A: The cost is right, but 4 years after 2015 is 2019, not 2023.
+-B: The 4 is a number of years, not a cost. Also, 4 years after 2015 is 2019, not 2023.
+-C: The year is right, but the 4 is a number of years, not a cost. The cost is $210.
+#218|C
+Y: The first 60 guests cost 55(60) = 3300 dollars. The number of additional guests is x - 60, and they cost 40(x - 60) = 40x - 2400 dollars. The total is 3300 + 40x - 2400 = 40x + 900.
+-A: This counts only one guest at $55. The first 60 guests cost $55 each.
+-B: This charges $40 for all x guests as well as $3300 for the first 60. The first 60 guests are counted twice.
+-D: This charges 55 + 40 = 95 dollars for each guest. The $55 price is only for the first 60 guests, and the $40 price is only for the others.
+#219|75
+Y: Put x = 9 into the equation: y = 8(9) + 3 = 72 + 3 = 75.
+Common slip: 72 is 8(9). The 3 still has to be added.
+#220|A
+Y: The first day costs $200. The other d - 1 days cost $125 each. The total is 200 + 125(d - 1) = 200 + 125d - 125 = 125d + 75. To check, d = 1 gives 125 + 75 = 200.
+-B: This charges $200 for each additional day. For 2 days it gives $325, which is right, but for 3 days it gives $525 instead of $450.
+-C: This charges $125 for the first day as well as the $200. For 1 day it gives $325 instead of $200.
+-D: This mixes up the two prices. For 1 day it gives $325 instead of $200.
+#221|B
+Y: From 2012 to 2020 is 8 years. The population changed by 11,820 - 12,400 = -580, so each year it changed by -580 ÷ 8 = -72.5. In 2012, t = 0 and the population was 12,400. So P(t) = 12,400 - 72.5t.
+-A: 580 is the decrease over all 8 years, not the decrease in one year.
+-C: The population went down, not up. Also, t is already the number of years after 2012, so 2012 must not be subtracted.
+-D: The yearly change is right, but t is already the number of years after 2012, so 2012 must not be subtracted.
+#222|C
+Y: Producing 3 more units, from 12 to 15, costs 685 - 580 = 105 dollars more. So each unit costs 105 ÷ 3 = 35 dollars, and f(x) = 35x + b. Put in x = 12: 580 = 35(12) + b = 420 + b, so b = 160. This gives f(x) = 35x + 160.
+-A: For 12 units, this gives 420 - 160 = 260 dollars, not 580.
+-B: 580 is the cost for 12 units, not the cost for 0 units. For 12 units, this gives 1,000 dollars.
+-D: For 12 units, this gives 576 dollars, not 580. For 15 units, it gives 720 dollars, not 685.
+#223|D
+Y: Put x = 0 into the function: h(0) = 4(0) + k = k. The question says that h(x) = -52 when x = 0, so k = -52.
+-A: The sign is wrong. h(0) is -52, not 52.
+-B: The value of k is equal to h(0). It is not 1 divided by 52.
+-C: The value of k is equal to h(0). It is not 1 divided by -52.
+#224|D
+Y: Put x = 9 into the function: f(9) = 6(9) + 5 = 54 + 5 = 59.
+-A: 5 is f(0). This leaves out 6(9).
+-B: f(x) is 59 when x = 9. It is not 0.
+-C: 6 is the number that multiplies x, not the value of f(9).
+#225|A
+Y: The slope is 3/2, so h(x) = (3/2)x + b. The line passes through (0, -6), so the y-intercept is -6. This gives h(x) = (3/2)x - 6.
+-B: This line crosses the y-axis at -2/3, not at -6.
+-C: This line crosses the y-axis at -1/6, not at -6.
+-D: This line crosses the y-axis at 6, not at -6.
+#226|69
+Y: The number of volunteers is x = 6. Put this into the function: f(6) = 11(6) + 3 = 66 + 3 = 69.
+Common slip: 66 is 11(6). The 3 still has to be added.
+#227|B
+Y: Write the equation in the form y = mx + b. Subtract bx to get ay = -bx + a, then divide by a to get y = -(b/a)x + 1. Both a and b are positive, so the slope, -b/a, is negative. The y-intercept is 1, which is positive.
+-A: The slope is negative, but the y-intercept is 1, which is positive.
+-C: The slope is -b/a, which is negative. The y-intercept is 1, which is positive.
+-D: The y-intercept is positive, but the slope is -b/a, which is negative.
