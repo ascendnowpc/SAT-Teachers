@@ -1,0 +1,11 @@
+#52|Erosion rates by climate type|hard|52|1:52|1:16|2:37|D|fig
+P: The table lists temperature ranges and erosion rates for several climate types. Despite their different temperature ranges, a climate type whose listed temperatures are entirely above 0°C can have the same erosion rate as a climate type whose listed range extends below 0°C, since ______
+S: Which choice most effectively uses accurate information from the table to complete the statement?
+A: a temperate region could experience an erosion rate of 200 t/km²/yr, as could a tropical region.
+B: a temperate region could experience an erosion rate of 200 t/km²/yr, as could an alpine or polar region.
+C: an alpine or polar region could experience an erosion rate of 800 t/km²/yr, as could an arctic region.
+D: an alpine or polar region could experience an erosion rate of 800 t/km²/yr, as could a tropical region.
+Y: The statement needs one climate type that is always above 0°C and one that goes below 0°C, and both must be able to have the same erosion rate. Tropical regions are always above 0°C (20°C to 30°C), and their erosion rate is 200 to 1,000+. Alpine and polar regions go below 0°C (–30°C to 5°C), and their erosion rate is 500 to 5,000+. The rate of 800 fits both ranges.
+-A: Both types can have a rate of 200, but neither one goes below 0°C. The temperate range starts at 0°C, and the tropical range starts at 20°C.
+-B: This does not match the table. The erosion rate for alpine and polar regions starts at 500, so it cannot be 200.
+-C: Both types can have a rate of 800, but both go below 0°C. The statement also needs a type that is always above 0°C.
