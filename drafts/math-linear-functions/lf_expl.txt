@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q53. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q69. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -246,3 +246,81 @@ Y: x is the number of adult tickets, and each one costs 14 dollars. The price ti
 -A: The price of one adult ticket is 14, not 14x.
 -B: The number of adult tickets is x, not 14x.
 -C: The amount collected from student tickets is 9y.
+#54|B
+Y: The y-intercept is where the graph meets the y-axis, at x = 0. That is 2015, the year the grant was awarded. The graph starts at y = 250, and y is in thousands of dollars, so the grant was $250,000 at the start.
+-A: The funds went from $250,000 to about $50,000, so they decreased by about $200,000 over the 8 years.
+-C: 2023 is 8 years after 2015, so x = 8. The graph shows about 50 there, which is $50,000.
+-D: y is in thousands of dollars, so 250 means $250,000, not $250.
+#55|C
+Y: Put 3 in place of x: f(3) = 15(3) + 40 = 45 + 40 = 85.
+-A: 58 comes from adding all the numbers, 15 + 3 + 40. The 15 must be multiplied by 3.
+-B: 165 comes from (15 + 40)(3). Only the 15 is multiplied by x.
+-D: 45 is 15(3). The 40 still has to be added.
+#56|D
+Y: When x = 0, y = 200, so the starting balance is 200. Each day the balance falls by 15 dollars (200 to 185 to 170), so the slope is -15. The equation is y = -15x + 200.
+-A: This gives 185 when x = 0, but the table shows 200. The balance also goes down, so the slope cannot be 200.
+-B: The slope is right, but 185 is the balance after 1 day, not at the start.
+-C: The start is right, but this gives 400 when x = 1. The table shows 185.
+#57|40
+Y: In y = a + bx, the constant b is multiplied by x, the number of hours. So b is the amount charged for each hour, which is 40 dollars.
+Common slip: 150 is the base fee. It does not depend on the hours, so it is a, not b.
+#58|A
+Y: From 5 to 8 hours, the cost goes up by 410 - 275 = 135 dollars. That is 135/3 = 45 dollars per hour. For 5 hours the labor is 45(5) = 225 dollars, so the flat fee is 275 - 225 = 50 dollars. The equation is y = 45x + 50.
+-B: This swaps the hourly rate and the flat fee. It gives 295 for 5 hours, not 275.
+-C: 275 is the total cost for 5 hours, not the flat fee. This equation gives 500 for 5 hours.
+-D: 135 is the increase for 3 hours, not for 1 hour. This equation gives 680 for 8 hours, not 410.
+#59|C
+Y: The line shown is f(x) + 7. It passes through (0, 3) and (4, 5), so its slope is 2/4 = 1/2 and it meets the y-axis at 3. Take away the 7 to get f: f(x) = (1/2)x + 3 - 7 = (1/2)x - 4. The constant is negative and the slope is positive, so f(x) = -p + qx, with p = 4 and q = 1/2.
+-A: If the constant in f were positive, the line shown would meet the y-axis above 7. It meets it at 3.
+-B: The slope would be negative, but the line goes up from left to right. The constant also has the wrong sign.
+-D: The constant has the right sign, but the slope would be negative. The line goes up from left to right.
+#60|C
+Y: The line meets the y-axis at (0, -3), so the constant is -3. From (0, -3) to (6, 0), y goes up 3 while x goes up 6, so the slope is 3/6 = 1/2. The equation is f(x) = (1/2)x - 3.
+-A: The slope is upside down. This gives f(6) = 9, but the line passes through (6, 0).
+-B: The slope is right, but this line meets the y-axis at 3, not -3.
+-D: The slope is negative here, but the line goes up from left to right. This gives f(6) = -6, not 0.
+#61|B
+Y: The actual sculpture is 80 inches tall, so put 80 in place of x: h(80) = (1/12)(80 - 8) = (1/12)(72) = 6. The model is 6 inches tall.
+-A: 72 is 80 - 8. It still has to be multiplied by 1/12.
+-C: 864 comes from multiplying 72 by 12. The function multiplies by 1/12, which is the same as dividing by 12.
+-D: 84 comes from adding 12 to 72. The 72 has to be divided by 12.
+#62|B
+Y: The lawn has A square yards and is treated 4 times, so fertilizer must cover 4A square yards in all. Each bag covers 600 square yards, so B = 4A/600. Divide top and bottom by 4: B = A/150.
+-A: A/600 is the number of bags for one treatment. The company applies 4 treatments.
+-C: This multiplies by 600. Each bag covers 600 square yards, so the area must be divided by 600.
+-D: 2,400 is 4 times 600. The 4 multiplies the area, but the 600 must divide it.
+#63|C
+Y: The level falls by 2/3 foot each hour, so the slope is -2/3. In 6 hours it falls (2/3)(6) = 4 feet. It is 12 feet after 6 hours, so it was 12 + 4 = 16 feet at the start. The equation is y = -(2/3)x + 16.
+-A: The slope is right, but 12 is the level after 6 hours, not at the start. This equation gives 8 feet after 6 hours.
+-B: This swaps the slope and the starting level. The level would go up by 16 feet each hour.
+-D: This uses 6 as the slope, but 6 is a number of hours. The level would go up, not down.
+#64|D
+Y: From x = 10 to x = 15, f(x) goes from 150 to 120. The slope is -30/5 = -6, so a = -6. Put in the first row: -6(10) + b = 150, so b = 210. Then b - a = 210 - (-6) = 216.
+-A: -216 is a - b. The question asks for b - a.
+-B: 204 is b + a, or 210 - 6. Subtracting -6 is the same as adding 6.
+-C: 210 is b alone. The question asks for b - a.
+#65|B
+Y: 8% of x is 0.08x, so f(x) = 150 + 0.08x. This has the form of a line, with slope 0.08. The slope is positive, so the function is increasing and linear.
+-A: In an exponential function, x is in the exponent. Here x is only multiplied by 0.08, so f(x) goes up by the same amount each time.
+-C: The function is linear, but its slope, 0.08, is positive. So it increases.
+-D: The function is not exponential, and it does not decrease. 8% of x gets larger as x gets larger.
+#66|A
+Y: The park has A square feet and is fertilized 10 times, so fertilizer must cover 10A square feet in all. Each bag covers 5,000 square feet, so B = 10A/5,000. Divide top and bottom by 10: B = A/500.
+-B: A/5,000 is the number of bags for one application. There are 10 applications.
+-C: This multiplies by 5,000. Each bag covers 5,000 square feet, so the area must be divided by 5,000.
+-D: 50,000 is 10 times 5,000. The 10 multiplies the area, but the 5,000 must divide it.
+#67|A
+Y: Since k(x) = p(x)/(x + 2), multiply k(x) by x + 2 to get p(x). So p(1) = (-1)(3) = -3 and p(4) = (1)(6) = 6. The slope of p is (6 - (-3))/(4 - 1) = 9/3 = 3. Then p(x) = 3x - 6. The x-intercept is where p(x) = 0: 3x = 6, so x = 2. The point is (2, 0).
+-B: 3 is the slope of p, not its x-intercept. p(3) = 3(3) - 6 = 3, not 0.
+-C: -6 is the y-intercept of p, because p(0) = -6. It is not where p(x) = 0.
+-D: x = -2 makes the denominator x + 2 equal to 0. It does not make p(x) equal to 0, because p(-2) = -12.
+#68|C
+Y: The candle is 14 inches tall when x = 0, so the constant is 14. In 1 hour it goes from 14 to 11 inches, so it loses 3 inches each hour and the slope is -3. The equation is f(x) = -3x + 14.
+-A: 11 is the height after 1 hour, not when the candle is first lit.
+-B: The slope is positive, so the candle would grow. This gives 17 inches after 1 hour.
+-D: 11 is the height after 1 hour, not the change each hour. This gives 25 inches after 1 hour.
+#69|C
+Y: Each adult ticket costs 15 dollars and x is the number of adult tickets. Price times number of tickets gives the money collected, so 15x is the total amount, in dollars, from adult tickets.
+-A: The number of adult tickets is x, not 15x.
+-B: The number of student tickets is y.
+-D: The amount from student tickets is 10y.

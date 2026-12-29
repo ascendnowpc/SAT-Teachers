@@ -300,3 +300,111 @@ A: The price, in dollars, of one adult ticket
 B: The number of adult tickets sold
 C: The total amount, in dollars, collected from student tickets
 D: The total amount, in dollars, collected from adult tickets
+#54|easy|77|38s|21s|1:06|key B|graph above the question: CURVE (not a line) from (0, 250) down through about (1, 216), (2, 183), (3, 150), (4, 120), (5, 97), (6, 78), (7, 62) to (8, 50); x axis 0 to 8 by 1, y axis 0 to 300 by 50, fine grid. FIX: OnePrep's 0-50 row is slightly taller than the others; redraw evenly.
+The graph displays the estimated remaining funds y, in thousands of dollars, of a state grant, where x represents the number of years since the grant was awarded in 2015, for 0 ≤ x ≤ 8.
+
+Which statement is the best interpretation of the y-intercept in this context?
+A: The grant funds decreased by $250,000 over the 8-year period.
+B: The initial amount of the grant awarded in 2015 was $250,000.
+C: The amount of remaining funds in 2023 was $250,000.
+D: The initial amount of the grant awarded in 2015 was $250.
+#55|easy|98|17s|10s|30s|key C
+The function f is defined by f(x) = 15x + 40. What is the value of f(x) when x = 3?
+A: 58
+B: 165
+C: 85
+D: 45
+#56|easy|94|31s|19s|55s|key D|table above the question: x|y: 0|200; 1|185; 2|170
+The table displays the remaining balance y, in dollars, on a prepaid transportation card after x days of commuting. There is a linear relationship between x and y. Which of the following equations represents this relationship?
+A: y = 200x + 185
+B: y = -15x + 185
+C: y = 200x + 200
+D: y = -15x + 200
+#57|easy|83|26s|14s|55s|key 40|typed-in answer, no choices
+A landscaping company's total fee y, in dollars, for a project that takes x hours to complete is given by the equation
+
+y = a + bx
+
+where a and b are constants. The company charges a base fee of 150 dollars and an hourly rate of 40 dollars. What is the value of b?
+#58|medium|95|33s|22s|57s|key A|table between the two paragraphs: Hours of labor (x)|Total cost (y): 5|275; 8|410; 11|545. The text says "The table below", so check where the picture sits when building.
+A landscaping company charges a flat fee for equipment transport plus a fixed hourly rate for labor. The table below shows the total cost, y, in dollars, for x hours of labor provided by the company.
+
+Which of the following equations represents the relationship between the total cost y and the number of hours of labor x?
+A: y = 45x + 50
+B: y = 50x + 45
+C: y = 45x + 275
+D: y = 135x - 400
+#59|medium|42|53s|28s|1:40|key C|graph above the question: straight line from (-4, 1) to (6, 6) with dots at (0, 3) and (4, 5); x axis -4 to 6 labelled by 2, y axis 0 to 8 labelled by 2, grid every 1. FIX: OnePrep's picture is a tilted photo on a grey background; redraw clean.
+The graph of the linear function y = f(x) + 7 is shown in the xy-plane. If p and q are positive constants, which equation could define f?
+A: f(x) = p + qx
+B: f(x) = p - qx
+C: f(x) = -p + qx
+D: f(x) = -p - qx
+#60|easy|83|34s|21s|57s|key C|graph above the question: straight line from (-6, -6) to (6, 0) with labelled dots (0, -3) and (6, 0); both axes -6 to 6 labelled by 2. FIX: OnePrep's rows are uneven (below 0 they are taller than above), so its line ends short of (-6, -6) and is bent off the grid; redraw evenly.
+The graph of the linear function f is shown in the xy-plane. Which of the following defines f?
+A: f(x) = 2x - 3
+B: f(x) = (1/2)x + 3
+C: f(x) = (1/2)x - 3
+D: f(x) = -(1/2)x - 3
+#61|easy|91|28s|15s|57s|key B
+A scale model of a sculpture is designed such that its height h(x), in inches, is given by the function h(x) = (1/12)(x - 8), where x is the height of the actual sculpture in inches. What is the height, in inches, of the scale model for a sculpture that is 80 inches tall?
+A: 72
+B: 6
+C: 864
+D: 84
+#62|medium|42|59s|33s|1:39|key B
+A landscaping company is treating a lawn with a total area of A square yards. The company applies 4 separate treatments of fertilizer to the entire lawn. One bag of fertilizer covers 600 square yards. Which equation represents the total number of bags of fertilizer, B, needed to treat the lawn?
+A: B = A/600
+B: B = A/150
+C: B = 600A
+D: B = 2,400A
+#63|medium|73|47s|26s|1:21|key C
+A community pool is being drained at a constant rate for maintenance. The water level y, in feet, is modeled as a linear function of the time x, in hours, since the draining process began.
+
+The water level is decreasing at a rate of 2/3 foot per hour. If the water level is 12 feet after 6 hours of draining, which equation defines the relationship between x and y?
+A: y = -(2/3)x + 12
+B: y = 16x - 2/3
+C: y = -(2/3)x + 16
+D: y = 6x + 12
+#64|medium|75|54s|35s|1:33|key D|table between the two paragraphs: x|f(x): 10|150; 15|120; 20|90. The text says "The table below", so check where the picture sits when building.
+The table below shows the volume of water f(x), in gallons, remaining in a tank x minutes after a valve is opened.
+
+For the linear function f, the table shows three values of x and their corresponding values of f(x). The function f is defined by f(x) = ax + b, where a and b are constants. What is the value of b - a?
+A: -216
+B: 204
+C: 210
+D: 216
+#65|medium|64|35s|22s|59s|key B
+For x > 0, the function f is defined as follows:
+
+f(x) is equal to the sum of 150 and 8% of x
+
+Which of the following could describe this function?
+A: Increasing exponential
+B: Increasing linear
+C: Decreasing linear
+D: Decreasing exponential
+#66|medium|56|44s|20s|1:20|key A
+A landscaping company is hired to fertilize a park with a total area of A square feet. One bag of fertilizer covers 5,000 square feet of ground. The company plans to apply a total of 10 applications of fertilizer to the entire park over the course of a year. Which equation represents the total number of bags of fertilizer, B, needed for the park for the year?
+A: B = A/500
+B: B = A/5,000
+C: B = 5,000A
+D: B = 50,000A
+#67|medium|56|1:56|58s|3:05|key A|table above the question: x|k(x): -1|-9; 1|-1; 4|1
+The table above shows three values of x and their corresponding values of k(x). The function k is defined by k(x) = p(x)/(x + 2), where p is a linear function. What is the x-intercept of the graph of y = p(x) in the xy-plane?
+A: (2, 0)
+B: (3, 0)
+C: (-6, 0)
+D: (-2, 0)
+#68|easy|77|31s|18s|57s|key C
+A candle is 14 inches tall when it is first lit. After 1 hour of burning, the height of the candle is 11 inches. If the height of the candle is modeled by a linear function f, where f(x) is the height, in inches, after x hours, which equation defines f?
+A: f(x) = -3x + 11
+B: f(x) = 3x + 14
+C: f(x) = -3x + 14
+D: f(x) = 11x + 14
+#69|medium|80|23s|14s|38s|key C
+A community theater group sold adult tickets for $15 each and student tickets for $10 each. The equation 15x + 10y = 450 represents this situation, where x is the number of adult tickets sold and y is the number of student tickets sold. Which of the following is the best interpretation of 15x in this context?
+A: The number of adult tickets sold
+B: The number of student tickets sold
+C: The total amount, in dollars, collected from adult ticket sales
+D: The total amount, in dollars, collected from student ticket sales
