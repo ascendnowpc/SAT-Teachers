@@ -1,0 +1,31 @@
+Q139 "Coningsby", not "Conningsby"
+Q140 one table, not two; the 1873 Vienna event was a "World's Fair (Weltausstellung)", not an "Exposition Universelle"
+Q142 "one of the villages": Austen calls Uppercross a village, not a small town
+Q143 "Abyssopelagic" and "Hadalpelagic"; the unit is only in the column heading
+Q145 past tense for finished missions; "Maximum Speed"; Parker Solar Probe 692,000 km/h (December 2024), not 635,300
+Q148 dollar signs and commas in the prices ("1, 400–2,000")
+Q150 "Phillis", and 1773 (when the poem was published), not 1771
+Q154 "(Re)" for empty brackets, a table title, and no "downwards": Reynolds's tube lay flat
+Q155 no colon after "as is evident when", and the missing full stop in choice A
+Q156, Q177 spaces in "D. H. Lawrence" and "Caroline M. S. Kirkland"
+Q157 the Manx tail is the dominant expression and the full tail the recessive one, not the other way round
+Q159 "a mountainous region", not "a mountainous regions"
+Q160, Q178, Q180 capitals and italics in the table made even
+Q163 the unit W/(m · K)
+Q164 small "c" in "court masques"
+Q165, Q166, Q174, Q191, Q192 full stops added where a quotation ended without one
+Q167 "from instrument to instrument"; the table title names thickness, not intensity; "about one third"
+Q168 "perform their jobs well"; "Imperial College London"
+Q170 Miss Kirkman is Hamilton's ally in the story, not his assistant
+Q171 an en dash in the years, "50 kW", and a hyphen in "Iñupiaq-language"
+Q172 "the complementary goal"; "overconsumption"
+Q175 the Colosseum was completed in 80 CE, not 72; the missing blank
+Q179 the story's title is "Life of Ma Parker"
+Q180 indium's density is 7.3, not 22.6
+Q181 "composed", "mid-1970s", "outdoor settings"
+Q183, Q187 accents in "Émile" and "Brontë"
+Q186 "Will threat the rising day", as in the book
+Q187 "ere I reached the bottom of the garden", as in the book
+Q188 "none i' th' world", as in the play; one other character, not a group, speaks to Polixenes in choice C; the missing blank
+Q190 "from the graph", not "from the table"; the missing blank
+Q195 "from regions on the moon"

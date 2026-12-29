@@ -40,7 +40,8 @@ head=f'''-- ====================================================================
 --
 --  WHAT IS LEFT OUT.
 --    * Q1 to Q138 are in 0121.
---    * @@LEFT OUT: fill in before the final build@@
+--    * Q11, Q21, Q31, Q41 and Q52 are still to come: the first four were
+--      not sent, and the passage of Q52 was cut off in its screenshot.
 --
 --  WHAT GOES WHERE (as in 0121).
 --    * passage      the text, with a break after an introduction.
