@@ -1,0 +1,310 @@
+#35|Carbon storage by forest type|medium|75|1:24|57s|2:03|B|fig
+P: Forests may be broadly classified as tropical (hot climates), temperate (warm to moderate climates), and boreal (chillier to subarctic climates). All of these forest types can be instrumental in removing carbon from the environment, though carbon storage becomes most dependent on the belowground biomass of forest trees in relatively cold climates.
+U: carbon storage becomes most dependent on the belowground biomass of forest trees in relatively cold climates.
+S: Which choice most effectively uses information from the graph to support the underlined statement?
+A: Temperate forests store 150 tons of carbon per hectare in belowground biomass, significantly more carbon per hectare than boreal forests store in aboveground biomass.
+B: Boreal forests store more tons of carbon per hectare than is stored by either tropical or temperate forests, with the vast majority stored in belowground biomass.
+C: Tropical forests store relatively little carbon per hectare compared to both boreal forests and temperate forests.
+D: In boreal forests, there is a larger quantity of belowground biomass than exists in tropical forests.
+Y: Boreal forests grow in the coldest climates of the three. Their belowground bar (about 350) is far taller than their aboveground bar (about 40), so nearly all of their carbon is stored below ground. That is what the underlined statement says about cold climates.
+-A: The numbers are right, but this compares belowground storage in one forest type with aboveground storage in another. It does not show that cold forests depend most on belowground biomass.
+-C: This compares total storage only. It says nothing about how much of the carbon is below ground.
+-D: This is true, but it compares only the belowground amounts. It does not show that boreal forests store most of their carbon there.
+#36|Fly ash and oil spills|hard|83|1:22|1:00|1:53|C
+P: Under most circumstances, fly ash would be considered a waste product and an environmental hazard. Fly ash itself results from burning coal in power plants, where this powdery substance accumulates in gas-bearing tubes called flues (the name "fly ash" being a slight distortion of "flue ash"). While fly ash must be disposed of and can contaminate groundwater, this substance holds surprisingly great promise for cleaning up oil spills. Researchers Sudipta Seal and Larry Hench have observed that fly ash can undergo a series of chemical modifications that transform it into a semi-solid substance and give it absorbent properties ideal for absorbing crude oil that has been released into the ocean.
+S: Which piece of information, if true, would best support Seal and Hench's observation about fly ash?
+A: Fly ash particles that have recently been removed from a heated flue are more likely to absorb water than they are to absorb oil.
+B: Particles with large pores are ideal for absorbing crude oil, but untreated fly ash particles have relatively small pores.
+C: Raw fly ash particles can be chemically reconfigured to float on salt water and to retain crude oil from the water's surface.
+D: Fly ash was proposed as a means of absorbing oil as a result of oil spills at sea, but there have been few studies of the ability of fly ash to remove oil from the surface of lakes and ponds.
+Y: Seal and Hench say that chemical changes can make fly ash good at absorbing crude oil in the ocean. Choice C says that chemically changed fly ash floats on salt water and holds crude oil, which matches each part of the observation.
+-A: This is about unmodified fly ash, and it says that the ash prefers water to oil. That does not help the observation.
+-B: This says that untreated fly ash is poorly suited to oil. It does not say that chemical treatment fixes the problem.
+-D: This tells us how the idea arose and what has not been studied. It gives no evidence that modified fly ash absorbs oil.
+#37|The original Luddites|easy|86|59s|38s|1:28|A
+P: Originally, "Luddites" were industrial workers who resisted the popularization of factory technologies in Britain during the 1800s. The word "Luddite" is most often employed as an insult today—one leveled at those who resist the adoption of new technologies. Scholar Andrew Maynard, however, claims that the term possesses a complex history and that the 19th-century Luddites themselves were not completely averse to the use of technology.
+S: Which finding, if true, would most directly support Maynard's claim?
+A: On the whole, Luddites were skilled textile factory workers and were skeptical of the benefits of new technologies, not entirely opposed to technological change.
+B: The original Luddites derived the name of their group from a figure known as Ned Ludd or King Ludd, though it is likely that Ludd himself was imaginary.
+C: The "Luddite" designation was meant to establish solidarity within a group that felt threatened by the power of factory owners.
+D: Luddites preferred to destroy industrial machinery without directly arguing with employers, even though rumors of confrontational methods circulated.
+Y: Maynard claims that the Luddites were not completely against technology. Choice A says the same thing: they doubted the benefits of new machines but were "not entirely opposed" to change.
+-B: This explains where the name came from. It does not tell us what the Luddites thought of technology.
+-C: This is about solidarity against factory owners, not about the Luddites' attitude to technology.
+-D: Destroying machines makes the Luddites look more hostile to technology, not less.
+#38|Varsity and intramural sports|easy|90|37s|24s|54s|A|fig
+P: Colleges and universities normally recruit varsity sports teams, which compete within leagues consisting of multiple schools. Institutions with sufficient athletic facilities also host intramural sports teams that remain on campus and welcome easygoing participation from across the student body. At one large university, the number of varsity athletes (male and female teams combined) outnumbered the intramural participants for ______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: lacrosse.
+B: tennis.
+C: basketball.
+D: squash.
+Y: Lacrosse is the only sport in the table with more varsity athletes (73) than intramural participants (30).
+-B: Tennis had 24 varsity athletes and 414 intramural participants, so intramural players were the larger group.
+-C: Basketball had 30 varsity athletes and 522 intramural participants, so intramural players were the larger group.
+-D: Squash had 33 varsity athletes and 105 intramural participants, so intramural players were the larger group.
+#39|Wages in Renaissance Italy|medium|57|1:31|1:00|2:09|D|fig
+P: As Italian city-states flourished in the Renaissance of the fourteenth to seventeenth centuries, urban workers participated in an economy based on wages (rather than direct exchanges of goods or privileges) as the primary means of compensation for work. This "money economy" resulted in multiple economic classes, but these groups could not be distinguished based on wages alone, since ______
+S: Which completion of the text is best supported by information in the table?
+A: members of the professional class normally earned more than the highest paid elite artisans did.
+B: a silk weaver, one type of skilled artisan, could earn up to 120 florins per year.
+C: an elite artisan such as a master mason would typically earn less than an elite professional such as a cathedral architect, although elite professionals experienced greater variability in yearly income.
+D: both a skilled artisan and an elite professional could earn a yearly income of 120 florins.
+Y: The blank must explain why wages alone could not tell the classes apart. A silk weaver (skilled artisan) earned about 120 florins, and 120 also falls within the cathedral architect's range of about 100 to 400 (elite professional). Two different classes could have the same income.
+-A: The table does not show this. Medici bank staff earned at most 150 florins, while a master mason earned 150 to 200. It would also separate the classes by wage.
+-B: This describes one job in one class. It does not show that two classes overlapped.
+-C: This stresses a difference in pay between two classes, which would help to tell them apart.
+#40|Lowercase music|hard|88|1:18|56s|1:51|C
+P: Lowercase, a genre of experimental music, seeks to reinvent listeners' relationship to seemingly mundane and inconspicuous sounds. Noises resulting from the operations of machinery, from electrical discharge, and from physical movements (breathing, shuffling, and scraping) all become important components of Lowercase compositions. Reviewing this information, a student in a music theory class develops the thesis that many listeners, in the absence of context, find music by Lowercase artists difficult to discern from low-volume noise that is not musical in intent.
+S: Which quotation from a music critic best supports the student's thesis?
+A: "Pioneered by experimental musician Steve Roden, Lowercase remains relatively amorphous as an artistic movement, even though Lowercase music has been in circulation and has resulted in a group album—itself titled Lowercase."
+B: "Arguably, some of the entries in Lowercase music succeed more readily than others in implying that unstructured noise finally has aesthetic appeal."
+C: "When exposed, at random, to audio tracks from the 2025 anthology album Lowercase, even those people versed in experimental music are liable to misidentify the various tracks as ambient noise."
+D: "It is understandable that Lowercase would gain popularity not so much because it is an artistic movement but because some of the works of its practitioners resemble the repetitive, soothing ambient sounds that modern listeners find appealing."
+Y: The thesis is that listeners without context cannot easily tell Lowercase music from ordinary noise. In choice C, people hear tracks "at random" (no context) and mistake them for ambient noise. Even experts do so, which makes the support stronger.
+-A: This is about the history of the movement. It says nothing about what listeners hear.
+-B: This is about whether noise can be beautiful, not about whether listeners confuse the music with noise.
+-D: This says that some works resemble ambient sounds and that people like them. It does not say that listeners fail to recognize them as music.
+#42|How shipworms digest wood|medium|79|1:10|49s|1:38|C
+P: Known largely for their destructive effect on wooden docks, piers, and sailing ships, shipworms digest wood much as termites do—though how this digestion proceeded, for shipworms at least, has long remained mysterious. Termites rely on gut microbes to break down tough wood fibers; now, following their close analysis of shipworm digestion, researchers from the University of Massachusetts Amherst claim that shipworms use a similar mechanism to process ingested fragments of wood.
+S: Which finding, if true, would most effectively support the University of Massachusetts researchers' claim?
+A: Termites and shipworms are the only animals that can ingest and process lignin, a complex polymer that imparts toughness to wood and plant fibers.
+B: Reuben Shipway of the University of Massachusetts describes shipworms as "ecosystem engineers," or animals capable of changing their surrounding environment and its ecological balance; the same description is applicable to termites.
+C: Termites rely on a delicate balance of intestinal microbes to digest wood particles, and shipworms likewise possess intestinal microorganisms that can break down wood fibers.
+D: Shipworms digest wood particles using a specialized organ called a typhlosole, which does not have a clear equivalent among termites.
+Y: The claim is that shipworms digest wood the way termites do, with the help of gut microbes. Choice C says that shipworms also have intestinal microorganisms that break down wood fibers.
+-A: This says that both animals can process lignin. It does not say how they do it, so it does not point to microbes.
+-B: This compares the effects of the two animals on their environment, not their digestion.
+-D: This points to a difference between shipworms and termites, which works against the claim.
+#43|Ethan Frome and nature|medium|69|1:08|45s|1:43|C
+P: Ethan Frome is a 1911 short novel by Edith Wharton. In the novel, Ethan develops a deep affection for Mattie Silver, a young woman who assists him on his farm. Ethan's observations of nature suggest his intense response to Mattie, as when Wharton writes,
+S: Which quotation from Ethan Frome most effectively illustrates the claim?
+A: "The winter morning was as clear as crystal. The sunrise burned red in a pure sky, the shadows on the rim of the wood-lot were darkly blue, and beyond the white and scintillating fields patches of far-off forest hung like smoke."
+B: "[Ethan] fell asleep, and when he woke the chill of the winter dawn was in the room. He felt cold and stiff and hungry, and ashamed of being hungry. He rubbed his eyes and went to the window."
+C: "There was hardly a branch against the sky or a tangle of brambles on the bank in which some bright shred of memory was not caught. Once, in the stillness, the call of a bird in a mountain ash was so like her laughter that [Ethan's] heart tightened and then grew large."
+D: "It seemed to Ethan that his heart was bound with cords which an unseen hand was tightening with every tick of the clock. Twice he opened his lips to speak to Mattie and found no breath."
+Y: The claim needs two things: Ethan observing nature, and a strong response to Mattie. In choice C, a bird's call in a tree sounds so much like "her laughter" that his heart tightens and grows large.
+-A: This describes a winter morning, but Mattie and Ethan's feelings do not appear.
+-B: This is about Ethan being cold, hungry, and ashamed. It has no link to Mattie.
+-D: This shows a strong response to Mattie, but there is no observation of nature.
+#44|Nutley and the sale in The Heir|medium|81|49s|33s|1:15|C
+P: The Heir is a 1922 novel by Vita Sackville-West. In the novel, Nutley has arranged the sale of a house and its surrounding lands; he finds the proceedings pleasing even when his involvement is not directly necessary: ______
+S: Which quotation from The Heir most effectively illustrates the claim?
+A: "It was, [Nutley] thought, a stroke of genius to hold the sale in the house itself—to display the furniture in its own surroundings, instead of in the dreary frame of an auction room."
+B: "People began to filter in. They wandered about, looking at things and consulting their catalogues."
+C: "Nutley might as well have returned to his office since here there was no longer anything for him to do, but he lingered, with the satisfaction of an impresario."
+D: "If the weather held for another two days, it would improve the attendance at the sale. London people would come (Nutley had the sudden idea of running a special). Even now, picnic parties were dotted about."
+Y: Choice C shows both parts of the claim. There was "no longer anything for him to do," so he was not needed, but he stayed "with the satisfaction of an impresario," so he was pleased.
+-A: Nutley is pleased with his plan here, but nothing shows that his involvement is unnecessary.
+-B: This describes the visitors. It says nothing about Nutley.
+-D: Nutley is still making plans for the sale here, so he is involved.
+#45|Frost's grindstone|hard|67|48s|30s|1:17|B
+P: "The Grindstone" is a 1922 poem by Robert Frost. In the text, the speaker admits that, in contemplating a grindstone, he has chosen a topic that seems irrelevant to his own life:
+S: Which quotation from "The Grindstone" most effectively illustrates the claim?
+A: "Having a wheel and four legs of its own / Has never availed the cumbersome grindstone / To get it anywhere that I can see."
+B: "[A]nyway, its standing in the yard / Under a ruinous live apple tree / Has nothing any more to do with me."
+C: "I wondered what machine of ages gone / This represented an improvement on. / For all I knew it may have sharpened spears / And arrowheads itself."
+D: "Not for myself was I so much concerned. / Oh, no!—although, of course, I could have found / A better way to pass the afternoon / Than grinding discord out of a grindstone."
+Y: The claim is that the grindstone seems irrelevant to the speaker's life. In choice B he says that it "Has nothing any more to do with me."
+-A: This says that the grindstone never moves. It does not say how it relates to the speaker's life.
+-C: The speaker wonders about the history of the machine. He does not call it irrelevant to himself.
+-D: The speaker says that he could have spent an afternoon better. He is describing time he spent using the grindstone, not a lack of connection to it.
+#46|Swift's narrator admits a flaw|medium|90|47s|29s|1:12|B
+P: A Tale of a Tub is a 1704 satire by Jonathan Swift. In the text, the narrator acknowledges that some of his writing is flawed, despite his best efforts to write well: ______
+S: Which quotation from A Tale of a Tub most effectively illustrates the claim?
+A: "I have throughout this treatise closely followed the most applauded originals."
+B: "Though I have been hitherto as cautious as I could, upon all occasions, most nicely to follow the rules and methods of writing laid down by the example of our illustrious moderns, yet has the unhappy shortness of my memory led me into an error, from which I must immediately extricate myself."
+C: "I have now with much pains and study conducted the reader to a period where he must expect to hear of great revolutions."
+D: "I hold myself obliged to give as much light as possible into the beauties and excellences of what I am writing, because it is become the fashion and humour most applauded among the first authors of this polite and learned age, when they would correct the ill nature of critical or inform the ignorance of courteous readers."
+Y: Choice B has both parts of the claim. The narrator has been "as cautious as I could" in following the rules of good writing, yet his memory has "led me into an error."
+-A: The narrator says that he has followed good models. He admits no flaw.
+-C: The narrator mentions his hard work, but he admits no flaw.
+-D: The narrator wants to point out the "beauties and excellences" of his writing, which is the opposite of admitting a flaw.
+#47|Steve Urkel on Family Matters|medium|90|1:02|43s|1:26|B|fig
+P: When it premiered, the television comedy Family Matters worked as an ensemble series, depicting the misadventures of the members of the fictional Winslow family. That was the plan: low ratings almost led to the cancellation of the series during its first season. Yet, in the character of Steve Urkel—a quirky yet confident teenage neighbor of the Winslows—the series found its savior. Urkel's winning personality and outlandish physical comedy proved so popular that Urkel was quickly elevated from a minor presence to the show's central character.
+U: Urkel was quickly elevated from a minor presence to the show's central character.
+S: Which choice most effectively uses information from the table to support the underlined statement?
+A: While the number of episodes of Family Matters fluctuated considerably from season to season, Urkel appeared in roughly the same number of episodes per season starting in the show's second season.
+B: After appearing in only half of the episodes during the first season of Family Matters, Urkel appeared in every episode that aired over the next three seasons.
+C: Urkel appeared in all of the episodes in the second and third seasons of Family Matters; the show's fourth season had slightly fewer episodes than either of these two seasons.
+D: Urkel appeared in very few episodes in the second season of Family Matters, but he appeared in all of the episodes for the two subsequent seasons.
+Y: The statement describes a quick rise from a small role to a central one. Choice B shows that change with correct numbers: 11 of 22 episodes in the first season, then every episode in the second, third, and fourth seasons.
+-A: This starts with the second season, so it leaves out Urkel's rise. The number of episodes also did not change much (22 to 25).
+-C: The numbers are right, but there is no first season here, so there is no rise to see.
+-D: This is not accurate. Urkel appeared in all 25 episodes of the second season.
+#48|The Lemming Cycle|medium|44|1:33|1:02|2:15|B|fig
+P: Lemmings (small Arctic rodents) experience a recurring pattern of population growth and decline known as the "Lemming Cycle," a phenomenon that Elizabeth A. Levay, Helen Nasser, and colleagues claim is only partially attributable to environmental factors. Despite the massive fluctuations in lemming numbers during a single Cycle, individual Lemming Cycles are of roughly the same duration. A representative Cycle could last ______
+S: Which completion of the text is best supported by information in the table?
+A: more than four years, with a lemming population density of 10 to 50 lemmings per hectare expected for at least two of those years.
+B: between three and five years, as lemming population densities range from virtually nonexistent to 500 lemmings per hectare.
+C: one to two years, with external factors playing a larger role in decreasing lemming population density than in driving population density increases.
+D: a minimum of one year, though longer Cycles could lead to population densities of more than 500 lemmings per hectare.
+Y: Add the phases: 1 year (increase), 1 year (peak), less than 1 year (decline), and 1 to 2 years (crash). The total is a little over 3 years at the least and just under 5 at the most. Density runs from less than 1 per hectare in the crash to 500 at the peak.
+-A: The increase phase, with 10 to 50 lemmings per hectare, lasts one year, not two.
+-C: One to two years is the length of the crash phase alone, not of the whole Cycle.
+-D: One year is the length of a single phase. The table also gives 500 as the top of the range, not more.
+#49|Atomic and ionic radii|medium|49|1:39|1:05|2:21|C|fig
+P: To form a charged particle, or ion, an atom of a given element will either gain an electron (forming a negatively charged anion) or lose an electron (forming a positively charged cation). The second of these processes normally results in a decrease in atomic radius, as made evident by the fact that ______
+S: Which choice most effectively uses relevant information from the table to complete the statement?
+A: fluorine and chlorine both form anions with nearly double the atomic radius associated with each atom.
+B: the ionic radius for lithium is significantly smaller than the atomic radius for either potassium or fluorine.
+C: the ionic radius of lithium is half the atomic radius for this element, while sodium and potassium exhibit substantial radius decreases when forming ions.
+D: potassium has a relatively large atomic radius that undergoes a considerable change in size when an atom of this element forms an ion.
+Y: "The second of these processes" is losing an electron to form a cation. Lithium, sodium, and potassium all form cations, and each gets smaller: 152 to 76, 186 to 102, and 227 to 138 picometers.
+-A: Fluorine and chlorine gain electrons and form anions. That is the first process, and their radii increase.
+-B: This compares one element's ion with other elements' atoms, so it does not show what happens when an atom loses an electron. It is also wrong about fluorine, whose atomic radius (71) is smaller than 76.
+-D: This mentions only "a considerable change in size." It does not say that the radius decreased, and it covers just one element.
+#50|The Inca road messaging system|medium|53|1:09|42s|1:45|A|fig
+P: To convey messages across vast distances, ancient civilizations constructed long roads that could be traveled by messengers (either on horse or on foot) who would relay news from one to the next. If each runner covered at most 30 kilometers in a day, the available evidence would suggest that the Inca Empire's Qhapaq Ñan road messaging system was reliant on ______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: groups of runners numbering eight or more and coordinating their efforts to transmit messages.
+B: individual runners who would cover the entirety of the road network over the course of several runs.
+C: messengers individually capable of covering 80 kilometers when in a single group.
+D: runners assigned individual ranges each consisting of 240 kilometers of the road.
+Y: The table says that messages on the Inca road could travel about 240 kilometers in a day. If one runner covers at most 30 kilometers, it takes at least 240 ÷ 30 = 8 runners, passing the message along, to go that far.
+-B: The network was 40,000 kilometers long. At 30 kilometers a day, one runner could not cover it in several runs.
+-C: The 80-kilometer figure belongs to Roman messengers, and it is more than the 30 kilometers that one runner covers.
+-D: A single runner covering 30 kilometers a day could not handle 240 kilometers in a day.
+#51|Food needs of crab species|easy|88|1:06|43s|1:38|B|fig
+P: Crab species can have very different required daily food intake, as explained in part by considerable contrasts in mass and body size. Two crab species that could survive on the same daily kilocalorie intake, though, are the ______
+S: Which choice most effectively completes the statement with relevant information from the table?
+A: coconut crab and Japanese spider crab.
+B: coconut crab and Alaskan king crab.
+C: Alaskan king crab and Dungeness crab.
+D: Tasmanian giant crab and Dungeness crab.
+Y: Two species can live on the same intake if their ranges overlap. The coconut crab needs 15–25 kilocalories a day and the Alaskan king crab needs 10–18, so an intake of 15 to 18 would suit both.
+-A: The coconut crab needs at most 25 kilocalories, but the Japanese spider crab needs at least 30.
+-C: The Dungeness crab needs at most 8 kilocalories, but the Alaskan king crab needs at least 10.
+-D: The Dungeness crab needs at most 8 kilocalories, but the Tasmanian giant crab needs at least 20.
+#53|London's Frost Fairs|medium|69|55s|37s|1:22|D|fig
+P: During the period of low global temperatures known as the Little Ice Age (approximately 1300 to 1850 CE), residents of London organized "Frost Fairs" that put the central river of this city, the Thames, to innovative uses. Feasting, games, and sales all took place on the iced-over river, and a spectacle meant to demonstrate the strength of the ice itself occurred in ______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: 1608, the year of the first Frost Fair on record.
+B: 1683, when printing presses were moved onto the ice as part of a Frost Fair.
+C: 1739, the year of a Frost Fair that lasted nine weeks.
+D: 1814, when the last of the Frost Fairs took place.
+Y: The sentence needs the year of a spectacle that showed how strong the ice was. The table says that in 1814, at the final Frost Fair, an elephant was led across the ice "to prove its strength."
+-A: The table lists football games for 1608, not a test of the ice.
+-B: The presses were moved onto the ice to sell souvenir cards, not to show its strength.
+-C: The table lists an ox roast for 1739. It does not say that this was meant to show the strength of the ice.
+#54|Water retention and growth in succulents|medium|65|1:21|57s|1:53|A|fig
+P: Known to grow at slow rates, the plants grouped as "succulents" also exhibit high rates of water retention, in some cases rising as high as 90 to 95 percent of all water absorbed. Given these facts, a student hypothesized that succulents with higher rates of water retention will typically exhibit lower growth rates, with the converse (lower rates of water retention, higher growth rates) holding true for other succulents.
+S: Which choice most effectively uses information from the graph to support the student's hypothesis?
+A: Compared to Species A, Species C had a higher growth rate and a lower rate of water retention.
+B: Species B had a growth rate of over 40 percent, but Species A had a growth rate of under 20 percent.
+C: Species C had a higher rate of water retention than Species B and a lower rate of water retention than Species A.
+D: None of the three succulent species had a water retention rate under 80 percent or a growth rate above 50 percent.
+Y: The hypothesis links two measurements: when water retention is lower, growth is higher. Choice A compares two species on both. Species C retains less water than Species A (about 92 percent against 97) and grows faster (about 26 percent against 18).
+-B: This gives growth rates only, so it cannot show a link with water retention.
+-C: This gives water retention rates only, so it cannot show a link with growth.
+-D: This gives limits for all three species together. It does not show that one rate falls as the other rises.
+#55|Water treatment chemicals|medium|81|1:00|39s|1:28|D|fig
+P: Treating water to make it safe for everyday consumption requires any of a few different substances for the effective removal of contaminants. Some of these substances can serve roughly the same purpose: for instance, ______
+S: Which choice most effectively uses relevant and accurate information from the table to complete the statement?
+A: the combined global production of ammonia and chlorine, in millions of metric tons, is nearly equivalent to the total global production of sulfuric acid.
+B: ammonia and chlorine combine in a process known as chloramination.
+C: sulfuric acid can be useful in adjusting the pH of water, while chlorine can oxidize organic contaminants.
+D: chlorine and sodium hypochlorite can both aid in the disinfection of water.
+Y: The sentence needs an example of two substances with the same purpose. The table lists chlorine as the primary disinfectant and sodium hypochlorite as an alternative to chlorine for disinfection.
+-A: This is about how much of each substance is produced, not about its purpose.
+-B: This says that two substances are used together in one process, not that either one could do the same job.
+-C: This gives two substances with different purposes.
+#56|Widows and other films of its time|easy|60|1:01|41s|1:29|C
+P: For a class on contemporary cinema, a student is writing an analysis of the film Widows, a 2018 crime drama directed by Steve McQueen. The student's central argument is that Widows, though the work of a talented director, resembles other films that were released at roughly the same time.
+S: Which quotation from a film critic would be most relevant to the student's central claim?
+A: "Watching Widows, with its multilayered plot, is more like reading an intricate crime novel than like watching a movie."
+B: "In its combination of suspense and social conscience, Widows resembles the ruminative crime dramas of an earlier generation."
+C: "Within one year, two heist thrillers—Steve McQueen's Widows and Gary Ross's Ocean's Eight—hit theaters. Both featured all-star casts, but only McQueen's was imbued with genius."
+D: "Widows was a refreshing corrective to the crime genre's tendency to assign its starring roles to men: McQueen's female characters command both screentime and psychological interest."
+Y: The argument has two parts: McQueen is talented, and Widows resembles films from about the same time. Choice C covers both. It pairs Widows with another heist thriller of the same year that also had an all-star cast, and it credits McQueen's film with "genius."
+-A: This compares Widows to a novel, not to other films.
+-B: This compares Widows to films of "an earlier generation," not to films of the same time.
+-D: This says that Widows differs from other crime films, which works against the claim.
+#57|Testing two antibiotics|hard|60|2:00|1:22|2:48|B|fig
+P: To determine the extent to which a given treatment inhibits the growth of bacteria, biomedical researchers resort to a test known as the disk diffusion method. A small disk laced with an antibacterial compound will be placed on a base of nutrient agar, a growth medium for a bacterial strain that will then be cultivated in the same dish. The potency of the antibacterial compound is determined by the zone of inhibition (or area where bacteria fail to propagate) around the disk, and the radius of this zone can signal the efficacy of an antibiotic, as in one recent experiment indicating ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: higher vulnerability to penicillin than to ciprofloxacin in the more resistant strain of bacteria.
+B: a greater absolute difference between two strains of bacteria in resistance to penicillin than in resistance to ciprofloxacin.
+C: similar levels of resistance to penicillin and to ciprofloxacin in both strains of bacteria.
+D: complete resistance to penicillin in one strain of bacteria, despite the absence of such resistance to ciprofloxacin in either strain.
+Y: A larger zone means that the antibiotic works better against that strain. For penicillin, the two strains differ by 20 millimeters (26 against 6). For ciprofloxacin, they differ by only 4 (22 against 18). The gap between the strains is much larger for penicillin.
+-A: Strain B is the more resistant strain, and its zone is smaller for penicillin (6) than for ciprofloxacin (18). It is less vulnerable to penicillin, not more.
+-C: Strain B reacts very differently to the two antibiotics (6 against 18), so its resistance to them is not similar.
+-D: Strain B still has a 6-millimeter zone around the penicillin disk. Complete resistance would mean no zone at all.
+#58|Vivian's surroundings in The Crux|medium|77|53s|34s|1:21|A
+P: The Crux is a 1911 novel by Charlotte Perkins Gilman. In the novel, a young woman named Vivian contemplates scenery that she knows well; observing these surroundings makes Vivian feel dissatisfied:
+S: Which quotation from The Crux most effectively illustrates the claim?
+A: "When Vivian reached her own gate she leaned her arms upon it and looked first one way and then the other, down the long, still street. The country was in sight at both ends—the low, monotonous, wooded hills that shut them in. It was all familiar, wearingly familiar."
+B: "Vivian set her lips patiently. She had long since learned how widely she differed from both father and mother, and preferred silence to dispute."
+C: "Here was [Vivian's] mother, busy, responsible, serving creamed codfish and hot biscuit; her father, eating wheezily, and finding fault with the biscuit, also with the codfish; her grandmother, bright-eyed, thin-lipped and silent. Vivian got on well with her grandmother, though neither of them talked much."
+D: "All her life Vivian had longed for more loving, both to give and take; but no one ever imagined it of her, she was so quiet and repressed in manner."
+Y: In choice A, Vivian looks at the street and the hills, which she knows well. The words "monotonous," "shut them in," and "wearingly familiar" show that the view leaves her dissatisfied.
+-B: This is about Vivian's differences with her parents, not about scenery.
+-C: This describes Vivian's family at a meal, not scenery, and it does not say that she is dissatisfied.
+-D: Vivian is dissatisfied here, but with a lack of love. She is not looking at any scenery.
+#59|Planets around white dwarfs|easy|77|57s|38s|1:25|C
+P: When a typical star reaches the final stage of its lifecycle, it collapses to a relatively cold, relatively dim star type known as a "white dwarf." Previously, researchers had assumed white dwarfs would emit too little heat and light to foster life on orbiting planets. A computer simulation by astrophysicist Aomawa Shields and colleagues, though, led to a contrary conclusion: the emitted heat and light of white dwarfs may reach just the right levels to facilitate life.
+S: Which finding, if true, would most directly support the conclusion reached through Shields and colleagues' simulation?
+A: By most estimates, the Milky Way galaxy contains 10 billion white dwarfs.
+B: The stars that collapse to form white dwarfs are much larger and brighter than the Sun currently is.
+C: Rocky planets with surface temperatures comparable to temperatures on Earth have been detected orbiting white dwarfs.
+D: White dwarf stars consist of dense matter that contracts further over time.
+Y: The conclusion is that white dwarfs may give off the right amount of heat and light for life. Finding planets around them with surface temperatures like Earth's would show that white dwarfs can warm a planet enough.
+-A: This tells us how many white dwarfs there are, not whether they can support life.
+-B: This is about the stars before they became white dwarfs.
+-D: This is about what white dwarfs are made of, not about the heat and light they give off.
+#60|Debt to GDP ratios|hard|58|1:49|1:16|2:30|C|fig
+P: A country's debt to GDP (gross domestic product) ratio can be understood as signaling that country's ability to pay back its debts; higher ratios indicate higher risks of defaulting on debt obligations and thus triggering repercussions such as an economic recession or widespread unemployment. For this reason, countries typically seek to cultivate low debt to GDP ratios, with 60% as an ideal level for a democratic country. At recent rates of change, however, this benchmark will continue to elude even those nations that are making progress towards reducing their debt to GDP ratios, with ______
+S: Which choice most effectively completes the statement using relevant information from the table?
+A: the possibility that the ratios for the United States and Italy will be nearly identical at some point in the near future.
+B: the likelihood that Canada's and France's ratios will continue to increase incrementally, yielding a slightly higher ratio for France.
+C: Japan's current rate of decrease unable to bring the country's ratio below 100% at any point in the next two decades.
+D: Italy's likelihood of lowering its ratio outstripping the prospects of other democracies in achieving lower ratios of their own.
+Y: The sentence needs a country that is reducing its ratio but will still miss the 60% goal. Japan's ratio is 237% and falls by 3 points a year. After 20 years it would be about 177%, still far above both 100% and 60%.
+-A: This compares two countries with each other. It does not show a country that is making progress but missing the 60% goal.
+-B: Canada's and France's ratios are rising, so these countries are not making progress.
+-D: This is about Italy doing better than others. It does not show that the 60% goal stays out of reach.
+#61|Washington on optimism and pessimism|medium|91|47s|28s|1:17|A
+P: Character Building is a 1902 book by Booker T. Washington. In the book, Washington argues that neither pure optimism nor pure pessimism can lead to meaningful achievement. Those who hope to make meaningful contributions to society must instead balance positive and negative mindsets:
+S: Which quotation from Character Building most effectively illustrates the claim?
+A: "I think I am right in saying that the persons who accomplish most in this world, those to whom on account of their helpfulness the world looks most for service—those who are most useful in every way—are those who are constantly seeing and appreciating the bright side as well as the dark side of life."
+B: "It is comparatively easy to perform almost any kind of work, but the value of any work is in having it performed so that the desired results may be most speedily reached, and in having the means with which the worker labours arranged so as to meet certain ends."
+C: "You ought to realize that your actions will not affect yourselves alone. In this age it is almost impossible for a man to live for himself alone. On every side our lives touch those of others; their lives touch ours. Even if it were possible to live otherwise, few would wish to."
+D: "A narrow life, a selfish life, is almost sure to be not only unprofitable but unhappy. The happy people and the successful people are those who go out of their way to reach and influence for good as many persons as they can."
+Y: Choice A says that the people who "accomplish most" and are most useful see "the bright side as well as the dark side of life." That is the balance of positive and negative mindsets in the claim.
+-B: This is about doing work efficiently, not about optimism or pessimism.
+-C: This is about how our lives affect other people, not about balancing two mindsets.
+-D: This is about helping others instead of being selfish. It does not mention a balance of positive and negative thinking.
+#62|Liu Venti and Pau Tsu in San Francisco|easy|77|1:00|39s|1:26|D
+P: "Children of Peace" is a 1912 short story by Sui Sin Far. In the story, Liu Venti and Pau Tsu are a young husband and wife who have relocated from China to the United States, a life change that the two immigrants see as both challenging and fulfilling:
+S: Which quotation from "Children of Peace" most effectively illustrates the claim?
+A: "[Liu Venti and Pau Tsu] sat beneath the shade of a cluster of tall young pines forming a perfect bower of greenness and coolness on the slope of Strawberry hill. Their eyes were looking ocean-wards, following a ship nearing the misty horizon. Very serious were their faces and voices."
+B: "That ship, sailing from west to east, carried from each a message to his and her kin—a message which humbly but firmly set forth that [Liu Venti and Pau Tsu] were resolved to act upon their belief and to establish a home in the new country."
+C: "The last little scholar of Pau Tsu's free class for children was pattering out of the front door when Liu Venti softly entered the schoolroom. Pau Tsu was leaning against her desk, looking rather weary. She did not hear her husband's footstep, and when he approached her and placed his hand upon her shoulder she gave a nervous start."
+D: "It was seven years since Liu Venti and Pau Tsu had begun their work in San Francisco's Chinatown; seven years of struggle and hardship, working and waiting, living, learning, fighting, failing, loving—and conquering."
+Y: The claim says that their new life is both challenging and fulfilling. Choice D gives both sides: "struggle and hardship" and "failing," but also "loving—and conquering."
+-A: The couple look serious as they watch a ship. Nothing shows that their new life is hard or rewarding.
+-B: This tells us that they decided to stay. It does not describe what their life is like.
+-C: Pau Tsu looks weary, which hints at difficulty, but nothing shows fulfillment.
+#63|Coral bleaching in three regions|medium|64|1:16|45s|1:55|A|fig
+P: Global heat stress events cause ocean temperatures to rise, leading coral to exhibit bleaching (a loss of beneficial symbiotic algae that results in a whitish color). This state renders coral reefs vulnerable to massive area loss. While indeed concerned about coral bleaching patterns, ecologists who have observed global heat stress events of the past few years have concluded that the severity of bleaching differs from region to region even during a single global event.
+S: Which choice most effectively uses data from the table to support the ecologists' conclusion?
+A: Compared to reefs in Southeast Asia and in the Caribbean, the Great Barrier Reef exhibited a lower bleaching percentage in 1998 and a higher bleaching percentage in 2016.
+B: The Great Barrier Reef, reefs in Southeast Asia, and reefs in the Caribbean all experienced greater percentages of coral bleaching in 2016 than in 1998.
+C: The Great Barrier Reef exhibited a slightly higher percentage of coral bleaching than did reefs in Southeast Asia or the Caribbean in 1998.
+D: Like other reef systems, reefs in Southeast Asia exhibited a percentage of coral bleaching greater than 20 percent in 1998 and greater than 50 percent in 2016.
+Y: The conclusion is that bleaching differs between regions during the same event. Choice A compares the regions within each event: the Great Barrier Reef had the lowest percentage in 1998 (25) and the highest in 2016 (90).
+-B: This compares one event with another. It does not show a difference between regions during a single event.
+-C: This is not accurate. The Great Barrier Reef had the lowest percentage in 1998, not the highest.
+-D: This says what the regions have in common, not how they differ.
+#64|Clothing in ancient Asia|easy|89|36s|24s|58s|C|fig
+P: Garments that survive from various ancient civilizations consist of a primary fabric base decorated with various materials, from ornaments to specialized dyes. For example, clothing makers from China's Han Dynasty used a primary base of ______
+S: Which choice most effectively completes the example with relevant information from the table?
+A: silk fibers, along with bast fiber decorations.
+B: copper wires, with decorations made from either silk or gold leaf.
+C: silk fibers with gold leaf decorations.
+D: dyed cotton, which would then be decorated with bast fibers.
+Y: In the row for Han Dynasty China, the primary fiber base is silk, and the decorative materials include gold leaf.
+-A: Silk is right, but bast fibers are listed as a primary fiber for Kofun Period Japan, not as a decoration in China.
+-B: This reverses the columns. Copper wires were a decoration, and silk was the base.
+-D: Cotton is the base listed for the Indus Valley, and bast fibers are listed for Japan.

@@ -1,0 +1,25 @@
+Damaged questions found in the live Mathematics practice pool. Nothing has been changed; waiting for approval.
+The scans looked for known patterns only, so there may be more.
+
+A. Scrambled numbers in a data list (14). The stored explanation usually gives the original numbers.
+CB-0a99e5bb CB-12dae628 CB-190be2fc CB-1b8e412e CB-35bec412 CB-4b09f783 CB-52f9a246 CB-55cfaf22 CB-66f03086 CB-7760c516 CB-a5b069b4 CB-bfa8a85c (options too) CB-cf2be18d CB-f52123e0
+
+B. Equations I and II garbled or missing (2)
+CB-781c2f6e CB-7bf77c19
+
+C. Letters run together, such as "ab,, and c" (19)
+CB-04887c7b CB-055aafe7 CB-4e18fc5d CB-63c00e2b CB-70f98ab4 CB-7a8cb72a CB-89661424 CB-92f812bb CB-95eeeb5b CB-ad03127d CB-be1b8c74 CB-c1964c11 CB-d3fe472f CB-d964bc26 CB-ea6d05bb CB-efc469c4 CB-f5c3e3b8 CB-fcb78856 CB-ff2c1431
+
+D. Reported earlier (37)
+Garbled scan text: CB-08b7a3f5 CB-0c490cd5 CB-0cb57740 CB-167aff9e CB-179edb12 CB-1c29bfd1 CB-2cdefcb1 CB-4420e500 CB-4e375d1f CB-5252e606 CB-575f1e12 CB-62ec6574 CB-73e1b793 CB-79cf8505 CB-899c6042 CB-9b0a4eae CB-9d9fe1e6 CB-9f934297 CB-a2659088 CB-bb560789 CB-c2e7fa6d CB-c8fb6bcb CB-cee5b352 CB-d0cb49e8 CB-d2047497 CB-f243c383
+Missing sign or doubled letters: CB-45df91ee CB-23dedddd CB-6efcc0a3 CB-84dd43f8
+Actual question missing: CB-23c5d458 CB-b2fe7ab6 CB-9551cd91 CB-f423771c CB-fb866265
+Scrambled order: CB-4dd4efcf
+Missing question mark: CB-79340403
+
+E. Minor, stray "?-" (7)
+CB-34f8cd89 CB-3c8fdc40 CB-74d8b897 CB-7d721177 CB-7ed0d098 CB-9966235e CB-f1c1e971
+
+F. Found while checking the Two-variable data set (1)
+CB-7b52985c: the text stops at "the number of days after January" and leaves out "11, x." (the stored explanation gives it).
+Also CB-fb866265 (group D): OnePrep's twin question shows how it should end: "where a and b are positive constants. Which of the following is closest to the value of b?"

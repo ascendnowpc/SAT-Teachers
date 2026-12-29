@@ -1,0 +1,147 @@
+Our own explanations, Two-variable data: Models and scatterplots Q1-Q30. Y = why the key is right, -X = why X is wrong. Question text is in two_var_raw.txt.
+#1|A
+Y: Find 6 on the time axis, go up to the curve, then read across. The curve is a little above 30 there, and 31 cm is the closest choice.
+-B: 45 cm is the level at 4 hours.
+-C: 65 cm is the level at 2 hours.
+-D: 95 cm is the level at the start, when x = 0.
+#2|C
+Y: The average rate of change is the slope of the line. The line goes from (0, 0) to (10, 50), so the slope is 50/10 = 5 centimeters per week.
+-A: 0.2 is the slope upside down: 10/50 instead of 50/10.
+-B: 1 comes from counting one square up for one square across. Each square up is 5 centimeters, not 1.
+-D: 10 is the number of weeks, not the change in height each week.
+#3|D
+Y: The line starts at about 30 when x = 0, so the constant is 30. It falls to about 10 when x = 8, so the slope is (10 - 30)/8 = -2.5. The equation is y = 30 - 2.5x.
+-A: This line starts at -30, below the x-axis. The line shown starts at 30.
+-B: This line starts at -30 and goes up. The line shown starts at 30 and goes down.
+-C: This line starts at 30 but goes up. The car loses value as it gets older.
+#4|B
+Y: The altitude axis is in thousands of feet, so 3,000 feet is x = 3. The line is at about 50 there, so the predicted temperature is about 50°F.
+-A: The line does not come down to about 30 until about 5,000 feet.
+-C: The line is at about 70 near 1,000 feet.
+-D: 80 is the top of the axis. The line never gets that high.
+#5|D
+Y: The line crosses the y-axis at 40, so the constant is 40. It goes up to 100 at x = 6, so the slope is (100 - 40)/6 = 10. The equation is y = 10x + 40.
+-A: This line crosses the y-axis at -40. The line shown crosses at 40.
+-B: The slope -10 makes the line go down. The line shown goes up.
+-C: This line starts at -40 and goes down, so both signs are wrong.
+#6|C
+Y: The points go down from left to right, so the slope is negative. From (2, 46) to (8, 22), the slope is (22 - 46)/(8 - 2) = -4, which is close to -3.9. Going back from (2, 46) to x = 0 gives a y-value of about 54, which is close to 53.8. So y = -3.9x + 53.8 fits best.
+-A: This line starts at -53.8 and goes down, so every y-value for x > 0 would be negative. The amount of mulch is positive.
+-B: The slope 3.9 makes the line go up, but the points go down.
+-D: This line starts at -53.8 and goes up. The points start near 54 and go down.
+#7|A
+Y: The line meets the y-axis at 45, so the constant is 45. It falls to about 4 at x = 10, so the slope is (4 - 45)/10 = -4.1. The equation is y = 45 - 4.1x.
+-B: This line starts at 45 but goes up. The machine loses value as it ages.
+-C: This line starts at -45 and goes up. The line shown starts at 45 and goes down.
+-D: This line starts at -45, but the line shown starts at 45.
+#8|D
+Y: The line goes up from left to right, so the slope is positive. It crosses the y-axis a little above 2, so the constant is positive. Only y = 1.6x + 2.4 has both.
+-A: Both signs are wrong. This line starts at -2.4 and goes down.
+-B: The slope -1.6 makes the line go down, but the points go up.
+-C: This line crosses the y-axis at -2.4, below the x-axis. The line shown crosses above it.
+#9|A
+Y: In y = a(b)^(x), b is what y is multiplied by each time x goes up by 1. The curve goes from 90 at x = 0 to about 72 at x = 1, and 72/90 = 0.80.
+-B: A value of b greater than 1 would make the curve go up. This curve goes down. 1.25 is 90/72, the ratio upside down.
+-C: 90.00 is the value of a, the height of the curve at x = 0.
+-D: 29.50 is about the y-value at x = 5, not the value of b.
+#10|B
+Y: Find 30 on the weight axis and go up to the line, not to the dot. Each small square is 2 dollars, and the line is 7 squares above 40, at about 54.
+-A: 43 is about the cost of the 22-pound shipment, the first dot on the left.
+-C: The line does not reach 60 until a weight between 32 and 33 pounds.
+-D: 66 is the line's value at 35 pounds.
+#11|A
+Y: First find the line for Supplier A. It starts at 10 and goes up to 50 at x = 20, so the slope is (50 - 10)/20 = 2 and the line is y = 2x + 10. Supplier B's prices are 1.5 times as much, so multiply the whole expression: 1.5(2x + 10) = 3x + 15.
+-B: Only the slope was multiplied by 1.5. The 10 must be multiplied too.
+-C: Only the 10 was multiplied by 1.5. The slope must be multiplied too.
+-D: This is Supplier A's line, not Supplier B's.
+#12|A
+Y: At x = 4, the dot is at about 38 and the line is at about 33. The difference is 38 - 33 = 5.
+-B: 2 is the slope of the line, not the gap between the dot and the line.
+-C: 33 is the value predicted by the line. The question asks for the difference.
+-D: 38 is the value of the data point. The question asks for the difference.
+#13|C
+Y: Every interval is 10 minutes long, so the greatest average rate is where the temperature goes up the most. From 0 to 10 minutes it goes from about 33 to about 56, a rise of about 23 degrees. No other interval has a rise that big.
+-A: From 40 to 50 minutes the temperature goes up only about 2 degrees.
+-B: From 10 to 20 minutes the temperature goes up about 15 degrees, which is less than 23.
+-D: From 50 to 60 minutes the temperature goes up only about 1 degree.
+#14|B
+Y: The line crosses the y-axis at about 4, above the x-axis, so the constant is positive. It goes up from left to right, so the slope is positive. Only y = 4.2 + 1.8x has both.
+-A: Both signs are wrong. This line starts at -4.2 and goes down.
+-C: This line crosses the y-axis at -4.2, below the x-axis. The line shown crosses above it.
+-D: This line goes down, but the line shown goes up.
+#15|B
+Y: Find 4,500 on the weight axis, go up to the line, then read across. The line is a little above 25 there, and 26 mpg is the closest choice.
+-A: 18 mpg is the line's value at 5,500 pounds.
+-C: 22 mpg is about the line's value at 5,000 pounds.
+-D: 30 mpg is about the line's value at 4,000 pounds.
+#16|C
+Y: In y = a(b)^(x), b is what y is multiplied by each time x goes up by 1. The curve goes up, so b is greater than 1. It starts at about 12 and is only about 53 at x = 6, so it grows slowly. Check 1.28: 12(1.28)^(6) is about 53, which matches.
+-A: 12.00 is about the value of a, the height of the curve at x = 0.
+-B: 160.00 is a number on the y-axis. If b were 160, the curve would be far off the graph by x = 1.
+-D: A value of b less than 1 would make the curve go down. This curve goes up.
+#17|D
+Y: The greatest wind speed is the highest point on the graph. That point is above 2014, at 55 miles per hour.
+-A: The point for 2013 is at 45 miles per hour, lower than 2014.
+-B: The point for 2012 is at 15 miles per hour, one of the lowest.
+-C: The point for 2015 is at 30 miles per hour, lower than 2014.
+#18|7.5
+Y: The average rate of change is the change in temperature divided by the change in time. The curve is at 120 when x = 2 and at 150 when x = 6. So the rate is (150 - 120)/(6 - 2) = 30/4 = 7.5 degrees Fahrenheit per minute.
+Common slip: Dividing 30 by 6 gives 5. The time that passed is 6 - 2 = 4 minutes, not 6.
+#19|C
+Y: Pick two points on the line, such as about (0, 1.3) and (6, 8). The slope is (8 - 1.3)/6, which is about 1.1. The closest choice is 1.2.
+-A: 12 is ten times too big. A line with that slope would be almost straight up.
+-B: A negative slope means the line goes down. This line goes up.
+-D: 0.8 is less than 1, so the line would go up less than 1 for each step of 1 to the right. This line goes up by more than 1.
+#20|D
+Y: First find the line for data set A. It starts at 10 and goes up to 30 at x = 10, so the slope is (30 - 10)/10 = 2 and the line is y = 10 + 2x. Every y-coordinate is multiplied by 2.5, so multiply the whole expression: 2.5(10 + 2x) = 25 + 5x.
+-A: Only the slope was multiplied by 2.5. The 10 must be multiplied too.
+-B: Only the 10 was multiplied by 2.5. The slope must be multiplied too.
+-C: This is the line for data set A, not data set B.
+#21|B
+Y: Try some values. At x = 1, 4^(x) = 4 and 6x + 4 = 10, so 4^(x) is smaller. At x = 2, both are 16. At x = 3, 4^(x) = 64 and 6x + 4 = 22, so 4^(x) is bigger. So c = 2: 4^(x) is smaller before x = 2 and bigger after it.
+-A: This is not true at x = 1, where 4 is less than 10.
+-C: This is not true at x = 3, where 64 is greater than 22.
+-D: This has the order the wrong way around. 4^(x) starts smaller and ends bigger.
+#22|6
+Y: The average rate of change is the change in height divided by the change in days. The height is 10 inches at x = 2 and 28 inches at x = 5. So the rate is (28 - 10)/(5 - 2) = 18/3 = 6 inches per day.
+Common slip: 18 is the total growth over the 3 days. Divide it by 3 to get the growth for each day.
+#23|C
+Y: Pick two points on the line that are easy to read, such as (0, 2) and (12, 20). The slope is (20 - 2)/(12 - 0) = 18/12 = 1.5.
+-A: A negative slope means the line goes down. This line goes up.
+-B: With a slope of 2.5, the line would go up 30 between x = 0 and x = 12. It goes up only 18.
+-D: 0.67 is the slope upside down: 12/18 instead of 18/12.
+#24|D
+Y: In y = 2.40x + 32.0, x is the number of years since 1990 and y is the monthly fee. The slope, 2.40, is how much the fee goes up for each 1 year. So the average increase was $2.40 each year.
+-A: 32 is the predicted fee in 1990, when x = 0. It is not an increase.
+-B: 32 is the predicted fee in 1990, not the increase each year.
+-C: $2.40 is the increase for 1 year. The increase for 4 years is 4(2.40) = $9.60.
+#25|C
+Y: The greatest number of houses sold is the highest point on the graph. That point is above 2014, at 550 houses.
+-A: The point for 2017 is at 400, lower than 2014.
+-B: The point for 2018 is at 100, the lowest on the graph.
+-D: The point for 2010 is at 200, lower than 2014.
+#26|C
+Y: The question asks for the statement that is NOT true. The speed goes up from 0 to 10 minutes and from 25 to 30 minutes, which is 15 minutes in all. It goes down from 15 to 25 minutes and from 30 to 40 minutes, which is 20 minutes in all. So the speed was decreasing for longer, and statement C is not true.
+-A: This is true. The highest speed, 20 km/h, is at 30 minutes, and the last fifteen minutes go from 25 to 40.
+-B: This is true. The graph is one straight line going down from 30 to 40 minutes.
+-D: This is true. The graph is flat from 10 to 15 minutes.
+#27|B
+Y: Find 16 on the x-axis and go up to the line, not to the dot. The line is at 60 there.
+-A: 56 is the value of the dot at x = 14.
+-C: 58 is about the value of the dot at x = 16. The question asks for the value on the line.
+-D: 69 is about the value of the dots at x = 19 and x = 20.
+#28|C
+Y: The amount owed goes down by the same $100 every month. A change by the same amount each time makes a linear model. The amount goes down, so the slope is negative.
+-A: A positive slope would mean the student owes more each month. The amount goes down.
+-B: Exponential growth means the amount is multiplied by the same number and gets bigger. Here $100 is subtracted each month.
+-D: Exponential decay means the amount goes down by the same percent each time. Here it goes down by the same number of dollars.
+#29|A
+Y: The line crosses the y-axis between 12.5 and 15, so the constant is 13.5. It goes down from left to right, so the slope is negative. The equation is y = 13.5 - 1.4x.
+-B: This line starts at -13.5, below the x-axis. The line shown starts above it.
+-C: This line starts at -13.5 and goes up, so both signs are wrong.
+-D: This line starts at 13.5 but goes up. The line shown goes down.
+#30|C
+Y: The greatest number of new customers is the highest dot, at about 95 when x = 7. The line is at about 85 when x = 7. The difference is 95 - 85 = 10.
+-A: A difference of 40 would put the line at about 55 when x = 7. It is at about 85.
+-B: A difference of 30 would put the line at about 65 when x = 7. It is at about 85.
+-D: A difference of 20 would put the line at about 75 when x = 7. It is at about 85.

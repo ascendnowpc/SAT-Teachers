@@ -1,0 +1,209 @@
+#179|Ma Parker and the young gentleman|easy|87|23s|12s|44s|A
+P: "Life of Ma Parker" is a 1922 short story by Katherine Mansfield. In the story, Ma Parker is responsible for cleaning the apartment of a young intellectual, whose habits Ma Parker finds unfortunate:
+S: Which quotation from "Life of Ma Parker" most effectively illustrates the claim?
+A: "Even the floor was littered with toast crusts, envelopes, cigarette ends. But Ma Parker bore him no grudge. She pitied the poor young gentleman for having no one to look after him."
+B: "While the water was heating, Ma Parker began sweeping the floor. 'Yes,' she thought, as the broom knocked, 'what with one thing and another I've had my share. I've had a hard life.'"
+C: "Even the neighbours said that of her. Many a time, hobbling home with her fish bag she heard them, waiting at the corner, or leaning over the area railings, say among themselves, 'She's had a hard life, has Ma Parker.'"
+D: "Oh, wasn't there anywhere where [Ma Parker] could hide and keep herself to herself and stay as long as she liked, not disturbing anybody, and nobody worrying her?"
+Y: The claim is about the young man's habits and how Ma Parker feels about them. Choice A shows both: he leaves crusts, envelopes, and cigarette ends on the floor, and she pities him for having no one to look after him.
+-B: This is about Ma Parker's own hard life. It says nothing about the young man's habits.
+-C: This tells what the neighbors say about Ma Parker. The young man is not mentioned.
+-D: This shows that Ma Parker wants a place to be alone. It is about her own sadness, not about how the young man lives.
+#180|Metals for proof casting|medium|52|1:13|45s|1:51|D|fig
+P: A variety of industrial processes employ metals with low melting points. One such process is proof casting, which involves pouring a molten metal into a mold and then removing the metal once it solidifies. Ideal metals for proof casting have low densities (since low-density metals contract as they cool and can thus be removed from molds easily) and will not melt at high ambient temperatures (27 to 37 degrees Celsius). Thus, appropriate metals for proof casting include ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: gallium and indium, although gallium's lower density could make gallium the superior choice.
+B: gallium and tin, although tin's higher melting point could make tin the superior choice.
+C: indium and tin, although indium's higher density could make indium the superior choice.
+D: tin and lead, although tin's lower density could make tin the superior choice.
+Y: A good metal must stay solid at 27 to 37 degrees Celsius, and a lower density is better. Tin (231.9 degrees) and lead (327.5 degrees) both melt far above that range. Tin's density (7.3) is lower than lead's (11.3), so tin could be the better choice.
+-A: Gallium melts at 29.8 degrees Celsius, which is inside the 27-to-37-degree range. It could melt on a hot day, so it is not suitable.
+-B: Tin is suitable, but gallium is not, because it melts at only 29.8 degrees Celsius.
+-C: The passage says that low density is ideal, so a higher density would not make a metal the better choice. The table also does not show indium as denser than tin; both are 7.3.
+#181|Ana Mendieta's Silueta series|hard|61|1:37|1:05|2:17|C
+P: Cuban-American artist Ana Mendieta composed some of her most prominent works in series, though her art cannot be easily situated within traditional galleries. Dating from the mid-1970s, her Silueta (Silhouette) project situated outlines of a female body in natural outdoor settings. Her Rupestrian Sculptures from the early 1980s were also situated outdoors. Without rejecting possible parallels between the Silueta and Rupestrian projects, a student in an art history course claims that the Silueta outlines represent a more autobiographical or personal approach to Mendieta's art.
+S: Which quotation from a scholar who specializes in contemporary art would most directly support the student's claim?
+A: "Sculpture, without losing its raw impact or its reliance on context, is recrafted as intentionally transitory in several of Mendieta's works, with the Rupestrian figures as the most emphatic expression of her tendencies."
+B: "Mendieta's insistence on a form of art that is intentionally short-lived and situational extends from the Silueta to the Rupestrian series: each is meant to be impactful, and neither is meant to last."
+C: "The Rupestrian series is indeed fleeting and figural, but (oddly, for the artist who projected her own outline into the Silueta series) it mostly eschews signs of Mendieta's own presence."
+D: "The human form at its most schematic is at the core of the Silueta constructs, an anticipation of the context-dependent and sometimes cryptic 'sculptures' of the years ahead."
+Y: The student says that the Silueta series is more personal than the Rupestrian series. Choice C makes this same comparison: Mendieta used her own outline in the Silueta series, but the Rupestrian series mostly leaves out signs of her.
+-A: This says that the Rupestrian figures best show her interest in short-lived art. It does not say which series is more personal.
+-B: This describes something that the two series share: neither is meant to last. The student's claim is about a difference between them.
+-D: This says that the Silueta works use a simple human form and look ahead to later works. It does not say that the form is Mendieta's own.
+#182|Asia's largest cities|easy|89|30s|17s|49s|D|fig
+P: Asian cities with populations of roughly 30 million or higher have been experiencing population growth in the recent past. However, population increases are not expected for all cities: for example, ______
+S: Which choice effectively uses relevant information from the table to complete the example?
+A: Jakarta has a population of over 40 million people.
+B: Shanghai and Tokyo are both expected to have decreasing population densities.
+C: New Delhi's population is smaller than Dhaka's population.
+D: Tokyo is projected to have an annual population decrease of 0.2 percent.
+Y: The example must name a city whose population is not expected to grow. Tokyo is the only city in the table with a negative projected growth rate, -0.2 percent a year.
+-A: This matches the table (41.9 million), but it gives Jakarta's current size. Jakarta is projected to grow by 2.1 percent a year.
+-B: Shanghai's population is projected to grow by 1.2 percent a year. The table also gives no projections for density.
+-C: This matches the table (30.2 million and 36.6 million), but it compares current sizes. Both cities are projected to grow.
+#183|Zola's Rougon-Macquart novels|hard|33|1:36|1:02|2:21|B
+P: French novelist Émile Zola composed a cycle of 20 novels between 1871 and 1893. These books were meant to trace the fates of two families, the Rougons and the Macquarts, while providing a comprehensive account of French society in Zola's era. In a paper for a literature course, a student claims that the Rougon-Macquart novels vary in quality and links such variation to differences in subject matter.
+S: Which quotation from a work by a literary critic would most directly support the student's claim?
+A: "The force of Zola's imagination proves so irresistible that a troubled industrial town, a secluded rural village, and a fashionable shopping district all spring to life under his pen."
+B: "It is only when he turns his gaze from the halls of power and towards Paris's most deprived neighborhoods that Zola, somewhat ironically, commands the full richness of his language and acumen."
+C: "The earliest of the novels in the Rougon-Macquart cycle possess a refreshing rawness of expression, yet, by the final few, Zola's methods and diction reach a regrettable rigidity."
+D: "Together, Zola's novels constitute a modern epic of immense though not unprecedented energy, an experiment in social observation that builds, sometimes unsteadily, upon the novelistic projects of the previous generation."
+Y: The claim has two parts: the quality of the novels varies, and the subject matter is the reason. Choice B has both. Zola writes at his best only when his subject is the poorest parts of Paris, not the world of the powerful.
+-A: This names three different subjects but says that Zola does all of them well. It shows no difference in quality.
+-C: This is a tempting choice because it does describe a change in quality. However, it links the change to time (early novels and late novels), not to subject matter.
+-D: This judges the novels as a group and compares them with earlier writers' work. It does not link quality to subject matter.
+#184|Nubia and Egyptian culture|medium|66|50s|27s|1:26|A
+P: Nubia (also known as Kush) was a civilization located in parts of what are now the nations of Egypt and Sudan. From roughly the ninth century B.C.E. until the first few centuries C.E., Nubian culture experienced waves of "Egyptianization" that involved the absorption of political and cultural influences from Egypt's dynastic empire to the north. Some scholars have linked more pronounced "Egyptianization" to periods when Nubia, as a military and commercial power, was significantly weaker than the Egyptian empire.
+S: Which finding, if true, would most directly challenge the scholars' claim about "Egyptianization" in Nubia?
+A: Around 800 B.C.E., a powerful Nubian army began pushing north into Egypt, as Nubia dominated new areas while progressively absorbing Egyptian customs.
+B: Nubia's "Egyptianization" was complicated by Assyrian conquests of Nubia, which led Nubia to absorb a mixture of Egyptian and Assyrian religious and cultural conventions.
+C: From roughly 500 to 100 B.C.E., with relatively few Egyptian invasions of its territory, Nubia reversed its previous trend towards Egyptianization.
+D: Nubia's writing system, with its distinct letter-like characters, does not clearly resemble the picture-based hieroglyphic writing favored by Egyptians.
+Y: The scholars say that Nubia took in more Egyptian culture when it was weaker than Egypt. Choice A describes the opposite: Nubia was strong enough to push into Egypt, and it was absorbing more Egyptian customs at that same time.
+-B: This adds a second influence, Assyria. It does not show that Nubia took in Egyptian culture while it was stronger than Egypt.
+-C: This fits the scholars' claim. When Egypt put less pressure on Nubia, Nubia became less Egyptian.
+-D: This is one way in which the two cultures were different. It says nothing about how strong Nubia was at the time.
+#185|Wilcox on love's disappearance|medium|73|52s|30s|1:29|C
+P: "Songs from the Turret" is an 1897 poem cycle by Ella Wheeler Wilcox. In the text, one of Wilcox's narrators claims that the disappearance of love is a cause of considerable sorrow:
+S: Which quotation from "Songs from the Turret" most effectively illustrates the claim?
+A: "Some day, some beauteous day, / Joy will come back again. / Sorrow must fly away."
+B: "No splendor rests on any mountain height, / No scene spreads fair, and beauteous, to the sight."
+C: "Love lends to life its grandeur and its might, / Love goes, and leaves behind it gloom and blight."
+D: "Love is the source of all supreme delight, / Love is the bitter fountain of despair."
+Y: The claim says that losing love causes great sorrow. Choice C shows the cause and the effect together: "Love goes," and what it leaves behind is "gloom and blight."
+-A: This looks forward to joy coming back. It does not mention love or its loss.
+-B: This describes a view that has lost its beauty. It does not say that the loss of love is the cause.
+-D: This is a tempting choice because it links love with despair. However, it says that love itself brings both delight and despair, not that despair comes when love disappears.
+#186|Betham's "Human Pleasure or Pain"|hard|80|51s|32s|1:17|B
+P: "Human Pleasure or Pain" is a 1797 poem by Matilda Betham. In the poem, Betham's narrator surveys a landscape and anticipates that troubling conditions will improve: ______
+S: Which quotation from "Human Pleasure or Pain" most effectively illustrates the claim?
+A: "Loud beats the rain! The hollow groan / Of rushing winds I hear, / That with a deep and sullen moan, / Pass slowly by the ear."
+B: "There will, at some far-distant spot, / A streak of light appear, / Or, when the sullen vapours break, / The ether will be clear."
+C: "If the sun illumes the east, / And sheds his gladsome ray, / Some boding mist, or passing cloud / Will threat the rising day."
+D: "The heart rejoicing in the view, / And dancing with delight, / Oft feels the touch of palsied fear, / And sinks at thought of night."
+Y: The claim says that bad conditions are expected to get better. In choice B, the narrator predicts that "a streak of light" will appear and that the sky will be "clear" once the "sullen vapours break."
+-A: This describes the storm as it is now. It gives no sign that the weather will improve.
+-C: This shows the opposite change: the day starts sunny, and then mist or cloud threatens it.
+-D: This also moves from good to bad: a happy heart becomes afraid when it thinks of night.
+#187|Lockwood on Heathcliff|hard|85|54s|33s|1:23|B
+P: Wuthering Heights is an 1847 novel by Emily Brontë. In the novel, a narrator named Lockwood encounters Heathcliff, a wealthy and mysterious man, and is confident that he understands aspects of his new acquaintance's personality:
+S: Which quotation from Wuthering Heights most effectively illustrates the claim?
+A: "Wuthering Heights is the name of Mr. Heathcliff's dwelling. 'Wuthering' being a significant provincial adjective, descriptive of the atmospheric tumult to which its station is exposed in stormy weather."
+B: "Possibly, some people might suspect [Heathcliff] of a degree of under-bred pride; I have a sympathetic chord within that tells me it is nothing of the sort: I know, by instinct, his reserve springs from an aversion to showy displays of feeling."
+C: "I'm running on too fast: I bestow my own attributes over-liberally on him. Mr. Heathcliff may have entirely dissimilar reasons for keeping his hand out of the way when he meets a would-be acquaintance, to those which actuate me."
+D: "My landlord [Heathcliff] halloed for me to stop ere I reached the bottom of the garden, and offered to accompany me across the moor. It was well he did, for the whole hill-back was one billowy, white ocean."
+Y: The claim says that Lockwood is sure he understands Heathcliff's personality. In choice B, he says "I know, by instinct" and explains why Heathcliff is so reserved.
+-A: This explains the name of Heathcliff's house. It says nothing about his personality.
+-C: This shows the opposite of confidence. Lockwood admits that he may be wrong and that Heathcliff may have quite different reasons.
+-D: This describes something that Heathcliff did and the snow on the moor. Lockwood does not claim to understand Heathcliff's character.
+#188|Polixenes in The Winter's Tale|hard|77|52s|32s|1:19|A
+P: The Winter's Tale is a circa 1611 play by William Shakespeare. In the play, Polixenes, the king of Bohemia, finds that he is confronted with doubt, as is evident when ______
+S: Which quotation from The Winter's Tale most effectively illustrates the claim?
+A: he muses to another character that "I am question'd by my fears, of what may chance / Or breed upon our absence."
+B: he urges another character to "Press me not, beseech you, so, / There is no tongue that moves, none, none i' th' world."
+C: another character questions him and he asserts that "we knew not / The doctrine of ill-doing, nor dream'd / That any did."
+D: his observations turn to another character, leading him to tell this companion that "Your chang'd complexions are to me a mirror / Which shows me mine chang'd too."
+Y: Doubt means being unsure or worried about what is true or what will happen. In choice A, Polixenes says that his "fears" question him about what may happen while he is away from home.
+-B: Here he firmly asks someone to stop pressing him. He sounds certain, not doubtful.
+-C: Here he remembers a time of innocence, when he and a friend knew nothing about doing wrong. He states this as a fact and shows no doubt.
+-D: Here he notices that another person's face has changed and that his own has changed too. He is describing what he sees, not saying that he is unsure.
+#189|The manorial system|easy|85|42s|24s|1:11|A|fig
+P: During the Middle Ages, economic life in Europe centered on the so-called manorial system. Farming, trade, and regional culture centered on a central manor estate, with members of the aristocracy holding considerable political authority. However, most people who lived under the manorial system ______
+S: Which choice most effectively completes the statement with relevant information from the table?
+A: were classified as serfs.
+B: enjoyed judicial authority due to their status as free tenants.
+C: could be categorized as free tenants.
+D: paid rent in cash but did not enjoy aristocratic privileges.
+Y: The blank must be true of most people. The table shows that serfs made up 60-70% of the population, which is more than half.
+-B: The table gives judicial authority to the aristocracy, not to free tenants. Free tenants were also only 10-15% of the population.
+-C: Free tenants were only 10-15% of the population, so this was not true of most people.
+-D: This describes free tenants, who paid rent in cash. They were only 10-15% of the population.
+#190|Marigolds, basil, and parsley|medium|79|59s|35s|1:39|C|fig
+P: A botanist wanted to evaluate whether cultivating a combination of basil plants (which mainly deter plant-eating pests) and parsley plants (which mainly attract pollinators) could yield the same results as cultivating only marigolds, which both attract pollinators and repel pests. Such a combination indeed proved to be viable, since the botanist discovered that ______
+S: Which choice most effectively uses information from the graph to complete the statement?
+A: a relatively large number of parsley plants would be likely to attract pests, but a relatively large number of basil plants would repel both pests and pollinators.
+B: growing 10 basil plants and 20 parsley plants attracted nearly as many pollinator insects as growing marigolds only.
+C: growing 15 basil plants and 15 parsley plants resulted in nearly the same number of visits, for both pests and pollinators, as growing marigolds alone.
+D: growing 15 or more parsley plants in a combination of basil plants and parsley plants would attract nearly 300 pollinators.
+Y: The combination must give the same results as marigolds for both pests and pollinators. With 15 basil and 15 parsley plants, there were about 60 pests and 275 pollinators. For marigolds, there were just under 60 pests and about 290 pollinators, so the results are very close.
+-A: This describes the two uneven mixes. It does not show that any mix works as well as marigolds.
+-B: This mix brought about 220 pollinators, well below the marigolds' 290 or so. It also brought more than twice as many pests, about 125.
+-D: This is not true of every such mix: with 20 parsley plants, there were only about 220 pollinators. It also leaves out pests.
+#191|Doubt in "Crossing Brooklyn Ferry"|hard|84|47s|31s|1:12|C
+P: "Crossing Brooklyn Ferry" is a poem by Walt Whitman. In this text, Whitman occasionally deviates from a celebratory tone to express personal doubts.
+S: Which choice from "Crossing Brooklyn Ferry" best illustrates this claim?
+A: "It avails not, time nor place—distance avails not, / I am with you, you men and women of a generation, or ever so many generations hence."
+B: "These and all else were to me the same as they are to you, / I loved well those cities, loved well the stately and rapid river."
+C: "The best I had done seem'd to me blank and suspicious, / My great thoughts as I supposed them, were they not in reality meagre?"
+D: "Sound out, voices of young men! loudly and musically call me by my nighest name! / Live, old life! play the part that looks back on the actor or actress!"
+Y: The claim is about personal doubts. In choice C, the speaker questions his own work and ideas: his best seemed "blank and suspicious," and he asks whether his "great thoughts" were really "meagre."
+-A: This is confident. The speaker says that time and distance cannot separate him from his readers.
+-B: This expresses love for the cities and the river. It is warm and shows no doubt.
+-D: This is an excited call for the young men to shout and for life to go on. The tone is celebratory.
+#192|Shelley's "The Cloud"|hard|89|45s|29s|1:07|A
+P: Percy Bysshe Shelley's early 1800s poem "The Cloud" is narrated from the perspective of a cloud itself. As presented in the poem, this cloud is a beneficial force closely connected to other aspects of nature:
+S: Which quotation from "The Cloud" most effectively illustrates the claim?
+A: "I bring fresh showers for the thirsting flowers, / From the seas and the streams; / I bear light shade for the leaves when laid / In their noonday dreams."
+B: "I wield the flail of the lashing hail, / And whiten the green plains under, / And then again I dissolve it in rain, / And laugh as I pass in thunder."
+C: "I sift the snow on the mountains below, / And their great pines groan aghast; / And all the night 'tis my pillow white, / While I sleep in the arms of the blast."
+D: "That orbèd maiden with white fire laden, / Whom mortals call the Moon, / Glides glimmering o'er my fleece-like floor, / By the midnight breezes strewn."
+Y: The claim has two parts: the cloud helps, and it is connected to the rest of nature. In choice A, it brings rain to thirsty flowers and shade to leaves, and the water comes from "the seas and the streams."
+-B: This connects the cloud to nature, but it shows the cloud beating the plains with hail and laughing. That is forceful, not helpful.
+-C: Here the cloud drops snow, and the pine trees "groan aghast." This does not show the cloud doing good.
+-D: This describes the moon passing over the cloud. The cloud does nothing to help anything.
+#193|Doctor Reefy in "Paper Pills"|medium|72|1:06|41s|1:42|B
+P: "Paper Pills" is a 1919 short story by Sherwood Anderson. In the story, Anderson depicts Dr. Reefy, a man whose complexities are overlooked by the other residents of the small town of Winesburg:
+S: Which quotation from "Paper Pills" most effectively illustrates the claim?
+A: "He smoked a cob pipe and after his wife's death sat all day in his empty office close by a window that was covered with cobwebs. He never opened the window. Once on a hot day in August he tried but found it stuck fast and after that he forgot all about it."
+B: "Winesburg had forgotten the old man, but in Doctor Reefy there were the seeds of something very fine. Alone in his musty office in the Heffner Block above the Paris Dry Goods Company's store, he worked ceaselessly, building up something that he himself destroyed."
+C: "The story of Doctor Reefy and his courtship of the tall dark girl who became his wife and left her money to him is a very curious story. It is delicious, like the twisted little apples that grow in the orchards of Winesburg."
+D: "One by one the mind of Doctor Reefy had made the thoughts. Out of many of them he formed a truth that arose gigantic in his mind. The truth clouded the world."
+Y: The claim has two parts: Dr. Reefy is complex, and the town does not notice. Choice B has both: "Winesburg had forgotten the old man," but he had "the seeds of something very fine" and kept building up and destroying his work.
+-A: This shows Dr. Reefy sitting alone in his office. It does not show his complexity or what the town thinks of him.
+-C: This calls the story of his marriage curious and delicious. It does not say that the town overlooks him.
+-D: This shows that his mind is complex, but it does not say that other people fail to notice.
+#194|Julie Mehretu's paintings|easy|97|45s|26s|1:20|A|fig
+P: Abstract artist Julie Mehretu's defining works include large wall-mounted canvases featuring dynamic, fragmentary shapes. Four of these canvases—Empirical Construction, Istanbul; Stadia II; Zero Canyon; and Everywhen—stand out for their considerable proportions, and the largest of these four is ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: Empirical Construction, Istanbul.
+B: Stadia II.
+C: Zero Canyon.
+D: Everywhen.
+Y: To find the largest canvas, multiply width by height. Empirical Construction, Istanbul is 15 by 10 feet, or 150 square feet, which is the largest area in the table.
+-B: Stadia II is 12 by 9 feet, or 108 square feet. This is less than 150.
+-C: Zero Canyon is 7 by 10 feet, or 70 square feet. It is the smallest of the four.
+-D: Everywhen is 10 by 10 feet, or 100 square feet. This is less than 150.
+#195|Electron beams from Hyperion|hard|62|1:35|1:03|2:15|D
+P: When NASA's Cassini spacecraft flew relatively close to Hyperion, one of Saturn's moons, in 2005, an electron beam reached the Cassini vessel. Readings from the occurrence indicate that Hyperion itself is subject to electrostatic buildup: incoming radiation from the Sun and plasma (highly ionized gas) from the vicinity of Saturn itself combine to create static charges on Hyperion's surface. Researchers have since proposed that a sufficient accumulation of energy from these outside sources eventually leads to the presence of electrostatic charges that move outward from Hyperion itself once a critical concentration of electrostatic force is reached.
+S: Which finding, if true, would most directly contradict the explanation proposed by the researchers?
+A: The electron beam that emanated from Hyperion in 2005 was not sufficiently powerful to damage the Cassini spacecraft.
+B: The Cassini spacecraft is one of the very few vessels to fly near Hyperion in the recent past.
+C: Hyperion's surface contains numerous icy patches that might facilitate the expulsion of electrons from regions on the moon.
+D: Hyperion emits electron beams from areas that are low in plasma content and receive small amounts of sunlight.
+Y: The researchers say that sunlight and plasma build up a charge on Hyperion until the charge moves outward. Choice D says that beams come from areas with little of either. If so, the buildup from these two sources could not explain the beams.
+-A: This is about how strong the 2005 beam was. A weak beam could still come from a buildup of charge.
+-B: This tells how many spacecraft have flown near Hyperion. It does not say anything about what causes the beams.
+-C: This suggests that ice may help electrons leave the surface. It fits with the idea that charges move outward from Hyperion.
+#196|Earth's biomass|easy|75|40s|26s|1:01|A
+P: Earth's total biomass, or composite mass of organisms, can be understood in terms of three separate types of global environments: terrestrial (land-based), marine (water-based), and subsurface (within and below the ground). Biomass in any given environment will include single-celled organisms such as bacteria and archaea as well as more sizable multicellular organisms such as fungi, plants, and animals, leading one student to claim that large animals constitute most of Earth's current biomass.
+S: Which finding, if true, would most directly weaken the student's claim?
+A: At present, plants constitute roughly 80% of Earth's biomass.
+B: Bacteria account for a small percentage of Earth's biomass.
+C: Millions of years ago, large animals made up a larger percentage of Earth's biomass than they do at present.
+D: Most of Earth's biomass can be found on land.
+Y: The student says that large animals make up most of the biomass today. If plants make up about 80%, only about 20% is left for everything else, so large animals cannot be more than half.
+-B: This rules out bacteria as the largest group. Large animals could still make up most of the biomass.
+-C: This compares the past with today. Even if the share of large animals has fallen, it could still be more than half.
+-D: This tells where the biomass is, not which organisms it comes from. Many large animals live on land.
+#197|The Content Productivity Index|hard|63|1:35|59s|2:23|C|fig
+P: For the evaluation of desired outcomes in the dissemination of Internet-based content, analysts of trends in mass media resort to a metric—the Content Productivity Index (CPI)—that can quantify the outcomes attained by individuals and corporations (page views, shared media, conversions of clicks to sales) for a country as a whole. Yet, rather than understanding a CPI as a proxy for a country's percent of global web content creation or global Internet exposure, users of this metric must construe it as an independent benchmark, as demonstrated by the fact that ______
+S: Which choice most effectively uses information from the table to complete the statement?
+A: English speakers constitute a high percentage of Internet users, produce a high percentage of all Internet content, and earn a high CPI rating, yet the number of English speakers is only slightly higher than the number of Mandarin speakers.
+B: Spanish speakers produce a higher percentage of Internet content than is produced by speakers of either Arabic or Mandarin, a fact that explains the relatively high CPI rating for Spanish.
+C: the CPI rating for Spanish is higher than for Mandarin, even though Spanish-speaking Internet users produce a lower percentage of Internet content than Mandarin-speaking users do and are less numerous than Chinese Internet users.
+D: English carries an especially high CPI rating, though Spanish, which is spoken by considerably fewer people worldwide, carries a surprisingly high CPI rating for a less prevalent language.
+Y: The blank must show that the CPI does not simply follow a language's share of web content or of Internet users. Spanish has a lower share than Mandarin in both (4.0 and 4.6 percent of content; 7.9 and 23.0 percent of users), but its CPI is higher: Medium, not Low.
+-A: For English, the CPI, the share of users, and the share of content are all high. This would suggest that the three go together, not that the CPI is independent.
+-B: This does not match the table. Spanish has 4.0 percent of web content, which is less than Mandarin's 4.6 percent.
+-D: This compares the CPI with the number of speakers. The passage is about the share of web content and of Internet users, and the CPI for Spanish is only Medium.
