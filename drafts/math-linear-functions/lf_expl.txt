@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q140. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q156. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -645,3 +645,81 @@ Y: Find 30 on the x-axis, go up to the line, and read across to the y-axis. The 
 -A: 120 is where the line starts, when x = 0.
 -B: The line is at 200 when x = 20.
 -D: The line is at 320 when x = 50.
+#141|D
+Y: Put x = 9 into the function. f(9) = 4(9) + 7 = 36 + 7 = 43.
+-A: 11 is 4 + 7. The 4 has to be multiplied by 9 first.
+-B: This is the value of f(-9), not f(9).
+-C: 29 is 36 - 7. The function adds 7.
+#142|A
+Y: The y-intercept is the point where the graph crosses the y-axis, so its x-coordinate is 0. The line crosses the y-axis at 3, halfway between 2 and 4, so the y-intercept is (0, 3).
+-B: (0, 0) is where the two axes meet. The line does not pass through it.
+-C: The line crosses the y-axis one grid line above 2.
+-D: The sign is wrong. The line crosses the y-axis above the x-axis, so the y-coordinate is positive.
+#143|C
+Y: f(21) = (21 + 9)/5 = 30/5 = 6, and f(6) = (6 + 9)/5 = 15/5 = 3. So f(21) - f(6) = 6 - 3 = 3.
+-A: 1/5 is how much f(x) goes up when x goes up by 1. From 6 to 21, x goes up by 15.
+-B: 1 is how much f(x) goes up when x goes up by 5. From 6 to 21, x goes up by 15.
+-D: 21/5 is only 21 divided by 5. It leaves out the 9 and does not subtract f(6).
+#144|D
+Y: Put x = -3 into the function. g(-3) = -4(-3) + 9 = 12 + 9 = 21. A negative number times a negative number is positive, so -4(-3) = 12.
+-A: The sign is wrong. Both 12 and 9 are positive, so the answer is positive.
+-B: 3 is 12 - 9. The function adds 9.
+-C: This is the value of g(3), not g(-3). It comes from using -12 instead of 12.
+#145|D
+Y: When x = 0, f(x) = 9, so the constant is 9. Each time x goes up by 1, f(x) goes up by 6, so the slope is 6. The equation is f(x) = 6x + 9.
+-A: With x = 0, this gives 15, not 9.
+-B: With x = 1, this gives 24, not 15. 15 is the value of f(1), not the slope.
+-C: This has the slope and the constant the wrong way round. With x = 0, it gives 6, not 9.
+#146|A
+Y: Each pound costs 4.25 dollars, so x pounds cost 4.25 times x dollars. The function is c(x) = 4.25x.
+-B: This adds the price to the number of pounds. With this function, 2 pounds would cost 6.25 dollars instead of 8.50 dollars.
+-C: This subtracts the price from the number of pounds, so 1 pound would have a negative cost.
+-D: This divides by the price. With this function, 4.25 pounds would cost only 1 dollar.
+#147|C
+Y: Each time x goes up by 1, f(x) goes up by 24, so a = 24. When x = 6, f(x) = 0, so 24(6) + b = 0 and b = -144. Then a + b = 24 - 144 = -120. This is also the value of f(1).
+-A: -168 is b - a. The question asks for a + b.
+-B: -96 is 2a + b, which is the value of f(2).
+-D: -144 is the value of b alone. The value of a still has to be added.
+#148|A
+Y: In 2000, t = 0 and the population is 5 thousand, so the constant is 5. From 2000 to 2019 is 19 years, and the population fell by 5 - 2.3 = 2.7 thousand. The slope is -2.7/19 = -27/190, so f(t) = -(27/190)t + 5.
+-B: The slope is positive, so the population would go up. It also uses 2.3, the population in 2019, instead of the drop of 2.7.
+-C: The slope is positive, so the population would go up. It dropped.
+-D: This uses 2.3, the population in 2019, instead of the drop of 2.7. It would give 2.7 thousand in 2019, not 2.3 thousand.
+#149|D
+Y: From x = -2 to x = 2, x goes up by 4 and g(x) goes down by 16, so the slope is -16/4 = -4. From x = 2 to x = 4, x goes up by 2, so g(x) goes down by 8. g(4) = -3 - 8 = -11.
+-A: -7 is the value of g(3). It takes away 4 only once.
+-B: -15 is the value of g(5), which is in the table.
+-C: -13 is halfway between g(4) and g(5), so it is the value at x = 4.5.
+#150|D
+Y: The slope is (5 - (-3))/(2 - (-4)) = 8/6 = 4/3. Put in the point (2, 5): 5 = (4/3)(2) + b, so b = 5 - 8/3 = 7/3. The function is f(x) = (4/3)x + 7/3. Check the other point: (4/3)(-4) + 7/3 = -9/3 = -3.
+-A: The slope is upside down: 3/4 instead of 4/3. With x = 2, this gives 1/2, not 5.
+-B: The slope has the wrong sign. The line goes up from (-4, -3) to (2, 5). With x = 2, this gives 1/3, not 5.
+-C: This works for (2, 5), but with x = -4 it gives -1, not -3.
+#151|B
+Y: Put x = 7 into the function. f(7) = (1/5)(7 + 13) = (1/5)(20) = 4.
+-A: 100 is 5 times 20. Multiplying by 1/5 means dividing by 5.
+-C: 20 is only 7 + 13. It still has to be multiplied by 1/5.
+-D: 25 is 20 + 5. The function multiplies 20 by 1/5.
+#152|D
+Y: The line passes through (0, 0), so nothing is added at the end. It also passes through (1, 4), so the machine pumps 4 gallons each minute. The equation is v = 4t. Check another point: 4(5) = 20, and the graph shows (5, 20).
+-A: With t = 0, this gives 4 gallons, but the line starts at 0.
+-B: The slope is upside down. With t = 4, this gives 1 gallon, but the graph shows 16.
+-C: With t = 0, this gives 4 gallons, but the line starts at 0. It also goes up by only 1 gallon each minute.
+#153|B
+Y: Put x = -8 into the function. h(-8) = 3(-8) + 11 = -24 + 11 = -13.
+-A: This is the value of h(8), not h(-8). It comes from using 24 instead of -24.
+-C: This is the value of x that makes h(x) equal to -8. The question asks for the value of h(x) when x is -8.
+-D: -35 is -24 - 11. The function adds 11.
+#154|2650
+Y: The charge for 40 guests is 1050 dollars, so 40k + 250 = 1050. Then 40k = 800 and k = 20. For 120 guests, C(120) = 20(120) + 250 = 2400 + 250 = 2650.
+Common slip: 120 is 3 times 40, but the total charge is not 3 times 1050 (3150). Only the 800 dollars for the guests is multiplied by 3. The 250 dollars is charged once.
+#155|C
+Y: In h(x) = mx + b, m is the slope and b is the value of h(x) when x = 0. The slope is -16, and the graph passes through (0, 25), so b = 25. The equation is h(x) = -16x + 25.
+-A: The slope has the wrong sign. It must be -16.
+-B: This has the slope and the constant the wrong way round. With x = 0, it gives -16, not 25.
+-D: The constant has the wrong sign. With x = 0, it gives -25, not 25.
+#156|B
+Y: The deck has x square feet, and it gets 4 coats, so the sealant must cover 4x square feet in all. Each can covers 280 square feet, so C = 4x/280 = x/70. Check: 1 can covers 280 square feet, which is 4 coats of a 70-square-foot deck, and 70/70 = 1.
+-A: This multiplies 280 by 4 and then by x. The area must be divided by 280, because one can covers many square feet.
+-C: This multiplies the area by 280 instead of dividing, and it leaves out the 4 coats.
+-D: This is the number of cans for only 1 coat.

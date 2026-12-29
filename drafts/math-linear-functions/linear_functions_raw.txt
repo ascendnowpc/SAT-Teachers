@@ -809,3 +809,99 @@ A: 120
 B: 200
 C: 240
 D: 320
+#141|easy|97|11s|8s|17s|key D
+The function f is defined by f(x) = 4x + 7. What is the value of f(9)?
+A: 11
+B: -29
+C: 29
+D: 43
+#142|easy|97|11s|8s|17s|key A|graph above the question: straight line y = (1/2)x + 3 from about x = -2.6 to 11.7, through (0, 3), (2, 4); x axis labelled 2-10, y axis labelled 2-10, grid every 1. OnePrep's line is slightly too steep on the right (about 8.2 at x = 10, not 8) and covers the label 2; redraw exactly
+The graph of the linear function h is shown, where y = h(x). What is the y-intercept of the graph of h?
+A: (0, 3)
+B: (0, 0)
+C: (0, 2)
+D: (0, -3)
+#143|medium|97|28s|19s|44s|key C
+The function f is defined by f(x) = (x + 9)/5.
+
+For the function f defined above, what is the value of f(21) - f(6)?
+A: 1/5
+B: 1
+C: 3
+D: 21/5
+#144|easy|93|12s|8s|20s|key D
+The function g is defined by g(x) = -4x + 9. What is the value of g(-3)?
+A: -21
+B: 3
+C: -3
+D: 21
+#145|easy|91|21s|14s|34s|key D|table above the question: x|f(x): 0|9; 1|15; 2|21
+For the linear function f, the table shows three values of x and their corresponding values of f(x). Which equation defines f(x)?
+A: f(x) = 6x + 15
+B: f(x) = 15x + 9
+C: f(x) = 9x + 6
+D: f(x) = 6x + 9
+#146|easy|96|18s|11s|33s|key A
+At a local farmer's market, organic strawberries are sold at a price of 4.25 dollars per pound. Which function c models the total cost, in dollars, to purchase x pounds of strawberries at this price?
+A: c(x) = 4.25x
+B: c(x) = x + 4.25
+C: c(x) = x - 4.25
+D: c(x) = x/4.25
+#147|hard|93|43s|31s|1:08|key C|table above the question: x|f(x): 4|-48; 5|-24; 6|0
+For the linear function f, the table shows three values of x and their corresponding values of f(x). Function f is defined by f(x) = ax + b, where a and b are constants. What is the value of a + b?
+A: -168
+B: -96
+C: -120
+D: -144
+#148|hard|82|1:27|58s|2:20|key A
+The population of an endangered bird species in a protected forest dropped from 5 thousand in 2000 to 2.3 thousand in 2019. Assuming that the population decreased at a constant rate, which of the following linear functions f best models the population, in thousands, t years after the year 2000?
+A: f(t) = -(27/190)t + 5
+B: f(t) = (23/190)t + 5
+C: f(t) = (27/190)t + 5
+D: f(t) = -(23/190)t + 5
+#149|medium|89|47s|30s|1:20|key D|table above the question: x|g(x): -2|13; 2|-3; 5|-15
+Some values of the linear function g are shown in the table above. What is the value of g(4)?
+A: -7
+B: -15
+C: -13
+D: -11
+#150|medium|93|35s|22s|59s|key D
+In the xy-plane, the points (-4, -3) and (2, 5) lie on the graph of which of the following linear functions?
+A: f(x) = (3/4)x - 1
+B: f(x) = -(4/3)x + 3
+C: f(x) = x + 3
+D: f(x) = (4/3)x + 7/3
+#151|easy|98|14s|9s|24s|key B
+The function f is defined by f(x) = (1/5)(x + 13). What is the value of f(7)?
+A: 100
+B: 4
+C: 20
+D: 25
+#152|medium|81|29s|17s|50s|key D|graph above the question: straight line v = 4t from (0, 0) to (5, 20), dots at (1, 4), (2, 8), (3, 12), (4, 16), (5, 20); x axis "Time (minutes)" 1-5, y axis "Volume (gallons)" 4-20 by 4, grid every 0.5 minute and 2 gallons, O at the origin. OnePrep names the axes x and y although the question uses t and v; label them t and v when redrawing
+The graph above displays the total volume of water v, in gallons, pumped by a machine t minutes after it starts working. Which of the following equations correctly relates v and t?
+A: v = 4t + 4
+B: v = (1/4)t
+C: v = t + 4
+D: v = 4t
+#153|easy|96|12s|9s|19s|key B
+The function h is defined by h(x) = 3x + 11. What is the value of h(-8)?
+A: 35
+B: -13
+C: -19/3
+D: -35
+#154|medium|83|1:12|46s|1:52|key 2650|typed-in answer, no choices
+C(x) = kx + 250
+
+A banquet hall's total charge C(x), in dollars, to host an event for x guests is given by the function above, where k is a constant and x > 0. The total charge to host 40 guests is $1050. What is the total charge, in dollars, to host 120 guests?
+#155|easy|87|15s|9s|28s|key C
+For the linear function h, the graph of y = h(x) in the xy-plane has a slope of -16 and passes through the point (0, 25). Which equation defines h?
+A: h(x) = 16x + 25
+B: h(x) = 25x - 16
+C: h(x) = -16x + 25
+D: h(x) = -16x - 25
+#156|hard|66|40s|20s|1:14|key B
+One can of wood sealant covers 280 square feet of a deck surface. A deck has a total area of x square feet. Which equation represents the total number of cans C needed to seal the deck with 4 coats?
+A: C = 1,120x
+B: C = x/70
+C: C = 280x
+D: C = x/280

@@ -140,4 +140,37 @@ assert [c for c,(m,b) in o.items() if all(m*x+b==y for x,y in ((2,8),(4,20),(6,3
 assert 19+7*int(key['138'])==110 and 110-19==91
 assert int(Q['139'][key['139']])==80*3 and 80*4==320 and 80+3==83
 assert int(Q['140'][key['140']])==4*30+120 and [4*x+120 for x in (0,20,50)]==[120,200,320]
+# Q141-Q145
+f=lambda x:4*x+7
+assert int(Q['141'][key['141']])==f(9)==43 and f(-9)==-29 and 36-7==29 and 4+7==11
+h=lambda x:F(x,2)+3
+assert [c for c,o in Q['142'].items() if pt(o)==(0,h(0))]==[key['142']] and h(2)==4 and h(-2)==2
+f=lambda x:F(x+9,5)
+assert F(Q['143'][key['143']])==f(21)-f(6)==3 and f(1)-f(0)==F(1,5) and f(5)-f(0)==1
+g=lambda x:-4*x+9
+assert int(Q['144'][key['144']])==g(-3)==21 and g(3)==-3 and 12-9==3
+o={'A':(6,15),'B':(15,9),'C':(9,6),'D':(6,9)}
+assert all(Q['145'][c]=='f(x) = %dx + %d'%v for c,v in o.items()) and [c for c,(m,b) in o.items() if all(m*x+b==y for x,y in ((0,9),(1,15),(2,21)))]==[key['145']] and 15+9==24
+# Q146-Q152
+assert Q['146'][key['146']]=='c(x) = 4.25x' and F('4.25')*2==F('8.5') and 2+F('4.25')==F('6.25')
+f=lambda x:24*x-144
+assert [f(x) for x in (4,5,6)]==[-48,-24,0] and int(Q['147'][key['147']])==24-144==f(1)==-120 and f(2)==-96 and -144-24==-168
+o={'A':F(-27,190),'B':F(23,190),'C':F(27,190),'D':F(-23,190)}
+assert all(Q['148'][c]=='f(t) = %s(%d/190)t + 5'%('-' if m<0 else '',abs(m.numerator)) for c,m in o.items()) and [c for c,m in o.items() if m*19+5==F('2.3')]==[key['148']] and o['D']*19+5==F('2.7')
+g=lambda x:-4*x+5
+assert [g(x) for x in (-2,2,5)]==[13,-3,-15] and int(Q['149'][key['149']])==g(4)==-11 and g(3)==-7 and g(F(9,2))==-13
+o={'A':(F(3,4),-1),'B':(F(-4,3),3),'C':(1,3),'D':(F(4,3),F(7,3))}
+assert [c for c,(m,b) in o.items() if m*-4+b==-3 and m*2+b==5]==[key['150']] and o['A'][0]*2-1==F(1,2) and o['B'][0]*2+3==F(1,3) and -4+3==-1 and Q['150']['D']=='f(x) = (4/3)x + 7/3'
+assert int(Q['151'][key['151']])==F(7+13,5)==4
+o={'A':(4,4),'B':(F(1,4),0),'C':(1,4),'D':(4,0)}
+assert [c for c,(m,b) in o.items() if all(m*x+b==4*x for x in range(6))]==[key['152']] and Q['152']['D']=='v = 4t'
+# Q153-Q156
+h=lambda x:3*x+11
+assert int(Q['153'][key['153']])==h(-8)==-13 and h(8)==35 and h(F(-19,3))==-8 and -24-11==-35
+k=F(1050-250,40)
+assert k==20 and k*120+250==F(key['154'])==2650 and 3*1050==3150
+o={'A':(16,25),'B':(25,-16),'C':(-16,25),'D':(-16,-25)}
+assert all(Q['155'][c]=='h(x) = %dx %s %d'%(m,'+' if b>0 else '-',abs(b)) for c,(m,b) in o.items()) and [c for c,v in o.items() if v==(-16,25)]==[key['155']]
+o={'A':1120,'B':F(1,70),'C':280,'D':F(1,280)}
+assert [c for c,m in o.items() if m==F(4,280)]==[key['156']] and Q['156']['B']=='C = x/70' and 280*4==1120
 print('ok',len(ex))
