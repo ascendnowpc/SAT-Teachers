@@ -51,7 +51,7 @@ A: C(h) = 45h + 20
 B: C(h) = 45h + 155
 C: C(h) = 5h + 140
 D: C(h) = 225h - 520
-#9|INFO NOT SENT YET (difficulty, accuracy, times)|key C
+#9|easy|95|26s|17s|43s|key C
 A tool rental shop charges a flat fee of $20 plus $15 per hour to rent a power washer.
 [new paragraph]
 The total cost C, in dollars, for renting the power washer for t hours is given by the function C(t) = 15t + 20. What is the total cost, in dollars, for a rental that lasts 6 hours?
@@ -59,3 +59,39 @@ A: 41
 B: 90
 C: 110
 D: 210
+#10|easy|85|1:00|37s|1:39|key B
+A drainage pump operates continuously from 11:50 a.m. to 12:10 p.m. During this interval, the volume of water in a tank, in gallons, is modeled by V(t) = -15t + 250, where t is the number of minutes after noon. Negative values of t represent times before noon. Based on the model, what was the volume of water in the tank 6 minutes before noon?
+A: 235
+B: 340
+C: 229
+D: 244
+#11|easy|94|44s|31s|1:07|key B
+A professional photographer charges a session fee of 350 dollars plus an additional charge for each edited photo. The total cost P(x), in dollars, for a session with 24 edited photos is given by the function P(x) = 24x + 350, where x is the price per edited photo, in dollars. What is the total cost for a session with 24 edited photos if the price per edited photo is 125 dollars?
+A: $3,000
+B: $3,350
+C: $8,525
+D: $2,650
+#12|easy|95|22s|15s|34s|key C
+C = 45 + 15x
+[new paragraph]
+The equation above models the total cost C, in dollars, of a monthly gym membership after x months, which includes a one-time joining fee. According to the model, what is the total cost, in dollars, of the membership after 5 months?
+A: 60
+B: 75
+C: 120
+D: 300
+#13|easy|68|38s|22s|1:07|key B
+A technician is monitoring the fuel level of a backup power generator. The function f(x) = -1.2x + 30 models the amount of fuel, in gallons, remaining in the generator after it has been running for x hours. Which statement is the best interpretation of the y-intercept of the graph of y = f(x) in the xy-plane in this context?
+A: The generator consumes fuel at a rate of approximately 1.2 gallons per hour.
+B: The generator had approximately 30 gallons of fuel when it began running.
+C: The generator had approximately 1.2 gallons of fuel when it began running.
+D: The generator consumes fuel at a rate of approximately 30 gallons per hour.
+#14|easy|97|21s|14s|33s|key C
+A technician at a computer repair shop charges customers a total of y dollars for a repair that takes x hours. The technician uses the equation y = 85x to determine the total charge. Based on this equation, what is the total charge, in dollars, for a repair that takes 3 hours?
+A: 85
+B: 88
+C: 255
+D: 340
+#15|medium|74|1:41|1:05|2:37|key 165|typed-in answer, no choices
+A delivery service calculates the fee D(w), in dollars, for a package weighing w pounds using the function D(w) = k(w + 5) + 3w, where k is a constant.
+[new paragraph]
+If the delivery fee for a 10-pound package is 120, what is the delivery fee, in dollars, for a 15-pound package?
