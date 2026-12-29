@@ -1067,3 +1067,51 @@ A: -2
 B: 41
 C: 11
 D: 3
+#184|easy|88|33s|20s|54s|key A
+On January 1, 2020, the monthly promotional rate for a high-speed internet package was $60.00. The rate is scheduled to increase by $3.50 on the first day of the year for the next 3 years. Which of the following functions best models the monthly rate, in dollars, x years after January 1, 2020, where x ∈ {1, 2, 3}?
+A: f(x) = 60.00 + 3.50x
+B: f(x) = 60.00x + 3.50
+C: f(x) = 60.00 - 3.50x
+D: f(x) = 60.00x - 3.50
+#185|easy|90|33s|21s|55s|key 150|typed-in answer, no choices
+A robotics team is selling t-shirts for a fundraiser. They use the function P(x) = 12x - 450 to determine their profit P(x), in dollars, for selling x t-shirts. In order to earn a profit of $1,350, how many t-shirts must they sell?
+#186|easy|98|14s|9s|28s|key A|graph above the question: straight line y = 0.05x from (0, 0) to about (550, 27.5); x axis "Temperature (K)" labelled 100 to 500 by 100, y axis "Pressure (atm)" labelled 5 to 25 by 5. OnePrep's grid has three squares for every 100 K and a line every 2.5 atm; redraw with a line every 50 K and every 2.5 atm.
+Helium is placed inside a container with a constant volume. The graph shows the estimated pressure y, in atmospheres (atm), of the helium when its temperature is x kelvins.
+
+What is the estimated pressure of the helium, in atm, when the temperature is 300 kelvins?
+A: 15
+B: 300
+C: 20
+D: 10
+#187|easy|94|27s|15s|48s|key B
+The altitude, y, of a weather balloon was 250 feet (ft) when it began recording data and increased at an average rate of 15 ft per second for the first 30 seconds of its ascent. Which equation best represents this situation, where x is the number of seconds after the balloon began recording and y is the altitude, in ft, of the balloon?
+A: y = 250x + 250
+B: y = 15x + 250
+C: y = 250x
+D: y = 15x + 15
+#188|hard|93|44s|31s|1:08|key A|table above the question, laid out in two rows: x: -5, -3, -1, 1; f(x): 9, 15, 21, 27
+The table above shows some values of x and their corresponding values f(x) for the linear function f. What is the x-intercept of the graph of y = f(x) in the xy-plane?
+A: (-8, 0)
+B: (-24, 0)
+C: (3, 0)
+D: (8, 0)
+#189|medium|92|35s|24s|57s|key D|table above the question: x, h(x): 5, 18; 6, 24; 7, 30; 8, 36. FIX: closed the gap in "value of b ?"
+For the linear function h, the table shows four values of x and their corresponding values of h(x). The function can be written as h(x) = mx + b, where m and b are constants. What is the value of b?
+A: 18
+B: 30
+C: 6
+D: -12
+#190|easy|90|16s|9s|29s|key D
+The function f is defined by f(x) = (1/4)x - 5. What is the y-intercept of the graph of y = f(x) in the xy-plane?
+A: (-5, 0)
+B: (1/4, 0)
+C: (0, 1/4)
+D: (0, -5)
+#191|medium|89|16s|9s|32s|key C
+f(x) = -2.5x + 60
+
+The function f models the volume of water, in liters, remaining in a tank after draining for x minutes. According to the model, how many liters of water are drained from the tank each minute?
+A: 24
+B: 0.4
+C: 2.5
+D: 60

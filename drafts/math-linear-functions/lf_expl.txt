@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q183. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q191. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -848,3 +848,41 @@ Y: f(5) = 5 + 8 = 13, so 2f(5) = 26. g(5) = 3(5) = 15. Then 2f(5) - g(5) = 26 - 
 -A: -2 is 13 - 15. f(5) has to be multiplied by 2 first.
 -B: 41 is 26 + 15. g(5) has to be subtracted, not added.
 -D: 3 is 2(5) + 8 - 15. The 2 has to multiply all of f(5), which is 13, not only the 5.
+#184|A
+Y: The rate starts at $60.00 and goes up by $3.50 each year. After x years it has gone up by 3.50x, so f(x) = 60.00 + 3.50x. For example, after 1 year the rate is $63.50.
+-B: This swaps the two numbers. It adds $60.00 every year to a starting rate of $3.50.
+-C: This makes the rate go down by $3.50 each year. The rate goes up.
+-D: This adds $60.00 every year and starts at -$3.50. The rate starts at $60.00 and goes up by $3.50 each year.
+#185|150
+Y: Set the profit equal to 1,350: 12x - 450 = 1,350. Add 450 to both sides to get 12x = 1,800. Divide by 12 to get x = 150.
+Common slip: 75 comes from subtracting 450 instead of adding it: 1,350 - 450 = 900, and 900 ÷ 12 = 75.
+#186|A
+Y: Find 300 on the temperature axis and go up to the line. The line is at 15 on the pressure axis, so the estimated pressure is 15 atm.
+-B: 300 is the temperature given in the question, not the pressure.
+-C: 20 atm is the pressure at 400 kelvins.
+-D: 10 atm is the pressure at 200 kelvins.
+#187|B
+Y: The altitude starts at 250 ft and goes up 15 ft each second. After x seconds the balloon has gone up 15x ft, so y = 15x + 250.
+-A: This makes the balloon rise 250 ft each second. 250 ft is the starting altitude; the rate is 15 ft per second.
+-C: This makes the balloon start at 0 ft and rise 250 ft each second.
+-D: This has the correct rate, but it starts the balloon at 15 ft instead of 250 ft.
+#188|A
+Y: Each time x goes up by 2, f(x) goes up by 6, so the slope is 6/2 = 3. Use the point (1, 27): 27 = 3(1) + b, so b = 24 and f(x) = 3x + 24. At the x-intercept, f(x) = 0. So 3x + 24 = 0, which gives x = -8. The x-intercept is (-8, 0).
+-B: -24 comes from 3x = -24 without dividing by 3.
+-C: 3 is the slope of the line, not the x-intercept.
+-D: This has the wrong sign. At x = 8, f(x) is 3(8) + 24 = 48, not 0.
+#189|D
+Y: Each time x goes up by 1, h(x) goes up by 6, so m = 6. Use the point (5, 18): 18 = 6(5) + b, so 18 = 30 + b and b = -12.
+-A: 18 is h(5), the first value in the table. b is the value of h(x) when x = 0.
+-B: 30 is 6(5), which is also h(7). It still has to be subtracted from 18 to get b.
+-C: 6 is m, the slope, not b.
+#190|D
+Y: The y-intercept is where x = 0. f(0) = (1/4)(0) - 5 = -5, so the y-intercept is (0, -5).
+-A: This puts -5 in the x place. At the y-intercept, x is 0 and y is -5.
+-B: 1/4 is the slope, not an intercept, and a y-intercept has x = 0.
+-C: This uses the slope, 1/4, as the y-value. The y-value at x = 0 is -5.
+#191|C
+Y: Each time x goes up by 1, f(x) changes by -2.5. So the tank loses 2.5 liters of water each minute.
+-A: 24 is the number of minutes the tank takes to empty: 60 ÷ 2.5 = 24.
+-B: 0.4 is 1 ÷ 2.5, the number of minutes it takes to drain 1 liter.
+-D: 60 is the number of liters in the tank at the start, when x = 0.

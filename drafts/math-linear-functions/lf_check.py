@@ -216,4 +216,19 @@ assert g(int(Q['181'][key['181']]))==9 and g(60)==12 and g(36)==6
 assert int(Q['182'][key['182']])==60*7-10 and 420+10==430
 f=lambda x:x+8
 assert int(Q['183'][key['183']])==2*f(5)-15==11 and f(5)-15==-2 and 2*f(5)+15==41 and 2*5+8-15==3
+# Q184-Q191
+o={'A':lambda x:60+F(7,2)*x,'B':lambda x:60*x+F(7,2),'C':lambda x:60-F(7,2)*x,'D':lambda x:60*x-F(7,2)}
+assert [c for c in o if all(o[c](x)==60+F(7,2)*x for x in (1,2,3))]==[key['184']]
+assert 12*int(key['185'])-450==1350 and F(1350-450,12)==75
+p=lambda x:F(x,20)
+assert int(Q['186'][key['186']])==p(300)==15 and p(400)==20 and p(200)==10
+o={'A':(250,250),'B':(15,250),'C':(250,0),'D':(15,15)}
+assert [c for c in o if o[c]==(15,250)]==[key['187']]
+f=lambda x:3*x+24
+assert [f(x) for x in (-5,-3,-1,1)]==[9,15,21,27] and f(-8)==0 and Q['188'][key['188']]=='(-8, 0)' and f(8)==48
+h=lambda x:6*x-12
+assert [h(x) for x in (5,6,7,8)]==[18,24,30,36] and int(Q['189'][key['189']])==h(0)==-12
+assert F(1,4)*0-5==-5 and Q['190'][key['190']]=='(0, -5)'
+f=lambda x:-F(5,2)*x+60
+assert F(Q['191'][key['191']])==f(0)-f(1)==F(5,2) and f(24)==0 and 1/F(5,2)==F(2,5)
 print('ok',len(ex))
