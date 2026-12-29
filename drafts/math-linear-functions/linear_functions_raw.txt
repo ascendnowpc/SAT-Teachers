@@ -408,3 +408,83 @@ A: The number of adult tickets sold
 B: The number of student tickets sold
 C: The total amount, in dollars, collected from adult ticket sales
 D: The total amount, in dollars, collected from student ticket sales
+#70|medium|34|1:13|43s|1:58|key B
+A freelance consultant charges $120 per hour for the first 10 hours of work on a project and $180 for each additional hour worked. Which function f gives the total amount, in dollars, the consultant charges for a project that takes x hours, where x ≥ 10?
+A: f(x) = 180x + 1200
+B: f(x) = 180x - 600
+C: f(x) = 300x - 1800
+D: f(x) = 180x + 120
+#71|medium|39|38s|22s|1:06|key A
+A local courier service charges $12.00 for the first mile of a delivery and $2.50 for each additional mile. Which of the following functions represents the total cost C(m), in dollars, for a delivery that is m miles long, where m is a positive integer?
+A: C(m) = 2.50m + 9.50
+B: C(m) = 2.50m + 12.00
+C: C(m) = 12.00m + 2.50
+D: C(m) = 12.00m - 9.50
+#72|medium|62|55s|31s|1:29|key A
+The weight W(x), in pounds, of a certain specialized storage container is defined as 45 less than 12 times the number of iron rods, x, placed inside it. If y = W(x) is graphed in the xy-plane, what is the best interpretation of the x-intercept of the graph?
+A: When W(x) = 0, the number of iron rods is 3.75.
+B: When there are 0 iron rods, W(x) = -45.
+C: The weight of the container increases by 1 pound for every 12 rods added.
+D: For each increase of 1 in the number of iron rods, W(x) increases by 12.
+#73|hard|67|1:22|49s|2:25|key 11.5|typed-in answer, no choices; OnePrep also accepts 23/2, 11.50, 46/4
+In the xy-plane, the graph of linear function f passes through the points (1, 5) and (2, 3). If the function g is defined by g(x) = f(x - 8), what is the x-coordinate of the x-intercept of the graph of g?
+#74|medium|56|1:15|38s|2:10|key A
+A cloud storage service charges a base fee of 40 dollars per month, which includes the first 50 gigabytes (GB) of data storage. For each GB of data used beyond the first 50 GB, there is a constant additional charge per GB. The total monthly cost for using 120 GB of data is 75 dollars. Which of the following functions f gives the total monthly cost, in dollars, for using x GB of data, where x ≥ 50?
+A: f(x) = 0.5x + 15
+B: f(x) = 0.5x + 40
+C: f(x) = 0.625x
+D: f(x) = 0.5x + 65
+#75|easy|96|19s|12s|33s|key C
+The function f is defined by f(x) = 14x. For what value of x does f(x) = 56?
+A: 42
+B: 70
+C: 4
+D: 14
+#76|easy|95|25s|15s|44s|key B
+f(x) = 8x + k
+
+For the linear function f, k is a constant and f(5) = 43. What is the value of k?
+A: 5
+B: 3
+C: 8
+D: 35
+#77|easy|89|50s|32s|1:27|key C
+Liam deposits 120 dollars in an investment fund at the end of each week. At the beginning of the 1st week of a year there was 1,500 dollars in that fund. How much money, in dollars, will be in the fund at the end of the 8th week of that year?
+A: 1,620
+B: 540
+C: 2,460
+D: 1,628
+#78|easy|89|21s|12s|36s|key C
+A specialized cleaning service charges a one-time base fee of 55 dollars for a visit, plus an additional 35 dollars for each room cleaned. Which equation represents this situation, where P is the total price in dollars the service charges if x rooms are cleaned?
+A: P = 55x + 35
+B: P = 35x
+C: P = 35x + 55
+D: P = 90x
+#79|easy|92|38s|25s|1:01|key C
+The total cost g(x), in dollars, to rent an apartment for 24 months from a particular landlord is given by g(x) = 24x + 2,500, where x is the monthly rent, in dollars. What is the total cost to rent an apartment when the monthly rent is $600?
+A: $14,400
+B: $38,500
+C: $16,900
+D: $15,900
+#80|hard|56|1:01|35s|1:44|key D
+A piano tuner charges $150 for the first hour of tuning plus an hourly fee for each additional hour. The total cost for 4 hours of tuning is $390. Which function f gives the total cost, in dollars, for x hours of tuning, where x ≥ 1?
+A: f(x) = 150x
+B: f(x) = 150x + 80
+C: f(x) = 80x + 150
+D: f(x) = 80x + 70
+#81|easy|82|54s|32s|1:36|key C|FIX: closed the gap in "a + b ?"
+The function k is defined by k(x) = 5x - 35. The graph of y = k(x) in the xy-plane has an x-intercept at (a, 0) and a y-intercept at (0, b), where a and b are constants. What is the value of a + b?
+A: 7
+B: 42
+C: -28
+D: 35
+#82|medium|80|1:44|1:01|2:45|key A
+A business analyst modeled the monthly sales S of a certain product as a linear function of the advertising budget A. The sales were 12,000 units when the advertising budget was 30,000 dollars per month, and the sales were 8,000 units when the advertising budget was 50,000 dollars per month. Based on the model, what are the sales, in units, when the advertising budget is 45,000 dollars per month?
+A: 9,000
+B: 9,500
+C: 10,500
+D: 10,000
+#83|hard|84|1:02|39s|1:44|key 28.5|typed-in answer, no choices; OnePrep also accepts 57/2. TABLE above the text: x | y ; -4 | 46 ; 5 | 10
+The table shows two values of x and their corresponding values of y. The graph of the linear equation representing this relationship passes through the point (3/8, k).
+
+What is the value of k?

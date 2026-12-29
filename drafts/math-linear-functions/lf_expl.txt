@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q69. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q83. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -324,3 +324,69 @@ Y: Each adult ticket costs 15 dollars and x is the number of adult tickets. Pric
 -A: The number of adult tickets is x, not 15x.
 -B: The number of student tickets is y.
 -D: The amount from student tickets is 10y.
+#70|B
+Y: The first 10 hours cost 120(10) = 1,200 dollars. The hours after that number x - 10, and each one costs 180 dollars. So f(x) = 1,200 + 180(x - 10) = 1,200 + 180x - 1,800 = 180x - 600.
+-A: This charges 180 for all x hours and then adds the 1,200 for the first 10 hours again. For 10 hours it gives 3,000 dollars, not 1,200.
+-C: 300 comes from adding 120 and 180. Each additional hour costs 180, not 300.
+-D: This adds 120 only once and charges 180 for every hour. For 10 hours it gives 1,920 dollars, not 1,200.
+#71|A
+Y: The first mile costs 12.00 dollars. The miles after that number m - 1, and each one costs 2.50 dollars. So C(m) = 12.00 + 2.50(m - 1) = 12.00 + 2.50m - 2.50 = 2.50m + 9.50.
+-B: This charges for the first mile twice. For 1 mile it gives 14.50 dollars, not 12.00.
+-C: This charges 12.00 for every mile. Only the first mile costs 12.00.
+-D: For 1 mile this gives 2.50 dollars, not 12.00. It also charges 12.00 for each additional mile.
+#72|A
+Y: The weight is 45 less than 12 times x, so W(x) = 12x - 45. The x-intercept is where y = 0, so W(x) = 0. Then 12x = 45 and x = 3.75. So when W(x) = 0, the number of iron rods is 3.75.
+-B: This is true, but it describes the y-intercept, where x = 0.
+-C: This is the wrong way around. The weight increases by 12 pounds for each rod added.
+-D: This is true, but it describes the slope, not the x-intercept.
+#73|11.5
+Y: The slope of f is (3 - 5)/(2 - 1) = -2, so f(x) = -2x + b. Put in (1, 5): -2 + b = 5, so b = 7 and f(x) = -2x + 7. This equals 0 when x = 3.5. The graph of g(x) = f(x - 8) is the graph of f moved 8 units to the right, so its x-intercept is at 3.5 + 8 = 11.5.
+Common slip: -4.5 comes from moving the graph 8 units to the left. Replacing x with x - 8 moves it to the right.
+#74|A
+Y: Using 120 GB is 120 - 50 = 70 GB beyond the first 50 GB. The extra cost is 75 - 40 = 35 dollars, so each extra GB costs 35/70 = 0.5 dollar. Then f(x) = 40 + 0.5(x - 50) = 40 + 0.5x - 25 = 0.5x + 15.
+-B: This charges 0.5 dollar for every GB, but the first 50 GB are included in the base fee. For 50 GB it gives 65 dollars, not 40.
+-C: 0.625 is 75/120. It spreads the whole cost over all 120 GB and ignores the base fee. For 50 GB it gives 31.25 dollars, not 40.
+-D: This adds 25 to the base fee, but the 25 must be subtracted. For 120 GB it gives 125 dollars, not 75.
+#75|C
+Y: f(x) = 56 means 14x = 56. Divide both sides by 14: x = 4.
+-A: 42 comes from 56 - 14. The 14 is multiplied by x, so divide by 14.
+-B: 70 comes from 56 + 14. Divide 56 by 14 to find x.
+-D: 14 is the number multiplied by x. When x = 14, f(x) = 14(14) = 196, not 56.
+#76|B
+Y: f(5) = 43 means that when x = 5, the value is 43. So 8(5) + k = 43. That is 40 + k = 43, so k = 3.
+-A: 5 is the value of x, not k.
+-C: 8 is the number multiplied by x, not k.
+-D: 35 comes from 43 - 8. The 8 must be multiplied by 5 first, so subtract 40.
+#77|C
+Y: Liam makes one deposit at the end of each week, so there are 8 deposits by the end of the 8th week. They add up to 120(8) = 960 dollars. The fund started with 1,500 dollars, so it has 1,500 + 960 = 2,460 dollars.
+-A: 1,620 is the amount after only 1 deposit, 1,500 + 120.
+-B: 540 comes from subtracting 960 from 1,500. Deposits add money to the fund.
+-D: 1,628 comes from adding 1,500, 120, and 8. The 120 must be multiplied by 8.
+#78|C
+Y: The service charges 35 dollars for each room, so x rooms cost 35x dollars. The base fee of 55 dollars is added once. The total is P = 35x + 55.
+-A: This swaps the two numbers. The 55 is charged once, and the 35 is charged for each room.
+-B: This leaves out the one-time base fee of 55 dollars.
+-D: 90 comes from adding 55 and 35. This charges the base fee again for every room.
+#79|C
+Y: The monthly rent is 600 dollars, so x = 600. Then g(600) = 24(600) + 2,500 = 14,400 + 2,500 = 16,900 dollars.
+-A: 14,400 is 24(600). It leaves out the 2,500.
+-B: 38,500 is the total cost when the monthly rent is 1,500 dollars, not 600.
+-D: 15,900 is 1,000 too low. Adding 14,400 and 2,500 gives 16,900.
+#80|D
+Y: 4 hours is the first hour and 3 additional hours. The additional hours cost 390 - 150 = 240 dollars, so each one costs 240/3 = 80 dollars. Then f(x) = 150 + 80(x - 1) = 150 + 80x - 80 = 80x + 70.
+-A: This charges 150 for every hour. For 4 hours it gives 600 dollars, not 390.
+-B: This swaps the two fees. For 1 hour it gives 230 dollars, not 150.
+-C: This adds the 80 dollar fee for the first hour too. For 1 hour it gives 230 dollars, not 150.
+#81|C
+Y: At the x-intercept, y = 0. So 5a - 35 = 0, which gives a = 7. At the y-intercept, x = 0. So b = 5(0) - 35 = -35. Then a + b = 7 + (-35) = -28.
+-A: 7 is the value of a alone. The question asks for a + b.
+-B: 42 comes from 7 + 35. The value of b is -35, not 35.
+-D: 35 drops the negative sign from b and leaves out a.
+#82|A
+Y: When the budget goes up by 50,000 - 30,000 = 20,000 dollars, the sales go down by 12,000 - 8,000 = 4,000 units. That is 4,000/20,000 = 0.2 unit for each dollar. From 30,000 to 45,000 is 15,000 dollars, so the sales go down by 0.2(15,000) = 3,000 units. The sales are 12,000 - 3,000 = 9,000 units.
+-B: In this model, sales of 9,500 units go with a budget of 42,500 dollars, not 45,000.
+-C: In this model, sales of 10,500 units go with a budget of 37,500 dollars, not 45,000.
+-D: 10,000 is halfway between 12,000 and 8,000. That goes with a budget of 40,000 dollars, halfway between 30,000 and 50,000.
+#83|28.5
+Y: The slope is (10 - 46)/(5 - (-4)) = -36/9 = -4, so y = -4x + b. Put in (5, 10): -20 + b = 10, so b = 30 and y = -4x + 30. When x = 3/8, k = -4(3/8) + 30 = -1.5 + 30 = 28.5.
+Common slip: 31.5 comes from adding 1.5 to 30. The slope is negative, so subtract 1.5.
