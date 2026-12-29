@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q173. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q183. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -802,3 +802,49 @@ Y: Put x = 5 into the function: h(5) = 12(5) + c = 60 + c. This is equal to 88, 
 -A: 76 is 88 - 12. The 12 has to be multiplied by 5 first.
 -B: 148 is 88 + 60. The 60 has to be subtracted, not added.
 -C: 60 is 12 times 5. It still has to be subtracted from 88.
+#174|100
+Y: Put x = 14 into the function: 14m + 225 = 50, so 14m = -175 and m = -12.5. Then g(10) = -12.5(10) + 225 = -125 + 225 = 100.
+Common slip: -12.5 is the value of m, and -125 is the value of 10m. The question asks for g(10), so 225 still has to be added.
+#175|A
+Y: From x = 10 to x = 14, p(x) goes from 55 to 45. The slope is (45 - 55)/(14 - 10) = -10/4 = -5/2. Then p(10) = -(5/2)(10) + b = 55, so -25 + b = 55 and b = 80. The equation is p(x) = -(5/2)x + 80.
+-B: The slope is right, but the constant is wrong. With x = 10, this gives -25 + 59 = 34, not 55.
+-C: The slope is upside down. With x = 10, this gives -4 + 80 = 76, not 55.
+-D: The slope is upside down. This gives 55 when x = 10, but 53.4 when x = 14, not 45.
+#176|B
+Y: Divide each actual distance by its map distance: 10.8/1.8 = 6, 18.0/3.0 = 6, and 27.6/4.6 = 6. The actual distance is always 6 times the map distance, so d = 6m.
+-A: This says that m times d is 6. For Pair Y, 3.0 times 18.0 is 54, not 6.
+-C: 0.17 is about 1/6, which is m divided by d. For Pair Y, this gives about 0.5 miles, not 18.0.
+-D: This makes the map distance 6 times the actual distance. The numbers in the table are the other way round.
+#177|D
+Y: From 2 to 4 hours, the charge goes from 280 to 520 dollars. The slope is (520 - 280)/(4 - 2) = 240/2 = 120. Then f(2) = 120(2) + b = 280, so b = 40. The equation is f(x) = 120x + 40.
+-A: The 40 and the 120 are in each other's places. With x = 2, this gives 200, not 280.
+-B: 280 is the charge for 2 hours, not for 0 hours. With x = 2, this gives 520, not 280.
+-C: 240 is the change in the charge for 2 hours. It has to be divided by 2.
+#178|A
+Y: The slope is 6, so h(x) = 6x + b. The graph passes through (2, 19), so 6(2) + b = 19. Then 12 + b = 19 and b = 7. The equation is h(x) = 6x + 7.
+-B: 12 is 6 times 2. It has to be subtracted from 19. With x = 2, this gives 24, not 19.
+-C: 19 is the value of h(x) when x = 2, not when x = 0. With x = 2, this gives 31.
+-D: 2 is the x-coordinate of the point, not the constant. With x = 2, this gives 14, not 19.
+#179|A
+Y: The first day costs 650 dollars. The other x - 1 days cost 280 dollars each. So y = 650 + 280(x - 1) = 650 + 280x - 280 = 280x + 370. Check: with x = 1, y = 280 + 370 = 650.
+-B: This charges 650 dollars for every day and adds 280 once. With x = 1, it gives 930, not 650.
+-C: This charges 280 dollars for all x days, the first day included. With x = 1, it gives 930, not 650.
+-D: This charges 650 dollars for every day. With x = 1, it gives 370, not 650.
+#180|40
+Y: The initial fee is the cost when the time is 0 hours. The line meets the y-axis at (0, 40), so the initial fee is 40 dollars.
+Common slip: 50 is the cost for 2 hours, and 5 is the charge for each hour. The question asks for the cost when x = 0.
+#181|D
+Y: g(k) = 9, so (k - 12)/4 = 9. Multiply both sides by 4: k - 12 = 36. Add 12 to both sides: k = 48.
+-A: 60 adds 12 one time too many. g(60) = 48/4 = 12, not 9.
+-B: 36 is the value of k - 12. The 12 still has to be added.
+-C: 24 is 36 - 12. The 12 has to be added, not subtracted.
+#182|B
+Y: Put x = 7 into the function. f(7) = 60(7) - 10 = 420 - 10 = 410.
+-A: 430 is 420 + 10. The 10 has to be subtracted, not added.
+-C: 420 is only 60(7). The 10 still has to be subtracted.
+-D: 400 is 420 - 20. This subtracts 10 twice.
+#183|C
+Y: f(5) = 5 + 8 = 13, so 2f(5) = 26. g(5) = 3(5) = 15. Then 2f(5) - g(5) = 26 - 15 = 11.
+-A: -2 is 13 - 15. f(5) has to be multiplied by 2 first.
+-B: 41 is 26 + 15. g(5) has to be subtracted, not added.
+-D: 3 is 2(5) + 8 - 15. The 2 has to multiply all of f(5), which is 13, not only the 5.

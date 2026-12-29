@@ -1009,3 +1009,61 @@ A: 76
 B: 148
 C: 60
 D: 28
+#174|medium|84|46s|31s|1:18|key 100|typed-in answer, no choices
+g(x) = mx + 225
+
+For the linear function g, m is a constant and g(14) = 50. What is the value of g(10)?
+#175|medium|90|38s|24s|1:08|key A
+In the linear function p, p(10) = 55 and p(14) = 45. Which equation defines p?
+A: p(x) = -(5/2)x + 80
+B: p(x) = -(5/2)x + 59
+C: p(x) = -(2/5)x + 80
+D: p(x) = -(2/5)x + 59
+#176|medium|78|57s|36s|1:29|key B|table between the two paragraphs: Town pair, Map distance (in), Actual distance (mi): Pair X 1.8, 10.8; Pair Y 3.0, 18.0; Pair Z 4.6, 27.6
+The table below shows the scale drawing distance in inches and the corresponding actual distance in miles for three different pairs of towns shown on a highway map.
+
+If m represents the map distance in inches and d represents the actual distance in miles, which of the following equations best represents the relationship between m and d?
+A: md = 6
+B: d = 6m
+C: d = 0.17m
+D: m = 6d
+#177|medium|96|25s|18s|38s|key D|table between the two paragraphs: x, f(x): 2, 280; 4, 520
+The table gives the number of hours, x, of labor and an automotive technician's total charge f(x), in dollars, for two different repair jobs.
+
+There is a linear relationship between x and f(x). Which equation represents this relationship?
+A: f(x) = 40x + 120
+B: f(x) = 120x + 280
+C: f(x) = 240x + 40
+D: f(x) = 120x + 40
+#178|medium|85|31s|18s|54s|key A
+For the linear function h, the graph of y = h(x) in the xy-plane has a slope of 6 and passes through the point (2, 19). Which equation defines h?
+A: h(x) = 6x + 7
+B: h(x) = 6x + 12
+C: h(x) = 6x + 19
+D: h(x) = 6x + 2
+#179|hard|72|43s|26s|1:13|key A
+The cost of renting an industrial generator for up to 12 days is $650 for the first day and $280 for each additional day. Which of the following equations gives the cost y, in dollars, of renting the generator for x days, where x is a positive integer and x ≤ 12?
+A: y = 280x + 370
+B: y = 650x + 280
+C: y = 280x + 650
+D: y = 650x - 280
+#180|easy|93|21s|11s|41s|key 40|typed-in answer, no choices; graph above the question: line y = 5x + 40 from (0, 40) to (10, 90), x axis "Time (hours)" labels 2-10 by 2, y axis "Total cost (dollars)" labels 20-100 by 20, OnePrep grid is every 2/3 hour and 10 dollars (redraw every 1 hour and 10 dollars)
+An equipment rental company charges an initial fee plus an hourly rate for renting a generator. The graph of the linear function C shown, where y = C(x), models the total cost, in dollars, to rent the generator for x hours. What is the amount of the initial fee, in dollars, estimated by the graph?
+#181|medium|97|32s|22s|48s|key D
+The function g is defined by g(x) = (x - 12)/4, and g(k) = 9, where k is a constant. What is the value of k?
+A: 60
+B: 36
+C: 24
+D: 48
+#182|easy|97|12s|8s|19s|key B
+The function f is defined by the equation f(x) = 60x - 10. What is the value of f(x) when x = 7?
+A: 430
+B: 410
+C: 420
+D: 400
+#183|medium|94|31s|20s|50s|key C
+If f(x) = x + 8 and g(x) = 3x, what is the value of 2f(5) - g(5)?
+A: -2
+B: 41
+C: 11
+D: 3

@@ -197,4 +197,23 @@ assert 'fixed fee' in Q['169'][key['169']] and 'at the start' in Q['170'][key['1
 assert int(Q['171'][key['171']])==50+25*6
 assert 750+28*int(Q['172'][key['172']])==1926 and 1926-750==1176 and 750+28*84==3102 and round(F(1926,28))==69 and round(F(750,28))==27
 assert 12*5+int(Q['173'][key['173']])==88 and 88-12==76 and 88+60==148
+# Q174-Q181
+m=F(50-225,14); assert m==F('-12.5') and int(key['174'])==m*10+225
+o={'A':(F(-5,2),80),'B':(F(-5,2),59),'C':(F(-2,5),80),'D':(F(-2,5),59)}; v=lambda c,x:o[c][0]*x+o[c][1]
+assert [c for c in o if v(c,10)==55 and v(c,14)==45]==[key['175']] and v('B',10)==34 and v('C',10)==76 and v('D',10)==55 and v('D',14)==F('53.4')
+t=[('1.8','10.8'),('3.0','18.0'),('4.6','27.6')]
+assert all(F(d)==6*F(m) for m,d in t) and Q['176'][key['176']]=='d = 6m' and 3*18==54
+o={'A':(40,120),'B':(120,280),'C':(240,40),'D':(120,40)}
+assert [c for c in o if v(c,2)==280 and v(c,4)==520]==[key['177']] and v('A',2)==200 and v('B',2)==520
+o={'A':(6,7),'B':(6,12),'C':(6,19),'D':(6,2)}
+assert [c for c in o if v(c,2)==19]==[key['178']] and [v(c,2) for c in 'BCD']==[24,31,14]
+o={'A':(280,370),'B':(650,280),'C':(280,650),'D':(650,-280)}
+assert [c for c in o if all(v(c,x)==650+280*(x-1) for x in range(1,13))]==[key['179']] and [v(c,1) for c in 'BCD']==[930,930,370]
+assert int(key['180'])==40 and 5*10+40==90 and 5*2+40==50
+g=lambda x:F(x-12,4)
+assert g(int(Q['181'][key['181']]))==9 and g(60)==12 and g(36)==6
+# Q182-Q183
+assert int(Q['182'][key['182']])==60*7-10 and 420+10==430
+f=lambda x:x+8
+assert int(Q['183'][key['183']])==2*f(5)-15==11 and f(5)-15==-2 and 2*f(5)+15==41 and 2*5+8-15==3
 print('ok',len(ex))
