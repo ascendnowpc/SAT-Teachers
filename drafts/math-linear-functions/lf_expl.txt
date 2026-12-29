@@ -1,0 +1,74 @@
+Our own explanations, Linear functions Q1-Q15. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+#1|C
+Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
+-A: 40 is the distance after 1 second, not 4.
+-B: 44 comes from adding 40 and 4. In 40t the numbers are multiplied.
+-D: 200 is the distance after 5 seconds.
+#2|B
+Y: Put each x into y = 4x - 5. When x = 0, y = -5. When x = 1, y = 4 - 5 = -1. When x = 2, y = 8 - 5 = 3. Only table B shows -5, -1, and 3.
+-A: This table starts at -4 and goes up by 5. It mixes up the 4 and the -5: the elevator starts at floor -5 and goes up by 4.
+-C: These values fit y = 4x + 5. The elevator starts below ground, so y must be -5, not 5, when x = 0.
+-D: These values fit y = -4x + 5. They start above ground and go down, but the elevator starts below ground and goes up.
+#3|B
+Y: c is the price of the popcorn, so put 12 in for c: 12 + 15 = 27. The package costs 27 dollars.
+-A: 15 is only the part of the price that does not change. The popcorn is left out.
+-C: 3 comes from subtracting, 15 - 12. The expression adds the two amounts.
+-D: 39 comes from adding the popcorn twice, 12 + 12 + 15.
+#4|A
+Y: The $65 is paid every month, so x months cost 65x. The $125 is paid only once, so it is added once. The total is y = 65x + 125.
+-B: This swaps the two fees. It charges $125 every month and $65 once.
+-C: This adds the fees and charges the full $190 every month, but the $125 is paid only once.
+-D: This leaves out the $125 enrollment fee.
+#5|C
+Y: The labor charges, 25x, are already given as 750, so there is no need to find x. Put 750 in for 25x: y = 750 - 100 = 650.
+-A: 30 is x, the number of hours, because 750/25 = 30. The question asks for y.
+-B: 130 comes from finding 30 hours and then adding 100. The question asks for dollars, and the 100 is subtracted.
+-D: 850 comes from adding the 100. It is a discount, so it is subtracted.
+#6|D
+Y: The sample starts at 84 degrees, so y must be 84 when x = 0. It loses 5 degrees each minute, so the number multiplied by x is -5. That gives y = -5x + 84.
+-A: The +5 means the sample warms up by 5 degrees each minute. It is cooling.
+-B: This swaps the two numbers. It starts at -5 degrees and rises 84 degrees each minute.
+-C: The rate is right, but this starts at -84 degrees instead of 84.
+#7|D
+Y: The graph passes through (0, 5), so the y-intercept is 5. The value of f(x) goes down by 2/3 each time x goes up by 1, so the slope is -2/3. That gives f(x) = -(2/3)x + 5.
+-A: The slope is positive, so f(x) would go up by 2/3 instead of down.
+-B: The slope is right, but the graph would pass through (0, -5) instead of (0, 5).
+-C: Both signs are wrong. This graph goes up and passes through (0, -5).
+#8|A
+Y: From 3 hours to 8 hours is 5 more hours, and the charge goes up by 380 - 155 = 225 dollars. The hourly rate is 225/5 = 45. For 3 hours the hourly part is 45(3) = 135, so the base fee is 155 - 135 = 20. That gives C(h) = 45h + 20. Check with 8 hours: 45(8) + 20 = 380.
+-B: The rate is right, but 155 is the total charge for 3 hours, not the base fee. This would give $290 for 3 hours.
+-C: This gives $155 for 3 hours but only $180 for 8 hours, not $380.
+-D: 225 is the increase over 5 hours, not the rate for 1 hour. This gives $155 for 3 hours but $1,280 for 8 hours.
+#9|C
+Y: The rental lasts 6 hours, so put 6 in for t: C(6) = 15(6) + 20 = 90 + 20 = 110.
+-A: 41 comes from adding all three numbers, 15 + 20 + 6. The 15 must be multiplied by the hours.
+-B: 90 is only the hourly part, 15(6). The $20 flat fee is left out.
+-D: 210 comes from (15 + 20)(6). The flat fee is charged once, not every hour.
+#10|B
+Y: t counts minutes after noon, so 6 minutes before noon is t = -6. Then V(-6) = -15(-6) + 250 = 90 + 250 = 340. This makes sense: the pump is draining the tank, so there was more water before noon than the 250 gallons at noon.
+-A: 235 is V(1), the volume 1 minute after noon.
+-C: 229 comes from 250 - 15 - 6. The 15 must be multiplied by t.
+-D: 244 comes from 250 - 6. It takes away 1 gallon for each minute instead of using the rate of 15 gallons per minute.
+#11|B
+Y: x is the price of one edited photo, so put 125 in for x: P(125) = 24(125) + 350 = 3,000 + 350 = 3,350.
+-A: $3,000 is the cost of the photos only, 24(125). The $350 session fee is left out.
+-C: $8,525 comes from 24(350) + 125, which swaps the session fee and the price per photo.
+-D: $2,650 comes from subtracting the session fee, 3,000 - 350. The fee is added.
+#12|C
+Y: Put 5 in for x: C = 45 + 15(5) = 45 + 75 = 120.
+-A: 60 comes from 45 + 15. That is the cost after 1 month.
+-B: 75 is only the monthly charges, 15(5). The joining fee of 45 is left out.
+-D: 300 comes from (45 + 15)(5). The joining fee is charged once, not every month.
+#13|B
+Y: The y-intercept is the value of f(x) when x = 0. Here f(0) = -1.2(0) + 30 = 30. Since x is the number of hours the generator has been running, x = 0 is the moment it began running. So it had about 30 gallons of fuel at the start.
+-A: This is a true statement about the model, but it describes the slope, -1.2, not the y-intercept.
+-C: 1.2 is the amount of fuel used each hour, not the amount at the start.
+-D: 30 is the amount of fuel at the start, not the amount used each hour.
+#14|C
+Y: The repair takes 3 hours, so put 3 in for x: y = 85(3) = 255.
+-A: 85 is the charge for 1 hour.
+-B: 88 comes from adding 85 and 3. In 85x the numbers are multiplied.
+-D: 340 is the charge for 4 hours.
+#15|165
+Y: First find k. A 10-pound package costs 120, so k(10 + 5) + 3(10) = 120. That is 15k + 30 = 120, so 15k = 90 and k = 6. Now use w = 15: D(15) = 6(15 + 5) + 3(15) = 120 + 45 = 165.
+Common slip: 180 comes from treating the fee as proportional to the weight, 120(15/10). The function has a constant part, 5k, so that does not work.
