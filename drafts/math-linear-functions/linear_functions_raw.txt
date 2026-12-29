@@ -518,5 +518,68 @@ A: 24
 B: 4
 C: 17/3
 D: 8/3
-#90|PENDING|?|?|?|?|key 79|typed-in answer, no choices; Info tab (difficulty, accuracy, times) not received yet
+#90|medium|78|1:13|45s|1:59|key 79|typed-in answer, no choices
 The function g is defined by g(x) = 5x + c(x + 4), where c is a constant, and g(2) = 46. What is the value of g(5)?
+#91|easy|86|20s|12s|34s|key D
+c = 55h
+
+The equation above represents the total cost c, in dollars, for a plumber to work for h hours. Which of the following is the best interpretation of 55 in this context?
+A: The plumber charges at a rate of 1/55 dollars per hour.
+B: The total cost is 55h dollars.
+C: The total cost is 55 dollars.
+D: The plumber charges at a rate of 55 dollars per hour.
+#92|medium|74|37s|18s|1:05|key C|choices are tables, x|k(x)
+k(x) = 58
+
+For the given linear function k, which table gives three values of x and their corresponding values of k(x)?
+A: 5|58; 10|116; 15|174
+B: 5|5; 10|10; 15|15
+C: 5|58; 10|58; 15|58
+D: 5|0; 10|0; 15|0
+#93|easy|64|43s|14s|2:17|key A|two bullet points in the question
+In the xy-plane, the graph of a linear function f has the following properties:
+
+• When the input increases from x to x + 4, the output decreases by 18, that is, f(x + 4) - f(x) = -18 for all real numbers x.
+• f(1) = 7.
+
+A new function g is defined by g(x) = f(3x + 1) + 2.
+
+For which value of x does g(x) = 0?
+A: 2/3
+B: -2/3
+C: 4/3
+D: -4/3
+#94|easy|94|18s|11s|31s|key 12|typed-in answer, no choices
+The function f is defined by f(x) = 8x. For what value of x is f(x) = 96?
+#95|easy|84|21s|12s|36s|key C|graph above the question: straight line from (-20, about -3.9) to (about 2.5, 10.6) through (-14, 0) and (0, 9); x axis -20 to 4 labelled by 4, y axis -8 to 8 labelled by 4, grid every 2, drawn to 10. FIX: OnePrep's line covers the labels -16 and 8, and there is a stray extra tick at y = -2; redraw clean.
+The graph of the linear function f is shown, where y = f(x). What is the x-intercept of the graph of f?
+A: (0, 9)
+B: (9, 0)
+C: (-14, 0)
+D: (0, -14)
+#96|medium|95|28s|20s|46s|key D
+In the xy-plane, the graph of the linear function f contains the points (0, 8) and (5, -12). Which equation defines f, where y = f(x)?
+A: f(x) = -4x - 12
+B: f(x) = 5x + 8
+C: f(x) = -20x + 8
+D: f(x) = -4x + 8
+#97|easy|87|13s|8s|23s|key B|graph above the question: straight line through (0, 4) and (6, 0), running a little past both; x axis labelled 2, 4, 6, y axis labelled 2, 4, 6. FIX: OnePrep's grid has three squares for every 2 units, so 1, 3 and 5 are not on a grid line; redraw with a grid line every 1 unit.
+The graph of the linear function g is shown. What is the y-intercept of the graph of y = g(x)?
+A: (6, 0)
+B: (0, 4)
+C: (0, 6)
+D: (4, 0)
+#98|easy|78|15s|10s|26s|key C
+The number y is 53 greater than the number x. Which equation represents the relationship between x and y?
+A: y = 53x
+B: y = x - 53
+C: y = x + 53
+D: y = x/53
+#99|easy|97|12s|8s|19s|key A
+The function f is defined by f(x) = 8x - 11. What is the value of f(5)?
+A: 29
+B: 61
+C: 40
+D: 51
+#100|easy|96|16s|11s|25s|key 51|typed-in answer, no choices
+The function f is defined by the equation f(x) = 4x + 15. What is the value of f(x) when x = 9?

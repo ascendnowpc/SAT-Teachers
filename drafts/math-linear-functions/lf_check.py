@@ -71,4 +71,17 @@ assert F(2,5)*45+18==F(key['88']) and F(2,5)*45==18
 g=lambda x:F(5*x+4,6)
 assert g(4)==F(Q['89'][key['89']]) and g(6)==F(17,3) and F(20-4,6)==F(8,3) and 5*4+4==24
 c=F(46-10,6); assert c==6 and 25+c*9==F(key['90']) and c*9==54
+# Q91-Q100
+assert Q['91'][key['91']]=='The plumber charges at a rate of 55 dollars per hour.'
+T={c:[tuple(map(int,r.split('|'))) for r in o.split('; ')] for c,o in Q['92'].items()}
+assert [c for c in T if all(y==58 for x,y in T[c])]==[key['92']] and T['A']==[(x,F(58,5)*x) for x in (5,10,15)] and T['B']==[(x,x) for x in (5,10,15)]
+f93=lambda x:7-F(18,4)*(x-1); g93=lambda x:f93(3*x+1)+2
+assert f93(1)==7 and f93(5)-f93(1)==-18 and [g93(F(Q['93'][c])) for c in 'ABCD']==[0,18,-9,27] and key['93']=='A' and 7+F(9,2)*(3*F(-2,3))==-2
+assert F(96,8)==F(key['94']) and 8*96==768
+m=F(9,14); assert Q['95'][key['95']]=='(-14, 0)' and m*-14+9==0 and round(float(m*-20+9),1)==-3.9 and round(float(m*F('2.5')+9),1)==10.6 and (-16-12)/2==-14
+only('96',[(0,8),(5,-12)],'x'); assert (-12-8)//5==-4
+assert Q['97'][key['97']]=='(0, 4)' and -F(4,6)*6+4==0
+only('98',[(0,53),(10,63)],'x')
+assert Q['99'][key['99']]==str(8*5-11) and 8*9-11==61 and 40+11==51
+assert 4*9+15==int(key['100']) and 4*9==36
 print('ok',len(ex))
