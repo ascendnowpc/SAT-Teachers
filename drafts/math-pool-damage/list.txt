@@ -19,3 +19,7 @@ Missing question mark: CB-79340403
 
 E. Minor, stray "?-" (7)
 CB-34f8cd89 CB-3c8fdc40 CB-74d8b897 CB-7d721177 CB-7ed0d098 CB-9966235e CB-f1c1e971
+
+F. Found while checking the Two-variable data set (1)
+CB-7b52985c: the text stops at "the number of days after January" and leaves out "11, x." (the stored explanation gives it).
+Also CB-fb866265 (group D): OnePrep's twin question shows how it should end: "where a and b are positive constants. Which of the following is closest to the value of b?"
