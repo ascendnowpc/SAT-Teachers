@@ -80,3 +80,6 @@ B: All oak trees that were 20 years old in Oregon
 C: All oak trees that were 20 years old in this forest
 D: All the 75 oak trees that were included in the study
 NOTES: Q5's table total row/col add up (35+15=50, 20+75=95, 55+90=145). All 11 now received.
+NEAR-REPEATS: each question is a reworded version of a College Board question already in the Mathematics pool:
+Q1 CB-1ea09200; Q2 CB-37930b2a; Q3 CB-b4f5a7ca; Q4 CB-9bf4c545; Q5 CB-7d68096f and CB-b695711c (table); Q6 CB-7ce2830a; Q7 CB-642519d7; Q8 CB-82dfb646; Q9 CB-aa43b41f; Q10 CB-4a422e3e; Q11 CB-6fca0144.
+Waiting for the owner's decision on adding them. Pool ends at position 1844; subject 'mathematics', section 'problem_solving_and_data_analysis', skill 'evaluating_statistical_claims_observational_studies_and_experiments'.
