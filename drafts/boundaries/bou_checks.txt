@@ -92,3 +92,30 @@ Q149 Whiteside is a geochemist; tropics had few, small carnivorous dinosaurs; ca
 Q152 Wangxingji 1875 and black paper fan confirmed (ehangzhou.gov.cn c_291000); Hangzhou as a paper-making centre and "1300s Silk Road" not confirmed
 Q153 Brian Greene, The Elegant Universe: fine
 Q154 dinoflagellates mostly marine, also common in freshwater (en.wikipedia Dinoflagellate)
+Q156 carbon black is a reinforcing filler in tires, natural rubber is creamy white (en.wikipedia Carbon_black, Tire)
+Q160 William Halsted ordered the gloves from Goodyear for Caroline Hampton; she was the first to use them, and became chief surgical nurse at Johns Hopkins in 1889 (en.wikipedia Caroline_Hampton)
+Q163 Roman could find 400 Earth-mass rogue planets (nasa.gov)
+Q166 drought in 1198, 1197 and 1196 BC from juniper rings (en.wikipedia Hittites)
+Q167 Detroit Gems 1946, Minneapolis Lakers 1947, Los Angeles 1960 (en.wikipedia Los_Angeles_Lakers)
+Q168 hydrogen release was proposed in March 2023; the object's make-up is still debated (en.wikipedia Oumuamua)
+Q175 DNA, not a microscope: the Mexico City tooth's mitochondrial DNA is African; imports from the early 1600s (floridamuseum.ufl.edu)
+Q163 MOA survey at Mount John University Observatory, NASA and Osaka University; 20 times more rogue planets than stars (nasa.gov)
+Q173 Byrne 2006: a preferred arm for reaching into a T maze for food (pubmed 16893257)
+Q174 Li, Menegatti and Crook, NC State chemical and biomolecular engineering; V. natriegens breaks down PET in salt water (eurekalert 1001606)
+Q176 Guardian: Camino, 13 years, one animal seen, "critically endangered"; IUCN lists it as Endangered (uk.news.yahoo.com; en.wikipedia Chacoan_peccary)
+Q157 Marc: blue masculine and spiritual, yellow gentle feminine joy, red violence (en.wikipedia Franz_Marc)
+Q169 Song and Richards 1996: the solid inner core turns faster than the mantle and crust, from earthquakes 1967-1995; later work disputes it (nsf.gov earths-core-spins-faster-earth; en.wikipedia Earth's_inner_core)
+Q170 Perry only in second-hand reports: lateness as reluctance to "change gear" (practicebusiness.co.uk; getpocket.com)
+Q171 brucellosis study 2023 used Cricetomys ansorgei, as APOPO does (pmc PMC10614360); no source found for cancer
+Q180 pheromone lure is being developed (aphis.usda.gov); USGS tests of captive females and mammal scents did not draw more pythons (usgs.gov)
+Q183 NGC 4753 has hosted two known Type Ia supernovae, exploding white dwarfs that peak at about 5 billion Suns (esahubble.org potw2420a)
+Q188 "largest digital camera ever built", ten-year survey (slac.stanford.edu; en.wikipedia Vera_C._Rubin_Observatory)
+Q165 96 million birders aged 16 and over, 2022 survey (fws.gov 2022-birding-in-the-us-demographic-and-economic-analysis.pdf)
+Q170 Perry's Guardian article (reprinted at practicebusiness.co.uk): "sunny outlook" and "a reluctance to change gear"; she says the reasons are complex, not fixed personality traits
+Q174 Crook and Menegatti are chemical and biomolecular engineers, Li a Ph.D. student at NC State (research.ncsu.edu)
+Q178 no source found that more vowels disappear as the book goes on (en.wikipedia A_Void and one search)
+Q184 consumer DNA kits report on Parkinson's risk and on sickle cell and cystic fibrosis carrier status (npr.org 2017; medical.23andme.com)
+Q185 spread by insects that suck xylem sap, such as spittlebugs (en.wikipedia Xylella_fastidiosa); the "saliva" detail was not looked up further
+Q186 sandpaintings are finished, used and destroyed within 12 hours (en.wikipedia Sandpainting)
+Q187 Wolkstein a folklorist, Kramer an Assyriologist; the Sumerian name is Inanna, Ishtar is the Akkadian one (en.wikipedia Diane_Wolkstein, Samuel_Noah_Kramer, Inanna)
+Not looked up (common knowledge or general statements): Q150, Q151, Q155, Q158, Q159, Q161, Q162, Q164, Q172 (part), Q177, Q179 (part), Q181, Q182 (1994 release confirmed), Q189

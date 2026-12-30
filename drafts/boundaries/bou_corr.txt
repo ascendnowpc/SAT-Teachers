@@ -69,3 +69,22 @@ Q136 "now" was there twice
 Q138 hyphen
 Q138 both words are older than Scott
 Q141 Rubens was a Baroque painter
+Q148 insects that feed on a plant are pests, not predators
+Q149 Whiteside is a geochemist
+Q151 wrong word
+Q154 many live in fresh water
+Q160 William Halsted ordered the gloves for her
+Q164 no hyphen after -ly
+Q168 the hydrogen explanation is a proposal, still debated
+Q169 the study is from 1996
+Q169 the study is about the solid inner core
+Q174 their field is chemical engineering
+Q175 the tooth's DNA was studied
+Q176 its official status is Endangered
+Q180 the lures use pheromones
+Q182 spelling
+Q183 only the explosions are that bright
+Q185 froghoppers suck sap
+Q187 Inanna is the Sumerian name
+Q187 neither was a classicist
+Q187 the place is called Sumer

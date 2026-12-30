@@ -1629,3 +1629,531 @@ Y: "Properties" and "crystals" are simple plurals. Nothing belongs to them here,
 -B: "Crystal's" is possessive, but nothing after it belongs to the crystal.
 -C: Neither word should be possessive, because nothing that belongs to them follows.
 -D: "Properties" is a plain plural after "one of the most," and nothing belongs to "crystals."
+
+#146|Caral Supe|easy|93|12|9|20|D
+P: Gradually, archaeologists unearthed new artifacts and ______ about Caral Supe, an ancient city near Peru's coast. Scholar Paul Kosok visited the site of this once-thriving metropolis in 1948. Later, during a 1994 project, archaeologist Ruth Shady began unearthing items that led to new insights.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: learned—more
+B: learned. More
+C: learned, more
+D: learned more
+Y: "Learned more about Caral Supe" is one phrase, so nothing comes between "learned" and "more."
+-A: The dash splits the verb "learned" from what was learned.
+-B: The period leaves "More about Caral Supe" as a fragment.
+-C: The comma splits the verb "learned" from what was learned.
+
+#147|Airline questionnaires|hard|88|30|21|47|C
+P: Airline travelers often regard voluntary questionnaires as trivial, but designing a questionnaire to resemble an official boarding document—essentially, a document that is not voluntary—can increase participation ______ the questionnaire during a high-stress interval immediately before takeoff can lead passengers, particularly those afraid of leaving actual requirements unfulfilled, to complete the document.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: rates, furthermore distributing
+B: rates, furthermore, distributing
+C: rates. Furthermore, distributing
+D: rates, furthermore. Distributing
+Y: The period ends the first full sentence. "Furthermore," then opens the second one and is followed by a comma.
+-A: A comma alone cannot join two full sentences, and "furthermore" needs a comma after it.
+-B: Commas around "furthermore" cannot join two full sentences.
+-D: "Furthermore" adds a new point, so it belongs with the second sentence, not at the end of the first.
+
+#148|Crape myrtles|easy|91|17|11|28|A
+P: Crape myrtle plants exhibit a combination of strong resistances and strong vulnerabilities. These shrubs can withstand dryness and high ______ crape myrtles are vulnerable to mildew, improper pruning, and some insect pests.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: acidity, but
+B: acidity,
+C: acidity but
+D: acidity
+Y: A comma and "but" correctly join two full sentences that contrast strengths with weaknesses.
+-B: A comma alone cannot join two full sentences.
+-C: When "but" joins two full sentences, a comma is needed before it.
+-D: Nothing separates the two full sentences, so they run together.
+
+#149|Dinosaurs and the tropics|hard|66|34|22|53|D
+P: Large plant-eating dinosaurs generally avoided equatorial regions, gravitating to temperate areas and leaving the tropics to smaller carnivorous ______ Jessica Whiteside, a geochemist, resource dispersion explains this pattern: the scattered shrubs of the prehistoric tropics, which experienced harsh high temperatures, could not support larger herbivores.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: dinosaurs, instead for
+B: dinosaurs, instead, for
+C: dinosaurs. Instead, for
+D: dinosaurs instead. For
+Y: "Instead" belongs with the first sentence: the tropics were left to smaller dinosaurs instead of large ones. "For Jessica Whiteside" then opens a new sentence.
+-A: Only a comma separates the two full sentences.
+-B: Commas around "instead" cannot join two full sentences.
+-C: "Instead" would signal a contrast with the first sentence, but the second sentence explains the first.
+
+#150|The Devil Wears Prada|hard|40|40|25|1:04|B
+P: While narratives that involve professional machinations, helpless ingenues, and acerbic commentary on materialism strike many as the unique properties of 19th-century ______ 21st-century film—for instance, The Devil Wears Prada with its memorable antihero, fashion mogul Miranda Priestly—adheres to many of the same conventions.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: literature
+B: literature,
+C: literature, and
+D: literature and
+Y: The long opening clause that begins with "While" ends at "literature," so a comma must separate it from the main sentence.
+-A: The comma needed after the opening "While" clause is missing.
+-C: "And" cannot join the "While" clause to the main sentence.
+-D: "And" cannot join the "While" clause to the main sentence, and the comma is missing too.
+
+#151|Pastoral poetry|easy|64|28|18|45|A
+P: Pastoral poetry, with pleasant country landscapes as its key settings and depictions of idealized shepherds as its key ______ flourished in eras defined by urban growth and cosmopolitan thought. Perhaps the denizens of ancient Rome and Renaissance Italy—two civilizations that gravitated to pastoral writing—saw pastoral writing as an escape from the worries of city life.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: characters,
+B: characters, it
+C: characters;
+D: characters: it
+Y: The comma after "characters" closes the "with... and..." phrase that began after "poetry." The subject "Pastoral poetry" then meets its verb, "flourished."
+-B: "It" repeats the subject, "Pastoral poetry."
+-C: A semicolon needs a full sentence on each side, and neither side is one.
+-D: A colon must follow a full sentence, and "it" repeats the subject.
+
+#152|Hangzhou fans|hard|65|30|19|48|D
+P: One Chinese city historically famous for its role in the paper-making industry, Hangzhou, rose to prominence centuries ago, as goods flowed along the 1300s Silk Road trading networks. Still, one of this city's distinctive paper ______ traces its current popularity to a more recent development: the creation of the Wang Xing Ji company in 1875.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: products the black-paper fan
+B: products: the black-paper fan
+C: products, the black-paper fan;
+D: products, the black-paper fan,
+Y: "The black-paper fan" is an extra name for the product, so it takes a comma on each side.
+-A: Without commas, the extra name runs into the rest of the sentence.
+-B: The colon cuts the subject off from its verb, "traces."
+-C: The semicolon splits the subject from its verb, "traces."
+
+#153|String theory|medium|79|22|14|38|A
+P: Despite being promoted by physicists and mathematicians like Brian Greene, author of the bestseller The Elegant Universe, string theory remains beset by ______ whether its propositions about the structure of the universe can be experimentally tested or are primarily matters of clever speculation.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: questions about
+B: questions; about
+C: questions about:
+D: questions: about
+Y: "Questions about whether..." is one phrase and needs no punctuation.
+-B: The semicolon leaves "about whether..." cut off, and it is not a full sentence.
+-C: The colon splits "about" from the words that complete it.
+-D: The colon splits "questions" from "about," which tells what the questions are.
+
+#154|Dinoflagellates|easy|72|18|12|30|C
+P: Dinoflagellates, which represent a clade of mostly marine algae, can glow in the ______ do so as a defensive mechanism.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: dark, they
+B: dark and, they
+C: dark. They
+D: dark they
+Y: The period separates two full sentences.
+-A: A comma alone cannot join two full sentences.
+-B: The comma belongs before "and," not after it.
+-D: Nothing separates the two full sentences, so they run together.
+
+#155|Maillard reaction|easy|93|13|8|20|A
+P: In the Maillard reaction, amino acids and sugars undergo chemical changes under relatively high heat. This process accounts ______ the way in which cooked food turns brown and releases rich aromas.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: for
+B: for,
+C: for—
+D: for:
+Y: "Accounts for the way" is one phrase, so nothing comes after "for."
+-B: The comma splits "for" from the words that complete it.
+-C: The dash splits "for" from the words that complete it.
+-D: The colon splits "for" from the words that complete it.
+
+#156|Rubber tires|medium|84|26|18|40|C
+P: Although rubber is typically white when manufactured in its basic form, rubber tires have historically been black because carbon black, a hardening agent, is necessary in manufacturing durable ______ white tires display dirt more easily than black tires do and are thus aesthetically unappealing.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: tires, in addition
+B: tires in addition,
+C: tires; in addition,
+D: tires, in addition,
+Y: The semicolon joins two full sentences, and "in addition" is followed by a comma.
+-A: A comma alone cannot join two full sentences, and "in addition" needs a comma after it.
+-B: Nothing separates the two full sentences after "tires."
+-D: Commas around "in addition" cannot join two full sentences.
+
+#157|Modernist color|easy|90|14|10|21|B
+P: Modernist painters attributed emotional and spiritual significance to the reds, yellows, and blues in their images: different ______ communicated different conditions. Blue embodied calm intensity, yellow satisfaction, and red a state of aggressive energy.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: color
+B: colors
+C: color's
+D: colors'
+Y: The reds, yellows, and blues are several colors, and nothing belongs to them here, so the simple plural is correct.
+-A: "Different" refers to several colors, so the singular is wrong.
+-C: "Color's" is possessive, but nothing after it belongs to the color.
+-D: "Colors'" is possessive, but nothing after it belongs to the colors.
+
+#158|Stakeholder approach|easy|79|21|13|33|B
+P: A stakeholder approach to business maintains that a company should pursue the interests of the social groups it affects—its stakeholders—rather than simply catering to investors. This approach, though, can raise objections. A company that prioritizes outside ______ can neglect the well-being of internal employees, though proponents would define employees themselves as stakeholders who benefit from a company's broader initiatives.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: stakeholders it
+B: stakeholders
+C: stakeholders, it
+D: stakeholders,
+Y: "A company that prioritizes outside stakeholders" is the whole subject, and it leads straight into the verb "can neglect."
+-A: "It" repeats the subject, "A company."
+-C: "It" repeats the subject, and the comma does not fix that.
+-D: The comma separates the subject from its verb.
+
+#159|Modernist sculpture|hard|83|29|19|46|B
+P: Works of modernist sculpture often entered into a tension between accurate representation of anatomy and pure abstraction. This is the principle that Henri Matisse's and later Henry Moore's sculptures were premised ______ carefully studied the human figure but then created totemic, blocklike figure sculptures on the basis of such study.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: on and both modernists
+B: on. Both modernists
+C: on; and both modernists
+D: on both modernists
+Y: The period separates two full sentences. The first ends with "premised on," meaning "based on."
+-A: When "and" joins two full sentences, a comma is needed before it.
+-C: A semicolon already joins the two sentences, so "and" should not follow it.
+-D: Nothing separates the two full sentences, so they run together.
+
+#160|Surgical gloves|easy|82|12|8|21|A
+P: In their modern ______ rubber surgical gloves may be rightly regarded as an invention made for Caroline Hampton Halsted, who worked as a nurse at the Johns Hopkins Hospital starting in 1889.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: form,
+B: form.
+C: form, but
+D: form;
+Y: "In their modern form" is an opening phrase, so a comma separates it from the main sentence.
+-B: The period leaves "In their modern form" as a fragment.
+-C: "But" cannot join an opening phrase to the main sentence.
+-D: A semicolon needs a full sentence before it, and "In their modern form" is not one.
+
+#161|Vermont and Texas|hard|77|27|17|42|A
+P: Despite the stark differences in size, geography, and population that separate Vermont and Texas today, these states have a historical ______ each state at one point existed as an independent republic and rather quickly moved towards statehood, with Vermont (a republic starting in 1777) becoming a state in 1791 and Texas (a republic starting in 1836) itself becoming a state in 1845.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: commonality:
+B: commonality: with
+C: commonality,
+D: commonality, with
+Y: The words before the colon are a full sentence, and the words after it explain what the two states have in common.
+-B: "With" cannot be followed by the full sentence "each state... existed."
+-C: A comma alone cannot join two full sentences.
+-D: "With" cannot be followed by the full sentence "each state... existed."
+
+#162|Mock epics|easy|63|18|10|30|C
+P: Mock epics became popular in the eighteenth ______ they provided authors with a means of displaying mastery of classical epic conventions while mocking the follies of a changing society.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: century,
+B: century. Because
+C: century because
+D: century because of
+Y: "Because" links the reason to the main sentence, and no comma is needed before it here.
+-A: A comma alone cannot join two full sentences.
+-B: "Because they provided..." is only a reason, so it cannot stand as a sentence by itself.
+-D: "Because of" must be followed by a noun, not by the full clause "they provided."
+
+#163|Rogue planets|hard|35|51|33|1:17|A
+P: A new collaborative effort—which combines the expertise of Mount John University ______ and Osaka University in Japan—has yielded new statistics about the number of free-floating Earth-mass planets in the Milky Way galaxy. Experts from these three institutions estimate that NASA's Nancy Grace Roman Space Telescope could detect about 400 such planets and that the Milky Way's rogue planets, across mass ranges, could outnumber its stars.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: Observatory, a New Zealand-based facility; NASA;
+B: Observatory; a New Zealand-based facility; NASA,
+C: Observatory, a New Zealand-based facility; NASA,
+D: Observatory; a New Zealand-based facility; NASA;
+Y: Semicolons separate the three institutions in the list. The comma inside the first item sets off its description.
+-B: The semicolon cuts the description off from the observatory, and the comma after "NASA" does not match the list.
+-C: The items are separated by a semicolon in one place and a comma in the other. They must match.
+-D: The semicolon after "Observatory" makes the description look like a separate item in the list.
+
+#164|Nicknames|easy|86|22|15|37|C
+P: Some nicknames, like "Dave" for "David," have derivations that are easy to see; others follow patterns of descent and transformation. "Margaret" and "Peg" do not have the appearance of closely related ______ another nickname for "Margaret"—"Meg"—serves as a missing link between the proper name and its somewhat surprising nickname.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: names
+B: names,
+C: names, but
+D: names: but
+Y: A comma and "but" correctly join two full sentences that contrast with each other.
+-A: Nothing separates the two full sentences, so they run together.
+-B: A comma alone cannot join two full sentences.
+-D: A colon should not come before "but" when it joins two full sentences.
+
+#165|Birdwatchers|hard|77|28|18|46|C
+P: How frequently you need to observe birds to be classified as a birdwatcher may not be completely ______ the U.S. Fish and Wildlife Service, millions of Americans—96 million in fact, based on the Service's 2022 survey—monitor birds often enough to be considered birdwatchers.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: well-defined, nonetheless. For
+B: well-defined, nonetheless, for
+C: well-defined; nonetheless, for
+D: well-defined, nonetheless; for
+Y: The semicolon joins two full sentences. "Nonetheless" belongs with the second one, which contrasts with the first.
+-A: "Nonetheless" is placed in the first sentence, but the contrast comes in the second.
+-B: Commas around "nonetheless" cannot join two full sentences.
+-D: "Nonetheless" is placed in the first sentence, but the contrast comes in the second.
+
+#166|Hittite collapse|hard|78|29|19|44|D
+P: After thriving in parts of modern Turkey and Syria roughly 3000 years ago, the Hittite Empire collapsed—in as little as three years, perhaps. Researchers have recently charted tree ring growth in former Hittite ______ some of the discovered growth patterns indicate that a sudden drought struck around 1198 B.C., spurring the decline of Hittite agriculture and the abandonment of the Hittite capital.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: territory
+B: territory,
+C: territory and
+D: territory, and
+Y: A comma and "and" correctly join two full sentences.
+-A: Nothing separates the two full sentences, so they run together.
+-B: A comma alone cannot join two full sentences.
+-C: When "and" joins two full sentences, a comma is needed before it.
+
+#167|LA Lakers|hard|50|35|24|56|C
+P: Although a fixture in California since 1960, this basketball team that would eventually become the LA Lakers actually underwent a period of movement through the Midwestern ______ this entity began as the Detroit Gems in 1946, it relocated to Minneapolis in 1947 and adopted the name "Lakers" that same year.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: US while
+B: US:
+C: US: while
+D: US,
+Y: The colon introduces the details of the team's moves. "While" makes "this entity began" an opening clause that leads into "it relocated."
+-A: Without the colon, the "while" clause is attached to the first sentence, and "it relocated" is then joined on with only a comma.
+-B: Without "while," two full sentences after the colon are joined by only a comma.
+-D: Commas alone cannot join these full sentences.
+
+#168|Oumuamua|hard|48|39|25|1:01|C
+P: When scientists first observed the oblong comet now known as Oumuamua, they were as ______ as by its mystifying means of acceleration, since it followed a path away from the sun that could not be explained by the interplay of gravitational forces alone. Since the comet's initial 2017 spotting, though, some scientists have proposed that the emission of hydrogen gas from Oumuamua's interior accounts for its strange trajectory.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: intrigued—by its stretched, flattened shape—
+B: intrigued by its stretched, flattened shape—
+C: intrigued by its stretched, flattened shape
+D: intrigued by its stretched, flattened shape,
+Y: "As intrigued by its shape as by its means of acceleration" is one comparison, so nothing interrupts it.
+-A: The dashes mark "by its stretched, flattened shape" as extra, but the comparison needs it.
+-B: The dash splits the comparison in two.
+-D: The comma splits the comparison in two.
+
+#169|Earth's core|hard|77|27|19|43|B
+P: Research into the movements of Earth's core posits that the solid inner core at Earth's center is rotating somewhat faster than the rest of the ______ historical data on earthquakes that took place over almost three decades (1967-1995), Xiaodong Song and Paul Richards determined that seismic waves are passing more and more rapidly through Earth's interior—a fact that suggests a relatively fast-moving core.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: planet, by using
+B: planet; using
+C: planet, using
+D: planet by using
+Y: The semicolon joins two full sentences. "Using historical data" opens the second one and describes Song and Richards.
+-A: A comma alone cannot join two full sentences.
+-C: A comma alone cannot join two full sentences.
+-D: Nothing separates the two full sentences, so they run together.
+
+#170|Lateness|hard|45|42|29|1:04|C
+P: Psychotherapist Philippa Perry has construed lateness as an offshoot of fundamental personality traits—ones ______ and that do not always coexist in a single person, either. While one person's tardiness may be symptomatic of an unworried worldview, another's frequent lateness to appointments may signal deep-seated resistance to change, by Perry's logic.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: that for her are not necessarily synonymous,
+B: that, for her, are not necessarily synonymous,
+C: that, for her, are not necessarily synonymous
+D: that for her, are not necessarily synonymous
+Y: "For her" is an interruption, so it takes a comma on each side. No comma is needed before "and," which joins two matching "that" phrases.
+-A: "For her" has no commas around it, and the comma before "and" splits the two matching phrases.
+-B: The comma after "synonymous" splits the two matching "that" phrases.
+-D: "For her" has a comma after it but none before it.
+
+#171|African pouched rat|medium|85|28|19|42|C
+P: The African pouched rat (Cricetomys gambianus) can detect subtle odors much like its laboratory counterpart, the common brown rat (Rattus norvegicus), can. However, the smell sensitivity of C. gambianus has lifesaving potential: this rat can smell landmine ______ brucellosis infections, and even—as new research suggests—cell-based traces of cancer.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: explosives; tuberculosis bacteria,
+B: explosives, tuberculosis bacteria;
+C: explosives, tuberculosis bacteria,
+D: explosives; tuberculosis bacteria;
+Y: The items in this simple list are separated by commas.
+-A: A semicolon and commas are mixed in one list.
+-B: A comma and a semicolon are mixed in one list.
+-D: Semicolons are used here, but the last item is separated by a comma, so the list does not match.
+
+#172|Boomerang Nebula|easy|84|17|12|27|A
+P: Located 5000 light years from Earth, the Boomerang Nebula could be one of the coldest objects in the universe. Temperatures within this vast cloud of gas and ______ almost to absolute zero, or -272 degrees Celsius.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: dust reach
+B: dust, reach
+C: dust—reach
+D: dust. Reach
+Y: "Temperatures within this vast cloud of gas and dust" is the whole subject, and it leads straight into the verb "reach."
+-B: The comma separates the subject from its verb.
+-C: The dash separates the subject from its verb.
+-D: The period leaves the subject without a verb.
+
+#173|Preferred limbs|hard|70|30|19|47|D
+P: The study of preferred limbs has recently moved beyond core questions involving humans and other four-limbed ______ comparative prevalence of right-handedness among humans, chimpanzees, and kangaroos, for example. In 2006, Ruth A. Byrne and her colleagues published their finding that octopuses prefer a single one of their eight limbs to the seven others, at least for foraging tasks.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: animals; the
+B: animals. The
+C: animals, and that the
+D: animals: the
+Y: The words before the colon are a full sentence, and the words after it give an example of the "core questions."
+-A: A semicolon needs a full sentence after it, and the example has no main verb.
+-B: The words after the period have no main verb, so they are a fragment.
+-C: "And that the" begins a clause that never gets a verb.
+
+#174|Plastic-eating bacteria|easy|94|14|10|21|D
+P: Tianyu Li, Stefano Menegatti, and Nathan Crook have arrived at a promising solution to the problem ______ waste in the world's oceans. Genetically modified Vibrio natriegens bacteria (which live in salt water) can dissolve polyethylene terephthalate microplastics, on the basis of work by these three chemical engineers.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: of—plastic
+B: of plastic—
+C: of, plastic
+D: of plastic
+Y: "The problem of plastic waste" is one phrase and needs no punctuation.
+-A: The dash splits "of" from the words that complete it.
+-B: The dash splits "plastic" from "waste."
+-C: The comma splits "of" from the words that complete it.
+
+#175|African cattle|easy|81|14|9|23|D
+P: Analysis of recently found cattle bones and ______ suggests a revised timeline for the movement of African cattle to the Americas. In particular, researchers have focused on one ancient cattle tooth found near Mexico City. DNA analysis of this trace indicates that African cattle were imported starting in the 1600s.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: teeth;
+B: teeth—
+C: teeth,
+D: teeth
+Y: "Analysis of recently found cattle bones and teeth" is the whole subject, and it leads straight into the verb "suggests."
+-A: The semicolon separates the subject from its verb.
+-B: The dash separates the subject from its verb.
+-C: The comma separates the subject from its verb.
+
+#176|Chacoan peccary|medium|42|30|19|47|C
+P: The endangered chacoan peccary of Argentina has proven elusive to researchers—including Micaela ______ who has spent the past 13 years working to safeguard this bristly, pig-like mammal. During that stretch of time, Camino has spotted only one of these creatures in the wild.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: Camino, a conservationist—
+B: Camino a conservationist—
+C: Camino, a conservationist
+D: Camino a conservationist
+Y: The comma sets off the description "a conservationist who has spent the past 13 years..." The dash after "researchers" opens a comment that runs to the end of the sentence, so no second dash is needed.
+-A: The second dash cuts "a conservationist" off from "who has spent," which describes her.
+-B: The comma before the description is missing, and the dash cuts it in two.
+-D: The comma between the name and the description is missing.
+
+#177|Abstract Expressionists|easy|87|16|10|26|A
+P: The Abstract Expressionists were prominent American painters from the middle of the last ______ the term "Abstract Expressionists" is a misnomer. Willem de Kooning, one of the movement's defining artists, populated many of his canvases with warped human figures—not full abstractions.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: century, but
+B: century but
+C: century,
+D: century
+Y: A comma and "but" correctly join two full sentences.
+-B: When "but" joins two full sentences, a comma is needed before it.
+-C: A comma alone cannot join two full sentences.
+-D: Nothing separates the two full sentences, so they run together.
+
+#178|A Void|hard|89|26|18|39|D
+P: Georges Perec, with his 1969 novel A Void, set himself a daunting linguistic challenge: to tell a coherent story without once using the letter "e." Replicating the challenge that Perec faced in the original French, Gilbert Adair produced an English ______ avoided "e"; then, as Perec's writing did, Adair's rendition progressively removed more vowels from the narration.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: translation, that
+B: translation,
+C: translation
+D: translation that
+Y: "That avoided 'e'" says which kind of translation it was. It is essential, so no comma comes before "that."
+-A: No comma is used before "that" when it begins an essential description.
+-B: Without "that," "avoided" is not linked to "translation," and the comma splits the sentence.
+-C: Without "that," "avoided" becomes a second verb that is not joined to the sentence.
+
+#179|Tuck Everlasting|medium|69|29|19|46|B
+P: With her choice of character names, Natalie Babbitt balances symbolism and plausibility in her young adult novel Tuck Everlasting: the Tucks, who enjoy eternal life, are given an unassuming last ______ the word "tuck," resonating with the immortality theme, has taken on meanings including "stretch" and "subsistence" over the centuries.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: name,
+B: name, but
+C: name
+D: name but
+Y: A comma and "but" correctly join two full sentences that contrast a plain name with its deeper meaning.
+-A: A comma alone cannot join two full sentences.
+-C: Nothing separates the two full sentences, so they run together.
+-D: When "but" joins two full sentences, a comma is needed before it.
+
+#180|Burmese pythons|medium|87|19|12|30|B
+P: Attempts to capture Burmese pythons, which represent an invasive species in the United States, have normally involved active tracking, sometimes with scent detection dogs. Now, researchers from the U.S. Geological Survey are developing a less forcible ______ involves luring these snakes with deposits of python pheromones.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: alternative, that
+B: alternative that
+C: alternative
+D: alternative,
+Y: "That involves luring these snakes" says which alternative is meant. It is essential, so no comma comes before "that."
+-A: No comma is used before "that" when it begins an essential description.
+-C: Without "that," "involves" is not joined to the sentence.
+-D: Without "that," "involves" is not joined to the sentence, and the comma does not help.
+
+#181|Educational paradigm|hard|44|40|25|1:05|D
+P: Making changes to a well-established educational paradigm carries likely liabilities. Take the probable consequences of a slight alteration to a long-lived set of ______ even among the most conscientious of those working within such a system, involuntary lapses due to slight, virtually undetected irregularities are likely to arise.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: guidelines,
+B: guidelines
+C: guidelines that
+D: guidelines:
+Y: "Take the probable consequences..." is a full sentence, a command. The colon introduces the explanation of those consequences.
+-A: A comma alone cannot join two full sentences.
+-B: Nothing separates the two full sentences, so they run together.
+-C: "That" would describe the guidelines, but the words after it are a full sentence about lapses.
+
+#182|Aeron chair|medium|40|36|24|55|C
+P: Product consultants who observed the 1994 release of the Aeron Chair predicted that this futuristic piece of office furniture would prove ______ predictions were stunningly inaccurate. Office workers found the Aeron's unconventional looks refreshing—not off-putting—and, perhaps more importantly, relished its comfortable, ergonomically efficient design.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: unpopular: but such
+B: unpopular, such
+C: unpopular. Such
+D: unpopular; but such
+Y: The period separates two full sentences.
+-A: A colon should not come before "but" when it joins two full sentences.
+-B: A comma alone cannot join two full sentences.
+-D: Before "but," these two short sentences need a comma, not a semicolon.
+
+#183|NGC 4753|medium|72|25|16|41|B
+P: Galaxies made up largely of middle-stage stars can nevertheless host and be impacted by later-stage stars, as in the case ______ a somewhat amorphous mass of solar systems that has hosted two exploding white dwarf stars—mature stars which, in exploding, can shine brighter than our own Sun by a factor of nearly five billion.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: of Galaxy NGC 4753
+B: of Galaxy NGC 4753,
+C: of, Galaxy NGC 4753,
+D: of: Galaxy NGC 4753,
+Y: "Of Galaxy NGC 4753" completes "the case," and the comma sets off the description that follows the name.
+-A: The comma between the name and its description is missing.
+-C: The first comma splits "of" from the words that complete it.
+-D: The colon splits "of" from the words that complete it.
+
+#184|Home DNA testing|hard|69|37|24|1:00|C
+P: Home-based DNA testing, though associated with the task of determining a few different forms of kinship—from connections to recent ______ also facilitates at-home health screening of a different sort. Likelihoods for Parkinson's Disease, sickle cell disease, and cystic fibrosis can all be assessed using a home-based DNA exam.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: relatives—to lineages involving more distant ancestors
+B: relatives to lineages—involving more distant ancestors
+C: relatives to lineages involving more distant ancestors—
+D: relatives to lineages involving more distant ancestors
+Y: The second dash closes the extra description that began with "from connections." The main sentence then continues with "also facilitates."
+-A: The dash comes too early and splits "from connections to recent relatives" from "to lineages."
+-B: The dash comes too early and cuts "lineages" off from the words that describe them.
+-D: The dash that opens the extra description is never closed.
+
+#185|Xylella fastidiosa|easy|84|19|13|32|A
+P: The bacterium Xylella fastidiosa can have a deadly effect on entire groves of trees, constricting vessels used for water ______ this bacterium cannot travel on its own. Instead, the bacterium resides in the saliva of bugs known as froghoppers, which, when feeding on sap, pass the bacterium into trees.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: transport, but
+B: transport but
+C: transport
+D: transport,
+Y: A comma and "but" correctly join two full sentences.
+-B: When "but" joins two full sentences, a comma is needed before it.
+-C: Nothing separates the two full sentences, so they run together.
+-D: A comma alone cannot join two full sentences.
+
+#186|Navajo sandpainting|easy|87|16|10|25|A
+P: Navajo sandpainting ______ present) does not embrace otherwise popular ideas about artistic permanence. Traditionally, sand paintings have functioned as aspects of healing rituals; the paintings are, in some ceremonies, destroyed upon completion.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: (a highly respected form of art at
+B: a highly respected form (of art at
+C: a highly respected form of art (at
+D: a highly respected form, of art (at
+Y: The parentheses enclose the whole extra description, "a highly respected form of art at present." The rest still reads as a full sentence.
+-B: The parenthesis opens too late, so "a highly respected form" is left in the main sentence.
+-C: The parenthesis opens too late, so "a highly respected form of art" is left in the main sentence.
+-D: The parenthesis opens too late, and the comma splits "form" from "of art."
+
+#187|Inanna|hard|86|22|14|37|A
+P: When composing their 1983 compilation of the myths and epics surrounding the Sumerian goddess Inanna (also known as Ishtar), folklorist Diane Wolkstein and Assyriologist Samuel Noah Kramer did not confine ______ translating and annotating narratives, opting instead to explain the customs, political structures, and preferred clothing of Sumer.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: themselves to
+B: themselves, to
+C: themselves: to
+D: themselves. To
+Y: "Confine themselves to translating" is one phrase and needs no punctuation.
+-B: The comma splits "confine themselves" from the words that complete it.
+-C: The colon splits "confine themselves" from the words that complete it.
+-D: The words after the period have no subject or main verb, so they are a fragment.
+
+#188|LSST Camera|medium|84|16|12|27|D
+P: Larger than any other camera currently in existence, the LSST Camera at Chile's Vera Rubin Observatory was built for a specific ______ creating a 10-year video of phenomena in Earth's southern sky. With its high resolution, the camera could achieve other, more eccentric goals, such as taking precision photos of a golf ball from miles away.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: purpose
+B: purpose and
+C: purpose, and
+D: purpose:
+Y: The words before the colon are a full sentence, and the words after it name the purpose.
+-A: Without punctuation, "creating" is not separated from the "purpose" it names.
+-B: "And" treats "creating" as something added to the purpose, but it is the purpose.
+-C: "And" treats "creating" as something added to the purpose, but it is the purpose.
+
+#189|Charitable donations|hard|82|27|18|40|A
+P: Those who are eager to make charitable donations but are perplexed by the particulars of how specific foundations and nonprofits work may have much to wonder about: for instance, ______ Foundations themselves can mitigate uncertainty by releasing statistics—trees planted for every $1000 donated for an environmental initiative, to take a hypothetical example.
+S: Which choice completes the text so that it conforms to the conventions of Standard English?
+A: how much of an impact does a single gift have?
+B: how much of an impact does a single gift have.
+C: a single gift does have how much of an impact?
+D: a single gift does have how much of an impact.
+Y: The blank is a direct question, so the verb "does" comes before the subject and the sentence ends with a question mark.
+-B: A direct question must end with a question mark, not a period.
+-C: The word order is wrong for a question. It should begin with "how much."
+-D: The word order is wrong for a question, and the question mark is missing.
