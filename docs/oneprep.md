@@ -10,9 +10,8 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 ## 1. Where things stand
 
 **788 of OnePrep's 988 English questions are live** (243 easy, 295 medium, 250 hard). Six sets are
-finished. The seventh, Rhetorical Synthesis (172 questions), has all arrived: Q1–Q122 are drafted, and
-Q123–Q172 have their text saved but are not checked or explained. The eighth, Boundaries (189
-questions), is arriving: 79 have their text saved, none checked or explained. Neither set is live. No Math question is live; all 309 are drafted.
+finished. The seventh, Rhetorical Synthesis (172 questions), is fully drafted, checked and explained,
+and waits for the user's yes. The eighth, Boundaries (189 questions), is arriving: 79 have their text saved, none checked or explained. Neither set is live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +21,7 @@ questions), is arriving: 79 have their text saved, none checked or explained. Ne
 | Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31, Q41, Q51, Q61 locked; 6 repeats |
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
-| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; Q1–Q122 drafted, Q123–Q172 text only | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
+| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; all drafted, checked and explained | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
 | Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; text of 79 saved | the 79: 23 / 22 / 34 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. Q89–Q189 not sent yet. The answer to Q65 was read from a small preview |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
@@ -52,6 +51,7 @@ Q219 (= Q8).
 | 29 Dec | Math drafts begun. While checking for repeats, 73 damaged questions were found in the live Maths pool (section 7) |
 | 30 Dec | Rhetorical Synthesis begun: Q1–Q60 drafted, checked and explained. This file had said that no more English could be added, which was wrong |
 | 30 Dec | Rhetorical Synthesis Q61–Q172 arrived; Q61–Q122 drafted, checked and explained. Boundaries begun: the text of 79 questions saved |
+| 30 Dec | Rhetorical Synthesis finished as a draft: Q123–Q172 checked and explained, and none of the 172 repeats a live question |
 
 ## 2. Rules
 
@@ -285,7 +285,7 @@ were.
 ### Rhetorical Synthesis (drafted, not live)
 
 Every change is in `drafts/rhetorical-synthesis/rs_corr.txt`; copy it to the migration's header.
-Facts that were wrong, Q1–Q122:
+Facts that were wrong:
 
 - Q1: calcite shells belong to many other ocean organisms, not to land snails.
 - Q2: Pauline von Metternich was Klemens's granddaughter, not granddaughter-in-law.
@@ -326,9 +326,30 @@ Facts that were wrong, Q1–Q122:
 - Q116: aerosols are solid or liquid particles, not gas.
 - Q120: most peacock spider species have the flap, not every one.
 - Q121: the European Parliament has 720 members, not 700.
+- Q124: Louis XIV reigned for more than 72 years, not "almost 73".
+- Q125: *The Joy of Painting* ran from 1983 to 1994, not 1974 to 1982.
+- Q128: Ford recalled about 13 million tires, not 6 million vehicles (note 2 and the answer, A).
+- Q132: HOPS-315 is a protostar, not a yellow dwarf (the answer, C); McClure's team used ALMA in Chile.
+- Q133: the Lenape are from the Delaware River region, not the Chesapeake.
+- Q136: the online survey had 208 people, not 200.
+- Q138: the book is *Configurations of Masculinity* (the answer, B).
+- Q139: Alma Reed was American, not Mexican.
+- Q143: bacteria in the algae make the toxins, not bacteria in the slug. The name is Kubanek.
+- Q146: *Ru* is from 2009; 2012 is the English translation.
+- Q147: the scholar is Maxime Collignon.
+- Q148: the Code of Hammurabi is from around 1750 BCE, not 1800 (the answer, D).
+- Q151: the name is Margaret Mead, and the film is *Trance and Dance in Bali* (the answer, C).
+- Q153: the 1992 "Director's Cut" was shown in theaters, not only on video.
+- Q159: treehoppers feed on sap, not leaves.
+- Q162: the Nile enters Egypt in Upper Egypt; it does not begin there (the answer, D).
+- Q166: Oceanix Busan is planned for 12,000 people at first, not 10,000 (the answer, C).
+- Q168: "basing performance on a bonus" was the wrong way round.
+- Q170: MVP Cell-03 is the experiment, not a kind of cell (the answer, C).
+- Q171: the planet is 1.3 times as large, not "1.3 times larger" (the answer, A); its name has no hyphen.
 
 Slips only (spelling, hyphens, full stops, grammar): Q3, Q5, Q11, Q15, Q20, Q23, Q29, Q36, Q41, Q43,
-Q48, Q50, Q53, Q57, Q59, Q64, Q66, Q69, Q73, Q75, Q79, Q89, Q91, Q92, Q108, Q115, Q119, Q122. The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
+Q48, Q50, Q53, Q57, Q59, Q64, Q66, Q69, Q73, Q75, Q79, Q89, Q91, Q92, Q108, Q115, Q119, Q122, Q123, Q129, Q130, Q135, Q140, Q144, Q145, Q155, Q158, Q164.
+The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
 Q42, Q51, Q57, Q64, Q71, Q72, Q80, Q83, Q89, Q108, Q112, Q113, Q123, Q126, Q132, Q133, Q161, Q164,
 Q167 and Q168.
 
@@ -574,6 +595,28 @@ counted.
 | Q120 | Kept | The colors of each species were not checked |
 | Q121 | Changed | The answer, C, now says 720; the number can change at the next election |
 | Q122 | Kept | "The Weary Blues" was first published in 1925, not 1923, by some accounts, and the answer says "nine years apart" |
+| Q128 | Changed | The answer, A, now says "about 13 million tires"; the 6.5 million was Firestone's own recall |
+| Q132 | Changed | The answer, C, now says "protostar" |
+| Q138 | Changed | The answer, B, now has the book's right title |
+| Q148 | Changed | The answer, D, now says 1750 BCE |
+| Q151 | Changed | The answer, C, now has the film's full title |
+| Q162 | Changed | The answer, D, was reworded: the Nile enters Egypt in Upper Egypt |
+| Q166 | Changed | The answer, C, now says 12,000 |
+| Q170 | Changed | The answer, C, now says "the MVP Cell-03 samples" |
+| Q171 | Changed | The answer, A, now says "as large as" and "as massive" |
+| Q133 | Answer | Only 38% get it right |
+| Q150 | Answer | Rated medium, but only 20% get it right |
+| Q168 | Answer | Rated medium, but only 26% get it right |
+| Q124 | Fact | Historians doubt that Louis XIV said "L'État, c'est moi" |
+| Q140 | Fact | Katharine Graham as the "first female publisher" was not checked |
+| Q155 | Fact | Later studies did not confirm the link between brain size and bowers; 80% and 10% not found |
+| Q159 | Fact | One source counts five balls on the insect, not four |
+| Q163 | Fact | Sources name VHS, then VCDs, then DVDs; DVDs in the 1990s not confirmed |
+| Q164 | Fact | Potters usually call the first step "centering" and the shaping "throwing" |
+| Q167 | Fact | The animal categories are worded differently in the usual translations |
+| Q131 | Unconfirmed | 10% and 50%; the 63% is given for 1977 in one source |
+| Q147 | Unconfirmed | The quotations |
+| Q158 | Unconfirmed | "One fifth" of the second group |
 | Q42 | Changed | The answer, C, now says "medieval period" |
 | Q2 | Answer | A is a detail about one portrait, only loosely a "generalization" |
 | Q6 | Answer | Rated medium, but only 35% get it right |
@@ -593,7 +636,8 @@ counted.
 
 Not looked up, only judged from general knowledge: Q5, Q10, Q14, Q15, Q16, Q21, Q24, Q34, Q35, Q36,
 Q38, Q44, Q45, Q47, Q54, Q55, Q60, Q61, Q68, Q70, Q72, Q75, Q77, Q82, Q84, Q85, Q86, Q88, Q89, Q91,
-Q92, Q94, Q95, Q97.
+Q92, Q94, Q95, Q97, Q123, Q124, Q126, Q127, Q129, Q130, Q134, Q135, Q137, Q140, Q141, Q142, Q144,
+Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q169, Q172.
 
 **Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
 Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
@@ -612,13 +656,14 @@ and Text Structure reports were read, but not every batch report before them.
 
 On the drafts branch, in `drafts/rhetorical-synthesis/`; its README says what each file is. Skill
 `rhetorical_synthesis`, section `expression_of_ideas`. The pool already has 209 on this skill, all
-`CB-…`; none of Q1–Q60 repeats one. Q61–Q172 still need the full repeat check. The pool writes the notes as "• " lines under "While researching
+`CB-…`; none of the 172 repeats one. The pool writes the notes as "• " lines under "While researching
 a topic, a student has taken the following notes:" and does not mark italics.
 
 ### Boundaries
 
 On the drafts branch, in `drafts/boundaries/`: `bou_raw.txt` is OnePrep's text and `bou_checks.txt`
-lists what to look up. Still to do: fact checks, corrections, explanations and the repeat check.
+lists what to look up. None of the 79 repeats a live question. Still to do: fact checks, corrections
+and explanations.
 
 ### Math drafts
 
@@ -751,10 +796,11 @@ there may be more. Before fixing any, show the user the restored wording.
 ## 8. Waiting for the user's decision
 
 1. Add the finished Math sets to the live pool?
-2. Fix the damaged Maths questions?
-3. Words in Context Q183: is "cocoa" meant to be "coca"?
-4. Words in Context Q66: keep our passage, or put OnePrep's back?
-5. Take `drafts/` off `main`? The user asked for drafts to stay off it, and pull request 102 merged
+2. Add Rhetorical Synthesis (172 questions) to the live pool?
+3. Fix the damaged Maths questions?
+4. Words in Context Q183: is "cocoa" meant to be "coca"?
+5. Words in Context Q66: keep our passage, or put OnePrep's back?
+6. Take `drafts/` off `main`? The user asked for drafts to stay off it, and pull request 102 merged
    them on 29 December.
 
 Do none of these without a yes.
