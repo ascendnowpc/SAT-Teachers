@@ -298,3 +298,138 @@ Y: It gives a clear difference: marble statues in Roman temples, terra cotta sta
 -A: It is about which civilization came first, not about temples.
 -B: It gives something true of both, statues of gods and goddesses, and does not show a difference.
 -D: The notes say that Roman temples sometimes had statues on their roofs too.
+#61
+Y: It gives the finished result: the papier-mâché has hardened into a surface that keeps the shape of the mold.
+-A: It is about the ingredients and where to buy them, not the result.
+-B: It stops at the point where the mixture is spread over the wire scaffolding, before anything has hardened.
+-D: It covers what papier-mâché is made of and how it is applied, not what the project ends up as.
+#62
+Y: It says how the three stars are arranged: two orbit each other in the center, and the third orbits that pair.
+-A: It is about the protoplanetary disk and the age of the stars, not their arrangement.
+-C: It calls the configuration unusual but never says what it is.
+-D: It describes the disk and what it is made of, not the stars.
+#63
+Y: It says what each object looks like in the images: WISPIT 2b is a purple dot and the second protoplanet is a red dot.
+-A: It says that the appearance of the two objects was determined but not what that appearance is.
+-C: It is about what the protoplanets orbit, not how they look.
+-D: It says where the two objects were detected, not how they look.
+#64
+Y: If both planets have four distinct seasons, partly because each has an axial tilt, then their seasonal patterns are not entirely incompatible.
+-B: The notes never say that Neptune's seasonal patterns are irregular.
+-C: It gives one fact about Neptune and never compares the planet with Earth.
+-D: In the notes it is Neptune's axis that is tilted, not its orbit, and this choice says nothing about seasons.
+#65
+Y: It states the change: some Great Plains artisans moved from porcupine quills to glass beads.
+-A: It says how quills can be used but describes no change.
+-B: It gives the earlier practice only.
+-C: It also describes only the traditional practice, with no sign of what changed.
+#66
+Y: It makes a general statement that fits all the filming notes: some scenes set in Paterson were shot there, and others were shot elsewhere.
+-B: It sums up the story, not where the film was made.
+-C: It is about what the character does in the film.
+-D: It names one location, which is a single example, not a generalization.
+#67
+Y: It names something the two places share: both are in New York City.
+-B: It covers only the first location.
+-C: It covers only the current location.
+-D: The notes never say that the New School is a museum.
+#68
+Y: It names two drawbacks from the notes: manufacturing EPS or XPS takes a lot of energy and a lot of supervision time.
+-A: The notes never mention low cost, and low cost would be an advantage.
+-C: It is about what the two forms can be used for, not how they are manufactured.
+-D: The notes never say that the finished products are of low quality.
+#69
+Y: It states the problem directly: adventure-based events pull energy away from work goals. It also mentions Pollack and Matous without introducing them, which suits readers who know their research.
+-A: It says that strategies vary in effectiveness but names no problem.
+-B: It is about strategies that work well.
+-C: It praises one activity and explains no problem.
+#70
+Y: It gives the features the notes describe: black and white geometric shapes that seem to move in three dimensions.
+-A: It names an artist, not a feature of the paintings.
+-B: It is about when Op Art appeared, not what it looks like.
+-C: The paintings only give the impression of three-dimensional movement. They are not three-dimensional themselves.
+#71
+Y: It points to real information in both versions: facts about feeding habits on the cards and recorded bird calls online.
+-A: It mixes up the notes. The figures 40 and 70 are minutes of play, not numbers of species.
+-B: It explains what a player does, and the notes never mention players doing research.
+-D: The notes never say that a player must gather all 180 species in one preserve.
+#72
+Y: It says what a corona is (a poem made of several sonnets) and what makes it special (the last line of one sonnet becomes the first line of the next).
+-A: It gives one example of the pattern, not a definition.
+-B: It gives only the largest number of sonnets.
+-D: It has the numbers wrong. Every sonnet has fourteen lines, and a corona has seven or fourteen sonnets.
+#73
+Y: It gives the article's label for de Colmar's Arithmometer: the "first commercially produced mechanical calculator."
+-A: It says that both devices are described but gives no label for de Colmar's.
+-B: It says that the article classifies de Colmar's device but not how.
+-C: It gives the label for Hahn's device, not de Colmar's.
+#74
+Y: It sets the aims side by side: unemployment and financial reform for the New Deal, racial equality and economic growth for the Fair Deal.
+-B: In the notes, only the Fair Deal aimed to combat racial discrimination.
+-C: It is about who proposed the programs and when, not what they aimed to do.
+-D: In the notes, financial reform and mass unemployment belong to the New Deal, not the Fair Deal.
+#75
+Y: It covers the whole process: the ATS ranks resumes by key words, high-ranking ones go to a person, and low-ranking ones are set aside.
+-B: It gives a reason to use an ATS, not how one works.
+-C: It covers only what happens to low-ranking resumes.
+-D: It says what an ATS is for but not how it does it.
+#76
+Y: It ties the two together through one shared image: an eagle clutching a snake.
+-A: In the notes, it is the flag's eagle image that has existed in a few versions, not the painting.
+-B: It puts two dates next to each other but shows no real link between the flag and the painting.
+-D: It gives the meaning of the image without mentioning the flag or the painting.
+#77
+Y: The claim is that both films neglect Mattie's point of view. This choice accepts that for the 1969 film but shows that the 2010 film makes it central, so the claim fails.
+-A: In the notes, the voiceover is in the 2010 film, not the 1969 one.
+-B: It supports the claim for the 1969 film and leaves out the 2010 film.
+-D: It also covers only the 1969 film and agrees with the claim.
+#78
+Y: It names the author, Madeleine L'Engle.
+-B: It names the director of the film, not the author of the novel.
+-C: It gives the date and type of the novel but not the author.
+-D: It is about the film adaptation and names no one.
+#79
+Y: It lists the parts and how they fit together: a thin strand, two stoppers that give a dumbbell-like shape, and a ring that moves along the strand.
+-A: It says what rotaxanes do, not how they are built.
+-B: It mentions only the ring, and the notes say that the ring moves, not that it changes shape.
+-D: It is mainly about movement and leaves out the strand and the ring.
+#80
+Y: The painter is shown from the back, so nobody can be certain that it is Vermeer. That answers the claim.
+-B: It compares the clothing of the two figures and says nothing about who the man is.
+-C: It says that the man is a painter but not whether he is Vermeer.
+-D: It leans toward the claim instead of refuting it.
+#81
+Y: It says how the imitation is done (with two of the octopus's arms) and which animal is copied (a sea snake).
+-B: It says that the octopus imitates other animals but not how.
+-C: It is about the animals being copied, and the notes never say that they change form.
+-D: The notes never say that flounder are mistaken for the octopus.
+#82
+Y: It explains the process: barbels pick up chemical changes such as shifts in pH, and those changes tell the catfish that prey is near.
+-A: It says what Caprio studied but not what the barbels do.
+-C: It compares the receptors with taste buds and never mentions prey.
+-D: It says that barbels help catfish find prey but not how.
+#83
+Y: It names kinds of goods that would be borrowed: books, sewing machines, and 3D printers.
+-B: It is about borrowing in place of owning and names no goods.
+-C: It says where goods might go but not what they are.
+-D: It is about avoiding unnecessary goods and names only digital media.
+#84
+Y: It contrasts the two narrators directly: third person in The Ambassadors, first person in Cosmos.
+-A: It describes a similarity, not a contrast.
+-B: It contrasts how the uneventful stories are received, not the narrators.
+-D: It is about the storylines, and it points out something they share.
+#85
+Y: It explains how the system worked: people bid for the right to collect taxes and kept part of the money.
+-A: It says when the system began, not how it worked.
+-B: It says why the system ended.
+-C: It gives a purpose that the notes never state and leaves out how taxes were collected.
+#86
+Y: It links the two stars through stellar wind: the wind from Mira A reaches Mira B and makes it glow.
+-A: It has the stars the wrong way around. The notes say that Mira B is the one that glows because of the wind.
+-B: It mentions only Mira A.
+-C: In the notes, only Mira A is said to emit stellar wind, and only Mira B is said to be in its final stage.
+#87
+Y: It names the habit that Cézanne's portraits of his wife share with his other work, making many images of one subject, and gives the red dress paintings as the example.
+-A: It is only about where the four paintings are now.
+-B: It is only about Hortense, with no mention of other subjects.
+-C: It describes Cézanne's habit in general but never mentions his wife.

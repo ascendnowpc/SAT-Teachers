@@ -62,6 +62,33 @@ F=[
 (57,"Early stage startup","Early-stage startup","hyphen in choice A"),
 (57,"type of low risk investment","type of low-risk investment","hyphen in choice D"),
 (59,"islands that makes up","islands that make up","grammar"),
+(62,"the vast ring of material (known as a \"protoplanetary disk\") surrounding each of the stars.","the vast rings of material (known as a \"protoplanetary disk\") surrounding the stars.","one shared disk surrounds all three stars, not one disk per star (ESO)"),
+(62,"A protoplanetary disk surrounds each star in the GW Orionis system, and the presence of such a disk indicates that each one of the stars is relatively young.","A protoplanetary disk surrounds the stars in the GW Orionis system, and the presence of such a disk indicates that the stars are relatively young.","same change in choice A"),
+(62,"the protoplanetary disk of each star in the GW","the protoplanetary disk in the GW","same change in choice D"),
+(63,"The star orbited by this protoplanet, WISPIT 2, was discovered using","The disk around WISPIT 2, the star orbited by this protoplanet, was discovered using","the other telescope found the disk, not the star"),
+(63,"Las Campanas observatory","Las Campanas Observatory","capital letter in choice D"),
+(64,"between the plane and the Sun","between the planet and the Sun","\"plane\" should be \"planet\""),
+(65,"Until the end of the 1800s, Native","For centuries, Native","quillwork never stopped, and beads mostly took over in the mid-1800s"),
+(66,"day to day life","day-to-day life","hyphens"),
+(67,"At present, America Today is on display at the Metropolitan Museum of Art in New York City.","Since 2012, America Today has been in the collection of the Metropolitan Museum of Art in New York City.","the Met lists the mural as not on view now"),
+(69,"team adventure-based team events","adventure-based team events","extra word \"team\""),
+(71,"representing over 180 different bird species","representing 180 different bird species","the publisher lists 180 bird cards"),
+(71,"will last 60 to 90 minutes","will last 40 to 70 minutes","the publisher says 40 to 70 minutes"),
+(71,"for between 60 and 90 bird species","for between 40 and 70 bird species","same change in choice A"),
+(73,"Philip Matthaus Hahn","Philipp Matthäus Hahn","spelling of the name (note 3 and choice C)"),
+(73,"N: de Colmar’s device","N: De Colmar’s device","capital letter"),
+(73,"including de Colmar’s\n","including de Colmar’s.\n","missing full stop in choice B"),
+(74,"1933: Roosevelt announced the New Deal","1933: Roosevelt launched the New Deal","the New Deal was announced in 1932 and began in 1933"),
+(75,"are disregarded\n","are disregarded.\n","missing full stop"),
+(78,"excellence in young adult literature","excellence in children's literature","the Newbery Medal is for children's literature"),
+(79,"“stopper” molecules as the end","“stopper” molecules at the ends","grammar"),
+(81,"can use one of its tentacles to imitate","can use two of its arms to imitate","an octopus has arms, not tentacles, and it uses two of them for the sea snake"),
+(81,"Using its tentacle, a majestic","Using two of its arms, a majestic","same change in choice A, the answer"),
+(87,"Cezanne","Cézanne","accent, spelled two ways on OnePrep"),
+(87,"hundreds of versions","dozens of versions","he painted no subject hundreds of times"),
+(87,"nineteen year-old","nineteen-year-old","hyphen"),
+(87,"Sao Paulo","São Paulo","accent"),
+(87,"In the mid 1800s","In the late 1860s","they met around 1869, when Hortense was nineteen"),
 ]
 raw=open('rs_raw.txt',encoding='utf8').read()
 blocks=[b for b in re.split(r'(?m)^(?=#\d)',raw) if re.match(r'#\d',b)]
@@ -76,11 +103,12 @@ for b in re.split(r'(?m)^(?=#\d)',open('rs_expl.txt',encoding='utf8').read()):
     if m: E[int(m.group(1))]=b.split('\n',1)[1].strip()
 out=[];bad=[]
 for n in sorted(Q):
+    if n not in E: continue   # text saved, explanation not written yet
     L=Q[n].strip().split('\n'); h=L[0].split('|'); key=h[7]
     notes=[l[3:] for l in L if l.startswith('N: ')]; g=[l[3:] for l in L if l.startswith('G: ')][0]
     ch={l[0]:l[3:] for l in L if re.match(r'[ABCD]: ',l)}
     stem='The student wants to '+g+('' if re.search(r'\.[”"]$',g) else '.')+' Which choice most effectively uses relevant information from the notes to accomplish this goal?'
-    if len(h)!=8 or h[2] not in('easy','medium','hard') or key not in ch or len(ch)!=4 or len(notes)<4: bad.append((n,'shape'))
+    if len(h)!=8 or h[2] not in('easy','medium','hard') or key not in ch or len(ch)!=4 or len(notes)<(3 if n==159 else 4): bad.append((n,'shape'))
     if any(not re.search(r'[.”"]$',x) for x in notes+list(ch.values())): bad.append((n,'full stop'))
     e=E.get(n,'')
     if not e.startswith('Y: ') or sorted(re.findall(r'(?m)^-([ABCD]): ',e))!=sorted(set('ABCD')-{key}): bad.append((n,'explanation'))

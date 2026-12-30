@@ -1301,7 +1301,7 @@ B: For the Nixon-Kennedy debate, questions were posed by journalists; in one con
 C: The two leading candidates in the 1960 presidential election participated in televised debates that involved panels of journalists.
 D: The format of the 1960 Nixon-Kennedy debates eventually gave way to two new debate formats: the single-moderator format and the town hall format.
 
-#116|Aerosols on Titan|medium|68|36|19|1:03|?
+#116|Aerosols on Titan|medium|68|36|19|1:03|B
 N: Chao He and Mark A. Smith investigated the properties of aerosols—which consist of small liquid or gas particles that have become airborne—on Saturn's moon Titan.
 N: Titan has an atmosphere that consists mostly of nitrogen.
 N: Bombardment from ultraviolet radiation can lead nitrogen, oxygen, and carbon to form the complex molecules that make up some aerosols.
