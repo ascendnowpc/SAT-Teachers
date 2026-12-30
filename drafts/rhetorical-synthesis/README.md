@@ -1,4 +1,4 @@
-# Rhetorical Synthesis drafts (not live)
+# Rhetorical Synthesis drafts (live since 30 December 2026, migration 0124)
 
 - `rs_raw.txt`: OnePrep's text exactly as sent.
 - `rs_expl.txt`: our explanations.

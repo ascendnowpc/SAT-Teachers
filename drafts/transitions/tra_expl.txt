@@ -407,7 +407,7 @@ Y: The collection is "much larger" than expected. The figure of over 11,000 item
 -C: The sentence gives the size of the same collection and makes no new comparison.
 
 #71
-Y: The passage moves from 1936 to the 1940s and 1950s. "Later on" shows the order in time.
+Y: The passage moves from 1935 to the 1940s and 1950s. "Later on" shows the order in time.
 -B: The later works are "very different," so "similarly" does not fit.
 -C: The sentence brings in new works and does not end an argument.
 -D: Nothing says that the early images caused the later change.

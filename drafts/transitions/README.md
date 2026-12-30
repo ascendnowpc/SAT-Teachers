@@ -1,4 +1,4 @@
-# Transitions drafts (not live)
+# Transitions drafts (live since 30 December 2026, migration 0126)
 
 136 of 138 questions, all checked and explained. Q11 and Q21 were not sent (probably locked).
 

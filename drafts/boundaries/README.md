@@ -1,4 +1,4 @@
-# Boundaries drafts (not live)
+# Boundaries drafts (live since 30 December 2026, migration 0125)
 
 - `bou_raw.txt`: OnePrep's text exactly as sent.
 - `bou_expl.txt`: our explanations.
