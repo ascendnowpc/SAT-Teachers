@@ -85,3 +85,10 @@ Q111 "Gateway to the 19 Pueblos of New Mexico" confirmed (indianpueblo.org)
 Q120 "some 240 works", "nearly two millennia" confirmed (lacma.org); opened 9 December 2018
 Q122 her words are "physical and mental energy together", not "spiritual and mental" (theworlds50best.com, CNN); second quotation confirmed (CNN)
 Q132 quotation confirmed (ucdavis.edu)
+Q146 Kosok's fuller study of Caral 1948; Ruth Shady the archaeologist; 1994 date not separately confirmed (en.wikipedia Caral)
+Q147 no study found of airline questionnaires made to look like official boarding documents, only general air-passenger survey methods (nap.edu 14333)
+Q148 crape myrtle: powdery mildew, aphids, bark scale are "pests and diseases"; no source for predators; "high acidity" not confirmed (en.wikipedia Lagerstroemia)
+Q149 Whiteside is a geochemist; tropics had few, small carnivorous dinosaurs; cause given is unstable climate, wildfires and shifting scarce plants (eurekalert 578579; southampton.ac.uk; PNAS 1505252112)
+Q152 Wangxingji 1875 and black paper fan confirmed (ehangzhou.gov.cn c_291000); Hangzhou as a paper-making centre and "1300s Silk Road" not confirmed
+Q153 Brian Greene, The Elegant Universe: fine
+Q154 dinoflagellates mostly marine, also common in freshwater (en.wikipedia Dinoflagellate)
