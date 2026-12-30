@@ -488,3 +488,87 @@ Y: It covers the whole history in order: how the Republic was formed, what it wa
 -A: It covers only how the Republic was formed.
 -C: It mentions only the navy.
 -D: It mentions only trade.
+
+#99
+Y: The goal is the outcomes, meaning what came out of the uprising. This choice gives all three: the rebel leaders were suppressed, Catalonia was connected to Spain again, and France gained some Spanish territory.
+-A: This describes what happened during the uprising, not how it turned out.
+-B: This gives the causes of the uprising and its dates, not its outcomes.
+-C: This gives the names and the end date. Saying when the uprising ended does not say what resulted from it.
+
+#100
+Y: The word "Stakhanovite" suggests a person who simply works long and hard. The choice corrects that idea by showing that Stakhanov raised output through new, labor-saving tools, and "actually" marks the correction.
+-B: This explains how he divided up the work but does not mention any wrong idea about him.
+-C: This sums up his two innovations without naming a misconception that they correct.
+-D: This covers his fame and the modern word, but it does not say that anyone misunderstands him.
+
+#105
+Y: The goal is a specific similarity between the two texts. In both, a young man faces something that makes little sense: a mostly nonsensical argument in one, and an arrest with no stated reason in the other.
+-B: This gives a difference, because one text came out in Kafka's lifetime and the other after his death.
+-C: This sets a legal case beside a domestic dispute, which shows how the texts differ.
+-D: "Respectively" gives each text its own subject, so this is a contrast too.
+
+#106
+Y: The goal is a similarity between the modern deck and the deck from 1400s France. "Like" links the two, and the shared feature is the 52 cards.
+-B: This describes only the modern deck.
+-C: This compares the French cards with German ones, not with modern ones.
+-D: This is about where the suits came from and never mentions the French deck.
+
+#108
+Y: The goal is a broad similarity between the two writers. "Like Emerson" links them, and both wrote about how humans connect to the universe.
+-A: The notes give the "transparent eyeball" to Emerson only. They do not say that Poe borrowed it.
+-B: This describes Emerson and leaves Poe out.
+-D: This gives two titles and two dates, which is not a similarity.
+
+#110
+Y: The goal is the similarities between cobalt and iron. This choice gives two: both can be used to make magnets, and both belong to the "iron triad."
+-A: This pairs cobalt with nickel, not with iron.
+-B: This also compares cobalt with nickel. Iron appears only in the name of the triad.
+-D: "However" sets iron against cobalt, so the sentence stresses a difference.
+
+#113
+Y: The goal is to compare the novel with the book. "Like" makes the comparison, and the shared subject is the hurricane that struck Florida in 1928.
+-A: This names both books but says nothing about how they compare.
+-B: This gets a fact wrong. The book covers the 1928 hurricane itself, and 1937 is the year the novel came out.
+-C: This mentions only the book by Kleinberg and leaves the novel out.
+
+#114
+Y: The goal is to make a generalization and support it. The generalization is that not all of her works are like the best-known ones, and the white, branch-like Dawn's Staff is the example that supports it.
+-A: This gives facts about two sculptures but draws no general point from them.
+-B: This generalizes but gives no example. The notes also say only that Cascade VII is black, not all the best-known sculptures.
+-D: This compares two single works and makes no statement about her sculptures as a whole.
+
+#115
+Y: The goal is a similarity with a more recent format. In a town hall debate several audience members ask questions, and in 1960 several journalists did, so both have more than one person asking.
+-B: This sets the group of journalists against a single moderator, which is a difference.
+-C: This describes only the 1960 debates.
+-D: This says that the old format gave way to new ones, without saying what they share.
+
+#116
+Y: The goal is to make a generalization about the study and support it. The first part says in general what the study did, and the part after the colon supports it by explaining what tholins are and how they relate to Titan.
+-A: This is about Titan's atmosphere and does not mention the study.
+-C: This is not about the study. It also misstates the notes, which say that the atmosphere is mostly nitrogen.
+-D: This states the topic of the research but adds nothing to support it.
+
+#119
+Y: The goal is to show the shift by naming specific regions. This choice says where chipmunks usually live, west of the Piedmont, and where they were found in 2024, east of it.
+-B: This has the direction wrong. The chipmunks were found to the east of the plateau, not in an area west of it.
+-C: This is about the request for photographs and does not say how the range changed.
+-D: "A few different areas" is not specific, and no change is described.
+
+#120
+Y: The goal is a specific similarity in color between two species. The notes list orange for both M. amabilis and M. unicup, and "both" makes the similarity clear.
+-A: This compares the number of colors and names only one species.
+-B: This gives a different color for each species, so it shows a difference.
+-D: This also gives different colors for the two species and misses the teal that they share.
+
+#121
+Y: The goal is to explain how the Parliament is structured to people who already know the EU. This choice gives the number of representatives and how each country's share is decided, and it spends no words on explaining the EU.
+-A: This explains what the EU is, which the audience already knows.
+-B: This describes the EU and only mentions that the Parliament exists.
+-D: This gives the number of members but not how they are divided, and it explains the EU as well.
+
+#122
+Y: The goal is to introduce both poems to people who already know Pridgett. This choice names both poems and both poets and says what the poems share, and it does not stop to explain who she was.
+-A: This tells the audience what they already know about Pridgett and names neither poem.
+-B: This introduces only one of the two poems.
+-D: This also leaves out "The Weary Blues" and names no poet.

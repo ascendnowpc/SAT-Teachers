@@ -1173,3 +1173,171 @@ Y: It covers the whole history in order: how the Republic was formed, what it wa
 -A: It covers only how the Republic was formed.
 -C: It mentions only the navy.
 -D: It mentions only trade.
+
+#99|The Catalan Uprising|medium|87|27|16|46|D
+P: While researching a topic, a student has taken the following notes:\n\n• The "Catalan Revolt" or "Catalan Uprising" occurred from 1640 to 1652.\n• This episode in Spanish history is also known as "The Reapers' War."\n• Popular resentment of the Spanish monarchy and high taxes led agricultural workers in Catalonia to rebel.\n• During the Uprising, Catalonia (which is in northeastern Spain) briefly functioned as an independent republic.\n• The Uprising ended with the suppression of rebel leaders, the reintegration of most of Catalonia into Spain, and the transfer of some Spanish territory to French rule.
+S: The student wants to specify the outcomes of the Catalan Uprising. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Catalonia briefly operated as an independent republic while the Catalan Uprising was underway.
+B: As a result of high taxation and of public hostility to the rulers of Spain, the Catalan Uprising (1640–1652) began.
+C: The Catalan Uprising is known by multiple names, and this rebellion reached its conclusion in 1652.
+D: In the wake of the Catalan Uprising, the leaders of the Catalan rebel force were suppressed; Catalonia once again became connected to Spain, though France also acquired some Spanish territory.
+Y: The goal is the outcomes, meaning what came out of the uprising. This choice gives all three: the rebel leaders were suppressed, Catalonia was connected to Spain again, and France gained some Spanish territory.
+-A: This describes what happened during the uprising, not how it turned out.
+-B: This gives the causes of the uprising and its dates, not its outcomes.
+-C: This gives the names and the end date. Saying when the uprising ended does not say what resulted from it.
+
+#100|Alexei Stakhanov|hard|86|42|25|1:10|A
+P: While researching a topic, a student has taken the following notes:\n\n• Alexei Stakhanov was born in 1906 and worked as a miner in the Donbas region of Soviet Ukraine.\n• He developed new methods to increase the output of the mine where he was stationed in the 1930s.\n• Stakhanov encouraged miners to use rock drills instead of pickaxes for expediency.\n• He promoted the use of four-miner teams, with each miner focusing on a single specialized task, for efficiency.\n• Stakhanov appeared on the cover of Time Magazine during his lifetime.\n• The word "Stakhanovite" is occasionally used today to refer to an employee who puts in long hours and seems to enjoy continuous hard work.
+S: The student wants to address a possible misconception about Stakhanov. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Stakhanov, whose name evokes nonstop hard work today, was actually an innovator in labor-saving technology use.
+B: To promote increased output, Stakhanov divided miners into teams, with each miner taking on a specialized task.
+C: Stakhanov's innovations were twofold: he encouraged the adoption of new technology and of specialized roles for his fellow miners.
+D: Time Magazine featured Stakhanov on its cover when he was alive; today, his legacy lives on in the somewhat popular term "Stakhanovite."
+Y: The word "Stakhanovite" suggests a person who simply works long and hard. The choice corrects that idea by showing that Stakhanov raised output through new, labor-saving tools, and "actually" marks the correction.
+-B: This explains how he divided up the work but does not mention any wrong idea about him.
+-C: This sums up his two innovations without naming a misconception that they correct.
+-D: This covers his fame and the modern word, but it does not say that anyone misunderstands him.
+
+#105|The Judgment and The Trial|medium|63|34|20|58|A
+P: While researching a topic, a student has taken the following notes:\n\n• In Franz Kafka's 1913 short story "The Judgment," a young merchant named Georg Bendemann and his elderly father have a heated argument.\n• Some literary critics claim that the argument is mostly nonsensical.\n• The story was published in Kafka's lifetime.\n• In Kafka's unfinished novel The Trial, a bank clerk named Josef K. is arrested and prosecuted.\n• The reasons for Josef K.'s arrest and trial are never specified.\n• The novel was published after Kafka's death by Kafka's friend and executor Max Brod.
+S: The student wants to explain a specific similarity between two texts. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Kafka's short story "The Judgment" places a young man in irrational circumstances, as does his unfinished novel The Trial.
+B: The short story "The Judgment" appeared during Kafka's lifetime, unlike The Trial, which was published posthumously.
+C: The Trial depicts a mysterious legal case; for its part, Kafka's earlier short story "The Judgment" depicts a domestic dispute.
+D: Kafka's writings "The Judgment" and The Trial focus, respectively, on the conflicts within a family and secretive dealings of a legal system.
+Y: The goal is a specific similarity between the two texts. In both, a young man faces something that makes little sense: a mostly nonsensical argument in one, and an arrest with no stated reason in the other.
+-B: This gives a difference, because one text came out in Kafka's lifetime and the other after his death.
+-C: This sets a legal case beside a domestic dispute, which shows how the texts differ.
+-D: "Respectively" gives each text its own subject, so this is a contrast too.
+
+#106|Playing cards|easy|95|19|12|33|A
+P: While researching a topic, a student has taken the following notes:\n\n• A modern deck of standard playing cards consists of 52 cards.\n• These cards are divided into four categories known as "suits."\n• The 52-card, four-suit organization appeared in France in the 1400s.\n• The "suits" were adapted from a German convention for labeling playing cards.
+S: The student wants to note a similarity between a modern deck of playing cards and a deck of playing cards from 1400s France. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Like a modern deck of standard playing cards, the decks of playing cards that appeared in France in the 1400s consisted of 52 cards.
+B: There are 52 cards in a standard deck of modern playing cards.
+C: The playing cards that appeared in France in the 1400s adapted a convention of German playing cards.
+D: The "suits" that appear on modern playing cards first appeared in Germany.
+Y: The goal is a similarity between the modern deck and the deck from 1400s France. "Like" links the two, and the shared feature is the 52 cards.
+-B: This describes only the modern deck.
+-C: This compares the French cards with German ones, not with modern ones.
+-D: This is about where the suits came from and never mentions the French deck.
+
+#108|Poe and Emerson|medium|92|28|17|48|C
+P: While researching a topic, a student has taken the following notes:\n\n• Edgar Allan Poe (1809–1849) wrote short stories, poems, and essays on aesthetics and metaphysics.\n• His 1848 philosophical text "Eureka: A Poem in Prose" attempts to explain humanity's connection to larger forces operating in the universe.\n• Ralph Waldo Emerson (1803–1882) wrote essays, lectures, and poems on morality issues and on humanity's relationship to nature.\n• His 1836 essay "Nature" emphasizes humanity's connection to the universe by comparing a person to a "transparent eyeball" that absorbs what it encounters.
+S: The student wants to note a broad similarity between Poe's writings and Emerson's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: To explain humanity's place in the universe, Poe borrowed Emerson's image of the "transparent eyeball."
+B: Emerson wrote poems about nature, as well as about moral and philosophical issues.
+C: Like Emerson, Poe wrote about how humans connect to the universe as a whole.
+D: Emerson's essay "Nature" appeared in 1836; for its part, Poe's philosophical tract "Eureka" appeared in 1848.
+Y: The goal is a broad similarity between the two writers. "Like Emerson" links them, and both wrote about how humans connect to the universe.
+-A: The notes give the "transparent eyeball" to Emerson only. They do not say that Poe borrowed it.
+-B: This describes Emerson and leaves Poe out.
+-D: This gives two titles and two dates, which is not a similarity.
+
+#110|Cobalt and iron|hard|72|40|27|58|C
+P: While researching a topic, a student has taken the following notes:\n\n• Cobalt is a metal element that is useful in a variety of technological applications.\n• It is one of three elements in the grouping known as the "iron triad."\n• The other two elements in the triad are iron and nickel.\n• Cobalt cannot be found in its pure form in nature and is instead found in various compounds, often together with nickel or copper.\n• Cobalt can be used to create magnets, including those used in electronic devices that record sound.\n• Iron is more commonly used to create magnets.
+S: The student wants to emphasize the similarities between cobalt and iron. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Cobalt and nickel are two elements grouped together in the "iron triad," and cobalt is particularly useful in creating technologies for electronic recording devices.
+B: Like nickel, cobalt is an "iron triad" element; in fact, cobalt is often found in nature in compounds that also contain nickel.
+C: Magnets can be created from either cobalt or iron, two elements that, along with nickel, form the "iron triad" grouping.
+D: Useful in the production of electronic recording devices, cobalt is seldom found in nature; iron, however, is a common component of magnets.
+Y: The goal is the similarities between cobalt and iron. This choice gives two: both can be used to make magnets, and both belong to the "iron triad."
+-A: This pairs cobalt with nickel, not with iron.
+-B: This also compares cobalt with nickel. Iron appears only in the name of the triad.
+-D: "However" sets iron against cobalt, so the sentence stresses a difference.
+
+#113|Hurston and Kleinberg|medium|28|35|18|1:03|D
+P: While researching a topic, a student has taken the following notes:\n\n• African American fiction writer, anthropologist, and social critic Zora Neale Hurston (1891-1960) is best known today for the 1937 novel Their Eyes Were Watching God.\n• The climax of the novel depicts a hurricane that sets off catastrophic flooding in the Florida Everglades.\n• The hurricane and flood scenes are based on real events that took place in 1928.\n• In that year, the Okeechobee Hurricane swept through southern Florida.\n• The effects of the hurricane are documented in Eliot Kleinberg's nonfiction book Black Cloud: The Deadly Hurricane of 1928.
+S: The student wants to compare Hurston's novel to Kleinberg's book. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Hurston's most famous novel is Their Eyes Were Watching God, while Kleinberg wrote the book Black Cloud: The Deadly Hurricane of 1928.
+B: Hurston's Their Eyes Were Watching God portrays events connected to the Okeechobee Hurricane; for its part, Kleinberg's book addresses a similar hurricane that took place in 1937.
+C: The Florida Everglades experienced a catastrophic hurricane in 1928, as documented in Black Cloud: The Deadly Hurricane of 1928.
+D: Like Black Cloud, Their Eyes Were Watching God addresses a hurricane that impacted Florida in 1928.
+Y: The goal is to compare the novel with the book. "Like" makes the comparison, and the shared subject is the hurricane that struck Florida in 1928.
+-A: This names both books but says nothing about how they compare.
+-B: This gets a fact wrong. The book covers the 1928 hurricane itself, and 1937 is the year the novel came out.
+-C: This mentions only the book by Kleinberg and leaves the novel out.
+
+#114|Louise Nevelson|hard|53|50|29|1:20|C
+P: While researching a topic, a student has taken the following notes:\n\n• American sculptor Louise Nevelson (1899-1988) is known for her abstract wooden sculptures.\n• Several of her best-known sculptures resemble large cabinets filled with geometric forms.\n• Nevelson's Cascade VII (1979) is a freestanding wooden sculpture that stretches over ten feet wide.\n• It is painted black and resembles a large cabinet.\n• Nevelson's Dawn's Staff (1969 and 1975) is a wall-mounted wooden sculpture that is almost nine feet tall.\n• It is painted white and resembles a group of poles or branches set side by side.
+S: The student wants to make and support a generalization about Nevelson's sculptures. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: One abstract work of art by Louise Nevelson is Cascade VII, a freestanding sculpture that is made of wood and that is over ten feet wide; Dawn's Staff, another sculpture by Nevelson, is roughly nine feet tall.
+B: The best-known sculptures by Louise Nevelson call to mind large wooden cabinets and are painted black.
+C: Not all of Nevelson's works are similar to her best-known sculptures, several of which resemble large cabinets: Dawn's Staff is painted white and resembles a group of poles.
+D: The sculpture Cascade VII resembles a massive black cabinet and is very different from Dawn's Staff, a white sculpture that is mounted on a wall.
+Y: The goal is to make a generalization and support it. The generalization is that not all of her works are like the best-known ones, and the white, branch-like Dawn's Staff is the example that supports it.
+-A: This gives facts about two sculptures but draws no general point from them.
+-B: This generalizes but gives no example. The notes also say only that Cascade VII is black, not all the best-known sculptures.
+-D: This compares two single works and makes no statement about her sculptures as a whole.
+
+#115|Presidential debates|medium|63|38|22|1:07|A
+P: While researching a topic, a student has taken the following notes:\n\n• The first televised US presidential debates took place in 1960.\n• These debates featured that year's two leading candidates, Democrat John F. Kennedy and Republican Richard Nixon.\n• In the Nixon-Kennedy debates, the two candidates fielded questions posed by a panel of journalists.\n• Presidential debates eventually abandoned this format in favor of two other formats that became popular in the 1990s.\n• In a single-moderator format, one journalist supervises the debate and poses questions for the candidates.\n• In a town hall format, audience members themselves ask the candidates different questions.
+S: The student wants to note a similarity between the Nixon-Kennedy debates and more recent debates in a different format. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Town hall debates resemble the Nixon-Kennedy debates in that multiple people ask the candidates questions in each debate format.
+B: For the Nixon-Kennedy debates, questions were posed by journalists; in one contemporary format, a single moderator asks questions.
+C: The two leading candidates in the 1960 presidential election participated in televised debates that involved panels of journalists.
+D: The format of the 1960 Nixon-Kennedy debates eventually gave way to two new debate formats: the single-moderator format and the town hall format.
+Y: The goal is a similarity with a more recent format. In a town hall debate several audience members ask questions, and in 1960 several journalists did, so both have more than one person asking.
+-B: This sets the group of journalists against a single moderator, which is a difference.
+-C: This describes only the 1960 debates.
+-D: This says that the old format gave way to new ones, without saying what they share.
+
+#116|Aerosols on Titan|medium|68|36|19|1:03|B
+P: While researching a topic, a student has taken the following notes:\n\n• Chao He and Mark A. Smith investigated the properties of aerosols—which consist of small solid or liquid particles that have become airborne—on Saturn's moon Titan.\n• Titan has an atmosphere that consists mostly of nitrogen.\n• Bombardment from ultraviolet radiation can lead nitrogen, oxygen, and carbon to form the complex molecules that make up some aerosols.\n• For their study, He and Smith investigated tholins—carbon-based aerosols analogous to those found on Titan—under laboratory conditions.
+S: The student wants to make and support a generalization about He and Smith's study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The atmosphere of Saturn's moon Titan contains several aerosols, including carbon-based aerosols called tholins.
+B: He and Smith's study examined tholins under laboratory conditions: the scientists investigated carbon-based aerosols analogous to those found on Titan.
+C: The atmosphere of Titan is composed of complex molecules made of nitrogen, oxygen, and carbon.
+D: He and Smith have investigated the presence of aerosols in the atmosphere of Saturn's moon Titan.
+Y: The goal is to make a generalization about the study and support it. The first part says in general what the study did, and the part after the colon supports it by explaining what tholins are and how they relate to Titan.
+-A: This is about Titan's atmosphere and does not mention the study.
+-C: This is not about the study. It also misstates the notes, which say that the atmosphere is mostly nitrogen.
+-D: This states the topic of the research but adds nothing to support it.
+
+#119|Chipmunks in North Carolina|hard|41|57|36|1:24|A
+P: While researching a topic, a student has taken the following notes:\n\n• Chipmunks are found throughout the US in several states east of the Mississippi River.\n• These small burrowing rodents mostly live to the west of the Piedmont in North Carolina.\n• The Piedmont is a plateau in the middle of North Carolina.\n• Chipmunks were found to the east of the Piedmont in 2024.\n• The North Carolina Wildlife Resources Commission asked North Carolina residents to photograph any chipmunks discovered in this expanded range.
+S: The student wants to emphasize how the geographic range of chipmunks has shifted by noting specific regions of North Carolina. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Typically found to the west of North Carolina's Piedmont, chipmunks were found to the east of this plateau in 2024.
+B: In 2024, chipmunks expanded their range in North Carolina when some of these animals moved from the Piedmont to an area west of this plateau.
+C: The North Carolina Wildlife Resources Commission has requested photographic footage of chipmunks, which can be found near North Carolina's Piedmont region.
+D: Found east of the Mississippi River, chipmunks can also be found in a few different areas of North Carolina.
+Y: The goal is to show the shift by naming specific regions. This choice says where chipmunks usually live, west of the Piedmont, and where they were found in 2024, east of it.
+-B: This has the direction wrong. The chipmunks were found to the east of the plateau, not in an area west of it.
+-C: This is about the request for photographs and does not say how the range changed.
+-D: "A few different areas" is not specific, and no change is described.
+
+#120|Peacock spiders|hard|76|49|27|1:21|C
+P: While researching a topic, a student has taken the following notes:\n\n• There are roughly 100 known species of peacock spider, and all but one are native to Australia.\n• In most species, the male peacock spider has a colorful appendage known as an opisthosomal flap on its abdomen.\n• This flap resembles a peacock's tail and is displayed as part of a mating dance.\n• The opisthosomal flap of the M. unicup species is teal, orange, brown, and lavender.\n• The opisthosomal flap of the M. avibus species is teal, red, and black.\n• The opisthosomal flap of the M. amabilis species is teal, red, black, orange, and purple.
+S: The student wants to describe a specific similarity in color between two peacock spider species. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Male peacock spiders can exhibit as many as five distinct colors, though M. avibus exhibits three.
+B: M. unicup has lavender markings on its body; M. avibus, for its part, has distinctive black markings.
+C: Both M. amabilis and M. unicup have orange markings on their opisthosomal flaps.
+D: M. avibus has teal markings; among the colors displayed by M. amabilis are orange and purple.
+Y: The goal is a specific similarity in color between two species. The notes list orange for both M. amabilis and M. unicup, and "both" makes the similarity clear.
+-A: This compares the number of colors and names only one species.
+-B: This gives a different color for each species, so it shows a difference.
+-D: This also gives different colors for the two species and misses the teal that they share.
+
+#121|The European Parliament|medium|80|35|22|56|C
+P: While researching a topic, a student has taken the following notes:\n\n• The European Union (EU) is an international organization that consists of 27 European countries.\n• It aims to foster democratic values, economic cooperation, and the relatively easy movement of goods and people from one member country to another.\n• The European Parliament is a 720-member legislative body that is directly connected to the European Union.\n• A country's population determines its number of representatives in the European Parliament.\n• European Parliament representatives are elected to serve five-year terms.
+S: The student wants to explain the structure of the European Parliament to an audience familiar with the European Union. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Each member of the European Parliament is from a country in the European Union, an international organization that fosters both cooperation and democratic values among its 27 member countries.
+B: Consisting of 27 countries in Europe, the European Union relies on a legislative body known as the European Parliament.
+C: The European Parliament is made up of 720 representatives from the countries in the European Union, and each country's population determines its number of representatives.
+D: The European Union, which promotes the free movement of goods and people, relies on the 720-member European Parliament.
+Y: The goal is to explain how the Parliament is structured to people who already know the EU. This choice gives the number of representatives and how each country's share is decided, and it spends no words on explaining the EU.
+-A: This explains what the EU is, which the audience already knows.
+-B: This describes the EU and only mentions that the Parliament exists.
+-D: This gives the number of members but not how they are divided, and it explains the EU as well.
+
+#122|Poems about Ma Rainey|medium|83|31|18|53|C
+P: While researching a topic, a student has taken the following notes:\n\n• Musician Gertrude Pridgett was popularly known as "Ma Rainey."\n• She was acclaimed in her lifetime as "Mother of the Blues."\n• Langston Hughes's 1923 poem "The Weary Blues" alludes to Pridgett's music.\n• It depicts a first-person narrator reacting to the tone and style of the blues.\n• Sterling Brown's 1932 poem "Ma Rainey" addresses Pridgett's legacy.\n• It depicts the excitement surrounding one of Pridgett's performances.
+S: The student wants to introduce the two poems to an audience already familiar with Pridgett. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Nicknamed "Ma Rainey" and known as "Mother of the Blues," musician Gertrude Pridgett inspired works of poetry.
+B: "Ma Rainey," a poem by Sterling Brown and one of several creative responses to this performer, derives its title from the stage name of blues musician Gertrude Pridgett.
+C: Poems composed nine years apart, Langston Hughes's "The Weary Blues" and Sterling Brown's "Ma Rainey" consider Pridgett's musical status.
+D: Rather than broadly emphasizing the blues as a genre, "Ma Rainey" centers on the enthusiastic public response to Ma Rainey herself.
+Y: The goal is to introduce both poems to people who already know Pridgett. This choice names both poems and both poets and says what the poems share, and it does not stop to explain who she was.
+-A: This tells the audience what they already know about Pridgett and names neither poem.
+-B: This introduces only one of the two poems.
+-D: This also leaves out "The Weary Blues" and names no poet.
