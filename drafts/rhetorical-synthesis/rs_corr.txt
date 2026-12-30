@@ -153,3 +153,25 @@ Q147 the scholar's name
 Q147 same change in note 5 and choice D
 Q148 the Code is dated to about 1755–1750 BCE
 Q148 same change in choice D, the answer
+Q151 spelling of Margaret Mead's name
+Q151 the film's title, in the goal and the choices, including C, the answer
+Q153 the title ends with a question mark
+Q153 the Director's Cut was released in theaters
+Q155 capital letter
+Q155 missing "a" in choice A
+Q158 "clues" should be "cues"
+Q159 treehoppers drink sap; they do not eat leaves
+Q159 same change in choice A
+Q162 the Nile begins far south of Egypt
+Q162 same change in choice D, the answer
+Q164 "potter" should be "pottery"
+Q166 UN-Habitat gives 12,000
+Q166 same change in choice C, the answer
+Q168 the words were the wrong way round
+Q170 MVP Cell-03 is the experiment, not a kind of cell
+Q170 same change in choice C, the answer
+Q170 same change in choice D
+Q171 capital letter
+Q171 NASA writes the name without a hyphen
+Q171 the vapor may be on the star itself; nobody says that it was thrown out
+Q171 30% larger is 1.3 times as large, not 1.3 times larger (choice A, the answer)

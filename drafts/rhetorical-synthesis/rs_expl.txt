@@ -788,3 +788,147 @@ Y: The goal is where and how the Code first spread. The choice gives both: throu
 -A: This gives the materials but not the place.
 -B: This is about where one version is today.
 -C: This gives the number of laws only.
+
+#149
+Y: The goal is a similarity. "In both" names the two novels together, and the shared feature is that events in a videogame-like realm affect people's lives outside it.
+-A: This says one thing about each novel and shows no link between them.
+-B: This says that the novels are "in some ways comparable" but never says how.
+-D: This describes only Ender's Game and leaves the other novel out.
+
+#150
+Y: The goal is to make a generalization and support it. The general point is that NASA's articles make the research on the ISS known to the public, and the article about Cardman is the example that supports it.
+-A: This is one fact about one astronaut.
+-B: This gives the early history of the station. It makes no general point about the researchers.
+-C: This gets a fact wrong. Garcia wrote the article about Cardman, and the notes do not say that he did research on the ISS.
+
+#151
+Y: The goal is the content of one film, for people who already know the research. The choice names the film and says what it shows: a dance ritual, the musicians, and the audience.
+-A: This says when and why the film was made, not what is in it.
+-B: This describes the project as a whole, which the audience already knows.
+-D: This names two films without describing either one.
+
+#152
+Y: The goal is a contrast within the icon. "While" sets the angels, at the center and looking away, against the saints, at the sides and looking at the viewer.
+-A: This lists the figures without saying how they differ.
+-C: This describes only the angels.
+-D: This gives the gaze of the saints but the position of the angels, so the two are never compared on the same point.
+
+#153
+Y: The goal is to explain the "Director's Cut" to people who do not know the film. The choice first says what Blade Runner is, a science fiction classic by Ridley Scott, and then says that the "Director's Cut" is a changed version from 1992.
+-A: This introduces the film but never mentions the "Director's Cut."
+-C: This compares two later versions without saying what kind of film Blade Runner is.
+-D: This speaks of later versions in general and does not name the "Director's Cut."
+
+#154
+Y: The goal is a contrast with modern trees. "Whereas" marks it, and the difference is how they reproduce: seeds for many modern trees and spores for Wattieza.
+-A: This compares Wattieza with ferns and palm trees and stresses what they have in common.
+-B: This mentions a likeness to palm trees. The notes also do not say that Wattieza is unrelated to modern plants.
+-C: This gives the age and height of Wattieza and does not mention modern trees.
+
+#155
+Y: The goal is to introduce the findings to people who already know about the nests and bowers. The choice goes straight to what was found: larger brains tend to go with more complex bowers.
+-A: This explains the difference between bowers and nests, which the audience already knows.
+-B: This says that the study was about brain size but not what it found.
+-C: This says what Madden studied, not what the result was.
+
+#156
+Y: The goal is to place the study in a broad context. The choice starts with the wider debate over whether insects have a concept of time and then shows what the study adds to it.
+-A: This gives only the aim of the study.
+-B: This describes the experiment and its result without the wider debate.
+-C: This mentions the debate but leaves out the study itself.
+
+#157
+Y: The goal has two parts, to specify the high speeds and to compare them. The choice gives the range, 105 to 110 miles per hour, and says that the two speeds were similar.
+-B: This calls the speeds "notably high" but gives no figures and no comparison.
+-C: This compares the two companies, not the speeds of the cars.
+-D: This gives the speed of one car only.
+
+#158
+Y: The goal is the methods. The choice says what was done: three groups went through motion simulations, with different amounts of visual cues.
+-A: This gives the topic of the study.
+-B: This says what interested the researchers, not what they did.
+-D: This gives the results of the study, not its methods.
+
+#159
+Y: The goal is a possible function, meaning what the appendages may be for. "Could ward off predators" gives one.
+-A: This says that the insects have the appendages but not what they do.
+-C: This gives the number and the place of the appendages, not their use.
+-D: This is about flying and does not mention the appendages.
+
+#160
+Y: The goal is to connect the U.S. decline to a possible cause. The choice names the decline in the U.S. and offers climate change as the cause, with "could be" showing that it is only possible.
+-A: This is about the worldwide decline and gives no cause.
+-C: This gives a cause but speaks of different parts of the world and does not name the U.S.
+-D: This gives the rate of the U.S. decline without a cause.
+
+#161
+Y: The goal is why the Empire counts as a thalassocracy. The choice gives the reason, its control of sea trade routes, and explains the term as an empire that "rules by the sea."
+-A: This is about trade among other powers and does not mention the term.
+-C: This claims too much. The notes say that the Empire controlled important routes in one region, not all of the major networks of the Indian Ocean.
+-D: This only gives the location of the Strait of Malacca.
+
+#162
+Y: The goal is where each region was. The choice places both: Upper Egypt in the south, where the Nile entered Egypt, and Lower Egypt in the north, where it reached the sea.
+-A: This is about the colors of the crowns.
+-B: This is about the names of the crowns.
+-C: This gives the location of Lower Egypt only.
+
+#163
+Y: The goal is how the films were distributed in the 1990s. The choice gives the decade and the two formats, videocassettes and DVDs.
+-A: This explains the name only.
+-B: This says "different formats" without naming them or giving the decade.
+-C: This is about how films reach viewers today.
+
+#164
+Y: The goal is a summary of how the clay is shaped on the wheel. The choice covers the steps that matter, in order: securing the clay, spinning the wheel, and shaping by hand or with rib tools.
+-B: This covers putting the clay on and taking it off but leaves out the shaping.
+-C: This is only about the two ways to make the wheel turn.
+-D: This is about baking, which happens after the clay has left the wheel.
+
+#165
+Y: The goal is to explain the rule in the context of long-term objectives. The choice says that a poor first effort can teach a lesson and lead to good results over time, and it notes that the cooking idea is a metaphor.
+-A: This stays with the pancakes and does not reach long-term goals.
+-B: This is also only about pancakes.
+-D: This speaks of long-term outcomes but never names the rule. It also leaves out the learning that makes later efforts better.
+
+#166
+Y: The goal is to stress that the project is adaptable. Flexible modules and a population that could grow from 12,000 to 100,000 both show that it can change.
+-A: This says which firm came up with the project.
+-B: This says where the project will be.
+-D: This gives one figure, the largest population, and does not show any change.
+
+#167
+Y: The goal is the purpose that the book serves for Borges. The choice says that the book is not real and that he uses it to poke fun at classification systems, which is what "satirize" in the notes means.
+-A: This gives one of the categories, not the reason for the book.
+-C: This says that he mentions the book but not why.
+-D: This gives more of the categories without a purpose.
+
+#168
+Y: The goal is to contrast the two models. The choice takes the same thing, higher pay, and gives both views: it should raise performance in the classical model, but it may do nothing or even harm under the overjustification effect.
+-A: This says that the theories compete but not how they differ.
+-B: This says what the two have in common.
+-C: "Always" goes too far. The notes say that extra pay may have little effect and only may lower motivation.
+
+#169
+Y: The goal is the methods. The choice gives the two steps: taking blood samples from 73 marmots and then building a statistical model.
+-A: This gives the finding, not how it was reached.
+-B: "A combination of methods" does not say what the methods were.
+-D: This is the finding again, with the number of marmots added.
+
+#170
+Y: The goal is how the team dealt with an obstacle. The choice names the obstacle, that heart cells on Earth can mature slowly, and then the response, which was sending the samples into space.
+-A: This describes the obstacle but not what the team did about it.
+-B: The notes do not describe such a partnership between specialists, and no obstacle is named.
+-D: This describes what the team did without saying which problem it was meant to solve.
+
+#171
+Y: The goal is a difference between the planet and Earth. The choice compares the two directly on size and mass.
+-B: This describes the planet and makes no comparison with Earth.
+-C: This is about where the water vapor may come from.
+-D: This says that the size and mass are known but gives no figures and does not mention Earth.
+
+#172
+Y: The goal is to contrast the contents of the two books. "Yet" marks the contrast: one is a connected autobiography, and the other brings together poems and short pieces.
+-A: This says what the two books share.
+-B: This is about who worked on each book, not what is in it.
+-C: This is about when the books came out.

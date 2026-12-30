@@ -1773,3 +1773,291 @@ Y: The goal is where and how the Code first spread. The choice gives both: throu
 -A: This gives the materials but not the place.
 -B: This is about where one version is today.
 -C: This gives the number of laws only.
+
+#149|Ender's Game and Ready Player One|medium|93|30|18|49|C
+P: While researching a topic, a student has taken the following notes:\n\n• Ender's Game is a 1985 science fiction novel by Orson Scott Card.\n• The protagonist of this novel is a young boy named Ender Wiggin, who engages in videogame-like quests and battles that impact the fate of human civilization.\n• Ready Player One is a 2011 dystopian adventure novel by Ernest Cline.\n• The protagonist of this novel is a teenager named Wade Watts, who forms alliances and searches for valuable objects in a vast digital realm.\n• Events that occur in this videogame-like realm, the OASIS, impact the fate of Wade and his friends in the real world.
+S: The student wants to explain a similarity between Ender's Game and Ready Player One. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Ender's Game is about the fate of human civilization; Ready Player One is an adventure novel.
+B: Ready Player One was published in 2011, and Ender's Game, a novel that is in some ways comparable, was published in 1985.
+C: Events that occur in videogame-like realms influence the lives of characters outside such a realm in both Ender's Game and Ready Player One.
+D: Ender's Game is one novel that relies on the connection between videogame-like events and events that occur in the lives of its characters outside of digital worlds.
+Y: The goal is a similarity. "In both" names the two novels together, and the shared feature is that events in a videogame-like realm affect people's lives outside it.
+-A: This says one thing about each novel and shows no link between them.
+-B: This says that the novels are "in some ways comparable" but never says how.
+-D: This describes only Ender's Game and leaves the other novel out.
+
+#150|ISS researchers|medium|20|29|14|55|D
+P: While researching a topic, a student has taken the following notes:\n\n• The International Space Station (ISS) has been orbiting Earth since 1998 and has been used by onsite researchers since 2000.\n• Reports of the activities of ISS researchers can be found online on the official site of the National Aeronautics and Space Administration (NASA).\n• US astronaut Zena Cardman joined ISS Expedition 73 in 2025.\n• Her work includes experiments and observations in fluid dynamics and cellular biology.\n• A November 2025 article written by Mark A. Garcia and published on NASA's website describes Cardman's activities.
+S: The student wants to make and support a generalization about ISS researchers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Zena Cardman has participated in ISS Expedition 73.
+B: In 1998, the ISS was launched, though researchers only began working out of the space station two years later.
+C: The researchers who participate in ISS expeditions perform research in multiple fields: for instance, Zena Cardman and Mark A. Garcia researched both cellular biology and fluid dynamics.
+D: Articles published by NASA, such as a November 2025 article about Zena Cardman, publicize the research that takes place aboard the ISS.
+Y: The goal is to make a generalization and support it. The general point is that NASA's articles make the research on the ISS known to the public, and the article about Cardman is the example that supports it.
+-A: This is one fact about one astronaut.
+-B: This gives the early history of the station. It makes no general point about the researchers.
+-C: This gets a fact wrong. Garcia wrote the article about Cardman, and the notes do not say that he did research on the ISS.
+
+#151|Trance and Dance in Bali|easy|83|27|17|43|C
+P: While researching a topic, a student has taken the following notes:\n\n• In the 1930s, anthropologists Margaret Mead and Gregory Bateson produced documentary film footage while performing research in Bali.\n• Mead and Bateson's footage is designed to reveal a variety of aspects of village life.\n• The "Trance and Dance in Bali" segment offers a view of Balinese musicians and the audience viewing a dance ritual.\n• "A Balinese Family" reveals how children learn by participating in adult activities, including care for infants and daily prayers.
+S: The student wants to describe the content of "Trance and Dance in Bali" for an audience already familiar with Mead and Bateson's research. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: "Trance and Dance in Bali" was recorded in the 1930s as part of an anthropological research project.
+B: While performing anthropological research, Mead and Bateson produced short films documenting village life in Bali.
+C: In "Trance and Dance in Bali," Mead and Bateson recorded a Balinese dance ritual, focusing on both musicians and audience members.
+D: Two of the short film segments that Mead and Bateson composed were "Trance and Dance in Bali" and "A Balinese Family."
+Y: The goal is the content of one film, for people who already know the research. The choice names the film and says what it shows: a dance ritual, the musicians, and the audience.
+-A: This says when and why the film was made, not what is in it.
+-B: This describes the project as a whole, which the audience already knows.
+-D: This names two films without describing either one.
+
+#152|The Mount Sinai icon|medium|86|37|21|1:04|B
+P: While researching a topic, a student has taken the following notes:\n\n• Medieval images communicate the status of individual people and figures using nuances of gaze and positioning.\n• Less powerful figures such as saints and heroes gaze directly at a viewer and occupy side positions in an image.\n• In a circa 550 CE icon from the Mount Sinai Monastery in Egypt, Saint Theodore and Saint George are depicted in this manner.\n• More powerful figures such as angels gaze away from the viewer and are positioned towards the center of an image.\n• In the Mount Sinai icon, two angels are depicted in this manner.
+S: The student wants to describe a contrast present in the Mount Sinai icon. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Traceable to the Mount Sinai Monastery, one circa 550 CE icon features Saint Theodore, Saint George, and two angels among the individuals that it depicts.
+B: The two angels positioned at the center of the Mount Sinai icon look away from the viewer, while the saints towards the sides of the icon look directly at the viewer.
+C: Gaze and positioning are central to images such as the Mount Sinai icon, which depicts two angels that look away from the viewer.
+D: In the Mount Sinai icon, two saints look outward at the viewer, and two angels are situated towards the center of the icon itself.
+Y: The goal is a contrast within the icon. "While" sets the angels, at the center and looking away, against the saints, at the sides and looking at the viewer.
+-A: This lists the figures without saying how they differ.
+-C: This describes only the angels.
+-D: This gives the gaze of the saints but the position of the angels, so the two are never compared on the same point.
+
+#153|Blade Runner|medium|72|37|22|1:01|B
+P: While researching a topic, a student has taken the following notes:\n\n• Director Ridley Scott's 1982 film Blade Runner is considered a classic of science fiction cinema.\n• It is a somewhat loose adaptation of Do Androids Dream of Electric Sheep?, a 1968 novel by Philip K. Dick.\n• Scott's film was not commercially successful when it was released but later gained a devoted audience.\n• A "Director's Cut" appeared in theaters in 1992, removing the 1982 film's happy ending to create a narrative more in line with the dark tone that Scott preferred.\n• A "Final Cut" appeared in 2007, introducing further technical edits.
+S: The student wants to explain the "Director's Cut" to an audience unfamiliar with Blade Runner. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Blade Runner, a science fiction film directed by Ridley Scott, is a respected work but not a completely original composition: it is an adaptation of a novel by Philip K. Dick.
+B: In 1992, a new version of Ridley Scott's science fiction classic Blade Runner appeared: this "Director's Cut" adjusted some details of the decade-old film.
+C: The 1992 "Director's Cut" of Blade Runner is different from the 2007 "Final Cut," though both make alterations to the 1982 version of the film.
+D: Despite its lack of commercial success during its 1982 theatrical run, Blade Runner has a loyal fan base and was reissued in later, reedited versions.
+Y: The goal is to explain the "Director's Cut" to people who do not know the film. The choice first says what Blade Runner is, a science fiction classic by Ridley Scott, and then says that the "Director's Cut" is a changed version from 1992.
+-A: This introduces the film but never mentions the "Director's Cut."
+-C: This compares two later versions without saying what kind of film Blade Runner is.
+-D: This speaks of later versions in general and does not name the "Director's Cut."
+
+#154|Wattieza|medium|86|21|12|37|D
+P: While researching a topic, a student has taken the following notes:\n\n• Tree-like plants known as Wattieza emerged roughly 385 million years ago.\n• Wattieza could grow up to 30 feet tall and to some extent resembled modern palm trees.\n• A typical Wattieza plant had a straight, mostly branchless trunk with a fan-like arrangement of branches at the top.\n• Wattieza did not reproduce using seeds, as many modern trees do.\n• Somewhat like modern ferns do, Wattieza reproduced by releasing spores.
+S: The student wants to contrast Wattieza plants and modern trees. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Wattieza plants resembled ferns, yet Wattieza were arguably much more similar to today's palm trees.
+B: Wattieza are unrelated to modern plants, but Wattieza do resemble palm trees to some extent.
+C: Approximately 385 years ago, plants known as Wattieza emerged; sometimes Wattieza plants reached heights of over 30 feet.
+D: Many modern trees reproduce using seeds, whereas Wattieza used spores for reproduction.
+Y: The goal is a contrast with modern trees. "Whereas" marks it, and the difference is how they reproduce: seeds for many modern trees and spores for Wattieza.
+-A: This compares Wattieza with ferns and palm trees and stresses what they have in common.
+-B: This mentions a likeness to palm trees. The notes also do not say that Wattieza is unrelated to modern plants.
+-C: This gives the age and height of Wattieza and does not mention modern trees.
+
+#155|Bowerbirds|medium|70|34|21|59|D
+P: While researching a topic, a student has taken the following notes:\n\n• Bowerbirds are found primarily in New Guinea and Australia.\n• The name of these small (11 inches at adulthood, beak-to-tail) birds alludes to the elaborate bowers that males construct to woo potential mates.\n• These arched and decorated bowers are not nests, and females later build small circular nests after the courtship ritual is complete.\n• Research by Joah Madden of the University of Sheffield suggests a correlation between bower complexity and brain size in bowerbirds.\n• Bowerbirds have brains that are roughly 80% larger than the brains of similar species.\n• Among bowerbirds, higher bower complexity can correlate to a 10% increase in brain size.
+S: The student wants to introduce Madden's findings to an audience familiar with the traits of bowerbird nests and bowers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Male bowerbirds create complex bowers as part of a courtship ritual, and these ornamented bowers are not to be confused with the nests created by female bowerbirds.
+B: Known to create both traditional nests and their namesake bowers, bowerbirds are central to Madden's recent study of brain size.
+C: One researcher, Joah Madden, has studied correlations between brain size and bower complexity among bowerbirds.
+D: Madden's research has revealed that bowerbirds with larger brains tend to create more complex bowers.
+Y: The goal is to introduce the findings to people who already know about the nests and bowers. The choice goes straight to what was found: larger brains tend to go with more complex bowers.
+-A: This explains the difference between bowers and nests, which the audience already knows.
+-B: This says that the study was about brain size but not what it found.
+-C: This says what Madden studied, not what the result was.
+
+#156|Bees and time|medium|53|39|21|1:07|D
+P: While researching a topic, a student has taken the following notes:\n\n• Biologists have debated whether insects respond instinctively to timed stimuli or actually possess a sense of time.\n• Elisabetta Versace and Alex Davidson of Queen Mary University of London monitored how bees responded to light cues of different durations while navigating a maze to find food.\n• Some cues (short duration) were associated with sweet food and others (long duration) with bitter food.\n• The bees preferred the sweet food and gravitated to the shorter cues even when no food was present.\n• These findings suggest that bees may possess a concept of time.
+S: The student wants to place Versace and Davidson's study within a broad context. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Versace and Davidson set out to see whether bees could use temporal cues to navigate a maze.
+B: Through an experiment that used light cues, Versace and Davidson determined that bees are capable of navigating a maze by responding to the shorter cues associated with a food source.
+C: Biologists such as Versace and Davidson have debated whether bees mostly respond to light cues based on instinct.
+D: Entering into a biological debate over whether insects possess a concept of time, findings by Versace and Davidson suggest that bees do, in fact, have such a concept.
+Y: The goal is to place the study in a broad context. The choice starts with the wider debate over whether insects have a concept of time and then shows what the study adds to it.
+-A: This gives only the aim of the study.
+-B: This describes the experiment and its result without the wider debate.
+-C: This mentions the debate but leaves out the study itself.
+
+#157|Peugeot and Sunbeam|easy|85|28|17|45|A
+P: While researching a topic, a student has taken the following notes:\n\n• Peugeot is a French company that has been making cars since the late 1800s.\n• The Peugeot Grand Prix racer appeared in 1912.\n• A 1913 model of the Grand Prix achieved a high speed of 106.2 miles per hour.\n• Sunbeam was a British car company from the early 1900s and is now defunct.\n• The Sunbeam V12 model appeared in 1913.\n• This car achieved a high speed of 108.88 miles per hour in October of that year.
+S: The student wants to specify and compare the high speeds of the two cars. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The Peugeot Grand Prix and the Sunbeam V12 achieved similar top speeds between 105 and 110 miles per hour.
+B: In 1913, the Peugeot Grand Prix and the Sunbeam V12 attained notably high speeds.
+C: Peugeot and Sunbeam created high-speed cars in the 1910s, but only Peugeot is still operational.
+D: The Sunbeam V12 reached the astonishing speed of 108.88 miles per hour in October of 1913.
+Y: The goal has two parts, to specify the high speeds and to compare them. The choice gives the range, 105 to 110 miles per hour, and says that the two speeds were similar.
+-B: This calls the speeds "notably high" but gives no figures and no comparison.
+-C: This compares the two companies, not the speeds of the cars.
+-D: This gives the speed of one car only.
+
+#158|Motion sickness in astronauts|medium|90|27|16|48|C
+P: While researching a topic, a student has taken the following notes:\n\n• Astronauts who have just completed a mission can experience motion sickness upon reentering Earth's atmosphere.\n• Aerospace researchers Taylor Lonner and Torin Clark surmised that visual cues indicating placement and movement could counteract motion sickness.\n• The researchers placed three groups of participants in a motion simulator.\n• One group received no visual cues, a second group limited visual cues, and a third group extensive cues.\n• Two thirds of the participants in the first group stopped the experiment due to motion sickness.\n• Small fractions of the second and third group (one fifth and one tenth, respectively) stopped due to motion sickness.
+S: The student wants to describe the methods used in Lonner and Clark's study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Lonner and Clark's experiment relates to the form of motion sickness experienced by some astronauts.
+B: The possibility of using visual cues to mitigate motion sickness interested aerospace researchers Taylor Lonner and Torin Clark.
+C: Lonner and Clark had three groups of participants experience motion simulations, providing some participants with no visual cues and some with visual cues of various sorts.
+D: The study by Lonner and Clark suggests that the absence of visual cues can cause most people to experience extreme motion sickness, while visual cues mitigate motion sickness.
+Y: The goal is the methods. The choice says what was done: three groups went through motion simulations, with different amounts of visual cues.
+-A: This gives the topic of the study.
+-B: This says what interested the researchers, not what they did.
+-D: This gives the results of the study, not its methods.
+
+#159|The Brazilian treehopper|easy|80|18|10|33|B
+P: While researching a topic, a student has taken the following notes:\n\n• The Brazilian treehopper (Bocydium globulare) is a small flying insect that feeds on sap from leaves.\n• Brazilian treehoppers naturally grow four bulb-like appendages that appear on a given insect's back.\n• These appendages are believed to be useful in deterring predators.
+S: The student wants to describe a possible function of the Brazilian treehopper's appendages. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Brazilian treehoppers feed on sap from leaves; these insects also grow bulb-like appendages.
+B: The bulbs grown by Brazilian treehoppers could ward off predators.
+C: A Brazilian treehopper will naturally grow four bulb-like appendages on its back.
+D: The Brazilian treehopper is capable of flight.
+Y: The goal is a possible function, meaning what the appendages may be for. "Could ward off predators" gives one.
+-A: This says that the insects have the appendages but not what they do.
+-C: This gives the number and the place of the appendages, not their use.
+-D: This is about flying and does not mention the appendages.
+
+#160|Amphibian decline|easy|79|29|16|50|B
+P: While researching a topic, a student has taken the following notes:\n\n• According to the United States Geological Survey (USGS), amphibian populations are in a state of worldwide decline.\n• Statistics from the USGS indicate that amphibian populations in the United States decrease by 3.79 percent every year.\n• Pesticide use may be responsible for some of the U.S. decline.\n• Climate change may also be responsible for both U.S. and worldwide declines.
+S: The student wants to connect the decline in U.S. amphibian populations to a possible cause. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Amphibian populations have been declining worldwide in the recent past.
+B: Declines in amphibian populations in the U.S. could be due to climate change.
+C: Factors such as climate change have been linked to amphibian population declines in different parts of the world.
+D: U.S. amphibian populations have been declining by 3.79 percent annually, according to the USGS.
+Y: The goal is to connect the U.S. decline to a possible cause. The choice names the decline in the U.S. and offers climate change as the cause, with "could be" showing that it is only possible.
+-A: This is about the worldwide decline and gives no cause.
+-C: This gives a cause but speaks of different parts of the world and does not name the U.S.
+-D: This gives the rate of the U.S. decline without a cause.
+
+#161|The Srivijaya Empire|medium|70|30|17|54|B
+P: While researching a topic, a student has taken the following notes:\n\n• The Srivijaya Empire prospered between approximately 600 and 1200 CE.\n• During this time, the Empire controlled important shipping routes in the region where the Indian Ocean meets the Pacific Ocean and the South China Sea.\n• Srivijaya authority over the Strait of Malacca enabled the Empire to oversee and regulate trade involving Japan, China, and India.\n• Some scholars classify the Srivijaya Empire as a "thalassocracy" (another word for an empire that "rules by the sea" or is mostly maritime) due to this dependency on sea-based commerce as the source of its power.
+S: The student wants to illustrate why the Srivijaya Empire can be classified as a thalassocracy. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: During the reign of the Srivijaya Empire (roughly 600 to 1200 CE), world powers such as India, Japan, and China engaged in maritime trade.
+B: The Srivijaya Empire's dominance of maritime commerce routes explains its status as a thalassocracy, or an empire that "rules by the sea."
+C: With its control of all of the major Indian Ocean trading networks, the Srivijaya Empire rose to power as a sea-based empire, or a "thalassocracy."
+D: The Strait of Malacca, a point of intersection for the Pacific Ocean and the South China Sea, was located near the Srivijaya Empire.
+Y: The goal is why the Empire counts as a thalassocracy. The choice gives the reason, its control of sea trade routes, and explains the term as an empire that "rules by the sea."
+-A: This is about trade among other powers and does not mention the term.
+-C: This claims too much. The notes say that the Empire controlled important routes in one region, not all of the major networks of the Indian Ocean.
+-D: This only gives the location of the Strait of Malacca.
+
+#162|Upper and Lower Egypt|easy|74|21|13|37|D
+P: While researching a topic, a student has taken the following notes:\n\n• Before 3000 BCE, ancient Egypt was divided into two major regions.\n• Upper Egypt was located to the south, where the Nile River enters Egypt.\n• Rulers of Upper Egypt wore a white bulb-shaped crown called the hedjet.\n• Lower Egypt was located to the north, where the Nile River empties into the Mediterranean Sea.\n• Rulers of Lower Egypt wore a wedge-shaped crown called the deshret.
+S: The student wants to explain where Upper Egypt and Lower Egypt were located. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Upper Egypt is associated with a white crown, while Lower Egypt is associated with a red crown.
+B: Upper Egypt and Lower Egypt were two regions associated with different crowns, the hedjet and the deshret, respectively.
+C: Lower Egypt was located in the area where the Nile River empties into the Mediterranean.
+D: The Nile entered ancient Egypt in Upper Egypt to the south and reached the sea in Lower Egypt to the north.
+Y: The goal is where each region was. The choice places both: Upper Egypt in the south, where the Nile entered Egypt, and Lower Egypt in the north, where it reached the sea.
+-A: This is about the colors of the crowns.
+-B: This is about the names of the crowns.
+-C: This gives the location of Lower Egypt only.
+
+#163|Nollywood|easy|93|16|9|28|D
+P: While researching a topic, a student has taken the following notes:\n\n• The Nigerian film industry is often referred to as "Nollywood."\n• This term recalls "Hollywood," a name commonly used to encompass the US film industry based in California.\n• Nollywood production companies often distributed films in videocassette and DVD formats in the 1990s.\n• Today, Nollywood films are often streamed on various Internet platforms.
+S: The student wants to specify how Nollywood films were distributed in the 1990s. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: "Nollywood" is the name for Nigeria's film industry.
+B: Named to recall Hollywood in the US, Nollywood has distributed films in different formats.
+C: Internet platforms now enable Nollywood film distribution.
+D: In the 1990s, Nollywood production companies used videocassettes and DVDs to distribute films.
+Y: The goal is how the films were distributed in the 1990s. The choice gives the decade and the two formats, videocassettes and DVDs.
+-A: This explains the name only.
+-B: This says "different formats" without naming them or giving the decade.
+-C: This is about how films reach viewers today.
+
+#164|The pottery wheel|hard|59|42|26|1:08|A
+P: While researching a topic, a student has taken the following notes:\n\n• A pottery wheel enables artisans and craft makers to create symmetrical shapes.\n• Step 1: A potter will secure or "throw" a piece of wet clay into the middle of a pottery wheel.\n• Step 2: The potter will spin the pottery wheel either manually (using a foot pedal) or automatically (if the pottery wheel is attached to an electric motor that enables rotation).\n• Step 3: As the wheel is spinning, the potter will shape the clay by hand (making sure to keep the clay moist as it turns) or using implements known as rib tools.\n• Step 4: The clay will be cut from the wheel using a thin metal wire in preparation for baking (which will harden the clay) and further decoration.
+S: The student wants to summarize how a potter uses a pottery wheel to shape clay. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: After "throwing" a piece of clay to secure it to the wheel, a potter will spin a pottery wheel while shaping the clay by hand or by using rib tools.
+B: Pottery clay can be attached to a pottery wheel through "throwing" and removed through cutting with a thin metal wire.
+C: A pottery wheel will spin in one of two manners: a potter can use a foot pedal, or an electric motor can cause the wheel to rotate automatically.
+D: Once a piece of clay pottery has been removed from a pottery wheel, a potter can bake the pottery to ensure that the clay will harden.
+Y: The goal is a summary of how the clay is shaped on the wheel. The choice covers the steps that matter, in order: securing the clay, spinning the wheel, and shaping by hand or with rib tools.
+-B: This covers putting the clay on and taking it off but leaves out the shaping.
+-C: This is only about the two ways to make the wheel turn.
+-D: This is about baking, which happens after the clay has left the wheel.
+
+#165|The first pancake rule|medium|85|35|19|59|C
+P: While researching a topic, a student has taken the following notes:\n\n• The "first pancake rule" uses a cooking metaphor to explain the importance of continued effort.\n• A person making a stack of pancakes is likely to make an unsatisfying "first pancake" because the cooking pan used for the batch as a whole is not sufficiently or evenly heated.\n• Subsequent pancakes will be satisfying because the person making the pancakes has learned from the experience of making the unsatisfying first pancake.\n• When applied to broader contexts, the "first pancake rule" becomes a way of thinking about long-term goals.\n• Such goals could be achieved more easily after a first attempt that serves as an instructive experience.
+S: The student wants to explain the "first pancake rule" in the context of achieving long-term objectives. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: According to the "first pancake rule," the process of cooking a stack of pancakes may begin with an unsatisfying first pancake.
+B: Once a person has cooked an entire stack of pancakes, it is possible, based on the "first pancake rule," that only one of the pancakes will be unsatisfying.
+C: Using a cooking metaphor, the "first pancake rule" stipulates that unsatisfying "first" efforts can be learning experiences, leading to satisfying results over time.
+D: Although some first efforts may be unsatisfying, these results can precede satisfying long-term outcomes.
+Y: The goal is to explain the rule in the context of long-term objectives. The choice says that a poor first effort can teach a lesson and lead to good results over time, and it notes that the cooking idea is a metaphor.
+-A: This stays with the pancakes and does not reach long-term goals.
+-B: This is also only about pancakes.
+-D: This speaks of long-term outcomes but never names the rule. It also leaves out the learning that makes later efforts better.
+
+#166|Oceanix Busan|easy|91|29|17|48|C
+P: While researching a topic, a student has taken the following notes:\n\n• In 2022, the design firm Oceanix revealed a plan for a floating city district in Busan, South Korea.\n• The project is known as Oceanix Busan and is meant to be highly adaptable.\n• The Oceanix district is made of floating modules that can be built up over time.\n• In its initial form, Oceanix Busan is meant to house up to 12,000 people.\n• In its final form, Oceanix Busan could house up to 100,000 people.
+S: The student wants to emphasize that the Oceanix Busan project is meant to be highly adaptable. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The floating city project known as Oceanix Busan originated with the design firm Oceanix.
+B: Busan, a city in South Korea, is the designated home of the Oceanix floating city.
+C: Composed of flexible-format modules, Oceanix Busan could eventually house between 12,000 and 100,000 people.
+D: The maximum number of people who could one day live in Oceanix Busan is roughly 100,000 residents.
+Y: The goal is to stress that the project is adaptable. Flexible modules and a population that could grow from 12,000 to 100,000 both show that it can change.
+-A: This says which firm came up with the project.
+-B: This says where the project will be.
+-D: This gives one figure, the largest population, and does not show any change.
+
+#167|Borges's Celestial Emporium|medium|77|29|17|52|B
+P: While researching a topic, a student has taken the following notes:\n\n• In his essay "The Analytic Language of John Wilkins," Argentinian author Jorge Luis Borges cites a classification system from the book The Celestial Emporium of Benevolent Knowledge.\n• This book does not actually exist, and Borges uses it to satirize systems for classifying different parts of the natural world.\n• In a list supposedly taken from the Celestial Emporium, Borges provides different classifications for animals.\n• Some of these include "mythical creatures," "stray dogs," and "animals that look like flies when seen from a distance."
+S: The student wants to explain Borges's purpose in introducing The Celestial Emporium of Benevolent Knowledge. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Borges's The Celestial Emporium of Benevolent Knowledge classifies some animals as "mythical creatures."
+B: Though it is not a real book, The Celestial Emporium helps Borges to poke fun at classification systems.
+C: An imaginary book called The Celestial Emporium of Benevolent Knowledge is mentioned in one of Borges's essays.
+D: Categories such as "stray dogs" and "animals that look like flies when seen from a distance" supposedly appear in The Celestial Emporium.
+Y: The goal is the purpose that the book serves for Borges. The choice says that the book is not real and that he uses it to poke fun at classification systems, which is what "satirize" in the notes means.
+-A: This gives one of the categories, not the reason for the book.
+-C: This says that he mentions the book but not why.
+-D: This gives more of the categories without a purpose.
+
+#168|The overjustification effect|medium|26|25|14|47|D
+P: While researching a topic, a student has taken the following notes:\n\n• Under classical economics, those who perform tasks are primarily motivated by monetary rewards.\n• Classical Model: Increasing an employee's hourly wage or basing a bonus on performance could improve an employee's job performance.\n• Under economics based on the "overjustification effect," some monetary rewards could fail to motivate those who perform tasks.\n• Overjustification Effect Model: Increasing a wage or offering a bonus would have negligible effect on employee performance and may actually decrease an employee's motivation.
+S: The student wants to contrast an overjustification effect model with a classical economics model. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Job performance is impacted by compensation, according to competing economic theories.
+B: Classical economics and the overjustification effect are both relevant to how monetary incentives shape behavior.
+C: Whereas classical economics cites monetary rewards as a motivation, the overjustification effect posits that monetary incentives always cause decreases in performance.
+D: Increased compensation, which would presumably increase performance under classical economics, could be a nonfactor or a liability under the overjustification effect.
+Y: The goal is to contrast the two models. The choice takes the same thing, higher pay, and gives both views: it should raise performance in the classical model, but it may do nothing or even harm under the overjustification effect.
+-A: This says that the theories compete but not how they differ.
+-B: This says what the two have in common.
+-C: "Always" goes too far. The notes say that extra pay may have little effect and only may lower motivation.
+
+#169|Marmots and hibernation|medium|86|22|14|37|C
+P: While researching a topic, a student has taken the following notes:\n\n• Biologists Gabriela Pinho, Daniel Blumstein, and Robert Wayne researched the link between hibernation and aging in the yellow-bellied marmot (a rodent species).\n• Marmots typically hibernate for seven to eight months of a given year.\n• The researchers gathered blood samples from a group of 73 marmots and then constructed a statistical model to assess how quickly the marmots' body cells were aging.\n• The marmots did not exhibit meaningful body cell aging, also known as "epigenetic aging," during hibernation.
+S: The student wants to specify the methods used in the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Marmots are rodents that do not exhibit epigenetic aging during hibernation, as Pinho and colleagues discovered in the course of their study.
+B: Pinho and colleagues used a combination of methods to determine whether yellow-bellied marmots age during hibernation.
+C: After gathering blood samples from 73 marmots, Pinho and colleagues developed a statistical model to evaluate epigenetic aging among the marmots.
+D: Pinho and colleagues found that body cell aging, or epigenetic aging, did not proceed among the 73 marmots considered in the research study.
+Y: The goal is the methods. The choice gives the two steps: taking blood samples from 73 marmots and then building a statistical model.
+-A: This gives the finding, not how it was reached.
+-B: "A combination of methods" does not say what the methods were.
+-D: This is the finding again, with the number of marmots added.
+
+#170|Heart cells in space|hard|73|41|23|1:08|C
+P: While researching a topic, a student has taken the following notes:\n\n• The damaged heart cells of cardiac disease patients can be replaced with healthy heart cells that are grown in laboratory settings.\n• Laboratory-grown heart cells can mature too slowly for timely treatment of adult patients.\n• A research team led by Chunhui Xu has worked to generate mature heart cells more rapidly.\n• In an experiment known as MVP Cell-03, Xu's team attempted to culture heart cells more rapidly under microgravity conditions.\n• In 2020, MVP Cell-03 samples were transported to the International Space Station so that scientists could monitor the cells' reproduction rate over roughly three weeks.
+S: The student wants to explain how Xu's team addressed an obstacle. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Damaged heart cells can be replaced with artificially grown cells; unfortunately, the slow maturation rate of such lab-produced cells can make them inefficient in cardiac medicine.
+B: Xu's team undertook interdisciplinary research, bringing together specialists in cardiac medicine and scientists from the International Space Station.
+C: Aware that earthbound heart cells can take a long time to become viable in treatment, Xu and her colleagues transported the MVP Cell-03 samples into outer space.
+D: After transporting the MVP Cell-03 samples to the International Space Station, Xu's team carefully monitored the growth rate of the cells.
+Y: The goal is how the team dealt with an obstacle. The choice names the obstacle, that heart cells on Earth can mature slowly, and then the response, which was sending the samples into space.
+-A: This describes the obstacle but not what the team did about it.
+-B: The notes do not describe such a partnership between specialists, and no obstacle is named.
+-D: This describes what the team did without saying which problem it was meant to solve.
+
+#171|GJ 486 b|medium|96|19|12|32|A
+P: While researching a topic, a student has taken the following notes:\n\n• NASA scientists have used the James Webb Space Telescope to examine GJ 486 b, a rocky planet in a distant solar system.\n• GJ 486 b orbits a red dwarf star.\n• The planet is somewhat larger than Earth (by 30%) and is significantly more massive than Earth (by 200%).\n• The James Webb Space Telescope has revealed that there is water vapor in the vicinity of GJ 486 b.\n• It is unclear whether the vapor is part of the planet's atmosphere or simply comes from the red dwarf star.
+S: The student wants to specify a difference between GJ 486 b and Earth. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: GJ 486 b is 1.3 times as large as Earth and 3 times as massive.
+B: NASA scientists have determined that GJ 486 b is a rocky planet and that it may contain water vapor.
+C: The water vapor on GJ 486 b could originate from a red dwarf star.
+D: With the James Webb Space Telescope, NASA has determined the size and mass of GJ 486 b, a rocky planet.
+Y: The goal is a difference between the planet and Earth. The choice compares the two directly on size and mass.
+-B: This describes the planet and makes no comparison with Earth.
+-C: This is about where the water vapor may come from.
+-D: This says that the size and mass are known but gives no figures and does not mention Earth.
+
+#172|Isadora Duncan's books|hard|77|36|22|1:00|D
+P: While researching a topic, a student has taken the following notes:\n\n• Isadora Duncan was an American dancer and choreographer.\n• She wrote poems, short essays, and letters, at times using these to set forward her ideas about dance as an art form.\n• Some of these assorted writings were compiled and published in the book Isadora Speaks.\n• Isadora Speaks was edited by Franklin Rosemont and published in 1981.\n• Duncan wrote the single-volume autobiography My Life.\n• My Life was published in 1927, the year of Duncan's death.
+S: The student wants to contrast the contents of Isadora Speaks and My Life. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Readers interested in Duncan's life can consult two books of firsthand documentation, My Life and Isadora Speaks.
+B: Duncan published My Life, but editor Franklin Rosemont was involved in the composition of Isadora Speaks.
+C: While Isadora Speaks did not appear until decades after Duncan's death, My Life was issued in the last year of Duncan's life.
+D: Duncan's My Life was a connected autobiography, yet the compilation Isadora Speaks reproduced poems and short ruminations.
+Y: The goal is to contrast the contents of the two books. "Yet" marks the contrast: one is a connected autobiography, and the other brings together poems and short pieces.
+-A: This says what the two books share.
+-B: This is about who worked on each book, not what is in it.
+-C: This is about when the books came out.
