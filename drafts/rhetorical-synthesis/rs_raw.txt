@@ -536,3 +536,109 @@ A: Womenswear, including womenswear that melds fashion and commercialism, has de
 B: Arguably, Mizrahi’s 1990s designs depart from the spirit of commercialism that critics attribute to Mizrahi.
 C: Among Mizrahi’s creations are dresses adorned with corporate logos and camouflage, though he has also gravitated to distinctive pink and green fabrics.
 D: Mizrahi’s involvement in a Target clothing collection was but one of the several instances of his interest in the intersection of high fashion and everyday commerce.
+#51|Marine snails and algal growth|hard|43|1:07|42|1:42|A
+N: Matthew Bracken, Genevieve Bernatchez, and colleagues have investigated the influence of marine snails on the growth of algae communities.
+N: Using naturally formed tide pools in southern California, the researchers artificially adjusted the populations of grazing snails of different species.
+N: Finding: Littorine snails leave behind trails of slime as they move, and this slime serves as a growth medium for algae communities.
+N: Finding: Algal growth benefits from the increased ammonium excreted by turban snails and littorine snails.
+N: The research contradicts the idea that the presence of herbivorous snails is entirely detrimental to algal growth.
+G: summarize the research findings by Bracken, Bernatchez, and colleagues
+A: Slime from littorine snails provides growth opportunities for algae, as do the ammonium increases resulting from the presence of littorine snails and turban snails.
+B: As indicated by the work of Bracken, Bernatchez, and colleagues, the presence of marine snails does not inhibit algal growth: turban snails and littorine snails leave trails of slime that can be beneficial to algae.
+C: By measuring ammonium concentrations and assessing slime deposits, the researchers discovered differences in the snail populations in southern California tide pools.
+D: Having found that littorine snails and turban snails are herbivorous, researchers then determined that these snails can be beneficial to algal communities.
+#52|Henry James on Hawthorne|hard|65|1:03|41|1:33|A
+N: Novelist and literary critic Henry James published Hawthorne, a book-length study of American novelist Nathaniel Hawthorne, in 1879.
+N: James prefaced the study by describing Hawthorne as a "short sketch" in "the form rather of a critical essay than of a biography."
+N: James's study contains critiques of Hawthorne's works as well as praise of his novels, particularly The Scarlet Letter, which James cites for its "indefinable purity and lightness of conception."
+N: James concludes his study by declaring that Hawthorne was "a beautiful, natural, original genius, and his life had been singularly exempt from worldly preoccupations."
+G: convey James's appreciation for Hawthorne's writing by using a quotation from James's study
+A: In an 1879 study designed as a "critical essay," James singles out The Scarlet Letter as epitomizing "indefinable purity and lightness of conception" within Hawthorne's body of work.
+B: Henry James's 1879 study indicates that Hawthorne excelled as an author because Hawthorne's life "had been singularly exempt from worldly preoccupations."
+C: In order to analyze Hawthorne's life and work, Henry James wrote Hawthorne in "the form rather of a critical essay than of a biography."
+D: Praising the originality and absence of worldly preoccupation in Hawthorne's temperament, Henry James included both critical commentary and more appreciative forms of literary analysis in his 1879 sketch Hawthorne.
+#53|Lizards of the Galapagos Islands|medium|82|35|20|59|C
+N: The Galapagos Islands are located off the western coast of South America.
+N: Roughly 10 to 15 million years ago, masses of plant matter and other debris drifted away from South America.
+N: These "rafts" reached the Galapagos Islands and carried lizard species that then settled in the islands themselves.
+N: Over time, these lizards evolved into the land iguanas and marine iguanas native to the Galapagos Islands today.
+G: summarize the events that led to the presence of lizards in the Galapagos Islands
+A: Located at a distance from the western coast of South America, the Galapagos Islands are home to lizard species that evolved from South American ancestors.
+B: Lizards that reached the Galapagos Islands 10 to 15 million years ago evolved into the iguanas that can now be found on the islands.
+C: "Rafts" of plant matter and debris drifted away from South America between 10 and 15 million years ago, transporting various lizards to the Galapagos Islands.
+D: Land Iguanas and marine iguanas both evolved 15 million years ago, when rafts of plant matter and other debris reached the Galapagos Islands.
+#54|The LUCAS machine|medium|81|36|21|59|A
+N: The LUCAS machine is a device used by first responders and emergency medical technicians.
+N: LUCAS stands for Lund University Cardiac Arrest System.
+N: A LUCAS machine administers chest compressions to revive a patient whose heart has stopped or has begun to beat irregularly.
+N: The machine administers identical compressions that can create a steady rhythm.
+N: The machine can also administer compressions in a moving vehicle.
+N: A human first responder is more likely to administer non-identical compressions and would most likely find the movements of a vehicle disruptive.
+G: call attention to a few different benefits of the LUCAS machine
+A: Unlike a human responder, a LUCAS machine administers identical compressions and could effectively do so in a moving vehicle.
+B: While a LUCAS machine does not operate well in a moving vehicle, it can revive a patient whose heart has stopped by administering identical chest compressions.
+C: The name of the LUCAS machine involves an abbreviation of Lund University Cardiac Arrest System; this machine is used by first responders.
+D: Human first responders administer chest compressions to revive cardiac arrest patients, but these compressions are often non-identical.
+#55|Granular convection|hard|54|1:01|39|1:29|C
+N: Granular convection—also known as the “Brazil Nut Effect”—explains the behavior of solid components of different sizes.
+N: In a container filled with numerous solids, the largest and smallest components might be evenly distributed at first.
+N: Shaking the mixture causes the smallest components to settle on the bottom and the largest components to settle on the top.
+N: This movement seems counterintuitive, since large components might be likely to sink quickly in a liquid—which seems analogous to a mass of smaller components.
+N: However, smaller components fall when shaken because they fall into small spaces that the shaking temporarily opens, while larger particles cannot fit into such spaces and are instead pushed upwards.
+G: describe the particle distribution resulting from granular convection
+A: Though evenly distributed at first, solid components in a container change position under granular convection.
+B: Granular convection, a somewhat counterintuitive model of particle movement, explains why large components sink to the bottom of a container.
+C: While larger components rise to the top of a container, smaller components collect at the bottom.
+D: Granular convection has also been labeled the "Brazil Nut Effect" due to how large components are ultimately distributed.
+#56|Elephant seal sleep|easy|90|28|16|46|B
+N: Biologist Jessica Kendall-Barr investigated the sleep cycles of elephant seals.
+N: As part of a study begun in 2017, Kendall-Barr used a device known as an electroencephalogram (EEG) to monitor the brain activity of the seals.
+N: One set of EEG readings revealed that the seals sleep for roughly two hours per day when at sea.
+N: Another set of EEG readings revealed that the seals sleep for roughly ten hours per day when on land.
+G: outline Kendall-Barr’s findings on elephant seal sleep patterns
+A: In a 2017 study, Kendall-Barr monitored elephant seals both at sea and on land.
+B: Kendall-Barr determined that elephant seals sleep for approximately two hours when water-bound and ten hours when land-bound.
+C: To study elephant seal sleep patterns, Kendall-Barr resorted to an electroencephalogram (EEG) device
+D: EEG readings reveal brain activity and can be useful in tracking sleep patterns.
+#57|Risk versus reward|easy|68|27|17|45|A
+N: Investors resort to the concept of "risk versus reward" when making decisions.
+N: This concept suggests that an investment with higher potential for losses (risk) also has a higher potential for outsized gains (reward).
+N: New and unproven startup companies represent high risk, high reward investments.
+N: Stable government bonds represent low risk, low reward investments.
+G: give an example of a high-risk investment
+A: Early stage startup companies offer relatively high risks for investors.
+B: "Risk versus reward" is a concept that investors use to evaluate high-risk possibilities.
+C: Investments associated with higher risks are also associated with higher rewards.
+D: Government bonds represent one type of low risk investment.
+#58|Toddlers and the robot toy|hard|68|57|36|1:26|A
+N: Sara Valencia Botto and Philippe Rochat studied how toddlers react to the perceptions and judgments of older people.
+N: They conducted an experiment involving 49 children, all under three years old.
+N: Each child was shown how to move a robot toy.
+N: Researchers (adopting neutral facial expressions) directly observed some children and turned away from others during play with the toy.
+N: The directly observed children “displayed significantly more embarrassment” while moving the toy, according to Botto and Rochat’s 2018 research summary.
+G: explain the role of the robot toy to an audience unfamiliar with Botto and Rochat’s research
+A: To gauge the social awareness of young children, Sara Valencia Botto and Philippe Rochat trained toddlers to use a robot toy, then observed embarrassment levels during play.
+B: Using a robot toy as a primary part of the investigation, Sara Valencia Botto and Philippe Rochat designed an experiment featuring over four dozen toddlers, all of them under three years old.
+C: According to Sara Valencia Botto and Philippe Rochat, embarrassment levels can spike when toddlers are observed during play.
+D: For Sara Valencia Botto and Philippe Rochat, one play-based task has revealed that toddlers can exhibit high embarrassment levels during neutral observation.
+#59|The lotus motif at Borobudur|medium|63|48|27|1:20|C
+N: The Borobudur Temple compound was built in the 8th and 9th centuries.
+N: This Buddhist compound is located on Java, one of the largest islands that makes up modern-day Indonesia.
+N: The compound’s structures are laid out in the form of a lotus, one of the sacred plants of Buddhism.
+N: Several stupas, or domed structures made of stone, can be found throughout the compound.
+N: Some of the stone carvings on these stupas call to mind lotus leaves.
+G: describe the Borobudur compound, with particular attention to multiple uses of the lotus motif
+A: Built between the 8th and 9th centuries, the Borobudur Temple compound is notable for the stupas, or domed structures, that it features.
+B: The Borobudur Temple is located on the Indonesian island of Java and features stone carvings that recall the leaves of the lotus, a sacred plant in Buddhist tradition.
+C: Laid out in the form of a lotus, the Borobudur Temple compound also features carvings reminiscent of lotus leaves on several of its stone stupas.
+D: Carvings that call to mind the lotus leaf can be found in the Borobudur Temple, a Buddhist compound on the island of Java.
+#60|Etruscan and Roman temples|medium|77|35|21|59|C
+N: Etruscan civilization (approximately 900 to 400 BCE) preceded the Roman Republic as the dominant civilization in the Italian peninsula.
+N: Bronze and terra cotta (a fired clay with a reddish-brown color) were among the media favored by Etruscan artisans and sculptors.
+N: Etruscan temples often featured terra cotta statues of gods and goddesses, which were often positioned on a temple's roof.
+N: Roman temples feature marble statues of gods and goddesses, sometimes positioned on roofs and sometimes in alcoves or other enclosed spaces at ground level.
+G: contrast Etruscan temples and Roman temples
+A: Before Roman civilization dominated the Italian peninsula, the same landmass was dominated by the Etruscans.
+B: Statues of gods and goddesses were frequently featured in Roman temples; the Etruscans positioned statues of such deities on the roofs of temples.
+C: The statues that appeared in Roman temples were made of marble, while the makers of Etruscan temples favored terra cotta statues.
+D: Both the Etruscans and the Romans created temples, but only the Etruscans placed statues on temple roofs.
