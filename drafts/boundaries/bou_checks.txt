@@ -18,3 +18,4 @@ Q81 not sent either (again the first of ten). Q73-Q80 and Q82-Q88 saved.
 To check: Q75 lab name; Q76 "precisely-carved" hyphen, capsule size, one beam or 192, "atomic fusion"; Q77 are spoonbill sexes really different in colour? "mute" -> muted; Q78 "really bizarre" quotation
 Q79 ten soccer fields; Q80 camels' origin; Q82 Afterword quotations; Q83 "premised on questioning ... and celebrated" -> celebrating, full title; Q84 umbrella project, "short lived" -> short-lived; Q88 Synthetic Cubism was about 1912-1914, not 1936-1938
 The user said a question not sent is probably locked: do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81.
+Repeat check, 30 Dec: 7-word overlap against all live English questions; no repeats in the 79
