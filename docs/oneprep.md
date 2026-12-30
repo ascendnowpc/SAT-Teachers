@@ -10,7 +10,7 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 ## 1. Where things stand
 
 **788 of OnePrep's 816 English questions are live** (243 easy, 295 medium, 250 hard). No Math
-question is live; 267 of 309 are drafted.
+question is live; 308 of 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Q203 (= Q74) and Q219 (= Q8).
 | Math set | Drafted | Still needed |
 | --- | --- | --- |
 | Linear functions | 226 of 227 | Q209; the Info tab for Q193, Q196, Q211, Q212; the Explanation for Q221 |
-| Two-variable data | 30 of 71 | Q31–Q71 |
+| Two-variable data | 71 of 71 | the Info tab for Q44 (accuracy and times) |
 | Evaluating statistical claims | 11 of 11 | nothing from OnePrep; our explanations are not written |
 
 - **English pool:** 2,632 questions, 1,844 `CB-…` and 788 OnePrep. Next position: **2633**.
@@ -508,7 +508,8 @@ and Text Structure reports were read, but not every batch report before them.
 ## 5. Math drafts: what to know before building
 
 Nothing here is live. Raw text, explanations and checks are in `drafts/math-linear-functions/`,
-`drafts/math-two-variable-data/` and `drafts/math-statistical-claims/`. Every Linear and
+`drafts/math-two-variable-data/` and `drafts/math-statistical-claims/`. **Use the drafts branch
+(section 2, rule 11): `main` has Two-variable Q1–Q30 only.** Every Linear and
 Two-variable answer was recomputed and matches OnePrep, except that OnePrep's key for Linear Q221 was
 never seen, so B is ours.
 
@@ -576,18 +577,39 @@ writes `1/4x`, so make them match. Skills: `linear_functions` (section `algebra`
 | Q198 | y = 2x - 3, axes -5 to 5 |
 | Q210 | (0, 0) to (10, 500), a dot every 2 V, volts and rpm |
 
-### Two-variable data, Q1–Q30
+### Two-variable data
 
-- Graph data, measured from the screenshots, is in `tv_graphs.py`.
-- **Text we changed:** Q18, 0 ≤ x ≤ 9 became 8.
-- **Pictures to fix when drawing:** Q1, Q2 and Q19 have uneven axes; Q15's axis jumps; Q16 is not a
-  true exponential; Q17's 2011 dot is misplaced; Q26 has a needless break mark.
-- **Review:** Q4 mentions 10 stations but shows only the line (plan: add 10 dots); Q17 has no 2019
-  dot; Q30's "Marketing spend (1000s)" has no unit. Ratings look odd in Q11 (medium, 43%), Q13
-  (easy, 55%), Q16 (hard, 82%) and Q26 (easy, 63%).
-- **Typed answers:** Q18 7.5, Q22 6.
-- No exact copies of pool questions. Some differ only in their numbers and choices: Q8 CB-5f3ee607,
-  Q12 CB-1adb39f0, Q14 and Q29 CB-d230e963, Q21 CB-9a144a01, Q23 CB-03a16790.
+- Graph data, measured from the screenshots, is in `tv_graphs.py`. There, `redraw` is what to draw
+  instead of OnePrep's data, and `add` is a dot OnePrep left out. `tv_check.py` recomputes every
+  answer.
+- **Text we changed:** Q18, 0 ≤ x ≤ 9 became 8; Q35, "Newtons" became "newtons"; Q37, "of the
+  height of the plant on March 7 to the height on March 11" became "from March 7 to March 11"; Q44,
+  "The scatterplot below" became "above", where the graph is.
+- **Pictures to fix when drawing:** Q1, Q2, Q19 and Q32 have uneven axes; Q15's axis jumps; Q16 is
+  not a true exponential; Q17, Q40 and Q50 have dots drawn off their year; Q26 has a needless break
+  mark; Q46's axis title says "Breaking distance"; Q52's line reads about 296, and the answer is 300.
+- **Dots OnePrep left out:** Q4 has none of its 10 stations; Q17 and Q50 have no 2019 dot; Q52 has
+  10 of 11 days; Q71 has 9 of 10 laptops. The plan is to add them near the line.
+
+| Review | Why |
+| --- | --- |
+| Q32 | On an even axis OnePrep's line starts near 8, halfway between the constants in A (6, the key) and D (10). Plan: draw the line as C = 0.8w + 6 and move the dots with it |
+| Q53 | The dots peak near 200 feet; the keyed equation peaks near 153. Plan: draw the dots close to the equation |
+| Q46 | The graph gives about 150, and the key is 140, the closest choice. The truck is never introduced |
+| Q30 | "Marketing spend (1000s)" has no unit |
+| Q17, Q50 | Same graph data and same answer, 2014. Use both? |
+
+- **Rating looks wrong, harder than its label:** easy at Q13 55%, Q26 63%, Q35 68%, Q68 59%, Q71 62%;
+  medium at Q11 43%.
+- **Rating looks wrong, easier than its label:** hard at Q16 82%, Q32 84%, Q53 83%, Q63 81%.
+- **Typed answers:** Q18 7.5, Q22 6, Q37 3.75 (or 15/4), Q38 7, Q44 112, Q47 45, Q52 300.
+- **Tables to draw:** Q59 and Q63. The choices are tables in Q48.
+- **Near copies among the drafts:** Q8 and Q56; Q14 and Q42; Q22 and Q37; Q31 and Q38; and the slope
+  questions Q23, Q49, Q57, Q66 and Q68.
+- No exact copies of pool questions. Some differ only in their graph, numbers or choices: Q8 and Q56
+  CB-5f3ee607, Q12 CB-1adb39f0, Q14 and Q29 CB-d230e963, Q21 CB-9a144a01, Q23 and Q66 CB-03a16790,
+  Q31 and Q38 CB-e17babed, Q39 CB-16988f9c, Q41 CB-ae32cc3c, Q45 CB-9296553d, Q54 CB-9eb896c5, Q57
+  CB-4cc05491 and CB-90ba8f98, Q61 CB-fdfc90e4 and CB-f46139df, Q62 CB-9b5b23fc, Q65 CB-50b2807e.
 
 ### Evaluating statistical claims
 
@@ -596,7 +618,7 @@ because the pool has only 14 on this skill.
 
 ## 6. Still needed from the user
 
-1. Math: Two-variable data Q31–Q71.
+1. Math: the Info tab for Two-variable data Q44 (accuracy and times).
 2. Math: Linear functions Q209; the Info tab for Q193, Q196, Q211 and Q212; the Explanation for Q221.
 3. English, sent or confirmed as locked: Command of Evidence Q11, Q21, Q31, Q41; Central Ideas Q11,
    Q21, Q31; Words in Context Q41, Q51, Q61; Cross-Text Q21, Q31, Q41, Q51.
