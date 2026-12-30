@@ -12,3 +12,26 @@ Q22 bolero influence supported: poetry.gatech.edu/node/139
 Q31 quotation confirmed: nsf.gov/news/what-did-earliest-animals-look
 Q47 chinampas did not float, they are artificial islands: en.wikipedia.org/wiki/Chinampa. Usobiaga's Arca Tierra began 2009 (mexicobusiness.news), Yolcan 2011 (csmonitor)
 Q46 skydiving and exercise sweat confirmed: PMC2713432; number of donors to check
+Q5 the Mint's birthstone series found are 2012 ($3), 2016 ($5), 2018 ($5) and 2020 ($5); none for 2015: mint.ca. Kept, for review
+Q8 series title, date (2023) and Peters' star charts confirmed: hamilton.edu/news/story/aztec-mayan-mexican-wellin-museum-rene-trevino-artist
+Q12 weight of the small penguin: livescience says some weighed under half of a little penguin; nzbirdsonline says the same size (1 kg)
+Q13 Uemura Shoen, Meiji to Showa, confirmed: en.wikipedia.org/wiki/Uemura_Sh%C5%8Den
+Q19 about seven days in 1870 (shmoop.com, transcontinental-railroad/statistics); 83 hours in June 1876 (history.com)
+Q22 Caribbean bolero is slow: en.wikipedia.org/wiki/Bolero, salsavida.com/dancepedia/cuban-bolero
+Q23 study confirmed (Hayat, Nir, Fried, Nature Neuroscience 2022): uclahealth.org, "Even in sleep, your brain's neurons are humming along to Mozart"
+Q27 champo, "to press, knead the muscles": en.wikipedia.org/wiki/Shampoo_(massage)
+Q28 Temple University, NCLX and TMEM65 confirmed: templehealth.org, eurekalert.org/news-releases/1079606
+Q33 Xavi Bou, Ornithographies, confirmed: en.wikipedia.org/wiki/Xavi_Bou
+Q35 Ekwensu, trickster and war god, confirmed: en.wikipedia.org/wiki/Ekwensu
+Q37 NOvA and T2K joint analysis confirmed (Nature, October 2025). Neutrinos have mass (energy.gov/science/doe-explainsneutrinos), so below the speed of light
+Q39 Horatio reads Hamlet's letter about the pirates, Act 4 scene 6: folger.edu, Hamlet 4.6
+Q40 frilled shark lives deep and eats squid: sharksider.com/frilled-shark, oceana.org. "Float to lower depths" made no sense for animals below the reach of fieldwork
+Q42 the epic is Mesopotamian (Babylonian), built on Sumerian poems: en.wikipedia.org/wiki/Epic_of_Gilgamesh. For review
+Q43 sensor made from the protein lanmodulin confirmed: news.psu.edu/story/666747 (terbium; dysprosium not found)
+Q44 Burke spoke against shorter parliaments (1780); "They all are trustees for the people" is in Thoughts on the Present Discontents: gutenberg.org/cache/epub/2173/pg2173.txt
+Q45 Zero Hour! (1957, Paramount), basis of Airplane! (1980), confirmed: en.wikipedia.org/wiki/Zero_Hour!
+Q46 144 donors, first-time tandem skydive and treadmill, confirmed: PMC2713432
+Q48 University of Utah work on shelled cephalopods confirmed: attheu.utah.edu/facultystaff/3-d-cephalopods
+Q49 all five nucleobases found in the Bennu sample: nasa.gov, "NASA's asteroid Bennu sample reveals mix of life's ingredients"
+Q50 Hermitage 1764 confirmed: en.wikipedia.org/wiki/Hermitage_Museum. Smolny not looked up
+Not looked up: Q3, Q6, Q7, Q9, Q10, Q14, Q16, Q17, Q18, Q24, Q25, Q26, Q29, Q30, Q32, Q34, Q36, Q38, Q41, Q47 (dates only partly), Q51

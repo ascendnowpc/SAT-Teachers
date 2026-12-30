@@ -1,0 +1,293 @@
+#1
+Y: The animals "mixed up the water and enabled resources to spread." New species then developed because of those resources, so the last sentence gives the result. "In consequence" signals a result.
+-B: "Conversely" introduces an opposite point, but the new species follow from the spread of resources.
+-C: "For instance" introduces an example. New species are an effect of the mixing, not an example of it.
+-D: "Paradoxically" signals something that seems contradictory. It makes sense that more resources led to more species.
+
+#2
+Y: The passage describes the study, then what the researchers wanted to know, then what they found. "Ultimately" introduces the final outcome.
+-A: The finding answers the researchers' question. It does not contrast with it.
+-C: The finding is new information, not a restatement of the question in other words.
+-D: "However" signals a contrast, and wanting to learn something does not contrast with learning it.
+
+#3
+Y: The companies made the quieting features harder to find, and as a result, silencing the phones is more difficult. "Consequently" shows cause and effect.
+-A: "Regardless" would mean that the design changes made no difference, but they caused the difficulty.
+-B: "Secondly" adds another item to a list, and no list has been started.
+-C: "However" signals a contrast, but the two sentences agree.
+
+#4
+Y: The team wanted more than a dataset for its own project. The wide review meant "to guide future research" fits that aim, so "Accordingly" is right.
+-A: "Despite all this" signals a contrast, but the review carries out the team's goal.
+-B: "Meanwhile" suggests a separate event at the same time. The review is part of the same work.
+-C: "Frequently enough" would say that the review happened often, but the passage describes one review.
+
+#5
+Y: The first sentence says that the Mint releases unusual limited-edition currency. The birthstone coins are one case of it, so "For example" fits.
+-B: "Subsequently" means "later," but the coins illustrate the general claim rather than follow it in time.
+-C: "More broadly" moves to a wider point, and this sentence moves to a narrower one.
+-D: "Conversely" signals an opposite, but the coins support the claim.
+
+#6
+Y: The topic mixes truth and deception. The filming techniques do too, so the last sentence adds a second way in which the film blurs reality. "Moreover" adds a point of the same kind.
+-A: "Contrarily" signals opposition, but the techniques match the topic.
+-C: "Meanwhile" signals another event at the same time, not a further supporting point.
+-D: "Granted" admits a point against the main claim, and this sentence supports the claim.
+
+#7
+Y: The first sentence calls the 1919 novel Maugham's most extensive critique of the art world. The second adds that it was not his first. "However" marks this limit on the first point.
+-A: "Then" suggests what came next, but the 1915 novel came earlier.
+-C: "Generally" introduces a broad pattern, and the sentence gives one specific fact.
+-D: "Previously" does not fit with "this was not Maugham's first treatment," which is about the 1919 novel itself.
+
+#8
+Y: The first source is star charts from the 1800s. The next sentence turns to "significantly older sources," so "However" marks the contrast in age.
+-A: Using one astronomer's charts does not cause the artist to use Maya and Aztec diagrams.
+-B: "From then on" moves forward in time, but the older sources go back in time.
+-D: The older sources are additional information, not a restatement of the first sentence.
+
+#9
+Y: For some directors, documentaries are activism with little artistry. Ai Weiwei used his "keen sense of form, space, and movement," which is a different approach to the same kind of film.
+-A: "In a separate realm of expression" is wrong because Human Flow is also a documentary.
+-B: "By relying upon these methods" is wrong because Ai does not use the minimally artistic methods just described.
+-D: "Similarly" is wrong because his artistic approach differs from the one just described.
+
+#10
+Y: The passage announces a trade-off. The eye's shape gives a benefit (seeing in the dark) but also a drawback (the eye cannot move). "Still" introduces the drawback.
+-B: "Subsequently" means "later," but both effects exist at the same time.
+-C: The drawback is a new point, not another way of stating the benefit.
+-D: "Likewise" signals a similar point, but a drawback contrasts with a benefit.
+
+#12
+Y: The passage moves from giant penguins to a find that was not "so enormous." "However" marks this contrast.
+-A: "Altogether" means "completely" or "in total" and does not show the contrast with the giant penguins.
+-B: "Likewise" signals similarity, but the small bird differs from the giants.
+-D: The small finds are not a result of the giant ones.
+
+#13
+Y: The period combined tradition and change. Her paintings also combined new kinds of figures with old techniques. The last sentence confirms and strengthens this match, which is what "Indeed" does.
+-A: "That being said" introduces a contrast, but her works fit the period.
+-B: "Even more importantly" introduces a separate, weightier point. This sentence sums up the point already made.
+-C: "In addition" introduces something new, but the contrasts in her work have already been described.
+
+#14
+Y: The sentence after the colon explains what matters in the "resilience economy" model. "Here" means "in this model."
+-B: "Additionally" adds another item, but this is the explanation of the principles just mentioned.
+-C: The contrast with most economies has already been made. What follows the colon explains the model and does not contrast with it.
+-D: "Likewise" signals similarity, but this model differs from the usual one.
+
+#15
+Y: Once the question of whether her work was art had mostly been settled, commentators could move on to judging its beauty. The shift is a result, so "in consequence" fits.
+-A: Judging her work's merits is a new stage, not a restatement of the earlier debate.
+-C: "As earlier" says that nothing changed, but the commentary "shifted."
+-D: "On the other hand" signals a contrast, but the shift follows from settling the question.
+
+#16
+Y: The metals can react explosively with water, so care is needed near water. "Thus" introduces this conclusion.
+-A: The need for care does not contrast with the danger. It follows from it.
+-B: "Regardless" would mean that care is needed whether or not the reactions happen, but the reactions are the reason.
+-C: "Previously" refers to an earlier time, and the passage describes what is always true.
+
+#17
+Y: Some novelists were paid by the word. Dickens was paid by the installment, so "though" marks the contrast.
+-B: Nothing suggests that being paid by the installment was bad luck.
+-C: "Also" would put Dickens in the group paid by the word, but he was paid differently.
+-D: The fact about Dickens is an exception, not a restatement.
+
+#18
+Y: Workers became more active from the 1870s to the early 1890s, and in time this led to the strike of 1892. "Eventually" shows an outcome after a long period.
+-A: "Regardless" says that the activity did not matter, but it "led to" the strike.
+-B: "More broadly" moves to a wider point, and the strike is one specific event.
+-D: "Repeatedly" is wrong because the Homestead Strike of 1892 happened once.
+
+#19
+Y: The first sentence describes the trip "at least in theory." The second describes what really happened, so "In actuality" fits.
+-A: The delays are not an example of the quick trip. They are the opposite.
+-B: The delays have not been mentioned before, so they cannot be "noted."
+-D: "Likewise" signals similarity, but the slow trips contrast with the fast ones.
+
+#20
+Y: The Giants recovered from a losing score and, in the end, won. "Ultimately" introduces the final result.
+-A: Winning is not an example of recovering from a losing score. It is the outcome.
+-B: "Previously" means "earlier," but the win came after the recovery.
+-C: "First" introduces the start of a series, but the win came last.
+
+#22
+Y: The passage says that less obvious influences have shaped Acevedo's writing. The bolero sentence backs this up with a specific case, and "Indeed" introduces such support.
+-A: "Nevertheless" signals a contrast, but the bolero supports the claim.
+-C: "That said" introduces a limit on the claim, and this sentence confirms it.
+-D: "Alternately" introduces a different option, but the bolero is one of the influences already mentioned.
+
+#23
+Y: The first sentence mentions "seemingly contradictory patterns." The next describes one: some cells respond while related cells stay inactive. "For example" introduces it.
+-A: "In general" introduces a broader statement, but this one is more specific.
+-C: "Otherwise" means "if not" or "in other ways," and neither fits.
+-D: "Similarly" compares two separate things, but this sentence illustrates the first one.
+
+#24
+Y: The first sentence says that some famous pop songs are covers. "Respect" is one of them, so "For example" fits.
+-A: "Repeatedly" would say that the song became a cover again and again.
+-C: One song does not summarize the general claim.
+-D: No first point in a list comes before it.
+
+#25
+Y: The stars release gas, and a cloud forms once "enough of this gas accumulates." Accumulating takes time, so "Over time" fits.
+-A: The sentence adds a new step and does not sum up the first one.
+-B: "Regardless" would mean that the gas does not matter, but the cloud is made of it.
+-D: The cloud follows from the released gas and does not contrast with it.
+
+#26
+Y: Readers may assume that the bag is removed, but bags can stay in the paper "all through processing." "However" marks the contrast.
+-A: The second statement contradicts the assumption, so it is not similar.
+-B: Bags staying in the paper is not a result of assuming that they are removed.
+-C: Bags that remain are not an example of bags being removed.
+
+#27
+Y: The passage promises "several respects" in which shampoo goes back to India. The word is one, and Mahomed's origin is another. "Moreover" adds the second.
+-A: Mahomed's origin does not result from the history of the word.
+-B: His origin is a new fact, not a restatement of the word's history.
+-C: "For instance" would make him an example of the word's origin, but he is a separate link to India.
+
+#28
+Y: Cellular work on proteins guides efforts against heart disease. Elrod and Garbincius study two proteins for that same reason, so "By this logic" fits.
+-A: "More broadly speaking" leads to a wider point, but the sentence moves to two specific researchers.
+-C: Their work agrees with the first sentence and does not contrast with it.
+-D: "Rather" replaces one idea with another, but the second sentence supports the first.
+
+#29
+Y: If an investment can never pay off, the sensible step is to give it up. "Thus" introduces this conclusion.
+-A: The sentence draws a conclusion from one point and does not summarize several.
+-B: Giving up a hopeless investment follows from the first sentence and does not contrast with it.
+-C: "Previously" refers to an earlier time, but the passage is about investing in general.
+
+#30
+Y: The passage says that such openings have many names. "Sometimes" one is a "hook," and "In other cases" it is a "web." The two phrases work as a pair.
+-A: "A hook" is one of the many names, so it does not contrast with the first sentence.
+-B: No first item comes before it.
+-C: Naming one of the terms supports the first sentence, so "However" does not fit.
+
+#31
+Y: The earliest animals left no direct fossils, so biologists turn to genetics instead. "Accordingly" shows that the choice follows from the fact.
+-B: Ignoring fossils is a response to their absence, not a contrast with it.
+-C: "However" also signals a contrast, but the second sentence follows from the first.
+-D: It is not surprising to pay little attention to fossils that do not exist.
+
+#32
+Y: The first sentence says that these anthropologists use different media. The second shows how one might do so, so "For example" fits.
+-B: Using several media is what defines this field, so it is not a rare case.
+-C: "Regardless" says that the first point does not matter, but the second sentence illustrates it.
+-D: "Afterwards" refers to a later event, and no sequence is described.
+
+#33
+Y: "Could capture" names something that Bou might do but does not. The next sentence tells what he does in its place, so "Instead" fits.
+-A: Charting the paths of flocks of common birds is different from picturing single rare birds, not similar.
+-B: His real work is not a result of the photographs that he does not take.
+-D: "That is" restates an idea, but the second sentence describes a different activity.
+
+#34
+Y: Seamounts are full of life, yet they face threats and are classed as vulnerable. "Still" marks this contrast.
+-A: "In particular" introduces a detail of the first point, but threats are not a detail of abundant life.
+-B: "Again and again" would stress how often the UN has spoken. The passage needs a link between the two ideas and gives no sign of repetition.
+-D: "Additionally" adds a point of the same kind, but the second sentence turns from thriving life to danger.
+
+#35
+Y: Anansi is "mostly benign," while Ekwensu is "a destructive force." "By contrast" marks the difference.
+-B: Ekwensu is not an example of a benign storyteller.
+-C: Ekwensu's role does not follow from Anansi's.
+-D: "For this reason" also signals a result, but one god's role does not cause the other's.
+
+#36
+Y: The "red ocean" approach means beating many rivals. The "blue ocean" approach means going where there are few. "Conversely" marks the opposites, along with "while."
+-B: "In addition" adds a similar point, but these are two opposite choices.
+-C: "By the same logic" says that the two work alike, but they do not.
+-D: "To that end" means "for that purpose," but the second approach does not serve the first.
+
+#37
+Y: The experts decided that separate projects were not the best course, so two teams joined forces. "Thus" introduces this result.
+-A: Joining forces agrees with the experts' decision, so "However" does not fit.
+-B: The union of the two teams has not been stated before.
+-D: The second sentence follows from the first and does not contrast with it.
+
+#38
+Y: Critics stress African American identity. Walker sees it as "but one element" within a "holistic version of selfhood," which is a wider picture. "Presenting a broader view" says this.
+-A: Walker includes the critics' point as one element, so she does not disregard it.
+-C: Her belief widens the critics' view. It is not contrary to it.
+-D: She does not undermine the importance of identity. She places it within something larger.
+
+#39
+Y: The play has so many twists that striking moments pass quickly. As a result, even its admirers may miss the pirate episode. "Consequently" shows cause and effect.
+-A: "Ideally" would mean that missing this moment is a good thing.
+-B: "Meanwhile" signals another event at the same time, not a result.
+-D: "That being said" introduces a contrast, but the second sentence follows from the first.
+
+#40
+Y: Knowledge of the squids comes secondhand, not from direct observation. Knowledge of the shark also "relies little on direct observation." "Likewise" marks the similarity.
+-A: "Secondly" continues a numbered list, but the passage is making a comparison.
+-C: "Instead" replaces one idea with another, but the two cases are alike.
+-D: "Alternatively" offers another option, but the shark is a second case of the same problem.
+
+#41
+Y: Anthropologists agree that environment plays "some role," but the claim that it is the only main factor is seen as "overly simplistic." "That being said" introduces this limit.
+-A: "In addition" adds a supporting point, but the second sentence limits the first.
+-B: "Then" signals the next step in time or logic, and the second sentence is neither.
+-D: Rejecting environmental determinism is not a result of agreeing that environment matters.
+
+#42
+Y: The passage says that the epics have much in common. The underworld quests are one shared feature, so "For example" fits.
+-B: "Nowadays" refers to the present, but both poems are ancient.
+-C: "Increasingly" describes something growing over time, and nothing here is growing.
+-D: The shared feature supports the claim just made. It does not go against it.
+
+#43
+Y: The elements "have been difficult to harvest," but there is now "a new method." "In the past" sets up this change from earlier difficulty to recent progress.
+-A: Being useful in phones is not a reason for the elements to be hard to harvest.
+-C: Being hard to harvest is not similar to being important in technology.
+-D: "Subsequently" means "later," but the difficulty came before the new method, not after the elements became useful.
+
+#44
+Y: Radical thinkers would not be expected to share a view with a traditionalist from "the opposite end of the political spectrum." "Surprisingly" fits this unlikely agreement.
+-A: "Likewise" signals similarity between two actions, but it misses how unexpected the alliance is.
+-B: "Particularly" narrows to a special case, and finding allies is not a special case of describing officials.
+-C: The allies agreed with the radical thinkers, so nothing here is "in contrast" to their view.
+
+#45
+Y: The first sentence says what the film is not: "entirely original." The second says what it is, a reworking of Zero Hour! "Rather" introduces the correct picture after a denial.
+-B: "Furthermore" adds a separate point, but this sentence explains the one just made.
+-C: "Ultimately" introduces a final outcome, but the script was borrowed at the start.
+-D: "In comparison" sets two things side by side, but the sentence explains how one film was made.
+
+#46
+Y: The passage lists the steps of an experiment. Gathering samples comes before the step that begins with "Next," so "First" fits.
+-B: "Otherwise" means "if not," and no alternative is described.
+-C: Gathering samples carries out the experiment and does not contrast with it.
+-D: "In the end" introduces the last step, but another step follows.
+
+#47
+Y: The passage moves from around 1500 CE to a project of the 2000s. "In the more recent past" marks this jump in time.
+-A: Restoring chinampas continues an old practice. It does not set a different precedent.
+-B: A modern project is not a direct result of farming five hundred years ago.
+-D: "For this reason" also claims a cause, but the passage does not say that the old farming led to the project.
+
+#48
+Y: Few cephalopods today have shells, but their ancestors did. "However" marks the contrast that "cannot be said" also shows.
+-A: "Previously" would date the statement itself to the past, but the statement is being made now.
+-C: "Furthermore" adds a point of the same kind, but the ancestors were different.
+-D: "Increasingly" suggests a growing trend, and no trend is described.
+
+#49
+Y: Asteroids may have brought water. They may also have brought organic and genetic materials. "Additionally" adds this second possible contribution.
+-A: The two contributions support the same idea, so "Contrarily" does not fit.
+-B: "Increasingly" says that something is growing, but the sentence gives a second point.
+-D: Nothing about the second point is strange, given the first.
+
+#50
+Y: The first sentence speaks of new institutions in general. The second names several: a museum, a school, and academies. "In particular" moves from general to specific.
+-A: "Regardless" says that the first point does not matter, but the second sentence illustrates it.
+-B: "For the time being" means "for now," but the passage is about the 1700s.
+-D: The second sentence gives new details and does not sum up.
+
+#51
+Y: Designers are imagined as always changing, but this idea "is questionable." "Though" marks the turn against it.
+-A: "Simultaneously" means "at the same time," but the passage needs a contrast.
+-C: The idea is not questionable as a result of being easy to imagine.
+-D: "Thus" also signals a result, but the second sentence goes against the first.
