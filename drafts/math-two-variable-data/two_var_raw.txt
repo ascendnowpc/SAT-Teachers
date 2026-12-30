@@ -197,3 +197,271 @@ A: 40
 B: 30
 C: 10
 D: 20
+#31|medium|81|24s|15s|44s|key A|graph above the text
+The scatterplot shows the relationship between two variables, x and y. A line of best fit for the data is also shown.
+
+For how many of the 12 data points is the actual y-value less than the y-value predicted by the line of best fit?
+A: 5
+B: 7
+C: 4
+D: 8
+#32|hard|84|59s|23s|1:48|key A|graph above the text ("above"); the axes are labeled only x and y. OnePrep's y axis is uneven: the gap from O to 10 is as short as each gap of 5. Read evenly, its line is about C = 0.63w + 7.9, which makes the y-intercept misleading. Plan: redraw with an even axis from 0 to 35 and the line C = 0.8w + 6, moving each dot with the line, and label the axes w and C
+The scatterplot above shows the shipping cost C, in dollars, for packages of various weights w, in pounds, delivered by a local carrier. A line of best fit for the data is also shown. Among the choices, which equation best approximates the line of best fit shown?
+A: C = 0.8w + 6
+B: C = 0.08w + 12
+C: C = 1.25w + 12
+D: C = 0.8w + 10
+#33|easy|96|15s|10s|24s|key B|graph between the two paragraphs
+The line graph shows the relative humidity, as a percent, at a weather station for each day during a four-day period.
+
+According to the line graph, for which day during this four-day period is the relative humidity 20%?
+A: Tuesday
+B: Wednesday
+C: Monday
+D: Thursday
+#34|medium|66|52s|26s|1:33|key C|graph above the text ("above"), dots only (no line)
+The scatterplot above shows the number of weeks since planting, x, and the height in centimeters, y, for a sample of 15 plants of a specific species. The graph of which of the following equations is a line that most closely fits the data?
+A: y = 2.5x - 2.5
+B: y = 4.6x - 4.6
+C: y = 4.6x + 2.5
+D: y = 2.5x + 4.6
+#35|easy|68|30s|18s|50s|key D|graph above the text ("above"), dots only (no line). CHANGED: "35 Newtons" became "35 newtons", as on the graph
+The total length of a spring when different forces are applied to it is shown in the scatterplot above. According to the trend shown by the data, which of the following is closest to the predicted total length, in centimeters (cm), for a force of 35 newtons?
+A: 20
+B: 23
+C: 29
+D: 26
+#36|easy|98|15s|10s|25s|key A|graph above the text ("above")
+According to the line graph above, between which two consecutive years was there the greatest increase in the annual sales of vintage video games?
+A: 2018–2019
+B: 2012–2013
+C: 2016–2017
+D: 2017–2018
+#37|hard|76|1:07|45s|1:46|key 3.75|typed-in answer, no choices; OnePrep accepts 3.75 and 15/4; graph above the text. CHANGED: OnePrep says "of the height of the plant on March 7 to the height on March 11"; this says "from March 7 to March 11"
+The scatterplot shows the relationship between the height y, in inches, of a growing bamboo plant and the number of days after March 5, x.
+
+What is the average rate of change, in inches per day, of the height of the plant from March 7 to March 11?
+#38|medium|88|18s|12s|33s|key 7|typed-in answer, no choices; graph above the text
+The scatterplot shows the relationship between two variables, x and y. A line of best fit is also shown. For how many of the 13 data points is the actual y-value greater than the y-value predicted by the line of best fit?
+#39|easy|88|16s|10s|37s|key B|graph above the text, dots only (no line)
+The scatterplot shows the relationship between two variables, x and y.
+
+Which equation is the most appropriate linear model for this relationship?
+A: y = 1.5x + 2.5
+B: y = -1.5x + 12.5
+C: y = 1.5x + 12.5
+D: y = -1.5x + 2.5
+#40|medium|76|1:04|32s|1:54|key B|graph between the two paragraphs ("below"). OnePrep draws the dots for years 1 and 12 at 1.25 and 12.25; redraw at 1 and 12
+The scatterplot below displays the total number of subscribers to a streaming service each year from its launch in 2010 to 2022. The variable t represents the number of years since 2010, and S represents the number of subscribers. A line of best fit is also shown.
+
+Which of the following could be an equation of the line of best fit shown?
+A: S = 8,150 + 51,900t
+B: S = 51,900 + 8,150t
+C: S = 15,200 + 8,150t
+D: S = 51,900 + 15,200t
+#41|easy|88|19s|12s|31s|key C|graph above the text
+Ten data points are shown in the scatterplot. A line of best fit for the data is also shown. At x = 35, which of the following is closest to the y-value predicted by the line of best fit?
+A: 70
+B: 80
+C: 90
+D: 100
+#42|easy|94|14s|9s|30s|key A|graph above the text
+Which of the following equations best represents the line of best fit shown?
+A: y = -1.2x + 14.2
+B: y = 1.2x + 14.2
+C: y = -1.2x - 14.2
+D: y = 1.2x - 14.2
+#43|easy|89|14s|9s|25s|key A
+A swimming pool currently contains 1,200 gallons of water. Water is being added to the pool at a constant rate of 18 gallons per minute. What type of function best models the relationship between the total volume of water in the pool and time?
+A: Increasing linear
+B: Decreasing exponential
+C: Decreasing linear
+D: Increasing exponential
+#44|hard|?|?|?|?|key 112|typed-in answer, no choices; accuracy and times not sent yet (the Info tab had not loaded); graph above the text. CHANGED: OnePrep says "The scatterplot below" but the graph is above, so this says "above"
+The scatterplot above shows the relationship between the daily high temperature and the number of snow cones sold at a stand in Miami, Florida, on twelve different days. The line of best fit for the data is also shown.
+
+The line of best fit for the data has a slope of approximately 28. According to this estimate, how many additional snow cones are predicted to be sold for each 4°F increase in daily high temperature?
+#45|easy|92|16s|9s|32s|key B|graph above the text, dots only (no line)
+Which of the following could be an equation for a line of best fit for the data in the scatterplot?
+A: y = -1.5x + 5
+B: y = 1.5x + 5
+C: y = 1.5x - 5
+D: y = 5x + 1.5
+#46|easy|78|41s|26s|1:06|key C|graph above the text, a smooth curve. OnePrep's y-axis title is misspelled, "Breaking distance (ft)"; redraw as "Braking distance (ft)". Nothing introduces the truck or the graph. The curve gives a difference of about 150, so 140 is the closest choice but not an exact one
+Which of the following is closest to the difference, in feet, between the truck's braking distances at 60 miles per hour and 40 miles per hour?
+A: 240
+B: 340
+C: 140
+D: 100
+#47|easy|94|18s|12s|32s|key 45|typed-in answer, no choices; graph above the text
+A botanist recorded the height, in inches, of a specific bamboo shoot at the end of each week after it sprouted. The scatterplot shows this height, in inches, for each week after sprouting.
+
+What was the height, to the nearest inch, of the bamboo shoot at the end of the 6th week after sprouting?
+#48|medium|80|38s|20s|1:16|key A|choices are tables, x|y
+Which of the following tables shows a nonlinear relationship between the values of x and their corresponding y-values?
+A: 2|3; 4|12; 6|48; 8|192
+B: 4|15; 8|25; 12|35; 16|45
+C: 5|8; 10|14; 15|20; 20|26
+D: 1|9; 3|5; 5|1; 7|-3
+#49|medium|80|28s|16s|46s|key C|graph between the two paragraphs ("below")
+The scatterplot below displays a set of data points and a line of best fit.
+
+Which of the following is closest to the slope of the line of best fit shown?
+A: 1.5
+B: 1.0
+C: 0.5
+D: 2.0
+#50|easy|99|11s|8s|18s|key D|graph above the text. Same data as Q17. OnePrep draws the second dot at 2011.3 (redraw at 2011) and has no dot for 2019, though the text says each year; the line passes 2019 at 15, so add a dot there
+The line graph shows the number of paintings displayed in a local art gallery on January 1 of each year from 2010 to 2020.
+
+Based on the line graph, in which year was the number of paintings displayed the greatest?
+A: 2012
+B: 2019
+C: 2017
+D: 2014
+#51|easy|95|9s|6s|14s|key A|graph above the text ("above"), a line with no dots
+Which of the following describes the function in the graph above?
+A: Decreasing linear
+B: Increasing linear
+C: Increasing exponential
+D: Decreasing exponential
+#52|easy|91|25s|16s|42s|key 300|typed-in answer, no choices; graph above the text ("above"). OnePrep's picture has 10 dots but the text says eleven days: add one near the line. Its line reads about 296 at 80°F; redraw as y = 15(x - 60), exactly 300 there
+The scatterplot above shows the daily high temperature and the number of customers at a public pool in Phoenix on eleven different days. The line of best fit for the data is also shown. According to the line of best fit, what is the predicted number of customers, rounded to the nearest 10, on a day with a daily high temperature of 80°F?
+#53|hard|83|49s|20s|1:31|key D|graph between the two paragraphs ("below"), dots only. The dots do not fit the keyed equation: they peak near 200 feet at 3 seconds, and the equation peaks near 153 at about 2.6. The last dot is also past 5 seconds. D is still by far the closest choice. Plan: redraw the 10 dots at every half second from 0.5 to 5, close to the equation
+The scatterplot below shows the height, in feet, of a baseball tossed from the top of a parking garage over a period of 5 seconds.
+
+Which of the following equations is closest to the data in the scatterplot?
+A: y = -16x^(2) + 82.4x - 46.5
+B: y = 16x^(2) + 82.4x + 46.5
+C: y = 16x^(2) + 82.4x - 46.5
+D: y = -16x^(2) + 82.4x + 46.5
+#54|medium|83|31s|16s|58s|key A|graph above the text ("above"), dots only (no line)
+Which of the following could be the equation for a line of best fit for the data shown in the scatterplot above?
+A: y = 3.2x + 6.4
+B: y = -3.2x + 6.4
+C: y = -6.4x + 3.2
+D: y = 6.4x + 3.2
+#55|easy|95|26s|16s|44s|key C|graph between the two paragraphs ("below")
+Engineers conducted safety tests to measure the skid mark length of a loaded freight truck during emergency braking at various speeds. The tests were performed on dry asphalt. The results are plotted below, with straight line segments connecting the data points.
+
+Based on the model shown in the graph, which of the following is the best estimate of the skid length, in feet, if the truck initiates braking while traveling at 70 miles per hour?
+A: 320
+B: 180
+C: 245
+D: 75
+#56|easy|96|14s|9s|30s|key A|graph above the text, dots only (no line)
+Which of the following equations is the most appropriate linear model for the data shown in the scatterplot?
+A: y = 2.4x + 4.2
+B: y = -2.4x + 4.2
+C: y = 2.4x - 4.2
+D: y = -2.4x - 4.2
+#57|medium|63|43s|24s|1:09|key B|graph above the text
+In the given scatterplot, a line of best fit for the data is shown.
+
+Which of the following is closest to the slope of the line of best fit shown?
+A: 2.8
+B: 1.3
+C: 2.1
+D: 0.8
+#58|easy|74|24s|15s|40s|key D|graph above the text ("above")
+The scatterplot above shows the resale value and age of 8 different used cars at a dealership. A line of best fit for the data is also shown. Which of the following statements best describes the association between the age of a car and its resale value?
+A: There is no association between the age and the resale value.
+B: As the age decreases, the resale value tends to decrease.
+C: As the age increases, the resale value tends to increase.
+D: As the age increases, the resale value tends to decrease.
+#59|easy|81|19s|11s|35s|key C|table between the two paragraphs: x|g(x): -2|15; 0|9; 2|3; 4|-3
+The table shows selected values from function g.
+[table]
+Which of the following is the best description of function g?
+A: Increasing exponential
+B: Decreasing exponential
+C: Decreasing linear
+D: Increasing linear
+#60|hard|70|54s|34s|1:26|key D|graph above the text ("above"), dots only (no line)
+The scatterplot above shows the marketing spend x and the revenue y for 14 different marketing campaigns. Which of the following could be an equation for a line of best fit for the data?
+A: y = 5x + 10
+B: y = 10x + 40
+C: y = 20x
+D: y = 10x + 10
+#61|medium|85|24s|15s|38s|key C|graph above the text
+The scatterplot shows the relationship between two variables, x and y. A line of best fit for the data is also shown.
+
+At x = 8, which of the following is closest to the y-value predicted by the line of best fit?
+A: 16.5
+B: 18.0
+C: 15.0
+D: 13.5
+#62|hard|59|28s|17s|45s|key B|the middle line is centered on OnePrep
+For x > 0, the function g is defined as follows:
+
+g(x) equals 7.5% of x
+
+Which of the following could describe this function?
+A: Increasing exponential
+B: Increasing linear
+C: Decreasing exponential
+D: Decreasing linear
+#63|hard|81|53s|32s|1:30|key C|table above the text ("above"): (blank), Initial Deposit, Value Growth: Portfolio A $800, 5% annual interest; Portfolio B $1,200, $50 per year
+The table above summarizes the terms of two financial portfolios. The interest in Portfolio A is compounded annually. Which of the following statements accurately describes the annual increase in value of the portfolios?
+A: Portfolio A always increases by less money per year than Portfolio B.
+B: Portfolio A increases by more money per year than Portfolio B at first but eventually increases by less money per year.
+C: Portfolio A increases by less money per year than Portfolio B at first but eventually increases by more money per year.
+D: Portfolio A always increases by more money per year than Portfolio B.
+#64|easy|97|14s|9s|22s|key C|graph between the two paragraphs
+The scatterplot shows the volume of water, in gallons, remaining in a large tank and the time, in minutes, that the tank has been draining, measured at 6 intervals. A line of best fit is also shown.
+
+After draining for 8 minutes, what is the volume of water, in gallons, predicted by the line of best fit?
+A: 10
+B: 90
+C: 50
+D: 30
+#65|medium|77|28s|15s|1:00|key A|graph above the text, dots only (no line)
+The scatterplot shows the relationship between two variables, x and y.
+
+Which of the following equations is the most appropriate linear model for the data shown?
+A: y = 4.4 + 1.8x
+B: y = 1.8 - 4.4x
+C: y = 4.4 - 1.8x
+D: y = 1.8 + 4.4x
+#66|medium|71|35s|20s|57s|key C|graph above the text
+The scatterplot shows the relationship between two variables, x and y. A line of best fit is also shown.
+
+Based on the line of best fit shown, which value is closest to the slope of the line?
+A: -1.5
+B: 2.5
+C: 1.5
+D: 0.5
+#67|hard|63|56s|35s|1:27|key B|graph above the text ("above")
+The scatterplot above shows the age in weeks and the height in inches for eight plants in a botanical garden. The line of best fit for the data is also shown. According to the line of best fit, which of the following is closest to the predicted increase in height, in inches, for every increase of 1 week in age?
+A: 1.5
+B: 2.5
+C: 3.5
+D: 2.0
+#68|easy|59|31s|16s|52s|key D|graph above the text
+Which of the following is closest to the slope of the line of best fit shown?
+A: 2.00
+B: 1.25
+C: 0.67
+D: 1.50
+#69|medium|70|14s|9s|25s|key B
+Each year, the resale value of a high-end laptop computer decreases by 25% of its value the previous year. Which of the following functions best models how the resale value of the computer changes over time?
+A: Increasing linear
+B: Decreasing exponential
+C: Decreasing linear
+D: Increasing exponential
+#70|easy|91|14s|9s|23s|key A|graph above the text, dots only (no line)
+The scatterplot shows the relationship between the age, in years, of each of 11 maple trees in a grove and the height, in feet, of each tree.
+
+What is the height, in feet, of the 10-year-old maple tree?
+A: 12
+B: 11
+C: 10
+D: 13
+#71|easy|62|33s|19s|1:00|key A|graph between the two paragraphs ("below", then "above"). OnePrep's picture has 9 dots but the text says 10 laptop models: add one at 100%, near the line
+The scatterplot below displays data for 10 different laptop models, comparing the screen brightness setting (as a percentage of maximum brightness) and the resulting battery life in hours. The line of best fit for the data is also shown.
+
+A user sets the screen brightness of their laptop to 50%. Based on the line of best fit in the scatterplot above, which of the following best approximates the predicted battery life, in hours?
+A: 7.0
+B: 7.8
+C: 6.2
+D: 8.5

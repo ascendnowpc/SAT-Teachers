@@ -1,4 +1,4 @@
-Our own explanations, Two-variable data: Models and scatterplots Q1-Q30. Y = why the key is right, -X = why X is wrong. Question text is in two_var_raw.txt.
+Our own explanations, Two-variable data: Models and scatterplots Q1-Q71. Y = why the key is right, -X = why X is wrong. Question text is in two_var_raw.txt.
 #1|A
 Y: Find 6 on the time axis, go up to the curve, then read across. The curve is a little above 30 there, and 31 cm is the closest choice.
 -B: 45 cm is the level at 4 hours.
@@ -145,3 +145,198 @@ Y: The greatest number of new customers is the highest dot, at about 95 when x =
 -A: A difference of 40 would put the line at about 55 when x = 7. It is at about 85.
 -B: A difference of 30 would put the line at about 65 when x = 7. It is at about 85.
 -D: A difference of 20 would put the line at about 75 when x = 7. It is at about 85.
+#31|A
+Y: The predicted y-value is on the line, so count the dots below the line. They are the dots at x = 3, 8, 10 and 13, and the lower of the two dots at x = 4. That makes 5.
+-B: 7 is the number of dots above the line. For those, the actual y-value is greater.
+-C: One dot below the line was missed. There are two dots at x = 4, and the lower one is below the line.
+-D: Some dots above the line were counted too. Only 5 dots are below it.
+#32|A
+Y: The line crosses the vertical axis at about 6, so the constant is 6. At w = 30 it is at about 30, so the slope is (30 - 6)/30 = 0.8. The equation is C = 0.8w + 6.
+-B: With a slope of 0.08, the cost would go up only $2.40 from 0 to 30 pounds. The line goes up by about $24.
+-C: This line starts at 12, twice as high as the line shown, and is too steep.
+-D: The slope is right, but this line starts at 10. The line shown starts at about 6.
+#33|B
+Y: Find 20 on the humidity axis and read across to the graph. The only point at 20% is above Wednesday.
+-A: The point for Tuesday is at 80%, the highest on the graph.
+-C: The point for Monday is at 40%.
+-D: The point for Thursday is at 50%.
+#34|C
+Y: The height goes up from about 6 centimeters at x = 1 to about 36 at x = 7. That is about 30 in 6 weeks, or about 5 each week, so 4.6 is the closest slope. The dots would meet the y-axis a little above 0, so the constant is positive. The equation is y = 4.6x + 2.5.
+-A: Both parts are wrong. At x = 7 this gives 15, but the plant there is about 36 centimeters tall.
+-B: The slope is right, but this line starts below 0. At x = 1 it gives 0, but the plant there is about 6 centimeters tall.
+-D: This line is not steep enough. At x = 7 it gives 22.1, but the plant there is about 36 centimeters tall.
+#35|D
+Y: There is no dot at 35, so use the dots on both sides of it. The spring is about 25 cm long at 31 newtons and about 29 cm long at 41 newtons. At 35 newtons it should be a little longer than 25 cm, and 26 is the closest choice.
+-A: 20 cm is about the length at 22 newtons.
+-B: 23 cm is about the length at 28 newtons.
+-C: 29 cm is about the length at 41 newtons.
+#36|A
+Y: The greatest increase is the steepest part of the graph going up. From 2018 to 2019, sales go from about 57 thousand to about 95 thousand, an increase of about 38 thousand.
+-B: From 2012 to 2013, sales go up by only about 5 thousand.
+-C: From 2016 to 2017, sales go up by about 18 thousand, less than half as much.
+-D: From 2017 to 2018, sales go up by only about 7 thousand.
+#37|3.75
+Y: March 7 is 2 days after March 5, so x = 2. March 11 is 6 days after March 5, so x = 6. The height is 10 inches at x = 2 and 25 inches at x = 6. So the rate is (25 - 10)/(6 - 2) = 15/4 = 3.75 inches per day.
+Common slip: Do not use x = 7 and x = 11. The x-axis counts the days after March 5, not the date.
+#38|7
+Y: The predicted y-value is on the line, so count the dots above the line. They are the first dot, at x = 2, and the ones near x = 5, 8.4, 12.2, 15, 18 and 19.5. That makes 7.
+Common slip: 6 is the number of dots below the line. For those, the actual y-value is less.
+#39|B
+Y: The dots go down from left to right, so the slope is negative. They would meet the y-axis at about 12.5, so the constant is 12.5. The equation is y = -1.5x + 12.5.
+-A: This line goes up, but the dots go down. It also starts too low.
+-C: The constant is right, but this line goes up. The dots go down.
+-D: The slope is right, but this line starts at 2.5. At x = 1 it gives 1, but the dot there is at about 11.
+#40|B
+Y: The line crosses the vertical axis a little above 50,000, so the constant is 51,900. It goes up to about 145,000 at t = 12, so the slope is about 93,000/12, a little under 8,000. The closest equation is S = 51,900 + 8,150t.
+-A: The two numbers are swapped. This line starts at 8,150 and goes up by 51,900 each year, far too fast.
+-C: The slope is right, but this line starts at 15,200. The line shown starts above 50,000.
+-D: The start is right, but the slope is too big. At t = 12 this gives 234,300, which is off the graph.
+#41|C
+Y: Find 35 on the x-axis, go up to the line, then read across. The line is at 90 there.
+-A: 70 is the line's value at x = 25.
+-B: 80 is the line's value at x = 30.
+-D: 100 is the line's value at x = 40.
+#42|A
+Y: The line goes down from left to right, so the slope is negative. It crosses the y-axis a little above 14, so above the x-axis, so the constant is positive. Only y = -1.2x + 14.2 has both.
+-B: This line goes up, but the line shown goes down.
+-C: This line crosses the y-axis at -14.2, below the x-axis. The line shown crosses above it.
+-D: Both signs are wrong. This line starts at -14.2 and goes up.
+#43|A
+Y: The volume changes by the same amount, 18 gallons, every minute. A change by the same amount each time makes a linear function. Water is being added, so the function is increasing.
+-B: Exponential decrease means the volume is multiplied by the same number and gets smaller. Here 18 gallons are added each minute.
+-C: The function is linear, but the volume goes up, not down.
+-D: Exponential increase means the volume is multiplied by the same number each minute. Here the same 18 gallons are added each minute.
+#44|112
+Y: The slope is how many more snow cones are predicted for each 1°F increase. It is about 28. For a 4°F increase, multiply: 28(4) = 112.
+Common slip: 28 is the increase for 1°F, not for 4°F.
+#45|B
+Y: The dots go up from left to right, so the slope is positive. They would meet the y-axis at about 5, above the x-axis, so the constant is positive. From x = 1 to x = 9 they go up by about 12, so the slope is about 12/8 = 1.5. The equation is y = 1.5x + 5.
+-A: The constant is right, but this line goes down. The dots go up.
+-C: The slope is right, but this line starts at -5. The dots would meet the y-axis at about 5.
+-D: The two numbers are swapped. At x = 8 this gives 41.5, but the dot there is at about 17.
+#46|C
+Y: Read the curve at both speeds. The braking distance is about 270 feet at 60 miles per hour and about 120 feet at 40 miles per hour. The difference is about 270 - 120 = 150, and 140 is the closest choice.
+-A: 240 is too big. It would put the distance at 40 miles per hour at only about 30 feet, but the curve is at about 120.
+-B: 340 is more than the whole braking distance at 60 miles per hour, which is about 270 feet.
+-D: 100 is too small. It would put the distance at 60 miles per hour at about 220 feet, but the curve is at about 270.
+#47|45
+Y: Find 6 on the weeks axis, go up to the dot, then read across. The dot is halfway between 40 and 50, at 45 inches.
+Common slip: Make sure to use the dot at week 6. The dots at week 5 and week 7 are at about 38 and 52.
+#48|A
+Y: In a linear relationship, y changes by the same amount each time x goes up by the same amount. In table A, x goes up by 2 each time, but y goes up by 9, then 36, then 144. These are not the same, so the relationship is nonlinear.
+-B: This is linear. Each time x goes up by 4, y goes up by 10.
+-C: This is linear. Each time x goes up by 5, y goes up by 6.
+-D: This is linear. Each time x goes up by 2, y goes down by 4.
+#49|C
+Y: Pick two points on the line that are easy to read, such as (0, 3) and (10, 8). The slope is (8 - 3)/(10 - 0) = 5/10 = 0.5.
+-A: With a slope of 1.5, the line would go up 15 between x = 0 and x = 10. It goes up only 5.
+-B: With a slope of 1.0, the line would go up 10 between x = 0 and x = 10. It goes up only 5.
+-D: 2.0 is the slope upside down: 10/5 instead of 5/10.
+#50|D
+Y: The greatest number of paintings is the highest point on the graph. That point is above 2014, at 55 paintings.
+-A: The point for 2012 is at 15, one of the lowest.
+-B: The point for 2019 is at 15, one of the lowest.
+-C: The point for 2017 is at 40, lower than 2014.
+#51|A
+Y: The graph is a straight line, so the function is linear. It goes down from left to right, so the function is decreasing.
+-B: The function is linear, but it goes down from left to right, not up.
+-C: An exponential function has a curved graph. This graph is straight, and it goes down.
+-D: The function is decreasing, but an exponential function has a curved graph. This graph is straight.
+#52|300
+Y: Find 80 on the temperature axis, go up to the line, not to a dot, then read across. The line is at 300 customers there.
+Common slip: The dot near 80°F is a little above the line, at about 310. The question asks for the value on the line.
+#53|D
+Y: The dots go up and then come down, so the graph opens downward and the x^(2) term is negative. The ball starts at the top of a parking garage, so its height at x = 0 is above 0 and the constant is positive. Only y = -16x^(2) + 82.4x + 46.5 has both.
+-A: This gives a height of -46.5 at x = 0, below the ground. The ball starts at the top of a garage.
+-B: The x^(2) term is positive, so this height keeps going up. The dots come back down.
+-C: The x^(2) term is positive, so the graph opens upward, and the height at x = 0 is below the ground.
+#54|A
+Y: The dots go up from left to right, so the slope is positive. From x = 1 to x = 5 they go up by about 15, which is a little under 4 for each step of 1, so 3.2 is the closest slope. The equation is y = 3.2x + 6.4.
+-B: The constant is right, but this line goes down. The dots go up.
+-C: The two numbers are swapped, and this line goes down.
+-D: The two numbers are swapped. At x = 5 this gives 35.2, but the dot there is at about 23.
+#55|C
+Y: Find 70 on the speed axis, go up to the graph, then read across. It is halfway between the points at 60 and 80 miles per hour, which are at about 180 and 300 feet. Halfway between them is about 240, and 245 is the closest choice.
+-A: 320 feet is a little more than the skid length at 80 miles per hour.
+-B: 180 feet is the skid length at 60 miles per hour.
+-D: 75 feet is less than the skid length at 40 miles per hour, which is about 85.
+#56|A
+Y: The dots go up from left to right, so the slope is positive. They would meet the y-axis at about 4, above the x-axis, so the constant is positive. Only y = 2.4x + 4.2 has both.
+-B: The constant is right, but this line goes down. The dots go up.
+-C: The slope is right, but this line starts at -4.2, below the x-axis. The dots would meet the y-axis above it.
+-D: Both signs are wrong. This line starts at -4.2 and goes down.
+#57|B
+Y: Pick two points on the line, such as about (0, 1.6) and (10, 14.4). The slope is (14.4 - 1.6)/(10 - 0) = 12.8/10, which is about 1.3.
+-A: With a slope of 2.8, the line would go up 28 between x = 0 and x = 10. It goes up only about 13.
+-C: With a slope of 2.1, the line would go up 21 between x = 0 and x = 10. It goes up only about 13.
+-D: 0.8 is close to the slope upside down: 10/12.8 instead of 12.8/10.
+#58|D
+Y: The line of best fit goes down from left to right. So as the age goes up, the resale value tends to go down.
+-A: If there were no association, the dots would not follow any direction. These dots clearly go down from left to right.
+-B: This has it the wrong way around. As the age decreases, the resale value tends to increase.
+-C: This would need a line that goes up from left to right. This line goes down.
+#59|C
+Y: Each time x goes up by 2, g(x) goes down by 6: from 15 to 9, to 3, to -3. A change by the same amount each time makes a linear function. The values go down, so it is decreasing.
+-A: The values go down, not up, and they change by the same amount each time, so the function is not exponential.
+-B: An exponential function is multiplied by the same number each time. Here 6 is subtracted each time.
+-D: The function is linear, but the values go down, not up.
+#60|D
+Y: The dots would meet the y-axis at about 10. They go up to about 60 at x = 5, so the slope is about (60 - 10)/5 = 10. The equation is y = 10x + 10.
+-A: The start is right, but this line is not steep enough. At x = 5 it gives 35, but the dots there are between 50 and 65.
+-B: The slope is right, but this line starts at 40, far above the first dots.
+-C: This line is too steep. At x = 5 it gives 100, but the dots there are between 50 and 65.
+#61|C
+Y: Find 8 on the x-axis, go up to the line, then read across. The line is just below 15 there, so 15.0 is the closest choice.
+-A: 16.5 is about the line's value at x = 9.
+-B: 18.0 is about the line's value at x = 10.
+-D: 13.5 is about the line's value at x = 7.
+#62|B
+Y: 7.5% of x is 0.075 times x, so g(x) = 0.075x. This has the form y = mx, so it is linear. The slope, 0.075, is positive, so the function is increasing.
+-A: In an exponential function, x is in the exponent. Here x is only multiplied by 0.075.
+-C: The function is not exponential, and it goes up as x goes up.
+-D: The function is linear, but the slope is positive, so it goes up. A number less than 1 is still positive.
+#63|C
+Y: Portfolio B always goes up by $50 per year. In the first year, Portfolio A goes up by 5% of $800, which is $40, less than $50. But the 5% is then taken of a bigger amount each year, so the increase keeps growing. After 5 years Portfolio A is worth about $1,021, and 5% of that is about $51, more than $50.
+-A: This is true only at first. Once Portfolio A is worth more than $1,000, 5% of it is more than $50.
+-B: This has the order the wrong way around. Portfolio A starts with the smaller increase, $40.
+-D: This is not true in the first year, when Portfolio A goes up by $40 and Portfolio B goes up by $50.
+#64|C
+Y: Find 8 on the time axis, go up to the line, then read across. The line is at 50 gallons there.
+-A: 10 is the line's value at 16 minutes.
+-B: 90 is the line's value at 0 minutes, before any water drains.
+-D: 30 is the line's value at 12 minutes.
+#65|A
+Y: The dots go up from left to right, so the slope is positive. From x = 5 to x = 15 they go up by about 20, so the slope is about 2, and 1.8 is the closest choice. The equation is y = 4.4 + 1.8x.
+-B: The two numbers are swapped, and this line goes down. The dots go up.
+-C: The constant is right, but this line goes down. The dots go up.
+-D: The two numbers are swapped. At x = 10 this gives 45.8, but the dot there is at about 22.
+#66|C
+Y: Pick two points on the line, such as about (0, 3.4) and (8, 15.2). The slope is (15.2 - 3.4)/(8 - 0) = 11.8/8, which is about 1.5.
+-A: A negative slope means the line goes down. This line goes up.
+-B: With a slope of 2.5, the line would go up 20 between x = 0 and x = 8. It goes up only about 12.
+-D: With a slope of 0.5, the line would go up only 4 between x = 0 and x = 8. It goes up about 12.
+#67|B
+Y: The increase in height for every 1 week is the slope of the line. Pick two points on the line, such as about (0, 3) and (14, 37). The slope is (37 - 3)/(14 - 0) = 34/14, which is about 2.4. The closest choice is 2.5.
+-A: With a slope of 1.5, the line would go up 21 inches in 14 weeks. It goes up about 34.
+-C: With a slope of 3.5, the line would go up 49 inches in 14 weeks. It goes up about 34.
+-D: With a slope of 2.0, the line would go up 28 inches in 14 weeks. It goes up about 34, so 2.5 is closer.
+#68|D
+Y: Pick two points on the line that are easy to read, such as (0, 2) and (4, 8). The slope is (8 - 2)/(4 - 0) = 6/4 = 1.50.
+-A: 2.00 is the y-value where the line starts, not its slope.
+-B: With a slope of 1.25, the line would go up 5 between x = 0 and x = 4. It goes up 6.
+-C: 0.67 is the slope upside down: 4/6 instead of 6/4.
+#69|B
+Y: Each year the value goes down by 25%, so it is multiplied by 0.75. A change by the same percent each time makes an exponential function. The value goes down, so it is decreasing.
+-A: The value goes down, not up. A linear function would also change by the same number of dollars each year.
+-C: A linear function would go down by the same number of dollars each year. Here 25% of a smaller value is a smaller amount each year.
+-D: The function is exponential, but the value goes down, not up.
+#70|A
+Y: Find 10 on the age axis, go up to the dot, then read across. The dot is at 12 feet.
+-B: 11 feet is the height of the 11-year-old tree.
+-C: 10 is the tree's age in years, not its height. It is also the height of the 8-year-old tree.
+-D: 13 feet is the height of the 13-year-old tree.
+#71|A
+Y: Find 50 on the brightness axis, go up to the line, not to the dot, then read across. The line is at 7 hours there.
+-B: 7.8 is the line's value at 40%.
+-C: 6.2 is the line's value at 60%. It is also close to the dot at 50%, but the question asks for the line.
+-D: 8.5 is about the line's value at 30%.
