@@ -1,0 +1,134 @@
+# OnePrep English, Transitions (skill code TRA, 138 questions). #n|label|difficulty|accuracy|average|low|high|key ; P: passage ; choices. Stem is always: Which choice completes the text with the most logical transition?
+
+#1|Earliest animals|hard|72|41|27|1:05|A
+P: You will find, if you go far back enough in the history of evolution, that some of the very earliest animals resembled sea-bound plants. Nonetheless, the seemingly rudimentary marine animals of 580 million years ago, notes University of Cambridge zoologist Emily Mitchell, “mixed up the water and enabled resources to spread more widely” in prehistoric seas. ______ new species began to develop as new concentrations of resources stimulated evolution.
+A: In consequence,
+B: Conversely,
+C: For instance,
+D: Paradoxically,
+
+#2|Virtual orchards|easy|79|31|21|49|B
+P: University of Vermont researchers Carolyn Hricko and Caitlyn Morgan conducted a video game simulation in which participants roleplayed as apple farmers. These researchers wanted to see whether self-interest or sharing behaviours were dominant. ______ Hricko and Morgan found that participants helped others at the expense of personal gain when managing their "virtual orchards."
+A: By contrast,
+B: Ultimately,
+C: In other words,
+D: However,
+
+#3|Silencing cell phones|easy|78|29|20|46|D
+P: Companies that manufacture cell phones have adopted user interface (UI) and user experience (UX) features that make it harder to locate ways of quieting ringtones and other audible features. ______ turning certain cell phone models to "silent" has become more difficult.
+A: Regardless,
+B: Secondly,
+C: However,
+D: Consequently,
+
+#4|Penguin food sources|hard|77|35|22|56|D
+P: In mapping out the various food sources of 19 penguin species, Francisco Ramírez, Claudia Aparicio-Estalella, et al. sought to compile something more than a dataset relevant to their immediate project. ______ the team engaged in a review of 93 papers published over nearly four decades to garner information meant to guide future research.
+A: Despite all this,
+B: Meanwhile,
+C: Frequently enough,
+D: Accordingly,
+
+#5|Royal Canadian Mint|medium|83|27|17|45|A
+P: Responsible for producing all of Canada's standard physical coinage, the Royal Canadian Mint also releases some unusual limited-edition currency. ______ coins incorporating birthstones and valued at five Canadian dollars each appeared in 2015. Also, a grouping commemorating phenomena such as UFO sightings has been ongoing since 2018.
+A: For example,
+B: Subsequently,
+C: More broadly,
+D: Conversely,
+
+#6|Kiarostami's Close-Up|medium|64|46|30|1:10|B
+P: Iranian filmmaker Abbas Kiarostami intentionally blurred the distinctions between reality and illusion in crafting his 1990 “docu-fiction” Close-Up. His chosen topic involves an interplay of truth and deception, dealing with the real-life case of a man who impersonated an Iranian celebrity. ______ Kiarostami favors film techniques—scripted recreations, but involving the real people connected to the case instead of paid actors—that are part truth, part artifice.
+A: Contrarily,
+B: Moreover,
+C: Meanwhile,
+D: Granted,
+
+#7|The Moon and Sixpence|hard|86|30|20|46|B
+P: With his 1919 novel The Moon and Sixpence, author W. Somerset Maugham made his most extensive critique of the lofty expectations of the art world, depicting the travails of Charles Strickland, a fictional painter with real-life counterparts. ______ this was not Maugham’s first treatment of such material: his 1915 novel Of Human Bondage contains a few chapters satirizing Paris’s artistic milieu.
+A: Then,
+B: However,
+C: Generally,
+D: Previously,
+
+#8|René Treviño's collages|medium|47|40|26|1:04|C
+P: René Treviño's collage series Sunspots by Day, Asteroids by Night (2023) draws upon star charts devised by C.H.F. Peters, an astronomer active in the 1700s. ______ the collages also allude to significantly older sources—the astronomical diagrams of the Mayans and the Aztecs, whose civilizations came to an end in the 1500s.
+A: Consequently,
+B: From then on,
+C: However,
+D: In other words,
+
+#9|Human Flow|medium|41|50|32|1:19|C
+P: Documentary filmmaking assumes the form of social activism with a minimal artistic component for some directors. ______ artist Ai Weiwei set out to lend power and emphasis to a humanitarian message through his keen sense of form, space, and movement with his 2017 documentary Human Flow.
+A: By contrast, in a separate realm of expression,
+B: In particular, by relying upon these methods,
+C: However, taking a different approach,
+D: Similarly, while revisiting these principles,
+
+#10|Owl eyes|medium|36|34|22|52|A
+P: The eye structure of owls involves an evolutionary trade-off. Each of an owl's eyes takes a tubular or ovular shape that, structurally, enables superior vision in the dark. ______ this same structure prevents an eye from moving or pivoting within its socket, forcing an owl to turn its entire head to change the direction of its vision.
+A: Still,
+B: Subsequently,
+C: In other words,
+D: Likewise
+
+#12|Giant penguin fossils|medium|74|34|21|55|C
+P: Over the past five years, recent fossil discoveries in New Zealand have given paleontologists new information about the prehistoric giant penguins—some estimated to weigh over 300 pounds—that frequented the island 60 million years ago. Not all of the recent finds have been so enormous, ______ In 2023, scientists unearthed the remains of a seafaring bird that, estimated to weigh a pound, is a more direct relative of today’s miniature penguins.
+A: altogether.
+B: likewise.
+C: however.
+D: consequently.
+
+#13|Uemura Shōen|medium|38|47|30|1:14|D
+P: During the Meiji Restoration—a period of both return to tradition and rapid societal change—Japanese painter Uemura Shōen composed scenes that accord a new prominence to realistic female figures while revisiting time-honored techniques in sourcing paints and pigments. ______ her works embody contrasts evident within the Restoration generally.
+A: That being said,
+B: Even more importantly,
+C: In addition,
+D: Indeed,
+
+#14|Resilience economy|medium|68|30|20|49|A
+P: Under most modern economies, companies pursue growth and profit as their fundamental outcomes. The "resilience economy" model follows a different set of principles: ______ building up the capacity to withstand volatility and other market-based disruptions becomes more important than the capacity to simply accrue funds at a fast and steady rate.
+A: here,
+B: additionally,
+C: however,
+D: likewise,
+
+#15|Sophie Taeuber-Arp|hard|63|46|30|1:10|B
+P: When Sophie Taeuber-Arp produced mannequin-like sculptures and knitwork images in the 1920s, some critics wondered whether items in these media should be classified as works of art or simply as handicraft items. These questions have mostly been resolved in favor of art, and commentary surrounding Taeuber-Arp has, ______ shifted to assessment of the aesthetic virtues of her specific wood and textile creations.
+A: in other words,
+B: in consequence,
+C: as earlier,
+D: on the other hand,
+
+#16|Alkali metals|easy|82|16|11|27|D
+P: Alkali metals can undergo dramatic, "explosive" reactions upon contact with water. ______ precautions must be taken when handling these substances—which include cesium, lithium, and potassium—near water sources.
+A: However,
+B: Regardless,
+C: Previously,
+D: Thus,
+
+#17|Dickens paid by the word|easy|66|29|19|45|A
+P: Were Victorian writers such as Charles Dickens really paid "by the word" for their novels? The reality is complicated. Some of the novelists of this era were indeed compensated on a per word basis; Dickens himself, ______ was paid for entire portions or installments of novels, not strictly according to word count.
+A: though,
+B: unfortunately,
+C: also,
+D: in other words,
+
+#18|Homestead Strike|easy|87|19|13|30|C
+P: Workers in the US took more active stances in advocating for their rights throughout the 1870s, 1880s, and early 1890s. ______ some of this activity led to the Homestead Strike of 1892.
+A: Regardless
+B: More broadly,
+C: Eventually,
+D: Repeatedly,
+
+#19|Transcontinental Railroad|medium|80|30|20|47|C
+P: When it began operations in 1869, the Transcontinental Railroad could send a train across the contiguous United States—starting in New York and ending in San Francisco—in just over three days, at least in theory. ______ mechanical failures and the need for frequent transfers could slow progress across the continent considerably: some travelers, particularly those who did not pay premium rates, could take almost two weeks to cross the country.
+A: For instance,
+B: As noted,
+C: In actuality,
+D: Likewise,
+
+#20|The Sneakers Game|?|?|?|?|?|D
+P: The turf at the New York Polo Grounds was frozen solid on December 9, 1934—the day of the NFL Championship pitting the NY Giants against the Chicago Bears. Cleats could not dig into the hardened turf, so Giants owner Wellington Mara replaced his team’s cleats with rubber-soled sneakers more adapted to the field’s frozen surface. Mara’s ploy worked, helping the Giants recover from a losing score at halftime and, ______ win the Championship.
+A: for example,
+B: previously,
+C: first,
+D: ultimately,
