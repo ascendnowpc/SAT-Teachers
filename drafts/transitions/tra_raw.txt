@@ -469,9 +469,72 @@ B: For instance,
 C: Nonetheless,
 D: Repeatedly,
 
-#70|Lincolnalia|?|?|?|?|?|D
+#70|Lincolnalia|medium|78|26|17|43|D
 P: One might naturally assume that a library collection devoted to a US president would comprise a few hundred items. The Alfred Whital Stern Collection of "Lincolnalia" at the Library of Congress is much larger; ______ the collection consists of over 11,000 items, all of them somehow related to the life of one of the most beloved presidents—Abraham Lincoln.
 A: granted,
 B: that being said,
 C: by comparison,
 D: in fact,
+
+#71|Norman Lewis|easy|94|21|14|34|A
+P: In 1936, Norman Lewis created a group of pastel-on-sandpaper images of African artifacts, including animal figurines and carved masks. ______ in the 1940s and 1950s, this innovative African American artist crafted very different works—paintings such as City Night (1949), which depicts American urban life with a network of ominous, nearly abstract patterns.
+A: Later on,
+B: Similarly,
+C: In conclusion,
+D: For this reason,
+
+#72|Owl ears|easy|91|17|11|30|B
+P: Owls appear to have perfectly symmetrical heads and faces; ______ a closer look at the ear positioning of some owl species reveals an underlying asymmetry. Unevenly positioned ears—one higher than the other—enable owls to intercept slightly different sound signals and thus locate prey more effectively.
+A: secondly,
+B: however,
+C: in consequence,
+D: previously,
+
+#73|Dryden and Johnson|hard|62|44|29|66|A
+P: In frequently employing the heroic couplet—that is, a structure consisting of two rhymed lines approximating the effect of a cogent saying—John Dryden’s major poetry proves at most intermittently ironic or subversive. ______ Samuel Johnson’s deployment of such couplets expressly undermines “heroic” pretensions in The Vanity of Human Wishes.
+A: By contrast,
+B: Thus,
+C: From there,
+D: Likewise,
+
+#74|WOX13|medium|89|29|19|46|A
+P: Plant regeneration begins with sending out new shoots or extensions, a process that can be inhibited by a gene known as WOX13. As researchers from Japan’s Nara Institute of Science and Technology have discovered, this gene can be suppressed; WOX13-inhibited plants will send forth shoots more easily and will, ______ regenerate more readily.
+A: as a result,
+B: contrarily,
+C: for instance,
+D: besides,
+
+#75|Columbus and Vespucci|medium|63|30|19|49|A
+P: During the Age of Exploration, explorers from one Catholic-dominated country (including Spain, Portugal, and Italy) would lend their services to the monarchs of another. Christopher Columbus, ______ came from Italy but completed his voyages under Spanish patronage; Amerigo Vespucci similarly hailed from Italy and was sponsored by the Spanish monarchy.
+A: for one,
+B: speaking more broadly,
+C: likewise,
+D: that being said,
+
+#76|Hydractinia|hard|67|36|23|58|B
+P: Biomedical researchers are well aware that marine arthropods can help to develop medical treatments—that the blood of horseshoe crabs can be used to gauge drug safety in medical trials, ______ Now, however, scientists interested in the medicine of longevity are turning to an adjacent organism: Hydractinia symbiolongicarpus, a tiny, tubular invertebrate that regenerates rapidly and is found on the shells of hermit crabs.
+A: in general.
+B: for instance.
+C: for this reason.
+D: in comparison.
+
+#77|Matter and antimatter|hard|96|25|19|36|A
+P: A new theory posits that a violation of balance or “parity” between matter and antimatter was central to the origins of the cosmos. Before the formative event known as the Big Bang, matter and antimatter were held in balance, but, with a disruption of this symmetry, matter became more prevalent. ______ the universe as we know it came into being.
+A: As a result,
+B: Likewise,
+C: Conversely,
+D: Moreover,
+
+#78|Taniwha|medium|62|35|22|55|C
+P: Legends maintain that giant serpent-like creatures known as taniwha once lurked in waterways of New Zealand—and perhaps still do. ______ large and intimidating animals like the longfin eel glide through New Zealand’s rivers and have done so for generations, and the presence of these eels, perhaps, inspired the first taniwha myths long ago.
+A: From there,
+B: For instance,
+C: In reality,
+D: As a result,
+
+#79|Mohenjo-daro|hard|86|26|17|43|D
+P: Regularized criteria for constructing new buildings and extensive infrastructure define modern cities—but the metropolis of Mohenjo-daro in Pakistan is by no means modern. ______ it is a 4500-year old site that fascinates today’s archaeologists, who have determined that Mohenjo-daro boasted standardized dimensions for the bricks used in city buildings, an orderly grid-like layout for city blocks, and an extensive sewer and drainage system.
+A: To this end,
+B: Otherwise,
+C: Regardless,
+D: In fact,
