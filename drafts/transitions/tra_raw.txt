@@ -399,9 +399,79 @@ B: Previously,
 C: In summary,
 D: Eventually,
 
-#60|Mary Cassatt|?|?|?|?|?|B
+#60|Mary Cassatt|easy|68|28|14|50|B
 P: In 1890, a substantial showcase of Japanese woodblock prints arrived in Paris’s Ecole des Beaux Arts gallery. Among the attendees was Mary Cassatt, an American artist who was deeply inspired by the stark forms of the woodblock figures. Many of the drawings and paintings that Cassatt produced from 1891 onwards would, ______ exhibit stylistic similarities to the Japanese prints; some even alluded to specific woodblock images.
 A: however,
 B: in consequence,
 C: that said,
 D: firstly,
+
+#61|Phantom Tollbooth|easy|57|26|16|44|C
+P: A love of learning is one of the qualities that Norton Juster's novel The Phantom Tollbooth seeks to cultivate. ______ the book transports its protagonist to a fantasy country called Dictionopolis—where words and knowledge of word histories inspire joy and adventure, not boredom.
+A: In summary,
+B: By contrast,
+C: For instance,
+D: However,
+
+#62|Placebos|medium|66|36|23|59|D
+P: Placebos classically assume the form of sugar pills administered during experiments to gauge the efficacy of actual medications by contrast, though other placebo types exist. ______ Gebran Khneizer and Roshani Desai note in a 2022 paper that performing a simulated surgery under experimental conditions counts as a placebo.
+A: By analogy,
+B: However,
+C: Conversely,
+D: In fact,
+
+#63|Carver and Lish|medium|72|42|27|64|C
+P: American short story writer Raymond Carver worked closely with editor Gordon Lish, who frequently eliminated large portions of Carver’s narratives, facilitating the minimalistic style that became Carver’s trademark. For example, Lish recommended considerable reductions to a story originally titled “Beginners,” though this text, ______ assumed a much longer title in its final version: “What We Talk About When We Talk About Love.”
+A: in addition,
+B: naturally,
+C: ironically,
+D: likewise,
+
+#64|Magpie spikes|hard|71|28|18|44|C
+P: Clever, resourceful birds such as magpies and crows incorporate a variety of human-made materials—bits of string, fragments of plastic, and, ______ arrays of metal spikes meant to repel birds—when building their nests. These spikes help magpies both to structure other nesting materials and to ward off other bird species.
+A: conversely,
+B: in contrast,
+C: ironically,
+D: more broadly,
+
+#65|Pepsi Challenge|easy|90|23|15|37|B
+P: In the 1975 Pepsi Challenge, a Pepsi representative would present a blindfolded consumer with taste-test samples of Pepsi and Coca-Cola and then ask the consumer’s preference. Coca-Cola is bitter rather than sweet in small doses; Pepsi, ______ delivers a highly sugary taste that, in tiny sips, can seem much more appealing. The Challenge exploited these features, giving Pepsi a rather easy win.
+A: similarly,
+B: in contrast,
+C: in other words,
+D: for instance,
+
+#66|Helium|hard|63|43|28|66|D
+P: Not necessarily a resource facing impending shortages, helium still experiences supply constraints contingent upon its primary means of sourcing (extraction from helium wells). ______ in apportioning helium, those who harvest this gas for somewhat frivolous reasons (inflating birthday party balloons) are liable to criticisms from those whose uses (medical equipment operation) seem more exigent.
+A: Eventually,
+B: To that end,
+C: Conversely,
+D: Thus,
+
+#67|Christensen electric cars|hard|67|39|27|61|C
+P: Innovative, industry-shaping products can have their genesis in small-scale concepts. Decades ago, for instance, management expert Clayon Christensen floated the idea that electric cars could be used primarily to help first-time drivers slowly master the roads; ______ this would be a worthwhile purpose, but hardly a foreshadowing of the expansive electric car industry of today.
+A: in particular,
+B: likewise,
+C: granted,
+D: nonetheless,
+
+#68|Janka ratings|medium|50|36|24|54|A
+P: Janka ratings indicate the hardness of a particular type of wood, thus aiding artisans in determining the best options for a given project. Higher Janka ratings indicate harder woods appropriate for durable items that would require strenuous carvings; ______ it would be best to use a lower-rated wood for an item that is easy to craft but less likely to last.
+A: conversely,
+B: for example,
+C: similarly,
+D: subsequently,
+
+#69|Call and response|medium|79|27|18|44|B
+P: Jazz music depends on a format known as "call and response," which involves promptings ("calls") by one instrument or group of instruments that then lead to creative melodies or improvisations ("responses") by another. ______ a particular set of "call" notes by a saxophonist may lead to a "response" by other musicians in a jazz quartet.
+A: That having been said,
+B: For instance,
+C: Nonetheless,
+D: Repeatedly,
+
+#70|Lincolnalia|?|?|?|?|?|D
+P: One might naturally assume that a library collection devoted to a US president would comprise a few hundred items. The Alfred Whital Stern Collection of "Lincolnalia" at the Library of Congress is much larger; ______ the collection consists of over 11,000 items, all of them somehow related to the life of one of the most beloved presidents—Abraham Lincoln.
+A: granted,
+B: that being said,
+C: by comparison,
+D: in fact,
