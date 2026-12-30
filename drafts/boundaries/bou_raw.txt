@@ -1,0 +1,64 @@
+# OnePrep English, Boundaries (skill code BOU, 189 questions). #n|label|difficulty|accuracy|average|low|high|key ; P: passage ; choices. Stem is always: Which choice completes the text so that it conforms to the conventions of Standard English?
+
+#2|Selenium in reservoirs|medium|89|21|13|35|B
+P: When consumed as a trace component of drinking water, selenium has beneficial effects in strengthening the immune system; consumed in excess, selenium acts as a toxin. These facts are ______ ecological chemist Karen Jenni, who has traced selenium concentrations in reservoirs, particularly the Lake Koocanusa reservoir in British Columbia.
+A: important to:
+B: important to
+C: important: to
+D: important to;
+
+#3|Giant kelp nutrients|easy|57|39|25|1:02|D
+P: New research on giant kelp has revealed that this underwater plant can adapt to nutrient shortages. As a team from the University of California, Santa Barbara, discovered through combined fieldwork and lab trials, kelp thrives on two ______ and treats them as interchangeable: an ammonium shortage, for instance, is not a problem if urea is abundant.
+A: nutrients, urea and ammonium
+B: nutrients, urea, and ammonium,
+C: nutrients; urea and ammonium
+D: nutrients, urea and ammonium,
+
+#4|Humours and melancholy|medium|65|34|22|55|A
+P: Medical practitioners during the Middle Ages and the Renaissance believed that various human emotions were explained by substances or “humours” that arose and circulated in the body. For instance, dry and chilly conditions would presumably produce a black substance then known as bile, which presumably led to the sad condition ______ as melancholy.
+A: known, both then and now,
+B: known both then and now,
+C: known both then, and now,
+D: known, both then and now
+
+#5|Stick charts|medium|65|32|21|51|C
+P: Polynesian and Micronesian navigators resorted to stick ______ that provided information about the locations of islands and about ocean currents. In a stick chart, small pieces of coral signify island positions, and connective sticks indicate the movements of nearby swells of the Pacific Ocean.
+A: charts, map-like constructions:
+B: charts map-like constructions,
+C: charts, map-like constructions
+D: charts map-like constructions
+
+#6|Christopher Wool|easy|68|33|21|54|C
+P: Artist Christopher Wool specializes in transposing the rough, spray-painted squiggles of street graffiti to large black-and-white ______ Wool manages to find visual coherence in such forms or is engaging in a rebellion against traditional forms of painting is an open question among critics.
+A: canvases whether
+B: canvases, whether
+C: canvases. Whether
+D: canvases; and whether
+
+#7|Asteroid 2024 YR4|hard|39|43|27|1:08|A
+P: How likely it is that Earth will be struck by an asteroid—a scenario at the heart of many sensational films and equally sensational speculations—naturally garners more attention than another ______ of an asteroid striking the Moon, which seems less dramatic but might indeed occur in the case of 2024 YR4, an asteroid that could be Moon-bound in the year 2032.
+A: prospect, that
+B: prospect that
+C: prospect. That
+D: prospect;
+
+#8|The Favela Chair|hard|81|29|19|45|A
+P: Critics have noted a tendency among South American furniture designers to reject the industrial materials—black leather, polished chrome, lucid glass—often dominant in European and North American modern furnishings. In their celebrated Favela Chair, ______ Campana Brothers connected swatches of wood to create a squat, squarish, four-legged form.
+A: for instance, the Brazil-based
+B: for instance the Brazil-based
+C: for instance, the Brazil-based,
+D: for instance the Brazil-based,
+
+#9|Kronos Quartet|hard|44|22|14|35|D
+P: Within the structure of a classical four-person string quartet, the Kronos Quartet investigates and incorporates diverse genres, eras, and cultures. Founder and ______ for instance, has recently gravitated to the music of the 19th-century Scottish Diaspora and is intrigued by how such music was transmitted to Canada and the Caribbean.
+A: violinist David Harrington
+B: violinist, David Harrington
+C: violinist, David Harrington,
+D: violinist David Harrington,
+
+#10|Klara and the Sun|?|?|?|?|?|D
+P: Kazuo Ishiguro’s 2021 release Klara and the Sun is, like its author’s earlier novels The Remains of the Day ______ an understated character study of a protagonist devoted to serving others—in this case, Klara herself, an “Artificial Friend” who inhabits a fanciful future society.
+A: (1989) and Never Let Me Go (2005)
+B: (1989) and Never Let Me Go (2005):
+C: (1989), and Never Let Me Go (2005),
+D: (1989) and Never Let Me Go (2005),

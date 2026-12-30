@@ -58,3 +58,7 @@ Q104 source: Bloomberg newsletter Aug 28 2022 (Slashdot/Tildes summaries): all 1
 Q109 source: Film Threat, TMDB: 1999, 7 wonders, Tiananmen, grandfather - OK; mother and shoestring budget not seen
 Q116 aerosols = solid or liquid particles (FIX "gas"); oxygen kept (NASA Titan page says molecules often include N, O)
 Q121 FIX 700 -> 720 members since 2024. Q105 FIX clerk -> merchant (first line of the story). Q100 FIX Donbas is in Ukraine.
+Q113 source: Publishers Weekly, Kirkus, Goodreads: first published 2003 as "The Great Florida Hurricane of 1928"; "The Deadly Hurricane of 1928" is the 2016 Florida Historical Society Press edition -> FIX "2018" to 2016 edition wording
+Q114 source: Pace Gallery: Cascade VII 1979 painted black, 8'6" x 10'7" (height x width) -> FIX "eight feet wide" (it is over ten feet wide, eight and a half feet tall); Dawn's Staff 1969-1975, white, 104 in tall OK
+Q119 source: ncwildlife.org, coastalreview.org (May 2022, 2023, 2024): native to mountains and Piedmont, reports from the east (Coastal Plain); photos asked for; FIX "Resource" -> "Resources"
+Q120 source: WWF magazine: "in most species" males have a flap (M. calcitrans has no fan) -> FIX "In each species"
