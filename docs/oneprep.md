@@ -9,8 +9,9 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 
 ## 1. Where things stand
 
-**788 of OnePrep's 816 English questions are live** (243 easy, 295 medium, 250 hard), and no more can
-be added. No Math question is live; all 309 are drafted.
+**788 of OnePrep's 988 English questions are live** (243 easy, 295 medium, 250 hard). Six sets are
+finished. The seventh, Rhetorical Synthesis (172 questions), started arriving on 30 December: Q1–Q60
+are drafted and none are live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -20,8 +21,9 @@ be added. No Math question is live; all 309 are drafted.
 | Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31, Q41, Q51, Q61 locked; 6 repeats |
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
+| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; Q1–Q60 drafted | drafted: 19 / 27 / 14 | none yet | Q61–Q172 not sent yet |
 
-The 28 missing are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
+The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
 Q219 (= Q8).
 
@@ -46,6 +48,7 @@ Q219 (= Q8).
 | 28 Dec | 0119: 207 Words in Context. 0120: 118 Central Ideas |
 | 29 Dec | 0121–0123: 193 Command of Evidence, with redrawn tables and charts |
 | 29 Dec | Math drafts begun. While checking for repeats, 73 damaged questions were found in the live Maths pool (section 7) |
+| 30 Dec | Rhetorical Synthesis begun: Q1–Q60 drafted, checked and explained. This file had said that no more English could be added, which was wrong |
 
 ## 2. Rules
 
@@ -276,6 +279,33 @@ missing words are not listed here; the header of each migration has the full lis
 No corrections were made, and there is no record that these 48 were fact-checked as the later sets
 were.
 
+### Rhetorical Synthesis (drafted, not live)
+
+Every change is in `drafts/rhetorical-synthesis/rs_corr.txt`; copy it to the migration's header.
+Facts that were wrong, Q1–Q60:
+
+- Q1: calcite shells belong to many other ocean organisms, not to land snails.
+- Q2: Pauline von Metternich was Klemens's granddaughter, not granddaughter-in-law.
+- Q7: the helper voles did not learn to help a vole that was dry.
+- Q9: the space probe travels to Psyche, not the rocket.
+- Q17: Andrew Gould was one of the astronomers; Radek Poleski led them.
+- Q18: the study covers the Antarctic ice sheet only, and "five feet" is a maximum for 2200.
+- Q19: Linda Ye said a second type of atom keeps the crystal stable, not that it changes its behavior.
+- Q22: the trees came from temperate climates, not "forest" ones.
+- Q25: Kīlauea has erupted repeatedly, not continuously.
+- Q26: the silicates form in the hot inner disk and move to its cold edge, not out of the system.
+- Q31: ESPN's rating for boxing is 72.375, not 72.735.
+- Q32: PET melts at about 250–260 °C, not up to 280.
+- Q33: the Montreal museum closed its building in 2021, not 2023, and first expected to finish in 2024.
+- Q37: Wolf-Rayet stars lose mass through stellar winds, not by burning hydrogen and helium.
+- Q39: "Anoushka", not "Anouksha", and more than a dozen Grammy nominations, not nine.
+- Q42: 1200–1248 is not the Late Medieval period, and Fishacre's argument was not accepted at the time.
+- Q56: "Kendall-Bar", not "Kendall-Barr".
+
+Slips only (spelling, hyphens, full stops, grammar): Q3, Q5, Q11, Q15, Q20, Q23, Q29, Q36, Q41, Q43,
+Q48, Q50, Q53, Q57, Q59. The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
+Q42, Q51 and Q57.
+
 ## 4. Questions for review
 
 **222 of the 788 live questions have an open note.**
@@ -494,6 +524,31 @@ counted.
 
 <!-- review:end -->
 
+### Rhetorical Synthesis (drafted, not live, not in the totals above)
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q39 | Changed | The answer, B, now says "more than a dozen" nominations; the number can still rise |
+| Q42 | Changed | The answer, C, now says "medieval period" |
+| Q2 | Answer | A is a detail about one portrait, only loosely a "generalization" |
+| Q6 | Answer | Rated medium, but only 35% get it right |
+| Q28 | Answer | Rated medium, but only 33% get it right |
+| Q4 | Fact | A 2017 study puts the cherimoya's origin in Mesoamerica; the answer says South America |
+| Q17 | Fact | The planet was found by microlensing; "observations of the orbit" is loose |
+| Q25 | Fact | Volcanoes can also be extinct, not only active or dormant |
+| Q29 | Fact | Gage directs Adfree Cities; no source says Gage founded it, and the answer says so |
+| Q53 | Fact | Newer studies say the iguanas' ancestors came from Central America, not South America |
+| Q8 | Unconfirmed | "60 feet of brass piping" |
+| Q27 | Unconfirmed | The "ReCCognition Study Group" |
+| Q30 | Unconfirmed | "Many serious scholars", and Vollaro as a historian; the article could not be opened |
+| Q43 | Unconfirmed | The critics' comparison with Sol LeWitt |
+| Q48 | Unconfirmed | Both quotations |
+| Q56 | Unconfirmed | That the study began in 2017 |
+| Q58 | Unconfirmed | The exact quotation "displayed significantly more embarrassment" |
+
+Not looked up, only judged from general knowledge: Q5, Q10, Q14, Q15, Q16, Q21, Q24, Q34, Q35, Q36,
+Q38, Q44, Q45, Q47, Q54, Q55, Q60.
+
 **Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
 Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
 Q183 33%.
@@ -505,7 +560,16 @@ Ideas Q25, Q52, Q68, Q100; Command of Evidence Q172.
 **What this list may miss:** it was put together from the sessions' reports. The final Inferences
 and Text Structure reports were read, but not every batch report before them.
 
-## 5. Math drafts: what to know before building
+## 5. Drafts: what to know before building
+
+### Rhetorical Synthesis
+
+On the drafts branch, in `drafts/rhetorical-synthesis/`; its README says what each file is. Skill
+`rhetorical_synthesis`, section `expression_of_ideas`. The pool already has 209 on this skill, all
+`CB-…`; none of Q1–Q60 repeats one. The pool writes the notes as "• " lines under "While researching
+a topic, a student has taken the following notes:" and does not mark italics.
+
+### Math drafts
 
 Nothing here is live. Raw text, explanations and checks are in `drafts/math-linear-functions/`,
 `drafts/math-two-variable-data/` and `drafts/math-statistical-claims/`. **Use the drafts branch
@@ -619,8 +683,9 @@ because the pool has only 14 on this skill.
 
 ## 6. Still needed from the user
 
-1. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
-2. The Explanation for Linear functions Q221.
+1. Rhetorical Synthesis Q61–Q172: Info and Explanation for each.
+2. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
+3. The Explanation for Linear functions Q221.
 
 ## 7. Damaged questions in the live Maths pool
 
