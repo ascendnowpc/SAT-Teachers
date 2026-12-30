@@ -9,10 +9,11 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 
 ## 1. Where things stand
 
-**788 of OnePrep's 988 English questions are live** (243 easy, 295 medium, 250 hard). Six sets are
+**788 of the 1,315 English questions in the nine OnePrep sets seen so far are live** (243 easy, 295 medium, 250 hard). Six sets are
 finished. The seventh, Rhetorical Synthesis (172 questions), is fully drafted, checked and explained,
 and waits for the user's yes. The eighth, Boundaries (189 questions), has all arrived: 180 are drafted, checked and explained, and 9 are probably
-locked. It waits for the user's yes too. Neither set is live. No Math question is live; all 309 are drafted.
+locked. It waits for the user's yes too. The ninth, Transitions (138 questions), is still arriving: 49 of Q1–Q51 are
+drafted, checked and explained. None of these three sets is live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +25,7 @@ locked. It waits for the user's yes too. Neither set is live. No Math question i
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
 | Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; all drafted, checked and explained | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
 | Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; 180 drafted, checked and explained | the 180: 55 / 47 / 78 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. The answer to Q65 was read from a small preview |
+| Transitions | `ENG-PRACTICE-TRA-Qn` (planned) | 0 of 138; 49 drafted, checked and explained | the 49: 18 / 20 / 11 | none yet | Q52–Q138 not sent yet. Q11, Q21 probably locked |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
@@ -55,6 +57,7 @@ Q219 (= Q8).
 | 30 Dec | Rhetorical Synthesis finished as a draft: Q123–Q172 checked and explained, and none of the 172 repeats a live question. The 79 Boundaries questions sent so far were checked and explained too |
 | 30 Dec | Boundaries Q89–Q145 arrived, with none skipped; all 57 drafted, checked and explained |
 | 30 Dec | Boundaries finished as a draft: Q146–Q189 arrived, with none skipped, and were checked and explained. None of the 180 repeats a live question |
+| 30 Dec | Transitions begun: Q1–Q51 arrived without Q11 and Q21; all 49 drafted, checked and explained. None repeats a live question |
 
 ## 2. Rules
 
@@ -406,6 +409,28 @@ Facts that were wrong, in the 180 questions:
 Slips only: Q9, Q12, Q16, Q20, Q34, Q36, Q50, Q70, Q83, Q84, Q91, Q92, Q97, Q102, Q106, Q109, Q118, Q119,
 Q130, Q136, Q151, Q164, Q182. No answer letter changed.
 
+### Transitions (drafted, not live)
+
+Facts that were wrong, in the 49 questions so far:
+
+- Q2: the researcher's name is Caitlin Morgan, not Caitlyn.
+- Q4: the dataset covers the food of 17 penguin species, not 19.
+- Q8: the astronomer C.H.F. Peters worked in the 1800s, not the 1700s.
+- Q19: crossing the country took about a week in 1869. "Just over three days" was a single special train in 1876.
+- Q20: the coach, Steve Owen, had the Giants change into sneakers in 1934, not Wellington Mara, who was 18.
+- Q22: the Caribbean bolero is a slow dance, not a "fast-paced" one.
+- Q27: the Hindi word is *chāmpo*, and it means pressing or massaging, not washing hair. The man is Sake Dean Mahomed.
+- Q37: neutrinos travel at nearly the speed of light, not at it.
+- Q39: Hamlet tells of the pirates in a letter to Horatio, not in a dialogue.
+- Q40: the squid float up to shallower depths, not "to lower depths".
+- Q42: the place is Sumer, not Sumeria.
+- Q43: the new method uses a protein from bacteria, not the bacteria.
+- Q44: Burke opposed shorter parliaments, so he did not "support term limits". The text now uses his own phrase, "trustees for the people".
+- Q46: the study had 144 sweat donors, not 20.
+- Q47: chinampas are artificial islands; they did not float.
+
+Slips only: Q10, Q17, Q18, Q23, Q30. No answer letter changed.
+
 ## 4. Questions for review
 
 **222 of the 788 live questions have an open note.**
@@ -744,6 +769,26 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 
 What was not looked up is listed in `drafts/boundaries/bou_checks.txt`.
 
+### Transitions (drafted, not live, not in the totals above)
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q44 | Changed | The end of the sentence about Burke was rewritten; the answer, D, is the same |
+| Q40 | Changed | "Float to lower depths" said the opposite of what it meant |
+| Q27 | Changed | "Hair-washing practices" became "massage practices" |
+| Q5 | Fact | The Mint's $5 birthstone coins were found for 2016, 2018 and 2020, not for 2015 |
+| Q8 | Fact | Says that the Maya and Aztec civilizations both ended in the 1500s; the last Maya city fell in 1697 |
+| Q12 | Fact | "A pound" is doubtful. Only skulls were found, and sources disagree on the bird's weight |
+| Q15 | Fact | "Knitwork" is doubtful; Taeuber-Arp is known for embroidery and weaving |
+| Q42 | Fact | The Epic of Gilgamesh is Babylonian, built on older Sumerian poems |
+| Q47 | Fact | "Early 2000s"; the project began in 2009 |
+| Q33 | Answer | Only 30% get it right |
+| Q10 | Answer | Only 36% get it right |
+| Q13 | Answer | Only 38% get it right |
+| Q8, Q9, Q34, Q44 | Answer | Only 41–49% get them right |
+
+What was not looked up is listed in `drafts/transitions/tra_checks.txt`.
+
 **Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
 Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
 Q183 33%.
@@ -769,6 +814,12 @@ a topic, a student has taken the following notes:" and does not mark italics.
 On the drafts branch, in `drafts/boundaries/`; its README says what each file is. Skill `boundaries`,
 section `standard_english_conventions`. The pool already has 219 on this skill, 213 of them `CB-…`; none of
 the 180 repeats a live question.
+
+### Transitions
+
+On the drafts branch, in `drafts/transitions/`; its README says what each file is. Skill `transitions`,
+section `expression_of_ideas`. The pool already has 199 on this skill, 194 of them `CB-…`; none of
+the 49 repeats a live question.
 
 ### Math drafts
 
@@ -885,10 +936,12 @@ because the pool has only 14 on this skill.
 ## 6. Still needed from the user
 
 Nothing for Boundaries. The user said on 30 December that a question they did not send is probably
-locked, so do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71 and Q81.
+locked, so do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71 and Q81. The same goes for
+Transitions Q11 and Q21.
 
-1. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
-2. The Explanation for Linear functions Q221.
+1. Transitions Q52–Q138. After that, one English skill has never been sent: Form, Structure and Sense.
+2. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
+3. The Explanation for Linear functions Q221.
 
 ## 7. Damaged questions in the live Maths pool
 
