@@ -62,3 +62,14 @@ Q113 source: Publishers Weekly, Kirkus, Goodreads: first published 2003 as "The 
 Q114 source: Pace Gallery: Cascade VII 1979 painted black, 8'6" x 10'7" (height x width) -> FIX "eight feet wide" (it is over ten feet wide, eight and a half feet tall); Dawn's Staff 1969-1975, white, 104 in tall OK
 Q119 source: ncwildlife.org, coastalreview.org (May 2022, 2023, 2024): native to mountains and Piedmont, reports from the east (Coastal Plain); photos asked for; FIX "Resource" -> "Resources"
 Q120 source: WWF magazine: "in most species" males have a flap (M. calcitrans has no fan) -> FIX "In each species"
+Q125 The Joy of Painting ran 11 Jan 1983 - 17 May 1994 (tpt.org), not 1974-1982
+Q128 Firestone recalled 6.5 million tires (Aug 2000); Ford recalled about 13 million more in May 2001 (money.cnn.com/2001/05/22/recalls/ford). Tires, not vehicles. Keurig 6.6 million US + 564,000 Canada (CPSC): "nearly 7 million" kept
+Q131 63% had ever flown is a 1977 figure in one source (travelpulse); 10% for 1960 and 50% for 1970 not found: keep, review
+Q132 HOPS-315 is a protostar (eso.org eso2512); lead author McClure; ALMA is in Chile and ESO is a partner in it
+Q133 women as makers not seen in the sources found; keep
+Q136 study 2 had 208 people (waseda.jp news 80577)
+Q138 the book is Configurations of Masculinity (Cornell, 1991)
+Q139 Alma Reed was an American journalist from San Francisco (Wikipedia, UT Press)
+Q143 bacteria in the alga make kahalalides; the slug takes them in by eating it and digests the bacteria (princeton.edu 27 June 2019). Julia Kubanek
+Q147 Maxime Collignon; the quotations not found
+Not looked up: Q123 Q124 Q126 Q127 Q129 Q130 Q134 Q135 Q137 Q140 Q141 Q142 Q144 Q145
