@@ -552,3 +552,73 @@ A: paintings, from
 B: paintings from
 C: paintings: from
 D: paintings, and from
+
+#89|Green Lantern|medium|73|17|11|30|A
+P: While everyday objects have inspired modern art and ______ such mundane items have also played a role in the history of comic books: the Green Lantern, a DC Comics superhero who first appeared in 1940, originally derived his powers from a common railroad lantern imbued with mystical energy.
+A: poetry,
+B: poetry, yet
+C: poetry
+D: poetry yet
+
+#90|Two-handers|easy|73|16|10|26|D
+P: Some play structures take their names from the number of actors a script requires. A two-person drama, for ______ is known as a "two-hander," while a three-person drama is known as a "three-hander."
+A: instance
+B: instance:
+C: instance—
+D: instance,
+
+#91|The Stingray Nebula|hard|66|35|22|57|D
+P: Between 1996 and 2016, the Hubble Space Telescope photographed Nebula Hen3-1357, nicknamed the “Stingray Nebula,” and in doing so revealed the disappearance of this nebula’s defining ______ the two expanses of cosmic gas that had once formed the “wings” of the stingray shape and the aquatic green hue of the 1996 nebula, none of which were evident in the 2016 image.
+A: features: of
+B: features;
+C: features of:
+D: features:
+
+#92|Damon Galgut's The Promise|medium|87|18|11|32|C
+P: Early 20th century British novelists, including Ford Madox Ford and Virginia Woolf, realized that centering a narrative on a few days in the lives of individual characters could yield psychological insights; more recently, South ______ focused his 2021 novel The Promise on four funerals, events that similarly illuminate the conflicted characters who populate his text.
+A: African, writer Damon Galgut
+B: African, writer Damon Galgut,
+C: African writer Damon Galgut
+D: African writer, Damon Galgut,
+
+#93|Language learning in Thailand|medium|79|25|16|39|C
+P: Thailand, over the past 30 years, has adhered to a language learning policy that balances local heritage and globalized communication, according to Thom Huebner of San José State University. While Thailand’s students begin learning English as a medium of global dialogue in the first ______ Huebner stresses that Thailand’s linguistic diversity—“70 languages representing five distinct language families”—also guides curricula.
+A: grade though
+B: grade, though
+C: grade,
+D: grade
+
+#94|Island extinctions|hard|60|30|19|46|B
+P: Island ecosystems can be remarkably vulnerable to species loss; indeed, over the past five centuries, 61% of all species extinctions have occurred on islands. To combat this age-old problem, scientists are turning to modern ______ the Threatened Island Biodiversity Database to monitor and safeguard animals that are at especially high risk.
+A: resources, such as:
+B: resources such as
+C: resources such as:
+D: resources; such as
+
+#95|Starchy foods before farming|medium|71|27|18|43|D
+P: The link between farming societies and food choices depends on a matter of cause and effect: did the growth of farming civilizations promote a taste for grains, or ______ Christina Warinner of Harvard University inclines towards the second option. After investigating the microbial cultures in the mouths of Neanderthals and early humans, she has concluded that “roots, starchy vegetables and seeds” were significant pre-agricultural food sources.
+A: pre-agrarian communities already had a taste for starchy foods.
+B: pre-agrarian communities already had a taste for starchy foods?
+C: did pre-agrarian communities already have a taste for starchy foods.
+D: did pre-agrarian communities already have a taste for starchy foods?
+
+#96|Jeanne Calment|hard|67|38|26|56|D
+P: Remarkable for her longevity, French actress Jeanne Louise Calment (1875-1997) claimed to have met the acclaimed painter Vincent van Gogh early in her lifetime; by Calment’s account, he had been a customer at her parents’ store. This experience would return in a film project, director Michael Rubbo’s Vincent and ______ that Calment completed late in her lifetime.
+A: Me (released in 1990);
+B: Me, (released in 1990)
+C: Me, (released in 1990),
+D: Me (released in 1990),
+
+#97|Cloud particles|easy|86|24|15|38|C
+P: Cloud formation is influenced by free floating particles, ranging from the gas molecules released by car exhaust to the bits of sand that fly upwards from desert terrain. Recently, scientists have investigated the correlation between a particle’s origin and ______ Geoscientist Paul DeMott has focused on ice nucleating particles, which are found over oceans and are “critically important for precipitation and the lifetime of clouds.”
+A: which cloud properties does the particle affect.
+B: the cloud properties that the particle affects?
+C: the cloud properties that the particle affects.
+D: which cloud properties does the particle affect?
+
+#98|Concrete poems|?|?|?|?|?|A
+P: Shaped like the objects that they describe, concrete poems may seem quirky, gimmicky, and unique to the recent ______ their premises date back to the late Renaissance at the very least. George Herbert’s 1633 composition “Easter Wings,” for example, features lyrics molded into schematic v-like shapes—the wings of the title.
+A: past, yet
+B: past yet
+C: past
+D: past,
