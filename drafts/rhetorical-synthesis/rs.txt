@@ -1198,6 +1198,54 @@ Y: The word "Stakhanovite" suggests a person who simply works long and hard. The
 -C: This sums up his two innovations without naming a misconception that they correct.
 -D: This covers his fame and the modern word, but it does not say that anyone misunderstands him.
 
+#101|Spiral Jetty and Sun Tunnels|hard|74|39|25|59|D
+P: While researching a topic, a student has taken the following notes:\n\n• "Land Art" involves large-scale works that are situated outdoors.\n• These works are responsive to environmental changes and are sometimes made of natural materials such as rocks and plants.\n• Robert Smithson's Spiral Jetty (1970) is situated in Utah.\n• Smithson's jetty consists of rocks that spiral out into a lake to form a walkable surface.\n• Nancy Holt's Sun Tunnels (1973-1976) is situated in Utah.\n• Holt's tunnels are four concrete cylinders that are carefully aligned with the movements of the sun.
+S: The student wants to specify a contrast between Spiral Jetty and Sun Tunnels. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Situated in Utah, Spiral Jetty (1970) is made of stones that form a surface, and Sun Tunnels, which was composed a few years later, is also situated outdoors.
+B: Land Art consists of substantial outdoor artworks; two outdoor works, Sun Tunnels and Spiral Jetty, occupy natural surroundings in Utah.
+C: While works of Land Art can feature plants, Nancy Holt's Sun Tunnels is made up of concrete cylinders instead.
+D: Smithson's Spiral Jetty is made of rocks, but Holt's Sun Tunnels, which is in Utah as well, consists of concrete cylinders.
+Y: The goal is a contrast between the two works. "But" marks it, and the difference is what each is made of: rocks for Spiral Jetty and concrete cylinders for Sun Tunnels.
+-A: "Also situated outdoors" points to something that the works share. The material of Sun Tunnels is never given.
+-B: This says that both works are outdoors in Utah, which is a similarity.
+-C: This contrasts Sun Tunnels with other works of Land Art, not with Spiral Jetty, which it never names.
+
+#102|Noah Billie|easy|51|17|9|42|D
+P: While researching a topic, a student has taken the following notes:\n\n• Noah Billie was a painter from the Seminole Tribe of Florida.\n• He depicted Seminoles in traditional dress and in modern clothing, along with Florida wildlife.\n• The Ah-Tah-Thi-Ki Museum, which the Tribe maintains, houses much of Billie's work.\n• A profile of Billie was published by journalist Charles Flowers in the Seminole Tribune in 2000.\n• Flowers's profile indicates that some of Billie's works are "on a wall in the Seminole Tribal Headquarters."
+S: The student wants to emphasize how the Seminole Tribe manages Billie's artwork. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Billie painted wildlife from his home state and members of the Seminole Tribe.
+B: The Seminole Tribe operates both the Ah-Tah-Thi-Ki Museum and the Seminole Tribal Headquarters.
+C: Charles Flowers's 2000 profile of Billie signaled the locations of some of Billie's paintings.
+D: Today, visitors to Seminole institutions can see Billie's paintings in a museum and an administrative center.
+Y: The goal is how the Tribe manages the artwork. This choice shows that Tribe-run places, a museum and an administrative center, display the paintings to visitors.
+-A: This says what Billie painted, not what the Tribe does with the paintings.
+-B: This names two places that the Tribe runs but does not mention the paintings.
+-C: This is about what a journalist reported. It does not say where the paintings are or who looks after them.
+
+#103|William Herschel|medium|77|33|20|54|D
+P: While researching a topic, a student has taken the following notes:\n\n• Sir Frederick William Herschel, a musician and astronomer, lived from 1738 to 1822.\n• He discovered the planet Uranus in the 1780s.\n• Herschel observed star clusters and developed theories of star formation from the 1780s onwards.\n• He used a prism to detect infrared radiation, publicizing this discovery in the early 1800s.\n• Infrared radiation resides at low frequencies and can only be seen by humans with the assistance of devices, such as infrared telescopes.
+S: The student wants to introduce Herschel's discoveries to an audience unfamiliar with infrared radiation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Herschel's work on theories of star formation coincided with his discovery of the planet Uranus.
+B: Infrared radiation, which is low in frequency and mostly invisible to humans, was known to astronomers centuries ago.
+C: Herschel employed a prism to detect infrared light, though other devices, such as infrared telescopes, can now reveal infrared radiation.
+D: Herschel discerned the existence of the planet Uranus and of infrared radiation, which is low-frequency and normally invisible.
+Y: The goal is to introduce his discoveries to people who do not know infrared radiation. This choice names both discoveries, Uranus and infrared radiation, and explains the unfamiliar term as "low-frequency and normally invisible."
+-A: This leaves infrared radiation out altogether.
+-B: This explains the term but never mentions Herschel.
+-C: This names infrared radiation without explaining what it is, and it leaves out Uranus.
+
+#104|Audience and critic ratings|hard|67|57|33|1:29|D
+P: While researching a topic, a student has taken the following notes:\n\n• Differences of opinion between movie audiences and professional movie critics can be quantified using average film ratings.\n• Film review and ratings aggregators, such as Rotten Tomatoes and the Internet Movie Database (IMDb), publish these ratings averages online.\n• Journalist Lucas Shaw analyzed the discrepancies between audiences' ratings and critics' ratings for the ten highest-earning movies of 2022.\n• These movies have an average rating of 77.8 (out of 100) among audiences and an average rating of 58.7 among critics.\n• Shaw also noted that the ten highest-earning movies of 2021 have an average rating of 79.2 among audiences and an average rating of 68.7 among critics.
+S: The student wants to summarize Shaw's analysis of movie ratings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Film ratings quantify the opinions of critics, and Lucas Shaw found that critics assigned an average rating of 58.7 to the highest-earning films of 2022.
+B: According to an article by Lucas Shaw, the highest-earning movies of 2021 earned an average audience rating of 79.2; the highest-earning movies of 2022 earned an average audience rating of 77.8.
+C: Online sources such as Rotten Tomatoes and IMDb publish audience and critic ratings for movies, and Lucas Shaw considered some of these ratings for a recent analysis of high-earning films.
+D: Analyzing film ratings for the highest-earning movies of 2021 and 2022, Lucas Shaw found that, in both years, critics assigned lower average ratings to these movies than audiences did.
+Y: The goal is a summary of the analysis. This choice says what Shaw studied, the highest-earning movies of 2021 and 2022, and what he found, that critics rated them lower than audiences did in both years.
+-A: This gives one number from one year and leaves out the audiences.
+-B: This gives only the audience ratings, so the gap between the two groups is missing.
+-C: This says that Shaw considered some ratings but not what he found.
+
 #105|The Judgment and The Trial|medium|63|34|20|58|A
 P: While researching a topic, a student has taken the following notes:\n\n• In Franz Kafka's 1913 short story "The Judgment," a young merchant named Georg Bendemann and his elderly father have a heated argument.\n• Some literary critics claim that the argument is mostly nonsensical.\n• The story was published in Kafka's lifetime.\n• In Kafka's unfinished novel The Trial, a bank clerk named Josef K. is arrested and prosecuted.\n• The reasons for Josef K.'s arrest and trial are never specified.\n• The novel was published after Kafka's death by Kafka's friend and executor Max Brod.
 S: The student wants to explain a specific similarity between two texts. Which choice most effectively uses relevant information from the notes to accomplish this goal?
@@ -1222,6 +1270,18 @@ Y: The goal is a similarity between the modern deck and the deck from 1400s Fran
 -C: This compares the French cards with German ones, not with modern ones.
 -D: This is about where the suits came from and never mentions the French deck.
 
+#107|The Universal Declaration of Human Rights|hard|59|51|31|1:23|B
+P: While researching a topic, a student has taken the following notes:\n\n• The Universal Declaration of Human Rights provides an overview of the private, political, and civil rights that modern nations should respect.\n• It was adopted by the United Nations General Assembly on December 10, 1948.\n• Eleanor Roosevelt, a former First Lady of the United States, was one important proponent of the Declaration.\n• Roosevelt was a UN delegate and a respected humanitarian figure.\n• Other important proponents of the Declaration were Lebanese diplomat Charles Habib Malik and Canadian UN official John Humphrey.
+S: The student wants to make and support a generalization about the national backgrounds of the Universal Declaration of Human Rights' proponents. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Eleanor Roosevelt, Charles Habib Malik, and John Humphrey were some of the proponents of the Universal Declaration of Human Rights.
+B: Advocates of the Universal Declaration of Human Rights hailed from different countries: Eleanor Roosevelt was from the US, while John Humphrey was from Canada.
+C: On December 10, 1948, the United Nations General Assembly adopted the Universal Declaration of Human Rights.
+D: The Universal Declaration of Human Rights was promoted by UN delegate Eleanor Roosevelt, who had once held a different position: First Lady of the United States.
+Y: The goal is a generalization about national backgrounds, with support. The general point is that the supporters came from different countries, and Roosevelt from the US and Humphrey from Canada support it.
+-A: This names three supporters but says nothing about where they came from.
+-C: This gives the date of adoption and mentions no supporters.
+-D: This covers one person's jobs, so it is not a general statement about the group.
+
 #108|Poe and Emerson|medium|92|28|17|48|C
 P: While researching a topic, a student has taken the following notes:\n\n• Edgar Allan Poe (1809–1849) wrote short stories, poems, and essays on aesthetics and metaphysics.\n• His 1848 philosophical text "Eureka: A Poem in Prose" attempts to explain humanity's connection to larger forces operating in the universe.\n• Ralph Waldo Emerson (1803–1882) wrote essays, lectures, and poems on morality issues and on humanity's relationship to nature.\n• His 1836 essay "Nature" emphasizes humanity's connection to the universe by comparing a person to a "transparent eyeball" that absorbs what it encounters.
 S: The student wants to note a broad similarity between Poe's writings and Emerson's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
@@ -1234,6 +1294,18 @@ Y: The goal is a broad similarity between the two writers. "Like Emerson" links 
 -B: This describes Emerson and leaves Poe out.
 -D: This gives two titles and two dates, which is not a similarity.
 
+#109|American Passport|medium|88|28|15|49|B
+P: While researching a topic, a student has taken the following notes:\n\n• Seattle-based filmmaker Reed Paget released American Passport, an autobiographical documentary, in 1999.\n• Paget's original intention was to record his travels to the Seven Wonders of the World.\n• While traveling through China, Paget was present at the Tiananmen Square protests.\n• Paget's film includes financial information to demonstrate the filmmaker's minimal "shoestring budget" for travel.\n• Members of Paget's family, particularly his mother and his grandfather, appear in the film footage and sometimes voice opinions that conflict with Paget's own.
+S: The student wants to emphasize the original aim of Paget's film. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: American Passport combines records of Reed Paget's travels with footage of his relatives.
+B: Though American Passport addresses the Tiananmen Square protests, Reed Paget initially set out to document his travels to the Seven Wonders of the World.
+C: Some of the footage in American Passport calls attention to the "shoestring budget" for Reed Paget's journey.
+D: Reed Paget traveled to China and witnessed the Tiananmen Square protests, yet American Passport also emphasizes Paget's tense relationship with his grandfather.
+Y: The goal is the film's original aim. "Initially set out to" points straight to it: recording his travels to the Seven Wonders of the World.
+-A: This describes what is in the finished film, not what Paget first planned.
+-C: This is about the budget for the trip.
+-D: This describes events and relationships in the film and does not mention the first plan.
+
 #110|Cobalt and iron|hard|72|40|27|58|C
 P: While researching a topic, a student has taken the following notes:\n\n• Cobalt is a metal element that is useful in a variety of technological applications.\n• It is one of three elements in the grouping known as the "iron triad."\n• The other two elements in the triad are iron and nickel.\n• Cobalt cannot be found in its pure form in nature and is instead found in various compounds, often together with nickel or copper.\n• Cobalt can be used to create magnets, including those used in electronic devices that record sound.\n• Iron is more commonly used to create magnets.
 S: The student wants to emphasize the similarities between cobalt and iron. Which choice most effectively uses relevant information from the notes to accomplish this goal?
@@ -1245,6 +1317,30 @@ Y: The goal is the similarities between cobalt and iron. This choice gives two: 
 -A: This pairs cobalt with nickel, not with iron.
 -B: This also compares cobalt with nickel. Iron appears only in the name of the triad.
 -D: "However" sets iron against cobalt, so the sentence stresses a difference.
+
+#111|Puppeteers of America|medium|86|27|16|48|B
+P: While researching a topic, a student has taken the following notes:\n\n• Puppeteers of America was founded in 1937.\n• It is a nonprofit organization that brings together puppeteers and audiences who enjoy puppetry-based live entertainment.\n• Puppeteers of America also promotes World Puppetry Day, which takes place every year on March 21.\n• World Puppetry Day was created by Javad Zolfaghari, an Iranian puppeteer.\n• The first World Puppetry Day was celebrated in 2003.
+S: The student wants to provide a summary of the activities of Puppeteers of America. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Puppeteers of America was founded in 1937, but World Puppetry Day was first celebrated in 2003.
+B: Since its founding, Puppeteers of America has brought together puppeteers and puppetry enthusiasts, promoting opportunities such as World Puppetry Day.
+C: Created by Iranian puppeteer Javad Zolfaghari, World Puppetry Day was celebrated for the first time in 2003 and is now promoted by the organization Puppeteers of America.
+D: Puppeteers of America promotes World Puppetry Day, which occurs annually on March 21.
+Y: The goal is a summary of what the organization does. This choice covers both activities in the notes: bringing puppeteers and audiences together, and promoting World Puppetry Day.
+-A: This gives two dates and no activities.
+-C: This is mostly about World Puppetry Day and the person who created it.
+-D: This gives only one of the activities, so it is not a full summary.
+
+#112|Bryophytes|medium|37|36|19|1:03|C
+P: While researching a topic, a student has taken the following notes:\n\n• Bryophytes—which include mosses, hornworts, and liverworts—first emerged 551 million to 470 million years ago.\n• Fossil evidence indicates that these plants evolved from aquatic algae and adapted to grow on land.\n• Bryophytes lack many of the systems and structures associated with other plant groupings.\n• Other plants have root systems to absorb nutrients and vascular systems to transport water to sustain their stems and leaves.\n• Lacking vascular systems, bryophytes grow small stems and do not grow true leaves.
+S: The student wants to make and support a generalization about bryophytes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Fossil evidence indicates that bryophytes evolved from aquatic algae, and today's bryophytes include mosses and hornworts.
+B: Bryophytes emerged more than 400 million years ago but still do not exhibit features such as vascular systems.
+C: Many elements of other plants are absent from bryophytes, which lack root systems and vascular systems.
+D: The stems of the land plants known as bryophytes tend to be small.
+Y: The goal is to make a generalization and support it. The general point is that bryophytes lack many elements of other plants, and the missing root and vascular systems are the support.
+-A: This gives two separate facts, where bryophytes came from and which plants they include. Neither one supports the other.
+-B: This sets the age of bryophytes against one missing feature. It does not make a general point and then back it up.
+-D: This makes a general statement about stems but gives nothing to support it.
 
 #113|Hurston and Kleinberg|medium|28|35|18|1:03|D
 P: While researching a topic, a student has taken the following notes:\n\n• African American fiction writer, anthropologist, and social critic Zora Neale Hurston (1891-1960) is best known today for the 1937 novel Their Eyes Were Watching God.\n• The climax of the novel depicts a hurricane that sets off catastrophic flooding in the Florida Everglades.\n• The hurricane and flood scenes are based on real events that took place in 1928.\n• In that year, the Okeechobee Hurricane swept through southern Florida.\n• The effects of the hurricane are documented in Eliot Kleinberg's nonfiction book Black Cloud: The Deadly Hurricane of 1928.
@@ -1293,6 +1389,30 @@ Y: The goal is to make a generalization about the study and support it. The firs
 -A: This is about Titan's atmosphere and does not mention the study.
 -C: This is not about the study. It also misstates the notes, which say that the atmosphere is mostly nitrogen.
 -D: This states the topic of the research but adds nothing to support it.
+
+#117|Working and long-term memory|medium|91|23|14|39|C
+P: While researching a topic, a student has taken the following notes:\n\n• Cognitive Load Theory (CLT) is an idea popularized by psychologist John Sweller.\n• This theory posits that the mind depends on "working memory" to learn new tasks.\n• Working memory involves the effort or attention needed to absorb and store a new body of information.\n• According to psychologist Christian Jarrett, working memory is different from "long-term memory."\n• Long-term memory involves the use of facts that can be recalled almost effortlessly in order to complete tasks.
+S: The student wants to contrast how two forms of memory function. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Cognitive Load Theory, as explained by John Sweller, deals largely with the operations of "working memory," which is involved in assimilating new facts or ideas.
+B: Working memory is not the only type of memory that humans use, as psychologist Christian Jarrett has noted.
+C: While long-term memory operates with little apparent effort, working memory requires conscious effort for the absorption of new facts.
+D: John Sweller has explained the operations of "working memory," but another psychologist, Christian Jarrett, has accounted for how long-term memory operates.
+Y: The goal is to contrast how two forms of memory work. "While" marks the contrast: long-term memory takes little apparent effort, and working memory takes conscious effort.
+-A: This describes only working memory.
+-B: This says that another type of memory exists but not how either one works.
+-D: This contrasts two psychologists and what they studied, not the two forms of memory.
+
+#118|The sunk cost fallacy|medium|81|28|15|54|B
+P: While researching a topic, a student has taken the following notes:\n\n• A sunk cost is a cost that has already been incurred and cannot be reversed.\n• Sunk costs can involve time, money, and lost opportunities.\n• The sunk cost fallacy is the notion that an approach that has already incurred sunk costs should be adhered to further, despite the high likelihood of an undesirable outcome.\n• Continuing to hold a money-losing investment in a company that is likely to fail is one example of this fallacy.\n• Continuing to study a topic that is neither interesting nor practical is another example of this fallacy.
+S: The student wants to define the sunk cost fallacy and present an example of this phenomenon. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The sunk cost fallacy involves the continued pursuit of an inadvisable course of action, often following the already-incurred losses known as "sunk costs."
+B: In the sunk cost fallacy, the fact that costs have been incurred leads to the continuation of an inadvisable course of action, such as continued investment in a money-losing business.
+C: Losses of time, money, and opportunity are a few of the possible sunk costs that can accompany the sunk cost fallacy.
+D: Continuing to study a topic that is devoid of interest or likely benefit is one example of the sunk cost fallacy; continuing to invest in a money-losing business is yet another example.
+Y: The goal has two parts, a definition and an example. The choice defines the fallacy as continuing an unwise course because costs have already been incurred, and "such as" brings in the example of a money-losing business.
+-A: This defines the fallacy but gives no example.
+-C: This lists kinds of sunk costs. It neither defines the fallacy nor gives an example of it.
+-D: This gives two examples but no definition.
 
 #119|Chipmunks in North Carolina|hard|41|57|36|1:24|A
 P: While researching a topic, a student has taken the following notes:\n\n• Chipmunks are found throughout the US in several states east of the Mississippi River.\n• These small burrowing rodents mostly live to the west of the Piedmont in North Carolina.\n• The Piedmont is a plateau in the middle of North Carolina.\n• Chipmunks were found to the east of the Piedmont in 2024.\n• The North Carolina Wildlife Resources Commission asked North Carolina residents to photograph any chipmunks discovered in this expanded range.

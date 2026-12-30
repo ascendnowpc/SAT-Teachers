@@ -572,3 +572,63 @@ Y: The goal is to introduce both poems to people who already know Pridgett. This
 -A: This tells the audience what they already know about Pridgett and names neither poem.
 -B: This introduces only one of the two poems.
 -D: This also leaves out "The Weary Blues" and names no poet.
+
+#101
+Y: The goal is a contrast between the two works. "But" marks it, and the difference is what each is made of: rocks for Spiral Jetty and concrete cylinders for Sun Tunnels.
+-A: "Also situated outdoors" points to something that the works share. The material of Sun Tunnels is never given.
+-B: This says that both works are outdoors in Utah, which is a similarity.
+-C: This contrasts Sun Tunnels with other works of Land Art, not with Spiral Jetty, which it never names.
+
+#102
+Y: The goal is how the Tribe manages the artwork. This choice shows that Tribe-run places, a museum and an administrative center, display the paintings to visitors.
+-A: This says what Billie painted, not what the Tribe does with the paintings.
+-B: This names two places that the Tribe runs but does not mention the paintings.
+-C: This is about what a journalist reported. It does not say where the paintings are or who looks after them.
+
+#103
+Y: The goal is to introduce his discoveries to people who do not know infrared radiation. This choice names both discoveries, Uranus and infrared radiation, and explains the unfamiliar term as "low-frequency and normally invisible."
+-A: This leaves infrared radiation out altogether.
+-B: This explains the term but never mentions Herschel.
+-C: This names infrared radiation without explaining what it is, and it leaves out Uranus.
+
+#104
+Y: The goal is a summary of the analysis. This choice says what Shaw studied, the highest-earning movies of 2021 and 2022, and what he found, that critics rated them lower than audiences did in both years.
+-A: This gives one number from one year and leaves out the audiences.
+-B: This gives only the audience ratings, so the gap between the two groups is missing.
+-C: This says that Shaw considered some ratings but not what he found.
+
+#107
+Y: The goal is a generalization about national backgrounds, with support. The general point is that the supporters came from different countries, and Roosevelt from the US and Humphrey from Canada support it.
+-A: This names three supporters but says nothing about where they came from.
+-C: This gives the date of adoption and mentions no supporters.
+-D: This covers one person's jobs, so it is not a general statement about the group.
+
+#109
+Y: The goal is the film's original aim. "Initially set out to" points straight to it: recording his travels to the Seven Wonders of the World.
+-A: This describes what is in the finished film, not what Paget first planned.
+-C: This is about the budget for the trip.
+-D: This describes events and relationships in the film and does not mention the first plan.
+
+#111
+Y: The goal is a summary of what the organization does. This choice covers both activities in the notes: bringing puppeteers and audiences together, and promoting World Puppetry Day.
+-A: This gives two dates and no activities.
+-C: This is mostly about World Puppetry Day and the person who created it.
+-D: This gives only one of the activities, so it is not a full summary.
+
+#112
+Y: The goal is to make a generalization and support it. The general point is that bryophytes lack many elements of other plants, and the missing root and vascular systems are the support.
+-A: This gives two separate facts, where bryophytes came from and which plants they include. Neither one supports the other.
+-B: This sets the age of bryophytes against one missing feature. It does not make a general point and then back it up.
+-D: This makes a general statement about stems but gives nothing to support it.
+
+#117
+Y: The goal is to contrast how two forms of memory work. "While" marks the contrast: long-term memory takes little apparent effort, and working memory takes conscious effort.
+-A: This describes only working memory.
+-B: This says that another type of memory exists but not how either one works.
+-D: This contrasts two psychologists and what they studied, not the two forms of memory.
+
+#118
+Y: The goal has two parts, a definition and an example. The choice defines the fallacy as continuing an unwise course because costs have already been incurred, and "such as" brings in the example of a money-losing business.
+-A: This defines the fallacy but gives no example.
+-C: This lists kinds of sunk costs. It neither defines the fallacy nor gives an example of it.
+-D: This gives two examples but no definition.
