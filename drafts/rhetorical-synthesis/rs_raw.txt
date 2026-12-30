@@ -1092,3 +1092,890 @@ A: There were seven smaller republics that eventually formed the Dutch Republic,
 B: Formed by the 1579 Union of Utrecht, the Dutch Republic was noted for naval power and trade leadership until 1795, when the Republic was dissolved.
 C: The Dutch Republic had a powerful navy from the 1600s to the 1700s.
 D: International trade was central to the activities of the Dutch Republic.
+
+#99|The Catalan Uprising|medium|87|27|16|46|D
+N: The "Catalan Revolt" or "Catalan Uprising" occurred from 1640 to 1652.
+N: This episode in Spanish history is also known as "The Reapers' War."
+N: Popular resentment of the Spanish monarchy and high taxes led agricultural workers in Catalonia to rebel.
+N: During the Uprising, Catalonia (which is in northern Spain) functioned as an independent republic.
+N: The Uprising ended with the suppression of rebel leaders, the reintegration of most of Catalonia into Spain, and the transfer of some Spanish territory to French rule.
+G: specify the outcomes of the Catalan Uprising
+A: Catalonia operated as an independent republic while the Catalan Uprising was underway.
+B: As a result of high taxation and of public hostility to the rulers of Spain, the Catalan Uprising (1640–1652) began.
+C: The Catalan Uprising is known by multiple names, and this rebellion reached its conclusion in 1652.
+D: In the wake of the Catalan Uprising, the leaders of Catalan rebel force were suppressed; Catalonia once again became connected to Spain, though France also acquired some Spanish territory.
+
+#100|Alexei Stakhanov|hard|86|42|25|1:10|A
+N: Alexei Stakhanov was born in 1906 and worked as a miner in the Donbass region of Russia.
+N: He developed new methods to increase the output of the mine where he was stationed in the 1930s.
+N: Stakhanov encouraged miners to use rock drills instead of pickaxes for expediency.
+N: He promoted the use of four-miner teams, with each miner focusing on a single specialized task, for efficiency.
+N: Stakhanov appeared on the cover of Time Magazine during his lifetime.
+N: The word “Stakhanovite” is occasionally used today to refer to an employee who puts in long hours and seems to enjoy continuous hard work.
+G: address a possible misconception about Stakhanov
+A: Stakhanov, whose name evokes nonstop hard work today, was actually an innovator in labor-saving technology use.
+B: To promote increased output, Stakhanov divided miners into teams, with each miner taking on a specialized task.
+C: Stakhanov’s innovations were twofold: he encouraged the adoption of new technology and of specialized roles for his fellow miners.
+D: Time Magazine featured Stakhanov on its cover when he was alive; today, his legacy lives on in the somewhat popular term “Stakhanovite.”
+
+#101|Spiral Jetty and Sun Tunnels|hard|74|39|25|59|D
+N: “Land Art” involves large-scale works that are situated outdoors.
+N: These works are responsive to environmental changes and are sometimes made of natural materials such as rocks and plants.
+N: Robert Smithson’s Spiral Jetty (1970) is situated in Utah.
+N: Smithson’s jetty consists of rocks that spiral out into a lake to form a walkable surface.
+N: Nancy Holt’s Sun Tunnels (1973-1976) is situated in Utah.
+N: Holt’s tunnels are four concrete cylinders that are carefully aligned with the movements of the sun.
+G: specify a contrast between Spiral Jetty and Sun Tunnels
+A: Situated in Utah, Spiral Jetty (1970) is made of stones that form a surface, and Sun Tunnels, which was composed a few years later, is also situated outdoors.
+B: Land Art consists of substantial outdoor artworks; two outdoor works, Sun Tunnels and Spiral Jetty, occupy natural surroundings in Utah.
+C: While works of Land Art can feature plants, Nancy Holt’s Sun Tunnels is made up of concrete cylinders instead.
+D: Smithson’s Spiral Jetty is made of rocks, but Holt’s Sun Tunnels, which is in Utah as well, consists of concrete cylinders.
+
+#102|Noah Billie|easy|51|17|9|42|D
+N: Noah Billie was a painter from the Seminole Tribe of Florida.
+N: He depicted Seminoles in traditional dress and in modern clothing, along with Florida wildlife.
+N: The Ah-Tah-Thi-Ki Museum, which the Tribe maintains, houses much of Billie’s work.
+N: A profile of Billie was published by journalist Charles Flowers in the Seminole Tribune in 2000.
+N: Flowers’s profile indicates that some of Billie’s works are “on a wall in the Seminole Tribal Headquarters.”
+G: emphasize how the Seminole Tribe manages Billie’s artwork
+A: Billie painted wildlife from his home state and members of the Seminole Tribe.
+B: The Seminole Tribe operates both the Ah-Tah-Thi-Ki Museum and the Seminole Tribal Headquarters.
+C: Charles Flowers’s 2000 profile of Billie signaled the locations of some of Billie’s paintings.
+D: Today, visitors to Seminole institutions can see Billie’s paintings in a museum and an administrative center.
+
+#103|William Herschel|medium|77|33|20|54|D
+N: Sir Frederick William Herschel, a musician and astronomer, lived from 1738 to 1822.
+N: He discovered the planet Uranus in the 1780s.
+N: Herschel observed star clusters and developed theories of star formation from the 1780s onwards.
+N: He used a prism to detect infrared radiation, publicizing this discovery in the early 1800s.
+N: Infrared radiation resides at low frequencies and can only be seen by humans with the assistance of devices, such as infrared telescopes.
+G: introduce Herschel’s discoveries to an audience unfamiliar with infrared radiation
+A: Herschel’s work on theories of star formation coincided with his discovery of the planet Uranus.
+B: Infrared radiation, which is low in frequency and mostly invisible to humans, was known to astronomers centuries ago.
+C: Herschel employed a prism to detect infrared light, though other devices, such as infrared telescopes, can now reveal infrared radiation.
+D: Herschel discerned the existence of the planet Uranus and of infrared radiation, which is low-frequency and normally invisible.
+
+#104|Audience and critic ratings|hard|67|57|33|1:29|D
+N: Differences of opinion between movie audiences and professional movie critics can be quantified using average film ratings.
+N: Film review and ratings aggregators, such as Rotten Tomatoes and the Internet Movie Database (IMDb), publish these ratings averages online.
+N: Journalist Lucas Shaw analyzed the discrepancies between audiences’ ratings and critics’ ratings for the ten highest-earning movies of 2022.
+N: These movies have an average rating of 77.8 (out of 100) among audiences and an average rating of 58.7 among critics.
+N: Shaw also noted that the ten highest-earning movies of 2021 have an average rating of 79.2 among audiences and an average rating of 68.7 among critics.
+G: summarize Shaw’s analysis of movie ratings
+A: Film ratings quantify the opinions of critics, and Lucas Shaw found that critics assigned an average rating of 58.7 to the highest-earning films of 2022.
+B: According to an article by Lucas Shaw, the highest-earning movies of 2021 earned an average audience rating of 79.2; the highest-earning movies of 2022 earned an average audience rating of 77.8.
+C: Online sources such as Rotten Tomatoes and IMDb publish audience and critic ratings for movies, and Lucas Shaw considered some of these ratings for a recent analysis of high-earning films.
+D: Analyzing film ratings for the highest-earning movies of 2021 and 2022, Lucas Shaw found that, in both years, critics assigned lower average ratings to these movies than audiences did.
+
+#105|The Judgment and The Trial|medium|63|34|20|58|A
+N: In Franz Kafka’s 1913 short story “The Judgment,” a young clerk named Georg Bendemann and his elderly father have a heated argument.
+N: Some literary critics claim that the argument is mostly nonsensical.
+N: The story was published in Kafka’s lifetime.
+N: In Kafka’s unfinished novel The Trial, a bank clerk named Josef K. is arrested and prosecuted.
+N: The reasons for Josef K.’s arrest and trial are never specified.
+N: The novel was published after Kafka’s death by Kafka’s friend and executor Max Brod.
+G: explain a specific similarity between two texts
+A: Kafka’s short story “The Judgment” places a young man in irrational circumstances, as does his unfinished novel The Trial.
+B: The short story “The Judgment” appeared during Kafka’s lifetime, unlike The Trial, which was published posthumously.
+C: The Trial depicts a mysterious legal case; for its part, Kafka’s earlier short story “The Judgment” depicts a domestic dispute.
+D: Kafka’s writings “The Judgment” and The Trial focus, respectively, on the conflicts within a family and secretive dealings of a legal system.
+
+#106|Playing cards|easy|95|19|12|33|A
+N: A modern deck of standard playing cards consists of 52 cards.
+N: These cards are divided into four categories known as "suits."
+N: The 52-card, four-suit organization first appeared in France in the 1400s.
+N: The "suits" were adapted from a German convention for labeling playing cards.
+G: note a similarity between a modern deck of playing cards and a deck of playing cards from 1400s France
+A: Like a modern deck of standard playing cards, the decks of playing cards that appeared in France in the 1400s consisted of 52 cards.
+B: There are 52 cards in a standard deck of modern playing cards.
+C: The playing cards that appeared in France in the 1400s adapted a convention of German playing cards.
+D: The "suits" that appear on modern playing cards first appeared in Germany.
+
+#107|The Universal Declaration of Human Rights|hard|59|51|31|1:23|B
+N: The Universal Declaration of Human Rights provides an overview of the private, political, and civil rights that modern nations should respect.
+N: It was adopted by the United Nations General Assembly on December 10, 1948.
+N: Eleanor Roosevelt, a former First Lady of the United States, was one important proponent of the Declaration.
+N: Roosevelt was a UN delegate and a respected humanitarian figure.
+N: Other important proponents of the Declaration were Lebanese diplomat Charles Habib Malik and Canadian UN official John Humphrey.
+G: make and support a generalization about the national backgrounds of the Universal Declaration of Human Rights’ proponents
+A: Eleanor Roosevelt, Charles Habib Malik, and John Humphrey were some of the proponents of the Universal Declaration of Human Rights.
+B: Advocates of the Universal Declaration of Human Rights hailed from different countries: Eleanor Roosevelt was from the US, while John Humphrey was from Canada.
+C: On December 10, 1948, the United Nations General Assembly adopted the Universal Declaration of Human Rights.
+D: The Universal Declaration of Human Rights was promoted by UN delegate Eleanor Roosevelt, who had once held a different position: First Lady of the United States.
+
+#108|Poe and Emerson|medium|92|28|17|48|C
+N: Edgar Allan Poe (1809–1849) wrote short stories, poems, and essays on aesthetics and metaphysics.
+N: His 1848 philosophical text "Eureka: A Poem in Prose" attempts to explain humanity's connection to larger forces operating in the universe.
+N: Ralph Waldo Emerson (1803–1882) wrote essays, lectures, and poems on morality issues and on humanity's relationship to nature.
+N: His 1836 essay "Nature" emphasizes humanity's connection to the universe by comparing a person to a "transparent eyeball" that both absorbs what it encounters.
+G: note a broad similarity between Poe's writings and Emerson's
+A: To explain humanity's place in the universe, Poe borrowed Emerson's image of the "transparent eyeball."
+B: Emerson wrote poems about nature, as well as about moral and philosophical issues.
+C: Like Emerson, Poe wrote about how humans connect to the universe as a whole.
+D: Emerson's essay "Nature" appeared in 1836; for its part, Poe's philosophical tract "Eureka" appeared in 1848.
+
+#109|American Passport|medium|88|28|15|49|B
+N: Seattle-based filmmaker Reed Paget released American Passport, an autobiographical documentary, in 1999.
+N: Paget’s original intention was to record his travels to the Seven Wonders of the World.
+N: While traveling through China, Paget was present at the Tiananmen Square protests.
+N: Paget’s film includes financial information to demonstrate the filmmaker’s minimal “shoestring budget” for travel.
+N: Members of Paget’s family, particularly his mother and his grandfather, appear in the film footage and sometimes voice opinions that conflict with Paget’s own.
+G: emphasize the original aim of Paget’s film
+A: American Passport combines records of Reed Paget’s travels with footage of his relatives.
+B: Though American Passport addresses the Tiananmen Square protests, Reed Paget initially set out to document his travels to the Seven Wonders of the World.
+C: Some of the footage in American Passport calls attention to the “shoestring budget” for Reed Paget’s journey.
+D: Reed Paget traveled to China and witnessed the Tiananmen Square protests, yet American Passport also emphasizes Paget’s tense relationship with his grandfather.
+
+#110|Cobalt and iron|hard|72|40|27|58|C
+N: Cobalt is a metal element that is useful in a variety of technological applications.
+N: It is one of three elements in the grouping known as the “iron triad.”
+N: The other two elements in the triad are iron and nickel.
+N: Cobalt cannot be found in its pure form in nature and is instead found in various nickel-based compounds
+N: Cobalt can be used to create magnets, including those used in electronic devices that record sound.
+N: Iron is more commonly used to create magnets.
+G: emphasize the similarities between cobalt and iron
+A: Cobalt and nickel are two elements grouped together in the “iron triad,” and cobalt is particularly useful in creating technologies for electronic recording devices.
+B: Like nickel, cobalt is an “iron triad” element; in fact, cobalt is mostly found in nature in various compounds that also contain nickel.
+C: Magnets can be created from either cobalt or iron, two elements that, along with nickel, form the “iron triad” grouping.
+D: Useful in the production of electronic recording devices, cobalt is seldom found in nature; iron, however, is a common component of magnets.
+
+#111|Puppeteers of America|medium|86|27|16|48|B
+N: Puppeteers of America was founded in 1937.
+N: It is a nonprofit organization that brings together puppeteers and audiences who enjoy puppetry-based live entertainment.
+N: Puppeteers of America also promotes World Puppetry Day, which takes place every year on March 21.
+N: World Puppetry Day was created by Javad Zolfaghari, an Iranian puppeteer.
+N: The first World Puppetry Day was celebrated in 2003.
+G: provide a summary of the activities of Puppeteers of America
+A: Puppeteers of America was founded in 1937, but World Puppetry Day was first celebrated in 2003.
+B: Since its founding, Puppeteers of America has brought together puppeteers and puppetry enthusiasts, promoting opportunities such as World Puppetry Day.
+C: Created by Iranian puppeteer Javad Zolfaghari, World Puppetry Day was celebrated for the first time in 2003 and is now promoted by the organization Puppeteers of America.
+D: Puppeteers of America promotes World Puppetry Day, which occurs annually on March 21.
+
+#112|Bryophytes|medium|37|36|19|1:03|C
+N: Bryophytes—which include mosses, hornworts, and liverworts—first emerged 551 million to 470 million years ago.
+N: Fossil evidence indicates that these plants evolved from aquatic algae and adapted to grow on land.
+N: Bryophytes lack many of the systems and structures associated with other plant groupings.
+N: Other plants have root systems to absorb nutrients and vascular systems to transport water to sustain their stems and leaves.
+N: Lacking vascular systems, bryophytes grow small stems and do not grow true leaves.
+G: make and support a generalization about bryophytes
+A: Fossil evidence indicates that bryophytes evolved from aquatic algae, and today's bryophytes include mosses and hornworts.
+B: Bryophytes emerged more than 400 million years ago but still do not exhibit features such as vascular systems.
+C: Many elements of other plants are absent from bryophytes, which lack root systems and vascular systems.
+D: The stems of the land plants known as bryophytes tend to be small.
+
+#113|Hurston and Kleinberg|medium|28|35|18|1:03|D
+N: African American fiction writer, anthropologist, and social critic Zora Neale Hurston (1891-1960) is best known today for the 1937 novel Their Eyes Were Watching God.
+N: The climax of the novel depicts a hurricane that sets off catastrophic flooding in the Florida Everglades.
+N: The hurricane and flood scenes are based on real events that took place in 1928.
+N: In that year, the Okeechobee Hurricane swept through southern Florida.
+N: The effects of the hurricane are documented in Eliot Kleinberg's 2018 nonfiction book Black Cloud: The Deadly Hurricane of 1928.
+G: compare Hurston's novel to Kleinberg's book
+A: Hurston's most famous novel is Their Eyes Were Watching God, while Kleinberg wrote the book Black Cloud: The Deadly Hurricane of 1928.
+B: Hurston's Their Eyes Were Watching God portrays events connected to the Okeechobee Hurricane; for its part, Kleinberg's book addresses a similar hurricane that took place in 1937.
+C: The Florida Everglades experienced a catastrophic hurricane in 1928, as documented in Black Cloud: The Deadly Hurricane of 1928.
+D: Like Black Cloud, Their Eyes Were Watching God addresses a hurricane that impacted Florida in 1928.
+
+#114|Louise Nevelson|hard|53|50|29|1:20|C
+N: American sculptor Louise Nevelson (1899-1988) is known for her abstract wooden sculptures.
+N: Several of her best-known sculptures resemble large cabinets filled with geometric forms.
+N: Nevelson’s Cascade VII (1979) is a freestanding wooden sculpture that stretches eight feet wide.
+N: It is painted black and resembles a large cabinet.
+N: Nevelson’s Dawn’s Staff (1969 and 1975) is a wall-mounted wooden sculpture that is almost nine feet tall.
+N: It is painted white and resembles a group of poles or branches set side by side.
+G: make and support a generalization about Nevelson’s sculptures
+A: One abstract work of art by Louise Nevelson is Cascade VII, a freestanding sculpture that is made of wood and that is nearly eight feet wide; Dawn’s Staff, another sculpture by Nevelson, is roughly nine feet tall.
+B: The best-known sculptures by Louise Nevelson call to mind large wooden cabinets and are painted black.
+C: Not all of Nevelson’s works are similar to her best-known sculptures, several of which resemble large cabinets: Dawn’s Staff is painted white and resembles a group of poles.
+D: The sculpture Cascade VII resembles a massive black cabinet and is very different from Dawn’s Staff, a white sculpture that is mounted on a wall.
+
+#115|Presidential debates|medium|63|38|22|1:07|A
+N: The first televised US presidential debates took place in 1960.
+N: These debates featured that year’s two leading candidates, Democrat John F. Kennedy and Republican Richard Nixon.
+N: In the Nixon-Kennedy debates, the two candidates fielded questions posed by a panel of journalists.
+N: Presidential debates eventually abandoned this format in favor of two other formats that became popular in the 1990s.
+N: In a single-moderator format, one journalist supervises the debate and poses questions for the candidates.
+N: In a town hall format, audience members themselves ask the candidates different questions.
+G: note a similarity between the Nixon-Kennedy debates and more recent debates in a different format
+A: Town hall debates resemble the Nixon-Kennedy debates in that multiple people ask the candidates questions in each debate format.
+B: For the Nixon-Kennedy debate, questions were posed by journalists; in one contemporary format, a single moderator asks questions.
+C: The two leading candidates in the 1960 presidential election participated in televised debates that involved panels of journalists.
+D: The format of the 1960 Nixon-Kennedy debates eventually gave way to two new debate formats: the single-moderator format and the town hall format.
+
+#116|Aerosols on Titan|medium|68|36|19|1:03|?
+N: Chao He and Mark A. Smith investigated the properties of aerosols—which consist of small liquid or gas particles that have become airborne—on Saturn's moon Titan.
+N: Titan has an atmosphere that consists mostly of nitrogen.
+N: Bombardment from ultraviolet radiation can lead nitrogen, oxygen, and carbon to form the complex molecules that make up some aerosols.
+N: For their study, He and Smith investigated tholins—carbon-based aerosols analogous to those found on Titan—under laboratory conditions.
+G: make and support a generalization about He and Smith's study
+A: The atmosphere of Saturn's moon Titan contains several aerosols, including carbon-based aerosols called tholins.
+B: He and Smith's study examined tholins under laboratory conditions: the scientists investigated carbon-based aerosols analogous to those found on Titan.
+C: The atmosphere of Titan is composed of complex molecules made of nitrogen, oxygen, and carbon.
+D: He and Smith have investigated the presence of aerosols in the atmosphere of Saturn's moon Titan.
+
+#117|Working and long-term memory|medium|91|23|14|39|C
+N: Cognitive Load Theory (CLT) is an idea popularized by psychologist John Sweller.
+N: This theory posits that the mind depends on “working memory” to learn new tasks.
+N: Working memory involves the effort or attention needed to absorb and store a new body of information.
+N: According to psychologist Christian Jarrett, working memory is different from “long-term memory.”
+N: Long-term memory involves the use of facts that can be recalled almost effortlessly in order to complete tasks.
+G: contrast how two forms of memory function
+A: Cognitive Load Theory, as explained by John Sweller, deals largely with the operations of “working memory,” which is involved in assimilating new facts or ideas.
+B: Working memory is not the only type of memory that humans use, as psychologist Christian Jarrett has noted.
+C: While long-term memory operates with little apparent effort, working memory requires conscious effort for the absorption of new facts.
+D: John Sweller has explained the operations of “working memory,” but another psychologist, Christian Jarrett, has accounted for how long-term memory operates.
+
+#118|The sunk cost fallacy|medium|81|28|15|54|B
+N: A sunk cost is a cost that has already been incurred and cannot be reversed.
+N: Sunk costs can involve time, money, and lost opportunities.
+N: The sunk cost fallacy is the notion that an approach that has already incurred sunk costs should be adhered to further, despite the high likelihood of an undesirable outcome.
+N: Continuing to hold a money-losing investment in a company that is likely to fail is one example of this fallacy.
+N: Continuing to study a topic that is neither interesting nor practical is another example of this fallacy.
+G: define the sunk cost fallacy and present an example of this phenomenon
+A: The sunk cost fallacy involves the continued pursuit of an inadvisable course of action, often following the already-incurred losses known as “sunk costs.”
+B: In the sunk cost fallacy, the fact that costs have been incurred leads to the continuation of an inadvisable course of action, such as continued investment in a money-losing business.
+C: Losses of time, money, and opportunity are a few of the possible sunk costs that can accompany the sunk cost fallacy.
+D: Continuing to study a topic that is devoid of interest or likely benefit is one example of the sunk cost fallacy; continuing to invest in a money-losing business is yet another example.
+
+#119|Chipmunks in North Carolina|hard|41|57|36|1:24|A
+N: Chipmunks are found throughout the US in several states east of the Mississippi River.
+N: These small burrowing rodents mostly live to the west of the Piedmont in North Carolina.
+N: The Piedmont is a plateau in the middle of North Carolina.
+N: Chipmunks were found to the east of the Piedmont in 2024.
+N: The North Carolina Wildlife Resource Commission asked North Carolina residents to photograph any chipmunks discovered in this expanded range.
+G: emphasize how the geographic range of chipmunks has shifted by noting specific regions of North Carolina
+A: Typically found to the west of North Carolina’s Piedmont, chipmunks were found to the east of this plateau in 2024.
+B: In 2024, chipmunks expanded their range in North Carolina when some of these animals moved from the Piedmont to an area west of this plateau.
+C: The North Carolina Wildlife Resource Commission has requested photographic footage of chipmunks, which can be found near North Carolina’s Piedmont region.
+D: Found east of the Mississippi River, chipmunks can also be found in a few different areas of North Carolina.
+
+#120|Peacock spiders|hard|76|49|27|1:21|C
+N: There are roughly 100 known species of peacock spider, and all but one are native to Australia.
+N: In each species, the male peacock spider has a colorful appendage known as an opisthosomal flap on its abdomen.
+N: This flap resembles a peacock’s tail and is displayed as part of a mating dance.
+N: The opisthosomal flap of the M. unicup species is teal, orange, brown, and lavender.
+N: The opisthosomal flap of the M. avibus species is teal, red, and black.
+N: The opisthosomal flap of the M. amabilis species is teal, red, black, orange, and purple.
+G: describe a specific similarity in color between two peacock spider species
+A: Male peacock spiders can exhibit as many as five distinct colors, though M. avibus exhibits three.
+B: M. unicup has lavender markings on its body; M. avibus, for its part, has distinctive black markings.
+C: Both M. amabilis and M. unicup have orange markings on their opisthosomal flaps.
+D: M. avibus has teal markings; among the colors displayed by M. amabilis are orange and purple.
+
+#121|The European Parliament|medium|80|35|22|56|C
+N: The European Union (EU) is an international organization that consists of 27 European countries.
+N: It aims to foster democratic values, economic cooperation, and the relatively easy movement of goods and people from one member country to another.
+N: The European Parliament is a 700-member legislative body that is directly connected to the European Union.
+N: A country’s population determines its number of representatives in the European Parliament.
+N: European Parliament representatives are elected to serve five-year terms.
+G: explain the structure of the European Parliament to an audience familiar with the European Union
+A: Each member of the European Parliament is from a country in the European Union, an international organization that fosters both cooperation and democratic values among its 27 member countries.
+B: Consisting of 27 countries in Europe, the European Union relies on a legislative body known as the European Parliament.
+C: The European Parliament is made up of 700 representatives from the countries in the European Union, and each country’s population determines its number of representatives.
+D: The European Union, which promotes the free movement of goods and people, relies on the 700-member European Parliament.
+
+#122|Poems about Ma Rainey|medium|83|31|18|53|C
+N: Musician Gertrude Pridgett was popularly known as “Ma Rainey.”
+N: She was acclaimed in her lifetime as “Mother of the Blues.”
+N: Langston Hughes’s 1923 poem “The Weary Blues” alludes to Pridgett’s music.
+N: It depicts a first-person narrator reacting to the tone and style of the blues.
+N: Sterling Brown’s 1932 poem “Ma Rainey” addresses Pridgett’s legacy.
+N: It depicts the excitement surrounding one of Pridget’s performances.
+G: introduce the two poems to an audience already familiar with Pridgett
+A: Nicknamed “Ma Rainey” and known as “Mother of the Blues,” musician Gertrude Pridgett inspired works of poetry.
+B: “Ma Rainey,” a poem by Sterling Brown and one of several creative responses to this performer, derives its title from the stage name of blues musician Gertrude Pridgett.
+C: Poems composed nine years apart, Langston Hughes’s “The Weary Blues” and Sterling Brown’s “Ma Rainey” consider Pridgett’s musical status.
+D: Rather than broadly emphasizing the blues as a genre, “Ma Rainey” centers on the enthusiastic public response to Ma Rainey herself.
+
+#123|Two Treaties of Paris|hard|51|1:01|35|1:39|B
+N: Multiple treaties that have shaped the role of the US in international affairs have been associated with Paris, the capital of France.
+N: The 1783 Treaty of Paris was facilitated by French diplomats.
+N: This treaty secured the independence of the US from Britain and expanded the borders of the early US northward, southward, and westward.
+N: The 1898 Treaty of Paris was facilitated by France's Ministry of Foreign Affairs.
+N: This treaty was instrumental in ending the Spanish-American War and resulted in the loss of Spanish Territory (Cuba), as well as the expansion of US influence into Guam, Puerto Rico, and the Philippines.
+G: discuss the role of each Treaty of Paris in US territorial expansion
+A: Much like the 1783 Treaty of Paris, the 1898 treaty of the same name expanded the borders of the US while incorporating some overseas territories, namely Guam, the Philippines, and Puerto Rico in the latter treaty.
+B: Each Treaty of Paris brought new areas under the purview of the US: lands to the north, south, and west of the country in 1783, then territories including Guam and the Philippines in 1898.
+C: While the 1783 Treaty of Paris expanded the borders of the US to encompass new areas, the 1898 Treaty of Paris gave the US full control of former Spanish territories such as Cuba and Puerto Rico.
+D: Both the 1783 Treaty of and the 1898 Treaty of Paris were negotiated in France's capital, and each treaty led to changes in the status of the United States as a result of overseas expansion.
+
+#124|Louis XIV's sayings|hard|83|34|21|52|C
+N: Louis XIV (1638-1715) ruled as the King of France for almost 73 years.
+N: He is famous today both for centralizing political power and for a few short and memorable sayings.
+N: One of these sayings is “L’etat, c’est moi.”
+N: This saying translates in English to “I am the state” and is seen as an embodiment of Louis XIV’s approach to political power.
+N: Another of these sayings is “We shall see.”
+N: Louis XIV used this saying to maintain an aura of mystery when dealing with requests and negotiations.
+G: describe the purpose of one of Louis XIV’s sayings
+A: Two of Louis XIV’s famous sayings, “L’etat, c’est moi” and “We shall see,” are notable because they are at once short and memorable.
+B: The King of France for almost 73 years, Louis XIV is now linked to short and memorable sayings, one of which is “L’etat, c’est moi,” or “I am the state.”
+C: By frequently saying “We shall see,” Louis XIV handled negotiations and requests by maintaining an aura of mystery.
+D: Known for his short sayings, Louis XIV maintained an air of mystery during negotiations and nonetheless centralized political power in France.
+
+#125|Bob Ross|hard|64|41|23|1:07|C
+N: Bob Ross hosted the television show The Joy of Painting from 1974 to 1982.
+N: Ross encouraged his viewers to paint purely from imagination.
+N: During each short episode, Ross created a complete landscape using oil paints.
+N: Ross’s own paintings of pine trees, mountains, and snowy terrain recall the landscape of Alaska.
+N: Ross was stationed in Alaska while serving in the Air Force in the 1960s.
+G: emphasize an unusual aspect of Ross’s approach to painting
+A: Having spent part of the 1960s in the Air Force, Bob Ross later turned his attention to landscape painting.
+B: Ross, in The Joy of Painting, demonstrated that a fully-formed work of art could be completed in a short timeframe.
+C: Ross’s own paintings evoked landscapes from Alaska, despite Ross’s emphasis on pure imagination.
+D: Ross created individual paintings while discussing the importance of imagination in episodes of The Joy of Painting.
+
+#126|Synthetic audiences|medium|85|30|18|53|D
+N: Instead of using artificial intelligence (AI) programs to generate content, some marketing and advertising agencies deploy AI to test the appeal of human-generated content.
+N: One tool for testing advertising or marketing campaigns in this manner is the "synthetic audience."
+N: Synthetic audiences are AI programs and avatars that have been trained on reactions by actual audiences for past marketing campaigns.
+N: A synthetic audience can take the form of several discrete AI "individuals" with unique personalities and feedback, though some synthetic audiences aggregate likely responses instead.
+G: explain the purpose of a synthetic audience
+A: Marketers resort to synthetic audiences of different sorts: some provide aggregated feedback, while others bring together individual AI avatars.
+B: Although the content of marketing and advertising campaigns is still generated by humans, AI programs provide companies with a tool known as a "synthetic audience."
+C: In training a synthetic audience, reactions from actual human audiences are processed by an AI program.
+D: A synthetic audience allows an agency to test a marketing or advertising campaign for feedback using an AI program.
+
+#127|Baudelaire and photography|medium|60|39|21|1:08|C
+N: French poet and critic Charles Baudelaire (1821-1867) argued that photography should be mostly considered an industry or a technology, not a form of artistic expression.
+N: French photographer Félix Nadar (1820-1910) argued that photography should be valued as a form of intense artistic expression, even as photography represented an exciting new technology.
+N: Nadar took portrait photographs of major French celebrities, artists, and writers at his Paris studio.
+N: One such writer was Baudelaire, who sat for multiple portraits between 1855 and 1862.
+G: disprove the idea that Baudelaire was completely hostile to photography
+A: Both Nadar and Baudelaire believed that photography was a significant form of technology; for his part, Nadar took photographs of French celebrities.
+B: Nadar adhered to the idea that photography should be taken seriously as a form of art, an opinion that was not necessarily shared by poet Charles Baudelaire.
+C: Rather than shunning photography, Baudelaire sat for several portraits taken by Nadar, a major proponent of photography as art.
+D: Baudelaire regarded photography as a form of industry at a time when photographer Félix Nadar was taking portraits of major artists.
+
+#128|Product recalls|hard|84|41|25|1:07|A
+N: In a product recall, a company must remove faulty products from the market even if those products have already been purchased.
+N: Automaker Ford recalled over 6 million vehicles with defective tires in the early 2000s.
+N: Appliance maker Keurig recalled nearly 7 million coffee machines in 2014 after learning that the devices had burned consumers.
+N: Recalls result in harm to a company’s reputation, along with the financial liability of replacing or refunding flawed products.
+G: emphasize the problems that a product recall caused for a specific company
+A: In the early 2000s, Ford’s recall of over 6 million vehicles hurt the company’s image and incurred replacement and repair costs.
+B: Major companies, including Ford and Keurig, have been forced to recall defective products in the recent past.
+C: Keurig’s 2014 recall of approximately 7 million coffee machines is one among several widely-publicized recalls from the past few decades.
+D: Recalls can be directly connected to flawed or unsafe products, as was the case with roughly 7 million of Keurig’s coffee machines.
+
+#129|Pax|medium|55|42|24|1:08|D
+N: While researching her illustrated novel Pax, Sarah Pennypacker investigated the communication systems that foxes use in the wild
+N: Foxes signal emotion and call attention to changes in their surroundings using vocal signals such as yaps and barks.
+N: Foxes also use body language to communicate emotion.
+N: Pennypacker’s novel combines descriptions of fox gestures and noises with italicized sentences attributed to her fox characters.
+N: These sentences function like dialogue and give further clarity to the emotions of the characters.
+G: indicate that Pennypacker’s depiction of foxes is realistic
+A: Pennypacker’s research for Pax involved two areas of fox communication: vocal signals and body language.
+B: The fox characters in Pax communicate through italicized statements somewhat similar to dialogue.
+C: In the wild, foxes such as those studied by Pennypacker communicate emotion through vocal signals.
+D: The foxes in Pax employ some of the same bark and yap signals used by foxes in the wild.
+
+#130|Olfactory cilia|medium|70|35|20|1:00|C
+N: Cilia are cell structures that resemble hairs or threads.
+N: In humans and other mammals, olfactory cilia account for the sense of smell.
+N: These cilia can be found in the nasal cavity.
+N: The loss of the sense of smell can result from a genetic precondition.
+N: Researchers from the University of Michigan have used a targeted gene therapy to restore the sense of smell in mice.
+N: According to the researchers, a comparable therapy could be used to modify the olfactory cilia of humans.
+G: explain the gene therapy study and its outcomes
+A: Similar to hairs or threads in appearance, the olfactory cilia have been studied by a research team from the University of Michigan.
+B: Like the olfactory cilia of humans, the olfactory cilia of mice are essential to the sense of smell.
+C: Researchers investigating the olfactory cilia have arrived at a treatment method that could restore the sense of smell in human subjects.
+D: A genetic precondition can impair the sense of smell in mammals; naturally, researchers interested in the olfactory cilia have gravitated to gene therapy.
+
+#131|US air travel|easy|93|14|8|27|A
+N: In 1960, roughly 10 percent of all residents of the US had taken a flight on a commercial airplane.
+N: Commercial airlines grew considerably in the US between 1960 and 1980.
+N: 1970: approximately 50 percent of US residents had taken commercial flights within their lifetime.
+N: 1980: approximately 63 percent of US residents had ever taken commercial flights.
+G: illustrate a change in the use of US airlines between 1960 and 1980
+A: From 1960 to 1980, the percentage of US residents who had taken a commercial flight increased from 10 percent to 63 percent.
+B: By 1970, 50 percent of US residents had taken a commercial flight.
+C: Starting in 1960, commercial airlines experienced considerable growth.
+D: After 1980, the percentage of US residents who had taken a commercial flight increased by 63 percent.
+
+#132|HOPS-315|medium|64|32|16|59|C
+N: A team of astronomers led by Melissa McLure directly observed the formation of young planets in a distant solar system.
+N: The star at the center of this formation is Hops-315, which is approximately 100,000 to 200,000 years old.
+N: Astronomers classify Hops-315 as a yellow dwarf, a type of very young star.
+N: McLure and colleagues used devices at Chile's European Southern Observatory as well as the James Webb Space Telescope to observe the star system.
+N: These images indicate that, at present, superheated minerals in a disk of dust-like material surrounding Hops-315 are condensing to form planets.
+G: describe the images gathered by McLure and colleagues
+A: Superheated minerals can cohere to form planets, as McLure and her colleagues discovered using the James Webb Space Telescope.
+B: Hops-315 can be found at the center of a distant solar system, and this star is at least 100,000 years old.
+C: Direct observations reveal planets forming from a disk of dust centered on a yellow dwarf star known as Hops-315.
+D: McLure and other members of her team of astronomers used devices at Chile's European Southern Observatory to observe the solar system centered on Hops-315.
+
+#133|Bandolier bags|medium|38|37|19|1:05|A
+N: Various Native American groups located in North America—including the Lenape in the Chesapeake region and the Ojibwe in the Great Lakes region—made bandolier bags.
+N: A bandolier bag consists of a single large pouch attached to a wide sash, and the sash is worn across the body and over a shoulder.
+N: Men wore bandolier bags (for both practical and ceremonial purposes), while women constructed and decorated the bags.
+N: Bags were originally decorated with natural materials such as porcupine quills, but manufactured decorations such as glass beads eventually became popular.
+G: make and support a generalization about bandolier bags
+A: The materials used for decorating bandolier bags changed, as natural components such as porcupine quills gave way to manufactured elements such as glass beads.
+B: A bandolier bag is worn across the body, and women were responsible for constructing these bags.
+C: Men and women played different roles in the use of Native American bandolier bags: for the most part, women constructed the bags, yet both men and women wore the bags during ceremonies.
+D: Both the Lenape people and the Ojibwe people created bandolier bags.
+
+#134|Sherp vehicles|hard|63|46|26|1:11|B
+N: Amphibious vehicles can operate both on land and on the water.
+N: Some amphibious vehicles have car-sized wheels for movement on land and boat-like bodies for movement over water.
+N: Sherp is a company that produces vehicles with small compartment-like bodies and large tractor-sized wheels.
+N: Sherp’s vehicles have been advertised both as amphibious vehicles and as all-terrain vehicles.
+N: Many Sherp vehicles can navigate boggy and swampy terrain.
+G: explain the physical differences between Sherp’s vehicles and other amphibious vehicles
+A: Sherp produces amphibious vehicles that have small compartment-like bodies and large tractor-sized wheels, but some other amphibious vehicles are designed to move on both land and water.
+B: Departing from the boat-like bodies and car-sized wheels of amphibious vehicles, Sherp’s vehicles have compartment-like bodies and tractor-sized wheels.
+C: Like other amphibious vehicles, the vehicles that Sherp produces can operate on land and on water, and Sherp’s vehicles can also handle boggy terrain.
+D: While vehicles with car-sized wheels and boat-like bodies are classified as amphibious vehicles, Sherp’s vehicles have been classified as all-terrain vehicles.
+
+#135|Sous vide cooking|easy|89|21|13|36|D
+N: "Sous vide" cooking first appeared in the 1970s.
+N: The French term "sous vide" can be roughly translated to "under a vacuum."
+N: In sous vide cooking, meats or other foods are vacuum-sealed in a plastic bag.
+N: The bag is then placed in a heated water bath.
+N: Over time, the heated water cooks the food.
+G: specify how food is cooked in the sous vide method
+A: Sous vide cooking can be traced to the 1970s
+B: "Sous vide" is a French phrase translated as "under a vacuum," and a vacuum-sealed bag is indeed one component of sous vide cooking.
+C: Meats and other foods can be cooked using the sous vide method.
+D: Food is placed in a vacuum-sealed plastic bag and then cooked in heated water in sous vide cooking.
+
+#136|The Waseda sports-viewing study|hard|64|42|24|1:06|A
+N: Researchers at Waseda University in Japan investigated how viewing sports events can result in psychological benefits.
+N: The research team employed three methods for separate stages of the project.
+N: In the first stage, the researchers examined self-reported information on wellness and sports viewing for 20,000 people.
+N: In the second stage, the researchers performed an online survey of 200 people.
+N: In the third stage, the researchers mapped the brain activity of 14 people, using MRI scans to assess how these experiment participants responded to televised sports events.
+N: All three stages suggest a correlation between sports viewing and psychological wellness.
+G: provide a summary of the methods used in the Waseda University study
+A: By assessing self-reported information, conducting an online survey, and observing the brain activity of multiple participants, Waseda University researchers evaluated the connection between sports viewing and psychological wellness.
+B: Waseda University researchers administered a survey to 20,000 people, analyzed self-reported data from 200 people, and employed MRI scans to chart the brain activity of 14 people.
+C: Researchers from Waseda University set out to examine a specific issue: the connection between sports viewing and wellness.
+D: At the start of their multi-stage project, the Waseda University researchers considered self-reported information from 20,000 people.
+
+#137|Bottle episodes|hard|54|47|27|1:17|C
+N: For a scripted television series, the term “bottle episode” refers to an episode that features the show’s central characters confined to a single location.
+N: The origin of the term “bottle episode” is disputed, but one possible source is Leslie Stevens, a producer on the show The Outer Limits.
+N: Stevens praised the efficiency of the bottle episode format as a means of saving time and money during his work on The Outer Limits in the 1960s.
+N: A bottle episode can intensify the drama of a series, giving audiences a closer look at favorite characters and showcasing the talents of the actors.
+G: explain why Stevens gravitated to bottle episodes
+A: The series The Outer Limits, which Stevens helped to produce, is widely associated with the origins of the term “bottle episode.”
+B: Generally, single-location bottle episodes appeal to audiences and executives alike, showcasing potent acting with clarity and efficiency.
+C: Stevens favored bottle episodes because the format saved time and money during his work on The Outer Limits.
+D: While Stevens is widely associated with the bottle episode phenomenon, it is possible that another television executive coined the term “bottle episode.”
+
+#138|Di Stefano on the social contract|medium|83|26|14|48|B
+N: Social contracts take the form of mutual agreements between individuals who enter into structured groups and communities.
+N: Feminist scholars have questioned the assumptions behind the construct of a social contract.
+N: Social contract theory became prominent in 1600s and 1700s Enlightenment Europe, where men held most positions of political power.
+N: Political scientist Christine Di Stefano argues that Enlightenment versions of the social contract reflect a male-centered worldview.
+N: Di Stefano's book Positions of Masculinity (1991) sets forward this critique.
+G: introduce Di Stefano's book to an audience familiar with the idea of a social contract
+A: One topic of Di Stefano's book is the idea of a social contract, which can be defined as an agreement between individuals who form a structured social group.
+B: In the 1991 book Positions of Masculinity, Christine Di Stefano critiques the apparently male-centered Enlightenment notion of a social contract.
+C: Social contracts remain open to criticism from feminist scholars, who see such contracts as male-centered.
+D: Social contract theory, which famously emerged in 1600s and 1700s Enlightenment Europe, has been analyzed by Christine Di Stefano.
+
+#139|Alma Reed|medium|66|23|10|50|C
+N: The Mexican Revolution took place between 1910 and 1920, leading to a new constitutional government and expanded political rights.
+N: Alma Reed was a Mexican journalist based in San Francisco.
+N: She advocated voting rights, particularly for women in Mexico.
+N: Juana Belén Gutiérrez was a Mexican journalist and essay writer.
+N: She advocated voting rights and encouraged political participation during the Revolution.
+G: explain Reed’s ideals in the context of the Mexican Revolution
+A: The goals of the Mexican Revolution aligned with the ambitions of female reformers, some of whom worked as writers.
+B: Alma Reed was invested in the political outcomes of the Revolution, even though she was based in California.
+C: Improved political representation for Mexicans, an issue central to Reed’s work, was one outcome of the Revolution.
+D: Like Reed, Juana Belén Gutiérrez promoted democratic values through journalism.
+
+#140|Katharine Graham|easy|62|29|16|50|A
+N: Katharine Graham of the Washington Post was the first female publisher of a major American newspaper.
+N: She also became the first female CEO of a Fortune 500 company in the United States.
+N: Katharine Graham’s father, Eugene Meyer, purchased the Washington Post at a bankruptcy auction in 1933.
+N: Graham’s husband, Philip Graham, took charge of the paper in 1946.
+N: Katharine Graham assumed the leadership of the paper from 1969 to 1979.
+N: She presided over the publication of The Washington Post during the Watergate Scandal, shaping the paper into an influential force in investigative journalism.
+G: make a generalization about the management of The Washington Post
+A: Katharine Graham and members of her immediate family played leading roles at The Washington Post.
+B: The Washington Post published significant coverage of the Watergate Scandal.
+C: In 1933, The Washington Post faced bankruptcy but was purchased by Katharine Graham’s father.
+D: Katharine Graham is notable for multiple breakthroughs, including becoming the first woman to head a Fortune 500 company.
+
+#141|Shark reproduction|hard|92|39|25|1:01|D
+N: A viviparous animal gives birth to live offspring that grow and develop in a mother’s body.
+N: The silvertip shark is known to be viviparous.
+N: An oviparous animal lays eggs in order to produce offspring which develop within and emerge from the eggs.
+N: The Indian swellshark is known to be oviparous.
+N: An ovoviviparous animal gives birth to offspring that develop in an egg sac contained inside or attached to the mother’s body.
+N: The nurse shark is known to be ovoviviparous.
+G: distinguish ovoviviparous reproduction from oviparous reproduction
+A: Viviparous animals, unlike ovoviviparous animals and oviparous animals, give birth to live offspring.
+B: While the Indian swellshark is an example of an oviparous animal, the nurse shark is an example of an ovoviviparous animal.
+C: The nurse shark is considered ovoviviparous because it gives birth to live young, but other sharks are known to be either oviparous or viviparous.
+D: An ovoviviparous animal develops offspring in an egg sac that may be found within a mother’s body, but an oviparous animal lays eggs that then hatch.
+
+#142|Goffin's cockatoos|medium|84|33|19|55|C
+N: Antonio J. Osuna-Mascaró, Sabine Tebbich, and colleagues studied the use of tools in Goffin's cockatoo, a bird species native to Indonesia.
+N: The team gave ten individual cockatoos a task (opening a box to access a cashew nut) that required two tools to complete.
+N: The tools (a stick and a flexible probe) were required to be used in sequence (the stick first, the probe second).
+N: Seven of the cockatoos figured out the proper way to use the tools.
+N: The team's results suggest that intelligent birds are capable of understanding tools as sets rather than as unrelated though useful items.
+G: describe the methodology of the study
+A: In an evaluation of tool usage among Goffin's cockatoos, Osuna-Mascaró, Tebbich, and colleagues arrived at results suggesting that these cockatoos understand tools as forming related sets.
+B: Each of the ten cockatoos in the study by Osuna-Mascaró, Tebbich, and colleagues used two flexible probes to open a box.
+C: Researchers presented ten Goffin's cockatoos with a box containing a cashew and gave them a stick and a flexible probe in order to monitor each cockatoo's tool usage in opening the box.
+D: The ten cockatoos were meant to use a set of tools in a specific sequence, and most of the cockatoos did so successfully.
+
+#143|Kahalalides|easy|71|24|14|43|C
+N: Biologists Samantha Mascuch and Julia Kobanek researched the role of Bryopsis algae in Pacific Ocean ecosystems.
+N: Toxin-producing bacteria occur in Bryopsis algae.
+N: The toxins are known as kahalalides.
+N: A sea slug species, Elysia rufescens, consumes Bryopsis algae.
+N: Bacteria in this sea slug's body also produce kahalalides, which the sea slug can use to defend against predators.
+G: identify the organism that produces kahalalides
+A: Samantha Mascuch and Julia Kobanek have studied organisms that produce kahalalides.
+B: Some of the toxins produced by organisms in Pacific ecosystems are known as kahalalides.
+C: Kahalalides are produced by bacteria found in Bryopsis algae.
+D: Elysia rufescens produces kahalalides in the absence of bacteria.
+
+#144|E-Groups|hard|87|32|21|51|A
+N: Gerardo Aldana has researched how architecture reflects cultural practices among the ancient Mayans.
+N: The Mayan civilization was located in Central America between roughly 250 and 1600 CE and flourished before 900 CE.
+N: Aldana has focused on structures called E-Groups, which resemble four-sided pyramids with flattened tops.
+N: Many of the known Central American E-Groups were constructed between 1000 BCE and 700 CE.
+N: Aldana has noted that Mayan E-Groups had religious significance as ceremonial sites and communal gathering places.
+G: indicate when E-Groups were constructed
+A: Construction of E-Groups lasted from roughly 1000 BCE to 700 CE, a time period that includes several centuries when Mayan civilization flourished.
+B: Mayan civilization flourished from 250 to 900 CE and mostly undertook E-Group construction between 900 and 1600 CE.
+C: The focus of research by Geraldo Aldana, E-Groups are pyramidal structures that were used for communal gatherings by the ancient Mayans, who lived in Central America between 250 and 1600 CE.
+D: E-Groups are pyramidal structures with flat top levels, and the Mayans constructed E-Groups in Central America, often importing religious and communal significance to these structures.
+
+#145|Richard Macksey's library|medium|74|42|24|1:11|C
+N: Professor Richard Macksey taught at Johns Hopkins University for over 50 years.
+N: He hosted literature and humanities seminars in his own house, once the site of the largest private library in Baltimore.
+N: His library was discussed in the New York Times article “A Library the Internet Can’t Get Enough Of”
+N: The article notes that a widely-circulated photograph of Macksey’s library is frequently misidentified.
+N: Some Internet users believe that the photograph shows a library in Europe.
+G: explain the contents of the New York Times story to an audience familiar with Macksey
+A: For more than half a century, Richard Macksey led humanities seminars at the large private library in his own house.
+B: “A Library the Internet Can’t Get Enough Of” appeared in the New York Times.
+C: In a feature story, the New York Times called attention to a commonly misattributed photograph of Macksey’s library.
+D: One image of Macksey’s library, which was located in Baltimore, is widely believed to be an image of a European library.
+
+#146|Ru|medium|60|26|13|52|C
+N: Kim Thúy published Ru, a book that combines autobiographical sketches and poetic reflections, in 2012.
+N: The word "ru" resembles both a French word meaning "stream" and a Vietnamese word meaning "lullaby."
+N: Thúy's family originated in Vietnam and immigrated to French Canada.
+N: Parts of Ru depict this journey and the difficulties that Thúy's family faced.
+N: Other parts of Ru reflect on Thúy's everyday life.
+N: Thúy has two sons, both of whom are mentioned in Ru.
+G: call attention to specific autobiographical elements of Ru
+A: Written by an author whose family immigrated to French Canada, Kim Thúy's Ru has both poetic and autobiographical elements.
+B: The word "ru," which gives Kim Thúy's book its title, recalls words from both French and Vietnamese.
+C: In Ru, Kim Thúy draws upon her family's movement from Vietnam to French Canada; she also discusses her two sons.
+D: Depending on which language a reader has in mind, the word "ru" can suggest either a stream or a lullaby.
+
+#147|The nine Muses|hard|78|48|30|1:18|A
+N: The nine Muses of classical mythology were patronesses of musical and literary activities.
+N: The eighth century B.C. poet Hesiod lists the names for nine different Muses in The Theogony, a work that maps out the ancient Greek system of gods and goddesses.
+N: Conventions for representing the nine Muses in sculpture emerged in the third and second centuries B.C.
+N: Scholar Maxine Collington, in the Manual of Mythology in Relation to Greek Art, notes that “the attributes of the several Muses were fixed almost inalterably” during this time.
+N: Collington has further observed that the different Muses normally held “musical instruments,” writing devices, and “other objects alluding to the arts and sciences.”
+G: introduce the role of the Muses while emphasizing their physical attributes
+A: Nine female figures who supervised the arts, the Muses of ancient Greece were often depicted holding specific instruments and tools for writing.
+B: Memorably depicted in sculpture, the Muses were discussed in Hesiod’s Theogony, a tract on the Greek deities.
+C: Although the Greek poet Hesiod described the Muses in the eighth century B.C., sculptural conventions for the Muses remained flexible for at least five hundred years afterwards.
+D: According to Collington, the Muses came to have “fixed” attributes that alluded “to the arts and sciences” from the third century B.C. onward.
+
+#148|The Code of Hammurabi|easy|95|18|11|33|D
+N: The Code of Hammurabi consists of 282 laws and policies.
+N: These laws were written and circulated on stone and clay tablets in Mesopotamia around 1800 BCE.
+N: A stone version of the Code of Hammurabi is currently on display in the Louvre Museum in Paris.
+N: Other tablets with written versions of the Code of Hammurabi are scattered throughout the areas that once comprised Mesopotamia.
+G: specify where and how the Code of Hammurabi was first circulated
+A: Some versions of the Code of Hammurabi were made of stone, while others were made of clay.
+B: Today, one version of the Code of Hammurabi exists in the Louvre Museum.
+C: The Code of Hammurabi consists of 282 different laws.
+D: Around 1800 BCE, stone tablets and clay tablets were used to spread the Code of Hammurabi throughout Mesopotamia.
+
+#149|Ender's Game and Ready Player One|medium|93|30|18|49|C
+N: Ender's Game is a 1985 science fiction novel by Orson Scott Card.
+N: The protagonist of this novel is a young boy named Ender Wiggin, who engages in videogame-like quests and battles that impact the fate of human civilization.
+N: Ready Player One is a 2011 dystopian adventure novel by Ernest Cline.
+N: The protagonist of this novel is a teenager named Wade Watts, who forms alliances and searches for valuable objects in a vast digital realm.
+N: Events that occur in this videogame-like realm, the OASIS, impact the fate of Wade and his friends in the real world.
+G: explain a similarity between Ender's Game and Ready Player One
+A: Ender's Game is about the fate of human civilization; Ready Player One is an adventure novel.
+B: Ready Player One was published in 2011, and Ender's Game, a novel that is in some ways comparable, was published in 1985.
+C: Events that occur in videogame-like realms influence the lives of characters outside such a realm in both Ender's Game and Ready Player One.
+D: Ender's Game is one novel that relies on the connection between videogame-like events and events that occur in the lives of its characters outside of digital worlds.
+
+#150|ISS researchers|medium|20|29|14|55|D
+N: The International Space Station (ISS) has been orbiting Earth since 1998 and has been used by onsite researchers since 2000.
+N: Reports of the activities of ISS researchers can be found online on the official site of the National Aeronautics and Space Administration (NASA).
+N: US astronaut Zena Cardman joined ISS Expedition 73 in 2025.
+N: Her work includes experiments and observations in fluid dynamics and cellular biology.
+N: A November 2025 article written by Mark A. Garcia and published on NASA's website describes Cardman's activities.
+G: make and support a generalization about ISS researchers
+A: Zena Cardman has participated in ISS Expedition 73.
+B: In 1998, the ISS was launched, though researchers only began working out of the space station two years later.
+C: The researchers who participate in ISS expeditions perform research in multiple fields: for instance, Zena Cardman and Mark A. Garcia researched both cellular biology and fluid dynamics.
+D: Articles published by NASA, such as a November 2025 article about Zena Cardman, publicize the research that takes place aboard the ISS.
+
+#151|Trance Dance|easy|83|27|17|43|C
+N: In the 1930s, anthropologists Margaret Meade and Gregory Bateson produced documentary film footage while performing research in Bali.
+N: Meade and Bateson’s footage is designed to reveal a variety of aspects of village life.
+N: The “Trance Dance” segment offers a view of Balinese musicians and the audience viewing a dance ritual.
+N: “A Balinese Family” reveals how children learn by participating in adult activities, including care for infants and daily prayers.
+G: describe the content of “Trance Dance” for an audience already familiar with Meade and Bateson’s research
+A: “Trance Dance” was recorded in the 1930s as part of an anthropological research project.
+B: While performing anthropological research, Meade and Bateson produced short films documenting village life in Bali.
+C: In “Trance Dance,” Meade and Bateson recorded a Balinese dance ritual, focusing on both musicians and audience members.
+D: Two of the short film segments that Meade and Bateson composed were “Trance Dance” and “A Balinese Family.”
+
+#152|The Mount Sinai icon|medium|86|37|21|1:04|B
+N: Medieval images communicate the status of individual people and figures using nuances of gaze and positioning.
+N: Less powerful figures such as saints and heroes gaze directly at a viewer and occupy side positions in an image.
+N: In a circa 550 CE icon from the Mount Sinai Monastery in Egypt, Saint Theodore and Saint George are depicted in this manner.
+N: More powerful figures such as angels gaze away from the viewer and are positioned towards the center of an image.
+N: In the Mount Sinai icon, two angels are depicted in this manner.
+G: describe a contrast present in the Mount Sinai icon
+A: Traceable to the Mount Sinai Monastery, one circa 550 CE icon features Saint Theodore, Saint George, and two angels among the individuals that it depicts.
+B: The two angels positioned at the center of the Mount Sinai icon look away from the viewer, while the saints towards the sides of the icon look directly at the viewer.
+C: Gaze and positioning are central to images such as the Mount Sinai icon, which depicts two angels that look away from the viewer.
+D: In the Mount Sinai icon, two saints look outward at the viewer, and two angels are situated towards the center of the icon itself.
+
+#153|Blade Runner|medium|72|37|22|1:01|B
+N: Director Ridley Scott’s 1982 film Blade Runner is considered a classic of science fiction cinema.
+N: It is a somewhat loose adaptation of Do Androids Dream of Electric Sheep, a 1968 novel by Philip K. Dick.
+N: Scott’s film was not commercially successful when it was released but later gained a devoted audience.
+N: A “Director’s Cut” appeared on video in 1992, removing the 1982 film’s happy ending to create a narrative more in line with the dark tone that Scott preferred.
+N: A “Final Cut” appeared in 2007, introducing further technical edits.
+G: explain the “Director’s Cut” to an audience unfamiliar with Blade Runner
+A: Blade Runner, a science fiction film directed by Ridley Scott, is a respected work but not a completely original composition: it is an adaptation of a novel by Philip K. Dick.
+B: In 1992, a new version of Ridley Scott’s science fiction classic Blade Runner appeared: this “Director’s Cut” adjusted some details of the decade-old film.
+C: The 1992 “Director’s Cut” of Blade Runner is different from the 2007 “Final Cut,” though both make alterations to the 1982 version of the film.
+D: Despite its lack of commercial success during its 1982 theatrical run, Blade Runner has a loyal fan base and was reissued in later, reedited versions.
+
+#154|Wattieza|medium|86|21|12|37|D
+N: Tree-like plants known as Wattieza emerged roughly 385 million years ago.
+N: Wattieza could grow up to 30 feet tall and to some extent resembled modern palm trees.
+N: A typical Wattieza plant had a straight, mostly branchless trunk with a fan-like arrangement of branches at the top.
+N: Wattieza did not reproduce using seeds, as many modern trees do.
+N: Somewhat like modern ferns do, Wattieza reproduced by releasing spores.
+G: contrast Wattieza plants and modern trees
+A: Wattieza plants resembled ferns, yet Wattieza were arguably much more similar to today's palm trees.
+B: Wattieza are unrelated to modern plants, but Wattieza do resemble palm trees to some extent.
+C: Approximately 385 years ago, plants known as Wattieza emerged; sometimes Wattieza plants reached heights of over 30 feet.
+D: Many modern trees reproduce using seeds, whereas Wattieza used spores for reproduction.
+
+#155|Bowerbirds|medium|70|34|21|59|D
+N: Bowerbirds are found primarily in New Guinea and Australia.
+N: The name of these small (11 inches at adulthood, beak-to-tail) birds alludes to the elaborate bowers that males construct to woo potential mates.
+N: These arched and decorated bowers are not nests, and females later build small circular nests after the courtship ritual is complete.
+N: Research by Joah Madden of the University of Sheffield suggests a correlation between bower complexity and brain size in bowerbirds.
+N: Bowerbirds have brains that are roughly 80% larger than the brains of similar species.
+N: Among Bowerbirds, higher bower complexity can correlate to a 10% increase in brain size.
+G: introduce Madden’s findings to an audience familiar with the traits of bowerbird nests and bowers
+A: Male bowerbirds create complex bowers as part of courtship ritual, and these ornamented bowers are not to be confused with the nests created by female bowerbirds.
+B: Known to create both traditional nests and their namesake bowers, bowerbirds are central to Madden’s recent study of brain size.
+C: One researcher, Joah Madden, has studied correlations between brain size and bower complexity among bowerbirds.
+D: Madden’s research has revealed that bowerbirds with larger brains tend to create more complex bowers.
+
+#156|Bees and time|medium|53|39|21|1:07|D
+N: Biologists have debated whether insects respond instinctively to timed stimuli or actually possess a sense of time.
+N: Elisabetta Versace and Alex Davidson of Queen Mary University of London monitored how bees responded to light cues of different durations while navigating a maze to find food.
+N: Some cues (short duration) were associated with sweet food and others (long duration) with bitter food.
+N: The bees preferred the sweet food and gravitated to the shorter cues even when no food was present.
+N: These findings suggest that bees may possess a concept of time.
+G: place Versace and Davidson's study within a broad context
+A: Versace and Davidson set out to see whether bees could use temporal cues to navigate a maze.
+B: Through an experiment that used light cues, Versace and Davidson determined that bees are capable of navigating a maze by responding to the shorter cues associated with a food source.
+C: Biologists such as Versace and Davidson have debated whether bees mostly respond to light cues based on instinct.
+D: Entering into a biological debate over whether insects possess a concept of time, findings by Versace and Davidson suggest that bees do, in fact, have such a concept.
+
+#157|Peugeot and Sunbeam|easy|85|28|17|45|A
+N: Peugeot is a French company that has been making cars since the late 1800s.
+N: The Peugeot Grand Prix racer appeared in 1912.
+N: A 1913 model of the Grand Prix achieved a high speed of 106.2 miles per hour.
+N: Sunbeam was a British car company from the early 1900s and is now defunct.
+N: The Sunbeam V12 model appeared in 1913.
+N: This car achieved a high speed of 108.88 miles per hour in October of that year.
+G: specify and compare the high speeds of the two cars
+A: The Peugeot Grand Prix and the Sunbeam V12 achieved similar top speeds between 105 and 110 miles per hour.
+B: In 1913, the Peugeot Grand Prix and the Sunbeam V12 attained notably high speeds.
+C: Peugeot and Sunbeam created high-speed cars in the 1910s, but only Peugeot is still operational.
+D: The Sunbeam V12 reached the astonishing speed of 108.88 miles per hour in October of 1913.
+
+#158|Motion sickness in astronauts|medium|90|27|16|48|C
+N: Astronauts who have just completed a mission can experience motion sickness upon reentering Earth's atmosphere.
+N: Aerospace researchers Taylor Lonner and Torin Clark surmised that visual cues indicating placement and movement could counteract motion sickness.
+N: The researchers placed three groups of participants in a motion simulator.
+N: One group received no visual clues, a second group limited visual cues, and a third group extensive cues.
+N: Two thirds of the participants in the first group stopped the experiment due to motion sickness.
+N: Small fractions of the second and third group (one fifth and one tenth, respectively) stopped due to motion sickness.
+G: describe the methods used in Lonner and Clark's study
+A: Lonner and Clark's experiment relates to the form of motion sickness experienced by some astronauts.
+B: The possibility of using visual cues to mitigate motion sickness interested aerospace researchers Taylor Lonner and Torin Clark.
+C: Lonner and Clark had three groups of participants experience motion simulations, providing some participants with no visual cues and some with visual cues of various sorts.
+D: The study by Lonner and Clark suggests that the absence of visual cues can cause most people to experience extreme motion sickness, while visual cues mitigate motion sickness.
+
+#159|The Brazilian treehopper|easy|80|18|10|33|B
+N: The Brazilian treehopper (Bocydium globulare) is a small flying insect that feeds on leaves.
+N: Brazilian treehoppers naturally grow four bulb-like appendages that appear on a given insect's back.
+N: These appendages are believed to be useful in deterring predators.
+G: describe a possible function of the Brazilian treehopper's appendages
+A: Brazilian treehoppers feed on leaves; these insects also grow bulb-like appendages.
+B: The bulbs grown by Brazilian treehoppers could ward off predators.
+C: A Brazilian treehopper will naturally grow four bulb-like appendages on its back.
+D: The Brazilian treehopper is capable of flight.
+
+#160|Amphibian decline|easy|79|29|16|50|B
+N: According to the United States Geological Survey (USGS), amphibian populations are in a state of worldwide decline.
+N: Statistics from the USGS indicate that amphibian populations in the United States decrease by 3.79 percent every year.
+N: Pesticide use may be responsible for some of the U.S. decline.
+N: Climate change may also be responsible for both U.S. and worldwide declines.
+G: connect the decline in U.S. amphibian populations to a possible cause
+A: Amphibian populations have been declining worldwide in the recent past.
+B: Declines in amphibian populations in the U.S. could be due to climate change.
+C: Factors such as climate change have been linked to amphibian population declines in different parts of the world.
+D: U.S. amphibian populations have been declining by 3.79 percent annually, according to the USGS.
+
+#161|The Srivijaya Empire|medium|70|30|17|54|B
+N: The Srivijaya Empire prospered between approximately 600 and 1200 CE.
+N: During this time, the Empire controlled important shipping routes in the region where the Indian Ocean meets the Pacific Ocean and the South China Sea.
+N: Srivijaya authority over the Strait of Malacca enabled the Empire to oversee and regulate trade involving Japan, China, and India.
+N: Some scholars classify the Srivijaya Empire as a "thalassocracy" (another word for an empire that "rules by the sea" or is mostly maritime) due to this dependency on sea-based commerce as the source of its power.
+G: illustrate why the Srivijaya Empire can be classified as a thalassocracy
+A: During the reign of the Srivijaya Empire (roughly 600 to 1200 CE), world powers such as India, Japan, and China engaged in maritime trade.
+B: The Srivijaya Empire's dominance of maritime commerce routes explains its status as a thalassocracy, or an empire that "rules by the sea."
+C: With its control of all of the major Indian Ocean trading networks, the Srivijaya Empire rose to power as a sea-based empire, or a "thalassocracy."
+D: The Strait of Malacca, a point of intersection for the Pacific Ocean and the South China Sea, was located near the Srivijaya Empire.
+
+#162|Upper and Lower Egypt|easy|74|21|13|37|D
+N: Before 3000 BCE, ancient Egypt was divided into two major regions.
+N: Upper Egypt was located to the south, where the Nile River begins its course.
+N: Rulers of Upper Egypt wore a white bulb-shaped crown called the hedjet.
+N: Lower Egypt was located to the north, where the Nile River empties into the Mediterranean Sea.
+N: Rulers of Lower Egypt wore a wedge-shaped crown called the deshret.
+G: explain where Upper Egypt and Lower Egypt were located
+A: Upper Egypt is associated with a white crown, while Lower Egypt is associated with a red crown.
+B: Upper Egypt and Lower Egypt were two regions associated with different crowns, the hedjet and the deshret, respectively.
+C: Lower Egypt was located in the area where the Nile River empties into the Mediterranean.
+D: The course of the Nile began in Upper Egypt to the south and ended in Lower Egypt to the North.
+
+#163|Nollywood|easy|93|16|9|28|D
+N: The Nigerian film industry is often referred to as "Nollywood."
+N: This term recalls "Hollywood," a name commonly used to encompass the US film industry based in California.
+N: Nollywood production companies often distributed films in videocassette and DVD formats in the 1990s.
+N: Today, Nollywood films are often streamed on various Internet platforms.
+G: specify how Nollywood films were distributed in the 1990s
+A: "Nollywood" is the name for Nigeria's film industry.
+B: Named to recall Hollywood in the US, Nollywood has distributed films in different formats.
+C: Internet platforms now enable Nollywood film distribution.
+D: In the 1990s, Nollywood production companies used videocassettes and DVDs to distribute films.
+
+#164|The pottery wheel|hard|59|42|26|1:08|A
+N: A pottery wheel enables artisans and craft makers to create symmetrical shapes.
+N: Step 1: A potter will secure or "throw" a piece of wet clay into the middle of a potter wheel.
+N: Step 2: The potter will spin the pottery wheel either manually (using a foot pedal) or automatically (if the pottery wheel is attached to an electric motor that enables rotation).
+N: Step 3: As the wheel is spinning, the potter will shape the clay by hand (making sure to keep the clay moist as it turns) or using implements known as rib tools.
+N: Step 4: The clay will be cut from the wheel using a thin metal wire in preparation for baking (which will harden the clay) and further decoration.
+G: summarize how a potter uses a pottery wheel to shape clay
+A: After "throwing" a piece of clay to secure it to the wheel, a potter will spin a pottery wheel while shaping the clay by hand or by using rib tools.
+B: Pottery clay can be attached to a pottery wheel through "throwing" and removed through cutting with a thin metal wire.
+C: A pottery wheel will spin in one of two manners: a potter can use a foot pedal, or an electric motor can cause the wheel to rotate automatically.
+D: Once a piece of clay pottery has been removed from a pottery wheel, a potter can bake the pottery to ensure that the clay will harden.
+
+#165|The first pancake rule|medium|85|35|19|59|C
+N: The "first pancake rule" uses a cooking metaphor to explain the importance of continued effort.
+N: A person making a stack of pancakes is likely to make an unsatisfying "first pancake" because the cooking pan used for the batch as a whole is not sufficiently or evenly heated.
+N: Subsequent pancakes will be satisfying because the person making the pancakes has learned from the experience of making the unsatisfying first pancake.
+N: When applied to broader contexts, the "first pancake rule" becomes a way of thinking about long-term goals.
+N: Such goals could be achieved more easily after a first attempt that serves as an instructive experience.
+G: explain the "first pancake rule" in the context of achieving long-term objectives
+A: According to the "first pancake rule," the process of cooking a stack of pancakes may begin with an unsatisfying first pancake.
+B: Once a person has cooked an entire stack of pancakes, it is possible, based on the "first pancake rule," that only one of the pancakes will be unsatisfying.
+C: Using a cooking metaphor, the "first pancake rule" stipulates that unsatisfying "first" efforts can be learning experiences, leading to satisfying results over time.
+D: Although some first efforts may be unsatisfying, these results can precede satisfying long-term outcomes.
+
+#166|Oceanix Busan|easy|91|29|17|48|C
+N: In 2022, the design firm Oceanix revealed a plan for a floating city district in Busan, South Korea.
+N: The project is known as Oceanix Busan and is meant to be highly adaptable.
+N: The Oceanix district is made of floating modules that can be built up over time.
+N: In its initial form, Oceanix Busan is meant to house up to 10,000 people.
+N: In its final form, Oceanix Busan could house up to 100,000 people.
+G: emphasize that the Oceanix Busan project is meant to be highly adaptable
+A: The floating city project known as Oceanix Busan originated with the design firm Oceanix.
+B: Busan, a city in South Korea, is the designated home of the Oceanix floating city.
+C: Composed of flexible-format modules, Oceanix Busan could eventually house between 10,000 and 100,000 people.
+D: The maximum number of people who could one day live in Oceanix Busan is roughly 100,000 residents.
+
+#167|Borges's Celestial Emporium|medium|77|29|17|52|B
+N: In his essay "The Analytic Language of John Wilkins," Argentinian author Jorge Luis Borges cites a classification system from the book The Celestial Emporium of Benevolent Knowledge.
+N: This book does not actually exist, and Borges uses it to satirize systems for classifying different parts of the natural world.
+N: In a list supposedly taken from the Celestial Emporium, Borges provides different classifications for animals.
+N: Some of these include "mythical creatures," "stray dogs," and "animals that look like flies when seen from a distance."
+G: explain Borges's purpose in introducing The Celestial Emporium of Benevolent Knowledge
+A: Borges's The Celestial Emporium of Benevolent Knowledge classifies some animals as "mythical creatures."
+B: Though it is not a real book, The Celestial Emporium helps Borges to poke fun at classification systems.
+C: An imaginary book called The Celestial Emporium of Benevolent Knowledge is mentioned in one of Borges's essays.
+D: Categories such as "stray dogs" and "animals that look like flies when seen from a distance" supposedly appear in The Celestial Emporium.
+
+#168|The overjustification effect|medium|26|25|14|47|D
+N: Under classical economics, those who perform tasks are primarily motivated by monetary rewards.
+N: Classical Model: Increasing an employee's hourly wage or basing performance on a bonus could improve an employee's job performance.
+N: Under economics based on the "overjustification effect," some monetary rewards could fail to motivate those who perform tasks.
+N: Overjustification Effect Model: Increasing a wage or offering a bonus would have negligible effect on employee performance and may actually decrease an employee's motivation.
+G: contrast an overjustification effect model with a classical economics model
+A: Job performance is impacted by compensation, according to competing economic theories.
+B: Classical economics and the overjustification effect are both relevant to how monetary incentives shape behavior.
+C: Whereas classical economics cites monetary rewards as a motivation, the overjustification effect posits that monetary incentives always cause decreases in performance.
+D: Increased compensation, which would presumably increase performance under classical economics, could be a nonfactor or a liability under the overjustification effect.
+
+#169|Marmots and hibernation|medium|86|22|14|37|C
+N: Biologists Gabriela Pinho, Daniel Blumstein, and Robert Wayne researched the link between hibernation and aging in the yellow-bellied marmot (a rodent species).
+N: Marmots typically hibernate for seven to eight months of a given year.
+N: The researchers gathered blood samples from a group of 73 marmots and then constructed a statistical model to assess how quickly the marmots' body cells were aging.
+N: The marmots did not exhibit meaningful body cell aging, also known as "epigenetic aging," during hibernation.
+G: specify the methods used in the study
+A: Marmots are rodents that do not exhibit epigenetic aging during hibernation, as Pinho and colleagues discovered in the course of their study.
+B: Pinho and colleagues used a combination of methods to determine whether yellow-bellied marmots age during hibernation.
+C: After gathering blood samples from 73 marmots, Pinho and colleagues developed a statistical model to evaluate epigenetic aging among the marmots.
+D: Pinho and colleagues found that body cell aging, or epigenetic aging, did not proceed among the 73 marmots considered in the research study.
+
+#170|Heart cells in space|hard|73|41|23|1:08|C
+N: The damaged heart cells of cardiac disease patients can be replaced with healthy heart cells that are grown in laboratory settings.
+N: Laboratory-grown heart cells can mature too slowly for timely treatment of adult patients.
+N: A research team led by Chunhui Xu has worked to generate mature heart cells more rapidly.
+N: Xu’s team attempted to culture the heart cell MVP Cell-03 more rapidly under microgravity conditions.
+N: In 2020, MVP Cell-03 samples were transported to the International Space Station so that scientists could monitor the cells’ reproduction rate over roughly three weeks.
+G: explain how Xu’s team addressed an obstacle
+A: Damaged heart cells can be replaced with artificially grown cells; unfortunately, the slow maturation rate of such lab-produced cells can make them inefficient in cardiac medicine.
+B: Xu’s team undertook interdisciplinary research, bringing together specialists in cardiac medicine and scientists from the International Space Station.
+C: Aware that earthbound heart cells can take a long time to become viable in treatment, Xu and her colleagues transported samples of MVP Cell-03 into outer space.
+D: After transporting samples of MVP Cell-03 to the International Space Station, Xu’s team carefully monitored the growth rate of the cells.
+
+#171|GJ 486-b|medium|96|19|12|32|A
+N: NASA scientists have used the James Webb Space telescope to examine GJ 486-b, a rocky planet in a distant solar system.
+N: GJ 486-b orbits a red dwarf star.
+N: The planet is somewhat larger than Earth (by 30%) and is significantly more massive than Earth (by 200%).
+N: The James Webb Space Telescope has revealed that there is water vapor in the vicinity of GJ 486-b.
+N: It is unclear whether the vapor is part of the planet’s atmosphere or has simply been ejected from the red dwarf star.
+G: specify a difference between GJ 486-b and Earth
+A: GJ 486-b is 1.3 times larger than Earth and 3 times more massive.
+B: NASA scientists have determined that GJ 486-b is a rocky planet and that it may contain water vapor.
+C: The water vapor on GJ 486-b could originate from a red dwarf star.
+D: With the James Webb Space Telescope, NASA has determined the size and mass of GJ 486-b, a rocky planet.
+
+#172|Isadora Duncan's books|hard|77|36|22|1:00|D
+N: Isadora Duncan was an American dancer and choreographer.
+N: She wrote poems, short essays, and letters, at times using these to set forward her ideas about dance as an art form.
+N: Some of these assorted writings were compiled and published in the book Isadora Speaks.
+N: Isadora Speaks was edited by Franklin Rosemont and published in 1981.
+N: Duncan wrote the single-volume autobiography My Life.
+N: My Life was published in 1927, the year of Duncan’s death.
+G: contrast the contents of Isadora Speaks and My Life
+A: Readers interested in Duncan’s life can consult two books of firsthand documentation, My Life and Isadora Speaks.
+B: Duncan published My Life, but editor Franklin Rosemont was involved in the composition of Isadora Speaks.
+C: While Isadora Speaks did not appear until decades after Duncan’s death, My Life was issued in the last year of Duncan’s life.
+D: Duncan’s My Life was a connected autobiography, yet the compilation Isadora Speaks reproduced poems and short ruminations.

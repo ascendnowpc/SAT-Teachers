@@ -37,3 +37,15 @@ Q32 FIX PET range 250-280 -> 250-260 (Omnexus; a PMC table gives 235-260). LDPE 
 Q27 "ReCCognition Study Group" not found. Q43 the LeWitt comparison was not found; biography OK. Q8 "60 feet of brass piping" not found.
 NOT LOOKED UP, judged from general knowledge only: Q5, Q10, Q14, Q15, Q16, Q21, Q24, Q34, Q35, Q36, Q38, Q44, Q45, Q47, Q54, Q55, Q60.
 Q6 and Q57 have no facts to check.
+
+--- Q61-Q172 (in progress; notes from searches so far) ---
+Opening line missing on OnePrep: Q64 Q71 Q72 Q80 Q83 Q89 Q108 Q112 Q113 Q123 Q126 Q132 Q133 Q161 Q164 Q167 Q168
+Q62 source: ESO eso2014, NRAO: rings are around all three stars together (GW Ori A+B 1 au apart, C at 8 au; rings 46/185/340 au)
+Q63 source: arXiv 2508.19046/19053, NASA: disk first seen with VLT-SPHERE; planet found with MagAO-X (April 2025); NASA calls it a purple dot; second dot CC1 is a candidate only
+Q65 source: Hood Museum: glass beads largely replaced quills in the MID-1800s; Wikipedia/others: quillwork never died out
+Q66 source: NJ Monthly, Yahoo: also shot in Yonkers and Queens - OK
+Q67 source: Met record 499559 says America Today is NOT ON VIEW
+Q69 source: The Conversation, July 2019, Pollack & Matous (Univ. of Sydney) - OK; 36 questions/mountain biking not seen
+Q71 source: Stonemaier: 170 bird cards (+10 swift start), 1-5 players, 40-70 minutes
+Q73 source: EdTech Nov 20 2012 "Calculating Firsts": Hahn 1773 and Arithmometer 1820 labels OK
+Q76 source: National Gallery, Smarthistory: eagle + nopal, version dated 1882 exists; eagle/snake described for the 1877 version
