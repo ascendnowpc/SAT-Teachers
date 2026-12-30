@@ -471,3 +471,345 @@ Y: "Paintings from his 1908–1912 Analytic Cubist phase" is one phrase and need
 -A: The comma separates "paintings" from the phrase that says which ones are meant.
 -C: The words before the colon would have to form a complete statement that introduces what follows. Here the colon only cuts the phrase in two.
 -D: "And" has nothing to join, because "from his 1908–1912 Analytic Cubist phase" describes the paintings.
+
+#89
+Y: The sentence opens with a "while" clause. A comma marks where that clause ends and the main clause, "such mundane items have also played a role," begins.
+-B: "While" already shows the contrast, so "yet" repeats it and leaves the sentence without a proper main clause.
+-C: Without a comma, the opening clause runs straight into the main clause.
+-D: "Yet" repeats the contrast that "while" has already made, and the comma is missing.
+
+#90
+Y: "For instance" interrupts the sentence between its subject and its verb, so it needs a comma on each side.
+-A: The comma before "for" needs a matching comma after "instance."
+-B: A colon cannot separate the subject, "a two-person drama," from its verb, "is known."
+-C: An interruption that opens with a comma must close with a comma, not a dash.
+
+#91
+Y: The words before the colon form a complete statement. The colon then introduces the list of features that disappeared.
+-A: "Of" does not belong at the start of the list. The items simply name the features.
+-B: A semicolon needs a full sentence after it, and only a list follows.
+-C: The colon separates "of" from the words that should follow it, so the first part is left incomplete.
+
+#92
+Y: "South African writer" works as a title in front of the name "Damon Galgut," so no commas are needed.
+-A: The comma breaks up the phrase "South African writer."
+-B: The commas treat "writer Damon Galgut" as extra information and break up "South African writer."
+-D: The commas mark the name as extra, but "South African writer focused" does not work without it.
+
+#93
+Y: The long opening clause that starts with "while" ends at "first grade." A comma separates it from the main clause, "Huebner stresses."
+-A: "While" already shows the contrast, so "though" is not needed, and there is no comma after the clause.
+-B: "Though" repeats the contrast that "while" has already made.
+-D: Without a comma, the opening clause runs into the main clause.
+
+#94
+Y: "Modern resources such as the Threatened Island Biodiversity Database" is one phrase and needs no punctuation inside it.
+-A: Neither mark belongs here. The colon separates "such as" from the example it introduces.
+-C: "Such as" already introduces the example, so a colon after it is wrong.
+-D: A semicolon needs a full sentence after it, and "such as the... Database" is not one.
+
+#95
+Y: The sentence asks a direct question with two parts. The second part needs question word order ("did... have"), like the first, and a question mark.
+-A: This has the word order of a statement and ends with a period, though the sentence asks a question.
+-B: The question mark is right, but the word order is that of a statement and does not match "did the growth... promote."
+-C: The word order is right, but a direct question cannot end with a period.
+
+#96
+Y: The film's date goes in parentheses right after the title. The comma after the parentheses closes the phrase that names the film.
+-A: A semicolon needs a full sentence after it, and "that Calment appeared in late in her lifetime" is not one.
+-B: No comma belongs before the parentheses, and the one needed after them is missing.
+-C: The comma after the parentheses is right, but the one before them separates the title from its date.
+
+#97
+Y: The sentence reports what scientists studied. It is a statement, so it uses normal word order and ends with a period.
+-A: "Does the particle affect" is the word order of a direct question, but this is a statement.
+-B: The word order is right, but a statement cannot end with a question mark.
+-D: The sentence is a statement, so it should not have the word order or the punctuation of a question.
+
+#98
+Y: Two full sentences are joined here. A comma with the linking word "yet" does this correctly and shows the contrast.
+-B: When "yet" joins two full sentences, a comma is needed before it.
+-C: Nothing separates the two full sentences, so they run together.
+-D: A comma alone cannot join two full sentences.
+
+#99
+Y: The words up to "quenching" form a full sentence, and a new one begins with "Second." The comma after "Second" sets off the introductory word, as it does after "First."
+-A: "And" needs a comma before it when it joins two full sentences, and "second" needs a comma after it.
+-C: Nothing separates the two full sentences, so they run together.
+-D: A comma alone cannot join two full sentences.
+
+#100
+Y: The remark in parentheses ends after "departments." The comma after it closes the long opening phrase before the main clause, "it is also the province of humanist scholars."
+-A: The parentheses close in the right place, but the comma that ends the opening phrase is missing.
+-B: The parentheses close too early, and a semicolon cannot separate an opening phrase from its main clause.
+-C: The parentheses are never closed.
+
+#101
+Y: A dash after the name opens a description of Takamine, so a second dash must close it before the verb "regards." The comma sets off "particularly the hula."
+-A: The second dash comes too early, and the description ends with a comma instead of a dash.
+-B: The dash splits "particularly" from "the hula," and the description ends with a comma instead of a dash.
+-C: The description opens with a dash, so it cannot close with a comma.
+
+#102
+Y: The sentence opens with a long "because" clause. A comma separates it from the main clause, "it is likely."
+-A: "Because" already shows cause and effect, so "so" is not needed.
+-C: "So" repeats the meaning of "because," and the comma is missing.
+-D: Without a comma, the opening clause runs into the main clause.
+
+#103
+Y: The first sentence ends by naming the structure, DNA. A new sentence begins with "Strands of the molecule."
+-B: "As" turns the second part into a dependent clause, so no full sentence follows the semicolon.
+-C: A comma alone cannot join two full sentences.
+-D: Without punctuation, the two sentences run together.
+
+#104
+Y: "Ambled to school or wandered along railroad tracks" is a pair of verbs, so no comma belongs inside it. The comma after "tracks" ends the long opening phrase.
+-A: The comma splits the pair of verbs, and the comma needed after "tracks" is missing.
+-C: Without a comma after "tracks," the opening phrase runs into the main clause.
+-D: The comma after "tracks" is right, but the one before "or" splits the pair of verbs.
+
+#105
+Y: The dash comes after the full term, "convergent evolution," and introduces the explanation of what it means.
+-B: Without punctuation, the term runs straight into its explanation.
+-C: The dash splits "case of convergent evolution," and nothing separates the term from its explanation.
+-D: The first dash splits "case of convergent evolution."
+
+#106
+Y: The opening "while" clause ends at "star formation." A comma separates it from the main clause, "nebulae appear."
+-A: "While" already shows the contrast, so "yet" is not needed, and the comma is missing.
+-B: "Yet" repeats the contrast that "while" has already made.
+-C: Without a comma, the opening clause runs into the main clause.
+
+#107
+Y: The main clause ends at "duties." The comma sets off the added phrase "from... to...," which gives the range of characters.
+-A: "And" has nothing to join, because the "from... to..." phrase only adds examples.
+-B: "And" does not belong before a phrase that gives examples of what was just said.
+-C: A semicolon needs a full sentence after it, and the "from... to..." phrase is not one.
+
+#108
+Y: "Traits of growth and stability" is one phrase and needs no punctuation.
+-A: The comma splits the pair "growth and stability."
+-B: The comma separates "traits" from the phrase that says which traits are meant.
+-C: Both commas are wrong. They cut "of growth and stability" out of the phrase it belongs to.
+
+#109
+Y: "An architect of Ghanaian-Scottish descent" adds extra information about Lokko. It needs a comma before it, to match the one after "descent."
+-A: The second comma splits the phrase "an architect of Ghanaian-Scottish descent."
+-B: The comma is needed after "Lokko," not after "architect."
+-D: The extra phrase has a comma after it but none before it.
+
+#110
+Y: "Though" contrasts the first sentence with the one before it, so it belongs at the end of the first sentence. The semicolon then joins two full sentences.
+-A: The semicolon moves "though" into the second sentence, but the contrast is between the first sentence and the one before it.
+-C: "Though" at the start turns the rest into a dependent clause with no main clause to attach to.
+-D: A comma alone cannot join two full sentences, and "though" is only an interrupter here.
+
+#111
+Y: The semicolon joins two full sentences. "Indeed" introduces the second one and is followed by a comma.
+-A: A comma cannot join two full sentences, and "indeed" is not a linking word that would allow it.
+-B: The comma after "indeed" is right, but the one before it cannot join two full sentences.
+-C: Nothing separates the two full sentences before "indeed."
+
+#112
+Y: The extra phrase "long associated with... distant centuries" starts with a comma, so it must end with one before the verb "was."
+-A: The comma that should close the extra phrase is missing.
+-C: "And" has nothing to join, because "stained glass" has no earlier verb.
+-D: "And" is not needed, and the comma that should close the phrase is missing.
+
+#113
+Y: "Cast to play Lahiri's protagonist" describes Kal Penn, and the sentence is a statement that ends with a period.
+-A: "Was" adds a second verb that does not fit the sentence, and a statement should not end with a question mark.
+-B: The sentence already has its main verb, so "was cast" does not fit.
+-C: The sentence describes a challenge. It does not ask a question, so the question mark is wrong.
+
+#114
+Y: The name "Sherry Turkle" tells us which expert is meant. It is extra information in the middle of the clause, so it takes a comma on each side.
+-A: The words before the semicolon, "the case of one such expert," have no verb, so they are not a full sentence.
+-B: The comma that should close the extra information is missing.
+-D: The comma before the name is missing.
+
+#115
+Y: "Celebrated... as objects of great beauty" is an opening phrase that describes the cars. A comma separates it from the main clause.
+-A: Without a comma, the opening phrase runs into the main clause.
+-C: "But" cannot link an opening phrase to the main clause it describes, and the comma is missing.
+-D: "But" cannot link an opening phrase to the main clause it describes.
+
+#116
+Y: "Such assets as" leads straight into the examples, so no punctuation is needed.
+-B: The comma splits the phrase "such assets as."
+-C: The colon separates "as" from the examples that complete it.
+-D: The comma separates "as" from the examples that complete it.
+
+#117
+Y: The list of people ends with "educators." The comma and "and" then join a second full sentence, "Douglass himself was photographed."
+-A: The comma belongs before "and," not after it.
+-B: A comma alone cannot join two full sentences.
+-C: Nothing separates the two full sentences, so they run together.
+
+#118
+Y: The words before the colon form a full sentence. The colon introduces the explanation of why sea snakes are at risk.
+-A: A comma alone cannot join two full sentences.
+-B: "Which" has no role in the clause, because "imperil" already has a subject and an object.
+-C: "Which" does not fit after the colon, because the words that follow already form a full sentence.
+
+#119
+Y: The dash introduces the phrase that says what the different approach is, "the selective incorporation of theories."
+-A: "And" would make the approach and the "selective incorporation" two separate things.
+-B: A semicolon needs a full sentence after it, and only a long noun phrase follows.
+-D: Without punctuation, "approach" runs straight into the phrase that explains it.
+
+#120
+Y: The first sentence ends at "influences." "Consisting of approximately 240 items" opens the next sentence and describes the LACMA display.
+-A: Without punctuation, the two sentences run together.
+-B: "That consisting" is not grammatical.
+-C: The dash ties "consisting of... items" to the first sentence, so "the LACMA display spanned" is joined on with only a comma.
+
+#121
+Y: The words before the colon form a full sentence. The colon introduces the single medium, "repurposed fabric."
+-A: A semicolon needs a full sentence after it, and "of repurposed fabric" does not begin one.
+-C: "Of" is not needed, because "repurposed fabric" simply names the medium.
+-D: Without punctuation, "medium" runs into the phrase that names it.
+
+#122
+Y: "Buddhist monk" works as a title in front of the name "Jeong Kwan," so no commas are needed.
+-A: The commas mark the name as extra, but "Buddhist monk has won" does not work without it.
+-B: The comma separates the title from the name.
+-D: The comma separates the subject, "Jeong Kwan," from the verb, "has won."
+
+#123
+Y: The first sentence ends at "surprise." A new full sentence, starting with "France was," explains why.
+-A: A semicolon needs a full sentence after it, and a clause that begins with "because" is not one.
+-B: A colon introduces an explanation directly, so "and" does not belong after it.
+-D: Nothing separates the two full sentences, so they run together.
+
+#124
+Y: "Could be found in the Western Hemisphere" is one unbroken phrase and needs no punctuation.
+-B: The colon separates the verb "found" from the words that say where.
+-C: "In the Western Hemisphere..." is not a full sentence, so it cannot follow a semicolon.
+-D: The dash breaks up the verb and the words that say where.
+
+#125
+Y: The first sentence ends at "them." "For instance" opens the second sentence, which gives the example, and takes a comma after it.
+-A: A comma alone cannot join two full sentences.
+-B: "For instance" belongs with the example that follows, but the colon leaves it in the first sentence.
+-C: The period leaves "for instance" in the first sentence, but the example is in the second.
+
+#126
+Y: The comma and "but" join two full sentences and show the contrast between large campaigns and simple hand washing.
+-A: Nothing separates the two full sentences, so they run together.
+-B: When "but" joins two full sentences, a comma is needed before it.
+-D: A comma alone cannot join two full sentences.
+
+#127
+Y: "Patrons could stop in at any time" is a full sentence. The period ends it, and "'Missing' parts of a movie" is the subject of the next one.
+-A: When "and" joins two full sentences, a comma is needed before it.
+-C: "When" turns the second part into a dependent clause with no main clause.
+-D: A comma alone cannot join two full sentences.
+
+#128
+Y: "Though" introduces a clause that contrasts with the first one, so a comma before it is enough.
+-B: The semicolon leaves "though" in the first sentence, but the contrast is with the clause that follows.
+-C: A clause that begins with "though" depends on the main clause. A colon should not cut it off.
+-D: With a comma on each side, "though" is only an interrupter, so two full sentences are joined by commas alone.
+
+#129
+Y: The parentheses close after "implements." No other mark is needed, because "the use of styluses with tablet and smartphone technologies" is one phrase.
+-B: "With" is missing, and a colon does not belong in the middle of the phrase.
+-C: The comma separates "use of styluses" from "with... technologies."
+-D: The dash separates "use of styluses" from "with... technologies."
+
+#130
+Y: "That it borrows images and allusions from" needs "from" to be complete. The colon then introduces the list of time periods and cultures.
+-A: Without punctuation, nothing shows that a list of examples begins after "from."
+-B: The comma cuts off "from," which belongs with "borrows," and does not introduce the list.
+-C: The colon comes before "from," so the clause "that it borrows images and allusions" is left incomplete.
+
+#131
+Y: "Makes these regions fascinating testing grounds" is one unbroken phrase and needs no punctuation.
+-B: The comma separates "these regions" from the words that say what they become.
+-C: A semicolon needs a full sentence after it, and "fascinating testing grounds..." is not one.
+-D: The dash breaks up the phrase "makes these regions fascinating testing grounds."
+
+#132
+Y: The second half of the sentence asks a direct question, so it needs question word order ("is it possible") and a question mark.
+-B: The word order is that of a question, so it cannot end with a period.
+-C: "Senses" is plural and needs "are," not "is." The statement also loses the question that the next sentence answers.
+-D: This has the word order of a statement, so the question mark does not fit.
+
+#133
+Y: "Nonetheless" ends the first sentence and shows the contrast with "untranslatable." The semicolon joins it to the second full sentence.
+-A: Nothing separates the two full sentences, so they run together.
+-B: "Nonetheless" is left alone between two semicolons, where it belongs to neither sentence.
+-D: A comma alone cannot join two full sentences.
+
+#134
+Y: "In the inaugural (1903) competition" is an introductory phrase, so a comma separates it from the main clause.
+-B: A colon needs a complete statement before it, and there is only an introductory phrase.
+-C: A dash is too strong a break between an introductory phrase and its main clause.
+-D: A semicolon needs a full sentence on each side, and the first part is only a phrase.
+
+#135
+Y: "Anatomical" describes "golden ratio," so nothing should come between them.
+-A: The colon separates the adjective from the noun it describes.
+-B: The comma separates the adjective from the noun it describes.
+-C: The dash separates the adjective from the noun it describes.
+
+#136
+Y: The first sentence ends at "2022." "Now" opens the next sentence and is set off by a comma.
+-A: The colon attaches "now" to the year 2022 instead of to the action that follows.
+-B: A comma alone cannot join two full sentences.
+-D: The commas mark "now" as an interrupter, but they still join two full sentences without a linking word.
+
+#137
+Y: "Or adaptability" explains "plasticity," so it needs a comma on each side. "Over time" interrupts the second verb phrase, so it needs a pair of commas too.
+-A: The commas after "adaptability" and around "over time" are all missing.
+-B: The commas around "over time" are right, but the comma that closes "or adaptability" is missing.
+-C: The comma that closes "or adaptability" is missing, and "over time" has a comma on only one side.
+
+#138
+Y: The first sentence ends at "circulation," and a new full sentence begins with "Two of the most prominent."
+-A: Nothing separates the two full sentences, so they run together.
+-B: When "and" joins two full sentences, a comma is needed before it.
+-C: A comma alone cannot join two full sentences.
+
+#139
+Y: "Take football in the United States" is a full sentence that gives an instruction, so it ends with a period. "The" begins the next sentence.
+-A: Nothing separates the two sentences, so they run together.
+-B: The sentence gives an instruction. It does not ask a question.
+-C: After an exclamation point, the new sentence must begin with a capital letter.
+
+#140
+Y: The opening "while" clause ends at "surface." A comma separates it from the main clause, "high-relief carvings feature."
+-A: Without a comma, the opening clause runs into the main clause.
+-B: A semicolon cannot follow a clause that begins with "while," because that clause is not a full sentence.
+-D: An opening clause is set off with a comma, not a dash.
+
+#141
+Y: The colon introduces the explanation of how the paintings were made. "After" begins an opening clause that leads into "artists... would render the image."
+-A: Without punctuation, the "after" clause is attached to the first sentence, and "artists... would render" is then joined on with only a comma.
+-B: Without "after," "they had reviewed a sketch" is a full sentence joined to the next one by only a comma.
+-C: A comma alone cannot join the two full sentences.
+
+#142
+Y: The semicolon joins two closely related full sentences.
+-A: When "and" joins two full sentences, a comma is needed before it.
+-B: A comma alone cannot join two full sentences.
+-D: Nothing separates the two full sentences, so they run together.
+
+#143
+Y: "The product of luck or of genuine skill" is one phrase and needs no punctuation.
+-A: "And" has nothing to join, because "of luck" completes "the product."
+-B: "And" has nothing to join, because "of luck" completes "the product."
+-C: The comma separates "product" from the words that complete it.
+
+#144
+Y: "Larger than Earth but smaller than Neptune" says which planets are meant. It is essential to the meaning, so it takes no commas.
+-A: The comma separates "planet" from the description that says which planets are meant.
+-B: The commas mark the description as extra. The sentence would then say that any planet at all is a "super-Earth."
+-C: The comma separates the long subject from its verb, "is known."
+
+#145
+Y: "Properties" and "crystals" are simple plurals. Nothing belongs to them here, so no apostrophes are needed.
+-B: "Crystal's" is possessive, but nothing after it belongs to the crystal.
+-C: Neither word should be possessive, because nothing that belongs to them follows.
+-D: "Properties" is a plain plural after "one of the most," and nothing belongs to "crystals."
