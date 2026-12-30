@@ -705,7 +705,7 @@ a topic, a student has taken the following notes:" and does not mark italics.
 ### Boundaries
 
 On the drafts branch, in `drafts/boundaries/`; its README says what each file is. Skill `boundaries`,
-section `standard_english_conventions`. The pool already has 219 on this skill, all `CB-…`; none of
+section `standard_english_conventions`. The pool already has 219 on this skill, 213 of them `CB-…`; none of
 the 79 repeats a live question. New questions need the same checks.
 
 ### Math drafts
