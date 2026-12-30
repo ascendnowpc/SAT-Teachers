@@ -54,3 +54,7 @@ Q81 FIX tentacle -> two arms (Norman, Finn, Tregenza 2001: two banded arms exten
 Q90 source: UNL news Dec 2020: "hundreds of thousands" OK; exact 400,000 / 16,000 not seen
 Q96 FIX Ishtar Gate -> walls of Babylon (Antipater's poem; Livius, Wikipedia)
 Q93 source: aqua.org: two largetooth sawfish in Shark Alley, nearly 23 ft, fresh water to seawater -> FIX "saltwater" wording
+Q104 source: Bloomberg newsletter Aug 28 2022 (Slashdot/Tildes summaries): all 10 top films scored higher by audiences, gap "more than 19 points" matches 77.8-58.7; exact averages not seen - OK
+Q109 source: Film Threat, TMDB: 1999, 7 wonders, Tiananmen, grandfather - OK; mother and shoestring budget not seen
+Q116 aerosols = solid or liquid particles (FIX "gas"); oxygen kept (NASA Titan page says molecules often include N, O)
+Q121 FIX 700 -> 720 members since 2024. Q105 FIX clerk -> merchant (first line of the story). Q100 FIX Donbas is in Ukraine.
