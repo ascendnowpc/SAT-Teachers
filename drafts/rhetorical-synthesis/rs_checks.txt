@@ -32,3 +32,8 @@ Q31 FIX boxing 72.735 -> 72.375 (digits swapped; ESPN table as quoted by several
 Q56 FIX "Kendall-Barr" -> "Kendall-Bar" (Scripps, UCSC, NSF). About 2 hours at sea, over 10 on land OK; the 2017 start date was not found.
 Q58 OK (49 children is Experiment 1 of 4; Developmental Psychology 2018).
 Q59 OK, lotus layout is UNESCO's description. FIX "islands that makes up" -> "islands that make up".
+Q13 OK (Canadian Encyclopedia). Q28 OK (Helsinki University). Q41 OK (WHR 2023: Israel 4th, New Zealand 10th, the rest in Europe). Q49 OK ("Hollywood: Part 3", 20 Sept 1977).
+Q32 FIX PET range 250-280 -> 250-260 (Omnexus; a PMC table gives 235-260). LDPE 105-115 OK.
+Q27 "ReCCognition Study Group" not found. Q43 the LeWitt comparison was not found; biography OK. Q8 "60 feet of brass piping" not found.
+NOT LOOKED UP, judged from general knowledge only: Q5, Q10, Q14, Q15, Q16, Q21, Q24, Q34, Q35, Q36, Q38, Q44, Q45, Q47, Q54, Q55, Q60.
+Q6 and Q57 have no facts to check.

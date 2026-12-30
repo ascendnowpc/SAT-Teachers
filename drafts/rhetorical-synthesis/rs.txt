@@ -371,12 +371,12 @@ Y: The criteria are the factors used for judging, and this choice says that ther
 -D: It says that ratings can be given but not what they are based on.
 
 #32|LDPE and PET|easy|78|26|16|43|B
-P: While researching a topic, a student has taken the following notes:\n\n• Disposable plastic bags are frequently made of low-density polyethylene (LDPE).\n• LDPE normally has a melting point between 105 and 115 degrees Celsius.\n• Recyclable plastic soda bottles are often made of polyethylene terephthalate (PET).\n• PET normally has a melting point between 250 and 280 degrees Celsius.
+P: While researching a topic, a student has taken the following notes:\n\n• Disposable plastic bags are frequently made of low-density polyethylene (LDPE).\n• LDPE normally has a melting point between 105 and 115 degrees Celsius.\n• Recyclable plastic soda bottles are often made of polyethylene terephthalate (PET).\n• PET normally has a melting point between 250 and 260 degrees Celsius.
 S: The student wants to specify a plastic product that makes use of LDPE. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 A: Low-density polyethylene (LDPE) and polyethylene terephthalate (PET) have different melting points.
 B: LDPE is used to make disposable plastic bags.
 C: Some recyclable plastic soda bottles contain LDPE and PET.
-D: PET has a maximum melting point of 280 degrees Celsius.
+D: PET has a maximum melting point of 260 degrees Celsius.
 Y: It names a plastic product made with LDPE: disposable plastic bags.
 -A: It compares melting points and names no product.
 -C: The notes say that soda bottles are often made of PET, not LDPE.

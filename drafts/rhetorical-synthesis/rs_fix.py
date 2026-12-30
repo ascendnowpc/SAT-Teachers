@@ -35,6 +35,8 @@ F=[
 (26,"are ejected from the disk surrounding protostar EC 53","are ejected outward through the disk surrounding protostar EC 53","same change in choice C"),
 (29,"Europe that has recently placed","Europe that have recently placed","grammar in choice C"),
 (31,"rating of 72.735","rating of 72.375","digits were swapped"),
+(32,"between 250 and 280 degrees","between 250 and 260 degrees","PET melts at about 250 to 260 degrees Celsius"),
+(32,"melting point of 280 degrees","melting point of 260 degrees","same change in choice D"),
 (33,"In 2023, the MAC closed its main building for renovations, which were estimated to be completed by 2026.","In 2021, the MAC closed its main building for renovations, which were originally estimated to be completed by 2024.","the museum closed in 2021, and 2024 was the first estimate"),
 (33,"main building in 2023, the Montreal","main building in 2021, the Montreal","same change in choice C"),
 (36,"why tea drinking events","why tea-drinking events","hyphen in the question"),

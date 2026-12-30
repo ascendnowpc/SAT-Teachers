@@ -30,6 +30,8 @@ Q26 the crystals move to the disk's edge, not out of the system
 Q26 same change in choice C
 Q29 grammar in choice C
 Q31 digits were swapped
+Q32 PET melts at about 250 to 260 degrees Celsius
+Q32 same change in choice D
 Q33 the museum closed in 2021, and 2024 was the first estimate
 Q33 same change in choice C
 Q36 hyphen in the question
