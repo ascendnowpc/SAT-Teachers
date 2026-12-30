@@ -126,9 +126,212 @@ B: As noted,
 C: In actuality,
 D: Likewise,
 
-#20|The Sneakers Game|?|?|?|?|?|D
+#20|The Sneakers Game|easy|93|27|18|41|D
 P: The turf at the New York Polo Grounds was frozen solid on December 9, 1934—the day of the NFL Championship pitting the NY Giants against the Chicago Bears. Cleats could not dig into the hardened turf, so Giants owner Wellington Mara replaced his team’s cleats with rubber-soled sneakers more adapted to the field’s frozen surface. Mara’s ploy worked, helping the Giants recover from a losing score at halftime and, ______ win the Championship.
 A: for example,
 B: previously,
 C: first,
 D: ultimately,
+
+#22|Elizabeth Acevedo|hard|56|51|34|1:19|B
+P: Dominican-American author Elizabeth Acevedo has famously fused narrative and poetic forms—the coming of age novel, prose poetry, and spoken word poetry among them. Other of her influences, though somewhat less evident to the casual reader, have been cited as guiding forces in her writing. ______ commentators note that the bolero, a traditional fast-paced dance prevalent in the Caribbean, exerts a subtle yet guiding force on some of Acevedo’s poetic rhythms.
+A: Nevertheless,
+B: Indeed,
+C: That said,
+D: Alternately,
+
+#23|Brain cells in sleep|medium|74|29|16|51|B
+P: Brain cells in sleeping subjects exhibit seemingly contradictory patterns.______ brain cells that respond to stimuli can be activated even while the same sleepers’ closely affiliated brain cells, such as those that signal conscious processing, remain dormant. Researchers from Tel Aviv University have noticed exactly this combination. When the researchers played a music recording near sleeping test subjects, brain cells signaling basic awareness were energized, but cells linked to assimilation and analysis were not.
+A: In general,
+B: For example,
+C: Otherwise,
+D: Similarly,
+
+#24|Aretha Franklin's "Respect"|easy|97|14|10|22|B
+P: Some defining entries in pop music are in fact additional renditions, or "covers," of other songs. ______ Aretha Franklin's iconic "Respect" (1967) is a cover of Otis Redding's identically titled "Respect" (1965).
+A: Repeatedly,
+B: For example,
+C: To summarize,
+D: Secondly,
+
+#25|Dying stars|easy|82|16|11|27|C
+P: Dying stars often expel ionized gas. ______ a single cosmic cloud, or nebula, could form if enough of this gas accumulates.
+A: In summary,
+B: Regardless,
+C: Over time,
+D: By contrast,
+
+#26|Plastic bags in recycling|easy|86|19|13|32|D
+P: What happens if you put a non-recyclable plastic bag in a bin for paper or cardboard recyclables? You may assume that the bag would simply be removed and discarded at a recycling processing center. ______ plastic bags can remain in a batch of paper all through processing, lowering the quality of the output.
+A: Similarly,
+B: As a result,
+C: For example,
+D: However,
+
+#27|Shampoo|medium|60|30|20|46|D
+P: In several respects, shampoo is traceable to practices originating in India. By its very name, "shampoo" recalls the Hindi word chāmpū, which refers to India's hair-washing practices. ______ the entrepreneur widely credited with introducing shampoo to Europe, Sake Deen Mahomed, was a man of Indian descent.
+A: Thus,
+B: In other words,
+C: For instance,
+D: Moreover,
+
+#28|Mitochondrial proteins|medium|69|34|22|52|B
+P: Protein-based treatments at the cellular level guide the development of measures to mitigate problems such as heart disease. ______ John Elrod and Joanne Garbincius have studied the mitochondrial proteins NCLX and TMEM65 not simply for the sake of intellectual interest but because understanding these proteins could help to prevent heart failure.
+A: More broadly speaking,
+B: By this logic,
+C: On the other hand,
+D: Rather,
+
+#29|Sunk cost fallacy|easy|84|22|14|34|D
+P: Sometimes, an investment will not yield a positive result under any circumstances. ______ a wise investor would abandon an investment of this sort. However, this logical course of action does not always occur: investors can be unwilling to leave behind even losing positions that they have taken, a tendency known as the "sunk cost fallacy."
+A: To sum up,
+B: By contrast,
+C: Previously,
+D: Thus,
+
+#30|Essay hooks|easy|85|24|16|39|D
+P: Many different terms have been applied to the content that begins an essay and is meant to garner reader's attention. ______ an opener of this sort is called "a hook." In other cases, "a web" has been the preferred description for the same sort of opening.
+A: In contrast,
+B: Secondly,
+C: However,
+D: Sometimes,
+
+#31|Soft-bodied animals|easy|68|32|21|52|A
+P: As biologist Daniel Rokhsar of the University of California explains, the earliest animals on earth were “soft-bodied” and “didn't leave a direct fossil record.” ______ biologists studying the first stages of animal evolution give little or no attention to fossils, instead prioritizing genetic analysis that could link today’s soft-bodied organisms—such as jellyfish—to their ancestors.
+A: Accordingly,
+B: In contrast,
+C: However,
+D: Surprisingly,
+
+#32|Multimodal anthropologists|easy|86|21|14|35|A
+P: Multimodal anthropologists rely on different forms of media to investigate social groups. ______ to document a particular community, an anthropologist of this sort may use film, photography, and written questionnaires—all in the same project.
+A: For example,
+B: In rare cases,
+C: Regardless,
+D: Afterwards,
+
+#33|Xavi Bou|easy|30|36|23|57|C
+P: Xavi Bou could capture individual images of rare, colorful birds. ______ this innovative photographer charts the flight paths of flocks of common birds—shapes that are mesmerizing and nearly abstract, in Bou's renderings.
+A: Similarly,
+B: As a result,
+C: Instead,
+D: That is,
+
+#34|Seamounts|medium|42|49|31|1:17|C
+P: Located entirely underwater and rising from the seafloor to the heights of actual mountains, seamounts normally harbor abundant ocean life, which can proliferate as ocean currents force nutrients upward. ______ international bodies such as the UN have cited the threats that seamount biomes now face—classifying seamounts as vulnerable marine ecosystems.
+A: In particular,
+B: Again and again,
+C: Still,
+D: Additionally,
+
+#35|African trickster gods|medium|74|31|21|49|A
+P: The trickster gods of ancient African mythologies perform a variety of secondary roles. Anansi, a trickster deity traceable to Ghanaian culture, also functions as a clever and mostly benign storyteller. ______ Ekwensu, a Nigerian trickster god, serves as a god of war and, naturally, is seen as a destructive force.
+A: By contrast,
+B: For instance,
+C: Therefore,
+D: For this reason,
+
+#36|Red and blue oceans|medium|83|33|22|52|A
+P: Companies seeking to profit within a market that features some highly competitive areas and some virtually unexplored opportunities can choose between two frameworks. Under a "red ocean paradigm," a company thrives by outperforming many other firms, while a "blue ocean paradigm," ______ entails exploiting experimental possibilities where competition is minimal.
+A: conversely,
+B: in addition,
+C: by the same logic,
+D: to that end,
+
+#37|Neutrinos|easy|73|33|21|52|C
+P: Subatomic particles known as neutrinos have recently captivated scientists. Experts in these particles, which travel at the speed of light, recently determined that engaging in fully separate projects would not be the beneficial course. ______ two research teams, one in the US and one in Japan, recently united their efforts to understand neutrinos.
+A: However,
+B: As stated previously,
+C: Thus,
+D: In contrast,
+
+#38|Alice Walker's womanism|hard|59|59|39|1:28|B
+P: In interpreting novelist Alice Walker's conception of "womanism" as an alternative to mainstream feminism, contemporary critics emphasize the centrality of African American identity to Walker's framework. ______ Walker herself posits that issues germane to the Black community offer but one element within the holistic version of selfhood and expression foundational to womanism.
+A: Disregarding this perspective,
+B: Presenting a broader view,
+C: Relying on contrary beliefs,
+D: Undermining this principle,
+
+#39|Hamlet's pirates|medium|51|40|25|1:04|C
+P: Shakespeare's Hamlet incorporates so many dramatic twists into its plot that moments likely to dominate another play pass quickly by. ______ even those who appreciate this drama may overlook a dialogue that might stand out in a more sedate script—when Hamlet recounts his experience of a pirate attack.
+A: Ideally,
+B: Meanwhile,
+C: Consequently,
+D: That being said,
+
+#40|Frilled sharks|hard|66|52|35|1:19|B
+P: Frilled sharks dwell in the deep reaches of the sea, feeding primarily on the various squids that inhabit these areas, where light seldom reaches. For their part, fieldwork expeditions seldom reach this far below the surface, so much knowledge of the squid species in these deep-sea regions has been gleaned secondhand, from squid specimens that float to lower depths. ______ knowledge of the frilled shark relies little on direct observation.
+A: Secondly,
+B: Likewise,
+C: Instead,
+D: Alternatively,
+
+#41|Environmental determinism|medium|69|30|20|50|C
+P: Most anthropologists would agree that environmental factors—climate, terrain, resource availability—play some role in shaping the behaviors of individuals and societies. ______ the idea that these are the only main factors which shape how humans think—an idea known as "environmental determinism"—is widely regarded as overly simplistic.
+A: In addition,
+B: Then,
+C: That being said,
+D: Consequently,
+
+#42|Epics of Rome and Sumer|easy|91|21|14|36|A
+P: Writers from ancient Rome were to a large extent unaware of ancient Sumerian epics. Still, epic poems across these regions and time periods have much in common. ______ The Aeneid (from Rome) and The Epic of Gilgamesh (from Sumeria) both set their heroes on quests through underworld settings.
+A: For example,
+B: Nowadays,
+C: Increasingly,
+D: Despite this fact,
+
+#43|Rare earth elements|hard|72|31|21|48|B
+P: Elements such as terbium and dysprosium are central to the technologies that power smartphones and other communications technologies. ______ these “rare earth” elements have been difficult to harvest, let alone locate, though chemist Joseph Cotruvo and his colleagues have developed a new method of using bacteria to trace the rare earth substances diffused throughout our planet’s soil.
+A: By this logic,
+B: In the past,
+C: Likewise,
+D: Subsequently,
+
+#44|Edmund Burke|hard|49|45|27|1:12|D
+P: During the Enlightenment, radically nontraditional thinkers characterized national officials as subservient to the will of the people and, ______ found ideological allies at the opposite end of the political spectrum—for instance, British lawmaker Edmund Burke, a traditionalist who nonetheless supported term limits for legislators and characterized such officials as servants of the populace.
+A: likewise,
+B: particularly,
+C: in contrast,
+D: surprisingly,
+
+#45|Airplane!|hard|74|24|15|42|A
+P: Airplane!, a now-classic comedy released by Paramount Pictures in 1980, is not entirely original in terms of plot and concept. ______ a team of directors and screenwriters took the script of Zero Hour!, a Paramount-owned disaster drama that had appeared in 1957, and added offbeat jokes and gags to dialogue from this relatively serious film.
+A: Rather,
+B: Furthermore,
+C: Ultimately,
+D: In comparison,
+
+#46|Smell of fear|easy|95|16|11|25|A
+P: To determine whether there is, literally, a “smell of fear,” neuroscientist Lilianne Mujica-Parodi led an innovative experiment. ______ she and her team gathered perspiration samples from 20 participants—some samples taken during a fear-inducing skydiving event, others during runs on a treadmill. Next, Mujica-Parodi presented a second group of participants with the samples; the skydiving “fear” samples and the treadmill samples prompted different patterns of neural activity.
+A: First,
+B: Otherwise,
+C: However,
+D: In the end,
+
+#47|Chinampas|medium|52|39|25|1:00|C
+P: Chinampas, or floating islands covered with fertile soil, sustained the agriculture of Mesoamerican communities around 1500 CE. ______ Lucio Usobiaga has worked with farmers in Latin America—largely, in the environs of Mexico City—to restore chinampas as part of a project initiated in the early 2000s.
+A: Setting a different precedent,
+B: As a direct result,
+C: In the more recent past,
+D: For this reason,
+
+#48|Ancient cephalopods|hard|93|19|13|33|B
+P: Relatively few of today’s most prevalent cephalopods, other than the spiral-shelled nautilus, have shells. The same, ______ cannot be said of the ancestors of these ocean creatures, which had arrays of soft tentacles that protruded from shells of various shapes. To investigate how these now-extinct cephalopods moved, David Peterman, Kathleen Ritterbush, and colleagues have used 3D-printed physical models of ancient cephalopods, suspending the models in dynamic water tanks.
+A: previously,
+B: however,
+C: furthermore,
+D: increasingly,
+
+#49|Asteroids and life|easy|76|33|21|52|C
+P: Asteroids have been pinpointed by some scientists as possible sources for the building blocks of life on Earth. It has been theorized that the liquid water that allowed organisms to flourish was accumulated as water-laden asteroids bombarded the planets. ______ asteroids could be the source of the key organic and genetic materials: scientists have determined that all five of the “informational units” or essential components of RNA and DNA are present on asteroids.
+A: Contrarily,
+B: Increasingly,
+C: Additionally,
+D: Strangely,
+
+#50|Catherine the Great|medium|75|29|18|47|C
+P: Under Empress Catherine the Great, Russia continued a program of promoting new artistic, scientific, and educational institutions. ______ Catherine presided over the founding of the State Hermitage Museum, as well as the creation of a school for young women in 1764 and the emergence of various trade and technological academies.
+A: Regardless,
+B: For the time being,
+C: In particular,
+D: To sum up,
