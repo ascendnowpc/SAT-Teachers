@@ -881,3 +881,73 @@ A: Nonetheless,
 B: In consequence,
 C: For example,
 D: Next,
+
+#129|Allen Ginsberg|medium|65|33|20|55|A
+P: Allen Ginsberg's poetry reads as the writing of a self-deprecating author—a man refreshingly capable of admitting his own weaknesses. ______ much of the imagery surrounding Ginsberg construes him as a powerful visionary, as exemplified by one photograph of Ginsberg reading his works to a large assembly of admirers.
+A: That being said,
+B: To demonstrate,
+C: Repeatedly,
+D: For once,
+
+#130|Sodium metabisulfite|easy|83|18|12|30|C
+P: Sodium metabisulfite can be applied to fruits in order to prevent bacterial growth. ______ this substance also causes skin irritation and allergic reactions for some people.
+A: Similarly,
+B: In other words,
+C: Unfortunately,
+D: As a result,
+
+#131|Qasida|easy|83|22|14|36|A
+P: In traditional Arabic verse, the form known as a qasida may serve a variety of purposes. This sort of long poem can revolve around sarcastic or humorous themes. ______ a qasida can also fulfill a different and more idealistic purpose, such as praising the beauties of life in the desert.
+A: However,
+B: As a result,
+C: Before then,
+D: In consequence,
+
+#132|Spotting satellites|easy|72|25|16|40|C
+P: Those who routinely observe the night sky can use several clues to distinguish orbiting satellites (such as those used in telecommunications) from stars and comets. ______ unlike stars, satellites move across the sky. Second, satellites give off more distinct light and move more rapidly than comets do.
+A: On the other hand,
+B: Regardless,
+C: First,
+D: In contrast,
+
+#133|Medical expenses|easy|81|18|12|31|D
+P: Certain medical procedures are believed to be in high demand regardless of economic conditions, but the reality is more complicated. ______ many people reduce their medical expenses during economic downturns.
+A: Next,
+B: In summary,
+C: By contrast,
+D: In fact,
+
+#134|Michigan jellyfish|hard|75|38|27|56|A
+P: What’s the best way to study jellyfish in Michigan—a state without a seaside? The answer to this question, for researchers at Eastern Michigan University, is twofold: seek out the lesser-known freshwater jellyfish in Michigan’s lakes, then investigate these creatures through an intensive lab-based course. ______ notes biology professor Cara Shillington, such work gives students “a better idea of what it means to be a scientist” through local resourcefulness.
+A: Indeed,
+B: Nevertheless,
+C: Finally,
+D: For example,
+
+#135|Thankfulness exercises|medium|46|41|25|66|A
+P: Voicing a growing consensus within psychology, Jennifer Cheavens and David Cregg of the University of Ohio have asserted that thankfulness exercises do not primarily benefit the person giving thanks. Writers of thank-you notes exhibit trifling increases in personal happiness, for instance. Cheavens and Cregg claim that there is value, ______ to such exercises, which can strengthen social relationships and raise the happiness of the person being thanked.
+A: nonetheless,
+B: furthermore,
+C: in other words,
+D: more specifically,
+
+#136|Dancers for a Variable Population|medium|79|26|17|44|D
+P: Conceived by choreographer and dance teacher Naomi Goldberg Haas in 2005, the troupe Dancers for a Variable Population (DVP) promotes classes and performances by older adults without formal dance training. Professional dancers are not automatically excluded; ______ their contributions are valued alongside those of DVP's core of senior participants.
+A: subsequently,
+B: regardless,
+C: similarly,
+D: instead,
+
+#137|Nobel and Pulitzer|medium|90|28|18|46|C
+P: Two of the most significant awards in modern writing—the Nobel Prize and the Pulitzer Prize—bear the names of individuals who would not live to see the first awards be issued. Celebrated chemist Alfred Nobel died in 1896, and the first Nobel Prize for Literature was issued in 1901. ______ Joseph Pulitzer died in 1911, and the first several Pulitzer Prizes in fiction and journalism were themselves awarded roughly half a decade later, in 1917.
+A: Instead,
+B: Nonetheless,
+C: Likewise,
+D: Nevertheless,
+
+#138|Mavis Staples|easy|89|21|13|36|B
+P: Soul and gospel singer Mavis Staples felt that her music could be valuable to the Civil Rights Movement's mission of fighting discrimination. ______ in 1965, she recorded and released the song "Freedom Highway," inspired in part by the marches for racial equality then taking place in Selma, Alabama.
+A: Generally,
+B: Thus,
+C: By contrast,
+D: Meanwhile,
