@@ -335,3 +335,10 @@ A: Regardless,
 B: For the time being,
 C: In particular,
 D: To sum up,
+
+#51|Fashion designers|medium|80|26|16|46|B
+P: High-end fashion designers can be easily imagined as endlessly, restlessly versatile—unwilling to embrace a single, settled "look." This conception, ______ is questionable. Starting with their own attire, which is in many cases simplified and predictable, designers like Michael Kors, Thom Browne, and Alexander Wang in fact emphasize consistency.
+A: simultaneously,
+B: though,
+C: in consequence,
+D: thus,
