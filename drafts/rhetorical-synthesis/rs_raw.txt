@@ -1,0 +1,538 @@
+# Rhetorical Synthesis, OnePrep's text exactly as sent (corrections are in rs_corr.txt).
+# #n|label|difficulty|accuracy %|average|low|high|key    N: a note    G: the goal    A-D: choices
+# Every passage starts "While researching a topic, a student has taken the following notes:"
+# Every stem is "The student wants to <G>. Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+#1|Sea angels and sea butterflies|hard|54|1:01|34|1:39|C
+N: Sea angels and sea butterflies are ocean-dwelling snails that move by flapping two wing-like appendages.
+N: These organisms possess shells made of aragonite, a substance that dissolves more readily than the calcite that land-dwelling snails use to create their shells.
+N: A research team led by Katja Peijnenburg performed genetic analysis to better understand the evolutionary history of sea angels and sea butterflies.
+N: The research team determined that sea angels and sea butterflies “are much older than previously thought and must have survived previous episodes of widespread ocean acidification,” according to a report by Peijnenburg.
+N: Two of the “previous episodes” cited by Peijnenburg took place 66 million years ago and 56 million years ago.
+G: summarize the aim and findings of Peijnenburg’s research
+A: Unlike land-bound snails, which have shells made of calcite, the snails known as sea angels and sea butterflies have relatively fragile aragonite shells, yet Peijnenburg and colleagues determined that sea angels and sea butterflies were historically resilient enough to survive in periods of ocean acidification.
+B: Peijnenburg’s research on sea angels and sea butterflies resulted in an evaluation of these organisms’ survival aptitudes: in Peijnenburg’s words, sea angels and sea butterflies “are much older than previously thought.”
+C: In the course of a study meant to chart the evolution of sea angels and sea butterflies, Peijnenburg and colleagues concluded that these organisms successfully lived through two long-ago periods of ocean acidification.
+D: Peijnenburg and colleagues set out to perform genetic analysis of sea angels and sea butterflies, which are organisms that experienced ocean acidification at different points in their evolutionary history.
+#2|Degas's portrait of Pauline von Metternich|hard|49|1:03|43|1:33|A
+N: Princess Pauline von Metternich (1836–1921) was an Austrian socialite and the granddaughter-in-law of Klemens von Metternich, a noteworthy statesman.
+N: She was married to Richard von Metternich, an Austro-Hungarian prince and diplomat who served as an ambassador to France in the nineteenth century.
+N: French painter Edgar Degas (1834–1917) completed a portrait of Pauline von Metternich.
+N: Rather than working from live sessions with the princess as a sitter, Degas based his painting on a photographed image that appeared on a card circulated by the princess and her husband.
+G: make and support a generalization about Degas’s painting
+A: In Pauline von Metternich’s portrait, Degas relied on a specific image: a photograph of the Princess that had been circulated on a card.
+B: Degas’s painting of Pauline von Metternich refers to multiple aspects of Metternich’s life, including her husband and her grandfather-in-law.
+C: Degas distributed his portrait of Pauline von Metternich in a notable manner: he circulated cards with a photographic reproduction of the painting.
+D: Painted by Degas, Pauline von Metternich was connected to multiple important figures in politics and diplomacy.
+#3|Boiling points of oils|easy|89|30|17|51|A
+N: Among liquids, some oils have relatively high boiling points.
+N: Water's boiling point of 100 degrees Celsius, 212 Fahrenheit is sometimes used as a standard for comparison.
+N: Linseed oil has a boiling point of 287 degrees Celsius, 548 degrees Fahrenheit.
+N: Olive oil has a boiling point of 300 degrees Celsius, 570 degrees Fahrenheit.
+G: compare the boiling point of linseed oil to the boiling point of water
+A: Water's boiling point is 212 degrees Fahrenheit, while Linseed oil's boiling point is significantly higher at 548 degrees Fahrenheit.
+B: Linseed oil and olive oil have boiling points of 548 degrees Fahrenheit and 570 degrees Fahrenheit, respectively.
+C: The boiling point of olive oil is much higher than the boiling point of water.
+D: Some oils have boiling points that rise to 548 degrees Fahrenheit or higher.
+#4|The cherimoya|easy|89|22|14|37|A
+N: Cherimoya fruits originally grew in only South America but can be cultivated in North America as well.
+N: A cherimoya has a green exterior.
+N: The fruit has a whitish interior with a custard-like texture.
+N: The interior also has round black seeds that are toxic but that can be removed easily.
+G: specify where the cherimoya first grew
+A: At first, the cherimoya could only be found growing in South America.
+B: The cherimoya, which has a green exterior, is now cultivated in North America.
+C: A fruit that has been found growing in both North America and South America, the cherimoya has black seeds in its interior.
+D: While the cherimoya has a green exterior, this fruit also has an interior with a whitish coloring.
+#5|Freud and Bakhtin on laughter|medium|42|58|34|1:31|D
+N: Prominent twentieth-century thinkers developed theories of laughter.
+N: Psychologist Sigmund Freud published the book Jokes and Their Relation to the Unconscious in 1905.
+N: Freud theorized that jokes help people to express deep-seated emotions in a socially enjoyable manner.
+N: Social critic Mikhail Bakhtin published the book Rabelais and His World in 1965.
+N: Bakhtin theorized that laughter draws people together while challenging existing social norms, a process exemplified by the satires of Renaissance writer Francois Rabelais.
+G: make a generalization about Freud's and Bakhtin's ideas
+A: Like Freud, Rabelais theorized that jokes enable people to challenge social norms.
+B: Both Bakhtin and Freud wrote books about jokes, and Freud's book connected the use of jokes to the acceptable expression of strong emotions.
+C: Freud published a book centered on the process of telling jokes, while Bakhtin published the book Rabelais and His World.
+D: Forms of humor fulfill social purposes, according to one book by Mikhail Bakhtin and another book by Sigmund Freud.
+#6|Compensation systems|medium|35|57|34|1:28|B
+N: Performance-based compensation systems start with base salaries and reward employees based on fulfillment of specific goals and standards.
+N: Example: An employee in a sales position receives a base salary of 45,000 dollars and earns commission—usually a percentage of the sale price of any item—for making sales of goods.
+N: Tenure-based compensation systems involve base salaries and reward employees for length of employment with a specific company or institution.
+N: Example: A teacher at a private school receives a base salary of 45,000 dollars during the first year of employment, and this base salary increases by a set percentage every year.
+G: note a similarity between performance-based and tenure-based systems of compensation
+A: Within a performance-based compensation system, an employee earns a base salary and commission; a tenure-based system uses the same approach.
+B: Regardless of their differences, pay structures based on performance and based on tenure may feature base salaries.
+C: A commission, or a percentage of a sales price earned as compensation, is one feature of a performance-based compensation system.
+D: Performance-based compensation and tenure-based compensation both reward long-term employees.
+#7|Prairie voles and empathy|medium|60|56|35|1:27|A
+N: Kota Kitano, Atsuhito Yamagishi, and colleagues wanted to examine the extent to which prairie voles (small North American rodents) exhibit empathy.
+N: The researchers placed multiple voles in nearby transparent compartments.
+N: One vole (the "helper vole") was meant to open the door to assist the other vole.
+N: The "helper voles" often assisted the other voles, both when these other voles were soaked in water and when these other voles did not face any apparent problems.
+N: Introducing "helper voles" with an inhibited or "knocked out" oxytocin receptor gene caused a decrease in these empathetic responses.
+G: provide an overview of the study's findings
+A: "Helper voles" normally provided aid to the other voles, although this empathetic response was diminished when an oxytocin receptor gene was inhibited.
+B: Kitano, Yamagishi, and colleagues set out to examine the empathy levels displayed by voles and determined that "helper voles" would assist voles soaked in water.
+C: Prairie voles were placed in transparent compartments, with some animals designated as "helper voles" and other animals subjected to various challenges.
+D: Inhibiting or "knocking out" an oxytocin receptor gene is one way to inhibit empathetic responses.
+#8|The octobass and Big Carl|easy|81|31|19|51|B
+N: The octobass is a type of three-stringed instrument first crafted in 1850.
+N: It stands nearly 12 feet tall.
+N: “Big Carl” is a tuba crafted roughly 100 years ago, though the exact year of its creation is unknown.
+N: It stands 8 feet tall and features 60 feet of brass piping.
+N: For several decades in the 20th century, Big Carl was on display at Carl Fischer’s music store in Manhattan.
+G: compare the age of an octobass with the age of Big Carl
+A: While the octobass is a three-stringed instrument, the similarly massive Big Carl is a tuba scaled to unusual proportions.
+B: In 1850, the first octobass was constructed; Big Carl is younger by at least half a century.
+C: Unlike an octobass, Big Carl features 60 feet of brass piping.
+D: Big Carl spent several decades in one location, while the octobass is a type of instrument that originated in the 1800s.
+#9|NASA's Psyche mission|easy|68|38|24|59|D
+N: NASA launched the Psyche space exploration mission in October of 2023.
+N: The mission will investigate the Psyche asteroid using a space probe.
+N: This space probe will orbit the asteroid for approximately two years.
+N: The rocket carrying the space probe is expected to reach the Psyche asteroid in July of 2029.
+G: explain what will happen when the space probe reaches Psyche
+A: One stage of NASA's mission to Psyche is expected to last from 2023 to 2029.
+B: NASA's Psyche mission was initiated in 2023.
+C: The outcome of NASA's Psyche mission relies upon a rocket that carries a space probe.
+D: In 2029, a NASA space probe will begin a roughly two-year orbit of Psyche.
+#10|The Battle of Lepanto|easy|95|17|11|27|C
+N: The Battle of Lepanto took place in 1571.
+N: This naval battle occurred near the coast of Greece.
+N: Over 200 ships from an alliance of Catholic countries in Europe faced over 200 ships from the Ottoman Empire.
+N: The alliance of Catholic countries was victorious.
+G: specify when and where the Battle of Lepanto occurred
+A: During the Battle of Lepanto, ships from various European countries faced ships from the Ottoman Empire.
+B: An alliance of Catholic countries in Europe was victorious in the Battle of Lepanto.
+C: In 1571, the Battle of Lepanto was waged near the coast of Greece.
+D: A naval battle took place in 1571.
+#11|Poulsen's bottle caps|medium|92|21|13|35|B
+N: Denmark resident Poul Høegh Poulsen set a record for World's Largest Collection of Bottlecaps in 1999, as recognized by the Guinness Book of World Records.
+N: As of 2024, Poulsen remained the world record holder for this feat.
+N: Poulsen began his collection in 1956.
+N: The collection consists of over 101,700 bottle caps
+N: Poulsen mounted many of these bottle caps on display boards.
+N: Poulsen's collection encompasses bottle caps from 183 countries.
+G: indicate the size of Poulsen's collection
+A: Poulsen began collecting bottle caps in 1956, and he eventually accumulated enough bottle caps to set a 1999 world record.
+B: There are over 101,700 bottle caps in Poul Høegh Poulsen's record-setting collection.
+C: Many of the bottle caps in Poulsen's collection, which was begun in 1956, are mounted on display boards.
+D: Poul Høegh Poulsen has collected bottle caps from 183 countries.
+#12|Mandrill colors as a multicomponent signal|hard|68|54|34|1:23|C
+N: Primates native to forested areas in western Africa, mandrills (Mandrillus sphinx) are notable for the expanses of vibrantly colored skin on the faces of male mandrills.
+N: A male mandrill often has vibrant pink or red nostrils and skin of the same color on the top of its snout.
+N: Skin on each side of a male mandrill's snout is often bright blue in color.
+N: Bettina Sallé, Marie J. E. Charpentier, and colleagues published research (2011) into the way that these colors signal dominance among mandrill groups.
+N: According to the researchers, strong red and blue hues work together to form a "multicomponent signal" that conveys dominant status more efficiently than isolated colors would.
+G: explain the concept of a "multicomponent signal" using an example
+A: Sallé, Charpentier, and colleagues have investigated mandrill groups to determine how multicomponent signals function in establishing dominance among these primates.
+B: Mandrills, which are associated with one multicomponent signal, are notable for the vividly colored patches of skin on the faces of the males of the species.
+C: Together, the red and blue expanses of skin on a male mandrill's snout form a multicomponent signal, or a signal that combines elements to convey information such as dominant status.
+D: On its snout, a male mandrill will exhibit patches of vibrant pink skin along with patches of vivid blue skin; these features form a multicomponent signal according to Sallé, Charpentier, and colleagues.
+#13|Helen Belyea|easy|82|20|12|35|C
+N: Helen Belyea lived from 1913 to 1986.
+N: She was a pioneering geologist who worked with the Geological Survey of Canada.
+N: Belyea specialized in Western Canada's Devonian System, a series of geological formations.
+N: Her work was useful in understanding the oil discoveries made in Devonian System regions.
+G: specify an organization that Belyea was affiliated with
+A: Helen Belyea died in 1986.
+B: Belyea's work on the Devonian System led to a better understanding of Western Canada's oil reserves.
+C: During her career, Belyea worked with the Geological Survey of Canada.
+D: Helen Belyea was a pioneering geologist.
+#14|Giorgio de Chirico's paintings|easy|83|22|13|38|D
+N: Italian artist Giorgio de Chirico (1888-1978) is known for his paintings.
+N: His most famous works depict statues, arcades, and buildings that cast long shadows.
+N: He completed the painting Mystery and Melancholy of a Street in 1914.
+N: This painting portrays a girl running along a broad thoroughfare, along with architectural elements and intense shadows.
+G: make a generalization about de Chirico's paintings
+A: Giorgio de Chirico completed Mystery and Melancholy of a Street in 1914.
+B: Italian painter Giorgio de Chirico lived from 1888 to 1978.
+C: In Mystery and Melancholy of a Street (1914), a girl runs along a broad thoroughfare.
+D: Multiple de Chirico paintings feature long shadows and architectural elements.
+#15|Platonic Solids|medium|60|52|32|1:19|C
+N: The Platonic Solids are three-dimensional shapes with special properties.
+N: Each face of a given Platonic Solid takes the shape of a regular polygon.
+N: One common Platonic Solid is the cube, which has six square faces.
+N: The Platonic Solid with the fewest faces is the tetrahedron, which has four triangular faces.
+N: The Platonic Solid with the most faces is the icosahedron, which has twenty triangular faces.
+G: call attention to a similarity between the faces of two specific Platonic Solids
+A: The icosahedron is a Platonic Solid with twenty faces, and the tetrahedron is a Platonic Solid with four faces.
+B: Platonic Solids, which have faces that take the forms of regular polygons, include the cube, icosahedron, and tetrahedron.
+C: The tetrahedron, like the icosahedron, has triangular faces, though these two Platonic Solids have different numbers of faces.
+D: Platonic solids exist in three dimensions but can be classified according to the two-dimensional shapes, such as squares and triangles, that form their faces.
+#16|The Fronde|easy|91|17|10|29|D
+N: Between 1648 and 1653, different groups in France fought a series of civil wars.
+N: These wars are collectively known as The Fronde.
+N: The Fronde began as the result of dissatisfaction with the French monarchy.
+N: France's monarchy actually consolidated power after The Fronde came to an end.
+G: provide a definition of The Fronde
+A: In 1648, France entered a period of civil war.
+B: The power of the French monarchy was reinforced by The Fronde.
+C: A series of civil wars in France came to an end in 1653.
+D: The Fronde is the collective name for the civil wars fought in France from 1648 to 1653.
+#17|A distant ice giant|medium|79|37|22|1:02|C
+N: Uranus and Neptune are the “ice giant” planets within our solar system.
+N: Ice giants have diameters several times larger than Earth’s and are composed primarily of ice and gas.
+N: In 2014, astronomers led by Andrew Gould of Ohio State University identified a possible ice giant planet beyond our solar system.
+N: Gould and colleagues relied on observations of the planet’s orbit to conjecture that this planet is an ice giant.
+N: The planet’s orbit and position in its solar system resemble Uranus’s orbit and position in our solar system.
+G: present the astronomers’ methodology and conclusion
+A: Ice giants such as Uranus can be found in our solar system, and astronomers identified a possible ice giant in 2014.
+B: Astronomers such as Andrew Gould have searched “ice giants,” planets that resemble Uranus and Neptune.
+C: Through observations of a distant planet’s orbit, Gould and colleagues identified this planet as a possible ice giant.
+D: Andrew Gould and other astronomers evaluated the orbit of a distant planet in order to arrive at a conclusion.
+#18|Ice sheet melt and island nations|medium|51|47|29|1:13|D
+N: Geoscientists Shaina Sadai and Ambarish Karmalkar researched how the melting of Arctic and Antarctic ice sheets would impact sea levels worldwide.
+N: They investigated possible outcomes using an aggregate of computer models.
+N: Sadai and Karmalkar's research indicates that small island nations would experience dramatic changes in sea levels.
+N: Caribbean nations and Polynesian nations could experience sea level increases of five feet under moderate greenhouse gas emissions scenarios.
+G: provide an overview of Sadai and Karmalkar's findings
+A: Two geoscientists determined that Arctic and Antarctic ice sheets are melting faster than expected.
+B: Sadai and Karmalkar's research focuses on Arctic and Antarctic ice sheet melt, but the results of this research relate to island nations in Polynesia.
+C: Sadai and Karmalkar resorted to an aggregate of computer models to investigate sea level increases.
+D: Under a moderate greenhouse gas emissions scenario, small island nations could experience sea level increases that, in some cases, would reach five feet.
+#19|The kagome crystal|hard|72|49|28|1:19|B
+N: Kagome is a traditional Japanese pattern that consists of perfectly interlocking small triangles and large hexagons.
+N: Basket weavers can use this pattern when working with strips of wood or bamboo, though the hexagons create considerable openings.
+N: Inspired by kagome, researchers from the Massachusetts Institute of Technology have created a crystalline structure of iron and tin atoms.
+N: The kagome structure accounts for the anomalous behavior of the crystal, which deflects electric charges rather than acting as a typical metal conductor.
+N: Researcher Linda Ye notes that the “big empty spaces” of the crystalline structure could be filled with another “type of atom” to change the structure’s behavior.
+G: explain how the structure of the kagome crystal accounts for a specific behavior
+A: Researchers have created a new crystalline structure based on Japan’s traditional kagome pattern of hexagons and triangles.
+B: The kagome-like arrangement of metal atoms causes the crystal to redirect the flow of electricity in unexpected directions.
+C: The tin and iron atoms in the “kagome” crystal structure are arranged with large open spaces, which could house other types of atoms.
+D: A substance composed of tin and iron atoms, which form the crystal, would be expected to behave like a typical conductor.
+#20|Narayan's gift-giving guidelines|medium|44|57|36|1:27|D
+N: Child psychologist Angela J. Narayan has analyzed the factors that make specific gift-giving experiences satisfying.
+N: In the 2025 article "How to Reduce Gift-Giving Stress," Narayan acknowledges that individual temperament determines how a child will respond to gifts but still provides a few broad guidelines.
+N: Age Guidelines: Narayan recommends buying an infant or a very young child relatively few gifts and increasing the number of presents until a child is five years old.
+N: Games Guidelines: Narayan suggests that interactive gifts such as multi-person card games and board games can be particularly rewarding.
+G: explain the role of age in Narayan's gift-giving guidelines
+A: Age, temperament, and number of gifts are some of the factors that Angela J. Narayan considered when providing gift-giving recommendations.
+B: A satisfying gift-giving experience will be the outcome of various considerations, including whether the gift is interactive and how old the recipient of the gift is.
+C: Interactive gifts, according to Narayan, are best for a five year-old child but can also be rewarding for other age groups.
+D: Narayan suggests that an infant should receive fewer gifts than a five year-old child should.
+#21|The Five Dynasties Period|medium|81|34|21|54|D
+N: The Five Dynasties Period began in 907 CE.
+N: During this stage of Chinese history, five individual governments—the Liang, Tang, Jin, Han, and Zhou—ruled China one after the other.
+N: This period was a time of political instability, though scholars have also noted that Chinese art and literature flourished during this time.
+N: With the creation of the Song Dynasty in 960, the Five Dynasties Period came to an end.
+G: provide a timeline of the Five Dynasties Period
+A: Starting in 907 CE, a succession of five individual governments ruled China.
+B: During the Five Dynasties Period, China experienced important cultural achievements in art and literature despite persistent political instabilities.
+C: Political instability was a reality of life in China between 907 CE and 960 CE, but art finally flourished after the end of the Five Dynasties Period.
+D: A time of political instability, the Five Dynasties Period began in 907 CE and ended in 960 CE with the creation of the Song Dynasty.
+#22|Tree growth and age|easy|79|29|16|52|B
+N: Many animals grow fastest when they are young.
+N: Some large trees grow much faster as they grow older.
+N: In 2014, researchers published a comparative study of tree species in the journal Nature.
+N: The study considered 403 species from tropical, subtropical, and forest climates.
+N: The study found that 97 percent of these species grow faster as they age.
+G: describe the study's findings
+A: Researchers investigated 403 tree species in the course of a 2014 study.
+B: As a 2014 study revealed, the vast majority of 403 tree species exhibit higher growth rates as they grow older
+C: Although the growth rates for many animals slow down as the animals themselves age, the opposite is true for many large trees.
+D: Researchers performed a study of tree species in 2014.
+#23|Reform in the Swat Valley|hard|44|51|31|1:18|C
+N: Located in northern Pakistan, the Swat Valley experienced multiple waves of reform and modernization from the mid 1910s to the late 1960s.
+N: Miangul Abdul Wadood served as the region’s king (1917 onwards) and then its head of state (1926 onwards).
+N: Wadood’s reforms involved the construction of schools and the elimination of a longstanding land redistribution system that had impeded the creation of permanent farms and orchards.
+N: Miangul Abdul Haq Jehanzeb, Wadood’s son, became head of state of the Swat Valley in 1949.
+N: Jehanzeb continued his father’s reforms by building hospitals and schools.
+G: emphasize a continuity between Wadood and Jehanzeb’s reforms
+A: Wadood ended the Swat Valley’s land redistribution system; his son Jehanzeb promoted the creation of farms and orchards.
+B: The Swat Valley, which experienced successive reforms under Miangul Abdul Wadood, was eventually led by Wadood’s son as well.
+C: Like his father Wadood, Jehanzeb built schools in the Swat Valley.
+D: Aspects of a trend towards modernization, Jehanzeb’s reforms included the construction of hospitals and schools.
+#24|Christopher Guest's mockumentaries|medium|53|1:01|35|1:40|B
+N: Filmmaker and actor Christopher Guest has appeared in several comedy films formatted as documentaries.
+N: Films of this sort are known as “mockumentaries.”
+N: Guest played a leading acting role in the 1984 film This Is Spinal Tap, which depicts a fictional hard rock band.
+N: Rob Reiner directed This Is Spinal Tap.
+N: Guest played a supporting acting role in the 2000 film Best in Show, which depicts a fictional dog show.
+N: Guest himself directed Best in Show.
+G: make and support a generalization about Guest’s involvement in “mockumentaries.”
+A: In This Is Spinal Tap, Guest appeared in an acting role, and he also appeared as a supporting actor in the later mockumentary Best in Show.
+B: Christopher Guest has played multiple roles in mockumentary filmmaking: in Best in Show, he served as a supporting actor and as the film’s director.
+C: A mockumentary is a film that uses the techniques of a documentary but is classified as a comedy, and Christopher Guest has appeared in several films of this sort.
+D: In This Is Spinal Tap, Guest played a leading acting role; in Best in Show, he played a supporting acting role and directed the film.
+#25|Monitoring the Kīlauea Volcano|hard|73|52|35|1:17|A
+N: Scientists at the Hawaiian Volcano Observatory (HVO) regularly observe and analyze the Kīlauea Volcano.
+N: Volcanoes are typically classified as either active or dormant.
+N: Dormant volcanoes have not erupted recently but have reserves of underground molten rock, or magma, that could reach the surface in a future eruption.
+N: Active volcanoes have exhibited bursts of magma and often cause other disturbances such as earthquakes.
+N: The Kīlauea Volcano is considered an active volcano because it has been continuously erupting for the past several years.
+N: HVO scientists use seismometers to record the earthquakes caused by the Kīlauea Volcano.
+G: summarize the HVO scientists’ research for an audience unfamiliar with the Kīlauea Volcano
+A: Using seismometers, researchers from the HVO monitor the earthquakes from Hawaii’s Kīlauea Volcano, an active volcano that has been continuously erupting in the recent past.
+B: The Hawaiian Volcano Observatory (HVO) uses seismometers to monitor the activity of volcanoes, including the earthquakes that active volcanoes cause.
+C: The Kīlauea Volcano is an active volcano, and volcanoes, such as those located in Hawaii, are classified as either active or dormant based on the level of activity.
+D: Classified as active because it has erupted continuously for the past several years, the Kīlauea Volcano is located in Hawaii, where researchers from the Hawaiian Volcano Observatory (HVO) are also based.
+#26|Protostar EC 53|hard|73|51|33|1:19|B
+N: Jeong-Eun Lee, Chul-Hwan Kim, and colleagues recently conducted analysis of EC 53, a protostar observed by the James Webb Space Telescope.
+N: A protostar is an intermediary form in which a cloud of gas and dust begins cohering into a star, with planets and other bodies often cohering in a disk of material surrounding the protostar.
+N: Crystal silicates are forming in one of the intermediary layers of the disk surrounding EC 53.
+N: These silicates can be ejected outward from the protostar system and become lodged in comets that then travel to colder regions of the universe.
+G: explain what a protostar is by providing an example
+A: Disks of material, including crystal silicates, surround protostars such as EC 53.
+B: Gas and dust begin cohering into an actual star in the case of a protostar such as EC 53, which is surrounded by a disk of material that will cohere into bodies such as planets.
+C: Observations by Lee, Kim, and colleagues have revealed information about the manner in which crystal silicates are ejected from the disk surrounding protostar EC 53.
+D: Crystal silicates typically form throughout the layers of the disk surrounding a protostar, as illustrated by EC 53, which will mature into an actual star as gas and dust cohere with silicates of this sort.
+#27|Phi in Integrated Information Theory|medium|92|36|21|59|A
+N: Integrated Information Theory (IIT) seeks to understand consciousness in terms of a quantified level of acquired or absorbed information.
+N: In IIT, the Greek letter phi (Φ) is used to represent how much information a possible consciousness, or “system,” holds.
+N: Once phi reaches a specific quantified level, a system attains consciousness.
+N: Some of the essential work in formulating IIT was performed by Giulio Tononi between 2004 and 2010.
+N: Other researchers, including the members of the ReCCognition Study Group, have continued to utilize an IIT framework.
+G: explain the role of phi in Integrated Information Theory
+A: Within IIT, phi signifies the amount of information held by a system that might be classifiable as conscious.
+B: Commonly, those working within an IIT framework represent phi using a Greek letter.
+C: Utilizing IIT as a conceptual framework, the ReCCognition Study Group has formulated a new definition of phi.
+D: Giulio Tononi arrived at the concept of phi in 2004, and other IIT researchers have built upon the framework that he developed.
+#28|Kalevala Day|medium|33|45|29|1:08|B
+N: The Kalevala, written by Elias Lönnrot, is a long narrative poem from 1835.
+N: People who live in Finland consider the Kalevala the country's national epic.
+N: On February 28, Finland celebrates Kalevala Day.
+N: This day coincides with the date on which Lönnrot signed the Foreword to the Kalevala: February 28, 1835.
+G: explain the significance of February 28 in the composition of the Kalevala
+A: Every year on February 28, residents of Finland celebrate Kalevala Day.
+B: Elias Lönnrot signed the Foreword to the Kalevala on February 28, 1835.
+C: The Kalevala is Finland's national epic, a fact that is celebrated every year on February 28.
+D: On February 28, 1835, Finland celebrated Kalevala Day to commemorate the Foreword to Elias Lönnrot's poem.
+#29|Adfree Cities|hard|45|58|34|1:29|D
+N: Charlotte Gage founded the advocacy organization Adfree Cities in 2020.
+N: Adfree Cities is based in the United Kingdom and seeks to replace the “sight pollution” of large billboard advertisements with appealing “community arts” projects, according to Gage.
+N: The UK cities of Bristol and Norwich are receptive to the ad replacement movement.
+N: The Brazilian metropolis of Sao Paulo banned all billboard advertisements in 2006.
+N: The capital of the Netherlands, Amsterdam, banned some billboard advertisements for automobiles and airlines in 2021.
+G: explain Gage’s work in the context of initiatives outside the UK
+A: Gage’s project of eliminating “sight pollution” would recreate billboards as venues for local arts projects.
+B: Even within the United Kingdom itself, cities such as Bristol and Norwich have embraced initiatives aligned with Gage’s goals.
+C: Amsterdam is among the major cities in Europe that has recently placed restrictions on billboard advertising.
+D: Almost fifteen years before Gage founded Adfree Cities, billboards were prohibited in Sao Paulo, Brazil.
+#30|Lincoln and Stowe|medium|69|1:02|38|1:35|C
+N: President Abraham Lincoln and novelist Harriet Beecher Stowe supposedly met in 1862, at the height of the US Civil War.
+N: Stowe had published the antislavery novel Uncle Tom's Cabin in 1852.
+N: Referring to Stowe's novel and to the events of the Civil War at the 1862 meeting, Lincoln presumably addressed Stowe as the "woman who wrote the book that made this great war."
+N: In a 2009 article, historian Daniel R. Vollaro voiced doubts about the Stowe and Lincoln anecdote.
+N: He explained that the "book that made this great war" anecdote is seen as questionable by many serious scholars.
+G: introduce Vollaro's position to an audience familiar with the "great war" anecdote
+A: In 2009, Vollaro published an article surveying the status of an anecdote involving Abraham Lincoln.
+B: Daniel R. Vollaro has noted that, during the US Civil War, Abraham Lincoln met Harriet Beecher Stowe and addressed Stowe as the "woman who wrote the book that made this great war."
+C: Historian Daniel R. Vollaro published a 2009 article that approached the historical accuracy of the "book that made this great war" anecdote with skepticism.
+D: According to Vollaro, one popular anecdote surrounding Abraham Lincoln involves a possible conversation between Lincoln and Harriet Beecher Stowe, the author of Uncle Tom's Cabin.
+#31|ESPN's sport difficulty ratings|medium|82|34|20|55|A
+N: Debates about the difficulty of individual sports sometimes center on the combination of the physical and strategic thinking that can make a sport challenging.
+N: The sports network ESPN convened a panel of eight experts to determine the world's most difficult sport.
+N: The panel used ten factors to determine a difficulty rating for major team and individual sports.
+N: Factors included Strength, Analytic Aptitude, and Hand-Eye Coordination.
+N: Boxing was ranked in first place with a rating of 72.735.
+N: Ice hockey was ranked in second place with a rating of 71.750.
+G: specify the criteria used by the ESPN panel
+A: Using ten factors, including Strength, Analytic Aptitude, and Hand-Eye Coordination, a team of eight experts determined difficulty ratings for various sports.
+B: Team and individual sports can both be ranked in terms of difficulty, as was revealed by a panel of eight experts connected to the sports network ESPN.
+C: According to the ESPN panel, ice hockey is the most difficult sport, and boxing is only slightly less difficult.
+D: Numerical difficulty ratings can be assigned to different sports, including those that involve teams.
+#32|LDPE and PET|easy|78|26|16|43|B
+N: Disposable plastic bags are frequently made of low-density polyethylene (LDPE).
+N: LDPE normally has a melting point between 105 and 115 degrees Celsius.
+N: Recyclable plastic soda bottles are often made of polyethylene terephthalate (PET).
+N: PET normally has a melting point between 250 and 280 degrees Celsius.
+G: specify a plastic product that makes use of LDPE
+A: Low-density polyethylene (LDPE) and polyethylene terephthalate (PET) have different melting points.
+B: LDPE is used to make disposable plastic bags.
+C: Some recyclable plastic soda bottles contain LDPE and PET.
+D: PET has a maximum melting point of 280 degrees Celsius.
+#33|Montreal's Underground City|hard|70|51|31|1:21|D
+N: The Underground City is a loosely connected network of passageways and public courts that run below street level in Montreal.
+N: Restaurants, clothing stores, bookstores, coffee shops, and cultural institutions are all accessible through the Underground City.
+N: The main building of the Montreal Museum of Contemporary Art (MAC) and the nearby Salle Wilfrid-Pelletier, a large theater, are both accessible through the Underground City.
+N: In 2023, the MAC closed its main building for renovations, which were estimated to be completed by 2026.
+N: The MAC moved its exhibitions to a temporary location accessible from the Underground City.
+G: make and support a generalization about the Montreal Underground City
+A: The Salle Wilfrid-Pelletier is an arts and culture institution that is accessible through the Montreal Underground City.
+B: Several different types of venues and businesses can be accessed through the Montreal Underground City, though the Underground City itself is somewhat loosely organized.
+C: After temporarily closing its main building in 2023, the Montreal Museum of Contemporary Art relocated its exhibitions to a new location that, like the Museum’s previous location, could be readily accessed through the Underground City.
+D: Montreal’s Underground City is connected to both cultural institutions and various businesses, with bookstores, restaurants, and arts venues such as the Salle Wilfrid-Pelletier accessible through its routes.
+#34|Krik? Krak!|easy|80|35|22|57|C
+N: The book Krik? Krak! is a collection of short stories by Edwidge Danticat.
+N: Danticat is an acclaimed Haitian-American author.
+N: Most of the stories in Krik? Krak! realistically depict people of Haitian descent.
+N: The phrase "krik? krak!" itself is traditionally used by Haitian storytellers to signal that a spoken narrative is about to begin.
+G: identify a major topic portrayed in Danticat's collection
+A: Most of the stories in Krik? Krak! are meant to be spoken aloud.
+B: A short story collection, Krik? Krak! was written by Edwidge Danticat.
+C: Realistic depictions of people of Haitian descent are dominant in Krik? Krak!, a collection by Edwidge Danticat.
+D: Edwidge Danticat is an author with connections to Haiti; some of Danticat's works are short stories.
+#35|Amino acids in rice|easy|92|23|13|39|C
+N: Rice and beans offer an example of complementary amino acid pairing.
+N: Beans are high in the amino acid lysine.
+N: Rice is low in lysine.
+N: Vegetables and rice form another complementary pairing involving the amino acid methionine.
+N: Rice is high in methionine.
+N: Vegetables are low in methionine.
+G: explain the amino acid levels in rice
+A: Dietary staples such as rice, beans, and vegetables can be paired based on amino acid composition.
+B: Lysine and methionine are amino acids that can be found in common foods.
+C: In amino acid composition, rice is relatively low in lysine and relatively high in methionine.
+D: Beans have low lysine levels, while vegetables have low levels of methionine.
+#36|Tea and the Consumer Revolution|medium|88|36|21|1:01|C
+N: The Consumer Revolution guided European approaches to material goods in the seventeenth century and the eighteenth century.
+N: Household furnishings and textiles became more affordable due to advances in mass production.
+N: Tea, which Europeans typically imported from China, became more accessible due to more efficient shipping networks.
+N: Social events centered around tea drinking began gaining popularity in England in the seventeenth century.
+N: Lower taxes on imported tea continued to make these events appealing in the eighteenth century.
+G: explain why tea drinking events became popular during the Consumer Revolution
+A: Material goods in Europe were imported in greater volumes over the course of the Consumer Revolution; one such material import was tea, which often originated in China.
+B: Tea, along with textiles and household furnishings, was one of many goods associated with the Consumer Revolution.
+C: More efficient shipping networks made tea more accessible, helping tea-drinking events gain popularity, and lower taxes on imported tea later helped keep these events appealing.
+D: Shipping networks increasingly connected China to countries in Europe during the Consumer Revolution.
+#37|Wolf-Rayet stars|easy|89|22|13|39|B
+N: Wolf-Rayet stars are at least 20 times the mass of the Sun.
+N: They can also be nearly 5 million times brighter than the Sun.
+N: These stars rapidly shed mass by burning hydrogen and helium.
+N: Large clouds of stellar dust and gas surround Wolf-Rayet stars.
+N: Eventually, a Wolf-Rayet star will erupt, expanding to form a supernova.
+G: compare the mass of the Sun to the mass of a typical Wolf-Rayet star
+A: It is possible for a Wolf-Rayet star to be approximately 5 million times brighter than the Sun.
+B: The mass of a Wolf-Rayet star can be at least 20 times the mass of the Sun
+C: A Wolf-Rayet star sheds mass by burning hydrogen and helium.
+D: Unlike the Sun, a Wolf-Rayet star will eventually form a supernova.
+#38|The word "skein"|medium|79|28|17|49|D
+N: The term "skein" originates in crafts related to sewing and weaving.
+N: Literal use: a skein is a bundle of yarn arranged in an elongated form.
+N: A few metaphorical ways of employing the word "skein" also exist.
+N: Figurative use: a skein can describe a stretched-out flock of geese as the birds fly across the sky.
+N: Figurative use: a skein can be a confusing or overly complex sequence of events.
+G: call attention to multiple uses of the word "skein."
+A: Originating in the activities of sewing and weaving, the term "skein" can be used to describe an elongated bundle of yarn.
+B: Each of the geese in a flock can be referred to as a "skein."
+C: In some situations, the term "skein" has been used metaphorically.
+D: A "skein" can refer either to a group of geese in flight or to an excessively complex situation.
+#39|Ravi and Anoushka Shankar|hard|81|48|32|1:12|B
+N: Ravi Shankar (1920-2012) was an Indian musician and composer.
+N: He primarily played the sitar, a stringed instrument that can have between 18 and 21 strings.
+N: He popularized Indian classical music as the founder of the Indian National Orchestra and as the head of two branches of the Kinnara School of Music.
+N: Anouksha Shankar (born 1981) is the daughter of Ravi Shankar and was mentored by her father.
+N: She primarily plays the sitar and has received nine Grammy Award nominations for her musical recording.
+G: emphasize Ravi Shankar’s impact on Anouksha Shankar’s music while noting Anouksha Shankar’s unique accomplishments
+A: Like her father Ravi Shankar, who served as a mentor to her and headed a music school as well, Anouksha Shankar is well known as a sitar player.
+B: Ravi Shankar mentored his daughter Anouksha Shankar, a sitar player who has been honored with nine Grammy Award nominations.
+C: Ravi Shankar’s accomplishments include founding the Indian National Orchestra and mentoring his daughter Anouksha Shankar, who followed her father in primarily playing the sitar.
+D: Ravi Shankar and his daughter Anouksha Shankar both gravitated to the sitar, a stringed instrument; for his part, Ravi Shankar was also a composer and the founder of a school of music.
+#40|The humane smart village|medium|92|36|22|58|D
+N: Indonesia-based researchers Sukarso, Dasuki Niken Paramarti, and others have promoted the idea of a "humane smart village."
+N: This framework involves the use of technologies in an inclusive manner.
+N: Sukarso, Paramarti, and others acknowledge that modern communities may combine younger generations adept in technology use with older generations less comfortable with new technologies.
+N: A "humane smart village" would involve empathetic instruction in emerging technologies, with younger users transmitting such knowledge to older users.
+G: specify the role of younger technology users in a "humane smart village."
+A: In the framework promoted by Sukarso, Paramarti, and others, younger residents would gradually adapt to new technologies.
+B: A "humane smart village" would consist of both older and younger technology users, not of younger users alone.
+C: Sukarso, Paramarti, and others envision a "humane smart village" as an inclusive community.
+D: Younger residents of a "humane smart village" would ideally help older residents adapt to relatively new technologies.
+#41|The World Happiness Report|medium|68|45|27|1:11|D
+N: The UN Sustainable Development Solutions Network regularly issues a World Happiness Report
+N: This report synthesizes data from the Gallup World Poll.
+N: Finland ranks at 1 (world’s happiest country) in the 2023 report list.
+N: Denmark ranks at 2.
+N: Israel at 4 is the first high-ranking country outside Europe.
+N: New Zealand at 10 is the second high-ranking country outside Europe.
+G: note a trend involving the ten top-ranking countries
+A: Though the World Happiness Report is associated with the UN, data from the Gallup World Poll forms the basis of the rankings.
+B: Finland at spot 1 is the world’s happiest country, under the World Happiness Report’s rankings; Israel at spot 4 is, accordingly, the fourth-happiest country.
+C: Two of the highest-ranked countries in the 2023 World Happiness Report, Finland and Denmark, are located in Europe.
+D: Aside from Israel and New Zealand, the countries in the ten highest spots for the 2023 World Happiness Report are located in Europe.
+#42|Richard Fishacre|medium|55|47|24|1:22|C
+N: Richard Fishacre (1200-1248 CE) held an academic post at the University of Oxford during the Late Medieval period.
+N: His emphasis on scientific observation to explain natural phenomena prefigured approaches that gained popularity during the Renaissance.
+N: Astronomers of Fishacre's time believed that planets were made up of different substances than those that composed Earth and that these substances were transparent.
+N: Based on observations of the distinct colors of planets beyond Earth, Fishacre successfully argued that Earth and other planets were made of the same substances.
+G: place Fishacre's observations in a specific historical context
+A: Richard Fishacre, who drew conclusions about the composition of the planets during the Renaissance, challenged the views of other astronomers of his time.
+B: Holding an academic post at the University of Oxford, Richard Fishacre asserted that Earth is made up of the same substances that constitute other planets.
+C: During the Late Medieval period, Fishacre analyzed the colors of the planets in a manner that anticipates the science of the Renaissance.
+D: Fishacre's approach to astronomy challenged that of astronomers who believed that Earth was different from other planets in composition.
+#43|Odili Donald Odita's wall paintings|easy|93|28|17|49|D
+N: Artist Odili Donald Odita was born in Nigeria and currently works in the United States.
+N: Among his best known works are abstract paintings, which are applied directly to gallery walls.
+N: Some critics argue that the flat expanses of color in Odita’s wall paintings are suggestive of Africa’s terrain.
+N: Other critics connect the adjacent shapes and diverse hues of Odita’s wall paintings to the forms favored by installation artists such as Sol LeWitt.
+G: highlight different critics’ viewpoints on Odita’s wall paintings
+A: The wall paintings that Odita has crafted are applied directly to gallery walls; these works are among his best-known creations.
+B: Born in Nigeria, Odita has created paintings reminiscent of the African landscape but is currently based in the United States.
+C: Odita’s wall paintings are large abstract works transposed directly onto gallery walls, somewhat like the installations of Sol LeWitt.
+D: For some critics, Odita’s wall paintings suggest the influence of artists such as Sol LeWitt; other critics, however, connect the wall paintings to the African landscape.
+#44|Ferrofluids|easy|75|33|19|56|A
+N: Ferrofluids consist of tiny particles suspended in a liquid base.
+N: The small particles must be from a substance that can be magnetized, such as iron.
+N: Various oils can be used for the liquid base.
+N: Ferrofluids have been used in cooling systems and in sensors used to perform medical scans.
+G: call attention to a substance that could be used for the small particles in ferrofluids
+A: Tiny particles of iron can be magnetized and have been used in ferrofluids.
+B: A ferrofluid typically combines tiny particles with a liquid base.
+C: An oil can form the base for a ferrofluid.
+D: Cooling systems and medical sensors represent two practical applications of ferrofluids.
+#45|The Iliad and Omeros|easy|90|22|13|38|B
+N: The Iliad is a Greek epic poem composed between 900 and 550 BCE.
+N: It depicts warriors and political leaders from civilizations based in Greece and Troy.
+N: Omeros is a 1990 epic poem by Derek Walcott, a writer from the Caribbean nation of Saint Lucia.
+N: It alludes to portions of The Iliad while mostly depicting fishermen and townspeople who live in the Caribbean.
+G: contrast The Iliad with Omeros
+A: The Iliad is an epic poem, and Derek Walcott's Omeros has also been classified as an epic.
+B: While The Iliad depicts Greek warriors and political leaders, Omeros depicts fishermen from the Caribbean.
+C: In Omeros, there are allusions to portions of The Iliad.
+D: Some of the characters in Walcott's Omeros include townspeople, while other characters in this work are fishermen.
+#46|Anushka Ravishankar's books|medium|70|48|28|1:19|C
+N: Known as the “Indian Dr. Seuss,” Anushka Ravishankar is an author of children’s books and a founder of the publishing company Duckbill Books.
+N: She has written in several different genres, both creating stories of her own and conveying classic knowledge in new ways.
+N: Her book The Storyteller is a condensed retelling of The One Thousand and One Nights, a classic of Islamic literature originating in the tenth century.
+N: She also created the Smartypants series of illustrated informational books for children.
+N: Titles include Evolution for Smartypants, Photosynthesis for Smartypants, and Gravity for Smartypants.
+G: illustrate how Ravishankar has responded to literature from an earlier time period
+A: Involved in literature in several aspects, Ravishankar is both the founder of a publishing company and the creator of the “Smartypants” informative book series.
+B: Ravishankar’s reputation as the “Indian Dr. Seuss” rests in part on her illustrated books for children.
+C: One of Ravishankar’s books, The Storyteller, is a rendition of the Islamic classic The One Thousand and One Nights.
+D: Ravishankar often crafts her own narratives, yet she also presents nonfiction topics in new ways.
+#47|Mark Hamill and Carrie Fisher|easy|93|19|11|35|C
+N: Mark Hamill and Carrie Fisher played leading roles in the Star Wars film franchise.
+N: They thrived in areas outside live-action science fiction after completing the original Star Wars movie trilogy between 1977 and 1983.
+N: Hamill excelled in voice acting, with roles in popular video games and on the television program Batman: The Animated Series.
+N: Fisher excelled in nonfiction writing, eventually publishing reflections on her work on Star Wars in The Princess Diarist.
+G: emphasize a difference between Hamill’s and Fisher’s careers
+A: Both Hamill and Fisher rose to prominence through their acting in the Star Wars films.
+B: Hamill, after his live-action work on Star Wars, shifted to voice acting for an animated series.
+C: Hamill’s later career centered on further acting work, yet Fisher gravitated to writing.
+D: Fisher used her writing to revisit the Star Wars franchise, a source of fame for both her and Hamill.
+#48|Agnes Martin and her student|medium|68|45|26|1:18|D
+N: Agnes Martin was an American painter best known for her large abstract canvas.
+N: According to one art critic, Martin “often explained her work in terms of beauty, perception, [and] understanding.”
+N: Martin once taught drawing and painting fundamentals in a night course for adults.
+N: As Martin herself explained, one student from the course was a “woman who painted her back yard, and she said it was the first time she had ever really looked at it.”
+N: Martin’s own most famous abstract compositions incorporate soft colors, recalling foggy skies and peaceful sunsets.
+G: compare Martin’s ideas to the ideas of the painting student
+A: Martin’s principles of “beauty” and “understanding,” as explained by one critic, guided some of Martin’s abstract compositions.
+B: Though Martin’s better-known canvases are abstract, some of these compositions recall the varying colors of the sky.
+C: Martin was a teacher of adults, one of whom decided to paint scenes of a backyard and found the experience illuminating.
+D: One of Martin’s painting students, like Martin herself, valued close perception as part of the artistic process.
+#49|"Jumping the shark"|medium|53|36|21|1:03|B
+N: The phrase "jumping the shark" refers to an episode of the television comedy Happy Days.
+N: In a 1977 episode titled "Hollywood," one of the show's characters, Arthur Fonzarelli or "Fonzie," goes waterskiing.
+N: While waterskiing, Fonzie performs a stunt that involves leaping over a shark.
+N: It is believed that Happy Days declined in quality after "Hollywood" aired.
+N: "Jumping the shark" has been popularly used to refer to quality declines in a variety of areas in arts and entertainment, including television, film, literature, music, and dining.
+G: make a generalization about the phrase "jumping the shark."
+A: "Jumping the shark" had its origins in a single episode of Happy Days, and now the phrase is primarily used to criticize problems with dining experiences.
+B: Since it first appeared, "jumping the shark" has been applied to activities and pursuits that extend well beyond television comedies.
+C: In the 1977 episode of Happy Days titled "Hollywood," a character named Arthur Fonzarelli jumps over a shark; he does so while waterskiing.
+D: By some accounts, Happy Days declined in quality after it aired a particular episode in 1977.
+#50|Isaac Mizrahi's designs|medium|84|34|19|59|C
+N: Isaac Mizrahi is an American fashion designer best known for his line of women’s clothing.
+N: Pinks, greens, and pastels were signature colors of Mizrahi's early 1990s womenswear.
+N: Mizrahi has created dresses patterned with camouflage and Coca-Cola logos.
+N: Some critics see the logo pattern dresses as notable for combining art and advertising.
+N: Mizrahi’s recent work included a 2002-2008 collection available at Target stores.
+G: describe specific clothing designs by Isaac Mizrahi
+A: Womenswear, including womenswear that melds fashion and commercialism, has defined Mizrahi’s career.
+B: Arguably, Mizrahi’s 1990s designs depart from the spirit of commercialism that critics attribute to Mizrahi.
+C: Among Mizrahi’s creations are dresses adorned with corporate logos and camouflage, though he has also gravitated to distinctive pink and green fabrics.
+D: Mizrahi’s involvement in a Target clothing collection was but one of the several instances of his interest in the intersection of high fashion and everyday commerce.
