@@ -89,6 +89,21 @@ F=[
 (87,"nineteen year-old","nineteen-year-old","hyphen"),
 (87,"Sao Paulo","São Paulo","accent"),
 (87,"In the mid 1800s","In the late 1860s","they met around 1869, when Hortense was nineteen"),
+(89,"Jose de San Martin","José de San Martín","accents"),
+(89,"San Martin","San Martín","accent"),
+(91,"English language television","English-language television","hyphen in choice B"),
+(92,"eighteenth century writer","eighteenth-century writer","hyphen"),
+(92,"twentieth century comedian","twentieth-century comedian","hyphen"),
+(92,"twentieth and twenty-first century businessman","twentieth- and twenty-first-century businessman","hyphens"),
+(93,"This saltwater fish is currently","This fish, which lives mostly in salt water, is currently","it also lives in rivers and lakes (National Aquarium)"),
+(93,"the saltwater Largetooth Sawfish","the mostly saltwater Largetooth Sawfish","same change in choice D, the answer"),
+(96,"the Hanging Gardens and the Ishtar Gate, appeared","the Hanging Gardens and the city walls, appeared","Antipater named the walls of Babylon, not the Ishtar Gate"),
+(96,"but omit the Ishtar Gate in favor","but omit the city walls in favor","same change in note 4"),
+(96,"the Ishtar Gate and the Hanging Gardens","the city walls and the Hanging Gardens","same change in choice B"),
+(96,"The Hanging Gardens and Ishtar Gate appear","The Hanging Gardens and city walls of Babylon appear","same change in choice C, the answer"),
+(98,"seven smaller republics and various territories","seven provinces and various territories","the members were provinces, not republics"),
+(98,"consolidating these republics and territories","consolidating these provinces and territories","same change in note 2"),
+(98,"seven smaller republics that eventually","seven provinces that eventually","same change in choice A"),
 ]
 raw=open('rs_raw.txt',encoding='utf8').read()
 blocks=[b for b in re.split(r'(?m)^(?=#\d)',raw) if re.match(r'#\d',b)]

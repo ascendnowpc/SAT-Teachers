@@ -1041,3 +1041,135 @@ Y: It names the habit that Cézanne's portraits of his wife share with his other
 -A: It is only about where the four paintings are now.
 -B: It is only about Hortense, with no mention of other subjects.
 -C: It describes Cézanne's habit in general but never mentions his wife.
+
+#88|Sachiko Kazama|medium|36|38|19|1:09|A
+P: While researching a topic, a student has taken the following notes:\n\n• Woodblock print artist Sachiko Kazama was born in 1972.\n• Her works are meticulously detailed black-and-white images.\n• Many of her compositions allude to social changes (industrialization, military technology production) while incorporating images (mountains, lakes, fish) from nature.\n• Kazama maintains an artist's blog that focuses on everyday events in her life, including experiences observing art and nature.
+S: The student wants to make and support a generalization about Kazama's activities. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Kazama addresses nature in multiple formats, observing nature on her blog and using landscape images in her woodblock prints.
+B: Kazama creates woodblock images based on a range of topics: she draws upon her personal life and upon broad ideas about industrialization.
+C: Each woodblock print that Kazama creates is meticulously detailed, and some of these prints depict fish, mountains, and lakes.
+D: Kazama is a woodblock print artist; she also posts on a personal blog that records events from her everyday life.
+Y: It makes a general statement (Kazama deals with nature in more than one format) and supports it with two examples: her blog and the landscape images in her prints.
+-B: In the notes, her personal life is a topic of the blog, not of the prints.
+-C: It describes only the prints, so it does not cover her activities as a whole.
+-D: It lists two activities side by side without a general point that ties them together.
+
+#89|José de San Martín|easy|85|20|12|36|C
+P: While researching a topic, a student has taken the following notes:\n\n• José de San Martín lived from 1778 to 1850.\n• During his lifetime, revolutions swept through North America, South America, and Europe.\n• San Martín became a respected military commander in South America.\n• Many regions of South America were ruled by Spain during the late 1700s and early 1800s.\n• San Martín's leadership during campaigns in the Andes Mountains helped Chile and Peru to secure independence from Spain.
+S: The student wants to specify the regions that San Martín helped to liberate. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: San Martín led military campaigns during an era of global revolutions; some of these campaigns enabled countries to achieve independence from Spanish rule.
+B: San Martín was a respected military commander.
+C: By leading campaigns in the Andes Mountains, San Martín played a role in obtaining independence for Chile and Peru.
+D: Spain dominated regions of South America during San Martín's lifetime.
+Y: It names the regions, Chile and Peru, and says how San Martín helped them gain independence.
+-A: It says "countries" without naming any.
+-B: It says what kind of commander he was, not where his campaigns brought freedom.
+-D: It is about Spanish rule and does not say which regions San Martín helped.
+
+#90|Beetles of the Amazon canopy|hard|69|45|29|1:09|B
+P: While researching a topic, a student has taken the following notes:\n\n• Insect biologists Susan Kirmse and Caroline S. Chaboo have investigated biodiversity among beetles in the Amazon rainforest.\n• The Amazon forest canopy is an upper layer of vegetation formed by the tops of trees.\n• Several of the trees in the canopy either have flowers of their own or act as supports for flowering plants.\n• Kirmse and Chaboo have focused on beetles that dwell in flowering trees.\n• The researchers note that there are almost 16,000 distinct tree species in the Amazon.\n• Their findings indicate that there could be as many as 400,000 beetle species in these trees.
+S: The student wants to introduce Kirmse and Chaboo's findings to an audience unfamiliar with the Amazon forest canopy. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Kirmse and Chaboo investigated the trees of the Amazon forest canopy, and several of these trees support various sorts of flowers as well as groups of beetles.
+B: According to Kirmse and Chaboo, up to 400,000 beetle species could inhabit the flowering trees of the Amazon rainforest's canopy, an upper layer formed by treetop vegetation.
+C: In the Amazon forest canopy, an upper layer of vegetation that consists primarily of treetops, there are almost 16,000 different tree species, some of which are inhabited by beetles.
+D: Kirmse and Chaboo, in assessing the biodiversity of the Amazon rainforest, determined that the canopy could be home to 400,000 beetle species.
+Y: It gives the finding (up to 400,000 beetle species) and explains what the canopy is, which helps readers who don't know the term.
+-A: It says what the researchers studied but gives no finding.
+-C: It explains the canopy, but it gives the number of tree species, not what the researchers found about beetles.
+-D: It gives the finding but never explains what the canopy is.
+
+#91|Super Sentai and Power Rangers|easy|75|35|18|1:02|A
+P: While researching a topic, a student has taken the following notes:\n\n• Haim Saban is a successful media producer and investor.\n• In the 1980s, Saban discovered the live-action television show Super Sentai during a business trip in Japan.\n• Super Sentai features masked heroes and giant robots fighting mythical monsters.\n• Saban licensed episodes of Super Sentai in order to reproduce the action sequences, with dialogue in English instead of in Japanese.\n• He then cast American teenagers for separate scenes, with some teenagers playing "unmasked" versions of the masked heroes.\n• Saban's efforts resulted in the series Power Rangers, which debuted in 1993.
+S: The student wants to emphasize a specific difference between Super Sentai and Saban's television series. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: To create Power Rangers, Saban licensed action sequences from Super Sentai, replacing the Japanese dialogue with English voice acting.
+B: Saban discovered Super Sentai during a business trip in Japan and developed a plan for repurposing the series for English-language television.
+C: Saban's reworking of elements from Super Sentai culminated in 1993, when Power Rangers premiered.
+D: Masked heroes from Super Sentai reappeared in the action scenes in Power Rangers.
+Y: It names one specific difference: the Japanese dialogue was replaced with English.
+-B: It is about how Saban found the show and what he planned, not how the two series differ.
+-C: It gives the year when Power Rangers premiered, which is not a difference between the shows.
+-D: It names something the two shows share.
+
+#92|Franklin's quotation on reputation|medium|73|43|23|1:10|A
+P: While researching a topic, a student has taken the following notes:\n\n• The quotation "It takes many good deeds to build a good reputation, and only one bad one to lose it" is attributed to eighteenth-century writer, inventor, and political leader Benjamin Franklin.\n• Comparable quotations have been attributed to other individuals.\n• The quotation "It takes a lifetime to build a good reputation, but you can lose it in a minute" is attributed to twentieth-century comedian Will Rogers.\n• The quotation "It takes 20 years to build a reputation and five minutes to ruin it" is attributed to twentieth- and twenty-first-century businessman Warren Buffett.\n• All of these quotations emphasize the time and discipline necessary to maintain a good reputation.
+S: The student wants to make a general statement about Franklin's quotation. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Franklin's statement about building and losing a good reputation resembles statements by people from later in history.
+B: Franklin noted that one bad deed can compromise a reputation, an effect that businessman Warren Buffett attributed to five minutes of ruinous activity.
+C: Various quotations from Will Rogers and Warren Buffett emphasize the importance of maintaining an outstanding reputation over time.
+D: Benjamin Franklin notes that "many good deeds" contribute to a good reputation, but Rogers and Buffett conceived of the same idea in terms of time.
+Y: It makes a general point about Franklin's quotation: people who lived later are credited with similar statements.
+-B: It retells two of the quotations in detail and makes no general statement.
+-C: It is about Rogers and Buffett and leaves out Franklin.
+-D: It covers how the quotations are worded, a specific contrast, not a general statement about Franklin's.
+
+#93|Chinese paddlefish and largetooth sawfish|medium|71|34|21|55|D
+P: While researching a topic, a student has taken the following notes:\n\n• The Chinese Paddlefish can grow to 23 feet in length.\n• It was last seen in the wild in 2003.\n• This freshwater fish was declared extinct in 2020.\n• The Largetooth Sawfish can grow to 23 feet in length.\n• It is one of the species on display at the National Aquarium in Baltimore.\n• This fish, which lives mostly in salt water, is currently classified as critically endangered.
+S: The student wants to indicate which of the two species is considered extinct. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Classified as critically endangered, the Largetooth Sawfish can nonetheless be seen by visitors to the National Aquarium.
+B: The Chinese Paddlefish was last seen in the wild in 2003; the Largetooth Sawfish, for its part, is on display in an aquarium in Baltimore.
+C: Individual Largetooth Sawfish and Chinese Paddlefish could both grow to a 23-foot maximum length; one of these species was declared extinct in 2020.
+D: In contrast to the mostly saltwater Largetooth Sawfish, the freshwater Chinese Paddlefish has been declared extinct.
+Y: It says clearly which species is extinct, the Chinese Paddlefish, and sets it apart from the Largetooth Sawfish.
+-A: It mentions only the sawfish, which is not extinct.
+-B: It says when the paddlefish was last seen but not that it is extinct.
+-C: It says that one of the two was declared extinct but not which one.
+
+#94|Pyramid schemes|hard|84|43|26|1:09|A
+P: While researching a topic, a student has taken the following notes:\n\n• A standard "pyramid scheme" enlists participants who are duped into believing that a company is making money.\n• These participants often sell the company's products and recruit other participants.\n• New participants pay an entrance or startup fee, sometimes to buy product inventory.\n• This money is simply being passed on to earlier participants who have lost money, often by paying the fees.\n• The Federal Trade Commission (FTC) investigates pyramid schemes.\n• A company classified as a pyramid scheme by the FTC can face legal prosecution.
+S: The student wants to explain why pyramid schemes charge fees for participants. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: By charging startup fees, pyramid schemes create an illusion of financial health by covering losses incurred by early participants.
+B: The fees charged by pyramid schemes are one factor that the FTC considers when arriving at a classification.
+C: Participants in pyramid schemes may see the fees as a necessity for buying inventory, though the methods of pyramid schemes can vary.
+D: A company that relies on a growing base of salespeople who must pay participation and inventory fees may, in fact, be a pyramid scheme.
+Y: It gives the reason for the fees: the money covers what earlier participants lost, so the company looks as if it is making money.
+-B: The notes never say that the FTC looks at the fees when it classifies a company.
+-C: It says how participants may see the fees, not why the schemes charge them.
+-D: It says how to recognize a possible pyramid scheme, not why the fees exist.
+
+#95|The constructivist paradigm|easy|81|22|13|40|D
+P: While researching a topic, a student has taken the following notes:\n\n• Social science paradigms offer frameworks and principles for conducting research.\n• The positivist paradigm emphasizes measurement and objectivity in research findings.\n• The constructivist paradigm calls attention to the role of subjectivity and perspective in social science findings.\n• The pragmatist paradigm promotes the idea of varying and combining social science methods, depending on the nature of a given research project.
+S: The student wants to explain the constructivist paradigm. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Social science research is sometimes conducted under a pragmatist paradigm.
+B: One social science paradigm is the positivist paradigm, while others include the constructivist paradigm and the pragmatist paradigm.
+C: Various paradigms offer frameworks for social science research.
+D: Under a constructivist paradigm for social science investigation, perspective and subjectivity are acknowledged in research.
+Y: It says what the constructivist paradigm does: it recognizes the part that perspective and subjectivity play in research.
+-A: It is about the pragmatist paradigm.
+-B: It lists the three paradigms and explains none of them.
+-C: It is about paradigms in general.
+
+#96|Antipater's list of wonders|hard|62|50|32|1:19|C
+P: While researching a topic, a student has taken the following notes:\n\n• Antipater of Sidon was a Greek author who lived in the second century B.C.E.\n• He composed a list of the seven wonders of the ancient world, highlighting notable monuments and works of public architecture.\n• Two sites from ancient Babylon, the Hanging Gardens and the city walls, appeared on Antipater's list.\n• Other lists include the Hanging Gardens but omit the city walls in favor of monuments more directly inspired by ancient Greece.\n• The Temple of Artemis at Ephesus, the Colossus of Rhodes, and the Statue of Zeus at Olympia were all products of Greek art.
+S: The student wants to contrast Antipater's list of wonders with other lists. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: While some lists of the seven wonders of the ancient world include two monuments from Babylon, others prioritize sites from ancient Greece.
+B: A list composed by Antipater includes two of Babylon's cultural and architectural achievements, the city walls and the Hanging Gardens.
+C: The Hanging Gardens and city walls of Babylon appear on Antipater's list; different observers listed only the Hanging Gardens among the seven wonders.
+D: Two of the seven wonders listed by Antipater were located in Babylon; other cited wonders, such as the Statue of Zeus at Olympia, were products of ancient Greek culture.
+Y: It sets Antipater's list, with two sites from Babylon, against other lists, which keep only the Hanging Gardens.
+-A: It compares lists in general and never mentions Antipater.
+-B: It describes only Antipater's list.
+-D: It compares individual wonders, not Antipater's list with other lists.
+
+#97|How a paramecium feeds|medium|68|30|17|51|D
+P: While researching a topic, a student has taken the following notes:\n\n• A paramecium is a single-celled organism that can be found in watery environments.\n• These organisms swim using thousands of hair-like appendages called locomotor cilia, which a paramecium moves back and forth.\n• A paramecium also has a second type of cilia that are used for consuming food rather than for movement.\n• These large cilia are known as oral cilia and help to push food to an opening known as the oral groove.
+S: The student wants to describe how a paramecium consumes food. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: A paramecium is a single-celled organism that uses cilia, which are hair-like appendages, for different functions.
+B: By beating its locomotor cilia and oral cilia, a paramecium sends food into its oral groove.
+C: Although a paramecium has two types of cilia, oral cilia and locomotor cilia, only one of these types directly enables the paramecium to consume food.
+D: A paramecium feeds by moving its oral cilia, which direct food into the oral groove.
+Y: It explains how the paramecium eats: its oral cilia push food into the oral groove.
+-A: It says that cilia have different functions but not how food is taken in.
+-B: The notes say that locomotor cilia are for swimming. Only the oral cilia push the food.
+-C: It says that one type of cilia is used for eating but not which one or how.
+
+#98|The Dutch Republic|easy|72|22|13|40|B
+P: While researching a topic, a student has taken the following notes:\n\n• The Dutch Republic was formed as the result of an agreement between seven provinces and various territories.\n• A 1579 agreement known as the Union of Utrecht played a pivotal role in consolidating these provinces and territories.\n• The Dutch Republic had a powerful navy and was a leader in international trade in the 1600s and much of the 1700s.\n• In 1795, the government of the Dutch Republic was dissolved, ending the Republic's period of dominance.
+S: The student wants to summarize the history of the Dutch Republic. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: There were seven provinces that eventually formed the Dutch Republic, in part by combining with various territories through the 1579 Union of Utrecht.
+B: Formed by the 1579 Union of Utrecht, the Dutch Republic was noted for naval power and trade leadership until 1795, when the Republic was dissolved.
+C: The Dutch Republic had a powerful navy from the 1600s to the 1700s.
+D: International trade was central to the activities of the Dutch Republic.
+Y: It covers the whole history in order: how the Republic was formed, what it was known for, and when it ended.
+-A: It covers only how the Republic was formed.
+-C: It mentions only the navy.
+-D: It mentions only trade.

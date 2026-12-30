@@ -49,3 +49,8 @@ Q69 source: The Conversation, July 2019, Pollack & Matous (Univ. of Sydney) - OK
 Q71 source: Stonemaier: 170 bird cards (+10 swift start), 1-5 players, 40-70 minutes
 Q73 source: EdTech Nov 20 2012 "Calculating Firsts": Hahn 1773 and Arithmometer 1820 labels OK
 Q76 source: National Gallery, Smarthistory: eagle + nopal, version dated 1882 exists; eagle/snake described for the 1877 version
+Q83 source: Georgetown Environmental Law Review blog, Oct 23 2023: OK; the 3D printers and sewing machines are used inside a library makerspace, not taken home (REVIEW)
+Q81 FIX tentacle -> two arms (Norman, Finn, Tregenza 2001: two banded arms extended, six hidden)
+Q90 source: UNL news Dec 2020: "hundreds of thousands" OK; exact 400,000 / 16,000 not seen
+Q96 FIX Ishtar Gate -> walls of Babylon (Antipater's poem; Livius, Wikipedia)
+Q93 source: aqua.org: two largetooth sawfish in Shark Alley, nearly 23 ft, fresh water to seawater -> FIX "saltwater" wording

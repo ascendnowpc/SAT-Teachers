@@ -433,3 +433,58 @@ Y: It names the habit that Cézanne's portraits of his wife share with his other
 -A: It is only about where the four paintings are now.
 -B: It is only about Hortense, with no mention of other subjects.
 -C: It describes Cézanne's habit in general but never mentions his wife.
+#88
+Y: It makes a general statement (Kazama deals with nature in more than one format) and supports it with two examples: her blog and the landscape images in her prints.
+-B: In the notes, her personal life is a topic of the blog, not of the prints.
+-C: It describes only the prints, so it does not cover her activities as a whole.
+-D: It lists two activities side by side without a general point that ties them together.
+#89
+Y: It names the regions, Chile and Peru, and says how San Martín helped them gain independence.
+-A: It says "countries" without naming any.
+-B: It says what kind of commander he was, not where his campaigns brought freedom.
+-D: It is about Spanish rule and does not say which regions San Martín helped.
+#90
+Y: It gives the finding (up to 400,000 beetle species) and explains what the canopy is, which helps readers who don't know the term.
+-A: It says what the researchers studied but gives no finding.
+-C: It explains the canopy, but it gives the number of tree species, not what the researchers found about beetles.
+-D: It gives the finding but never explains what the canopy is.
+#91
+Y: It names one specific difference: the Japanese dialogue was replaced with English.
+-B: It is about how Saban found the show and what he planned, not how the two series differ.
+-C: It gives the year when Power Rangers premiered, which is not a difference between the shows.
+-D: It names something the two shows share.
+#92
+Y: It makes a general point about Franklin's quotation: people who lived later are credited with similar statements.
+-B: It retells two of the quotations in detail and makes no general statement.
+-C: It is about Rogers and Buffett and leaves out Franklin.
+-D: It covers how the quotations are worded, a specific contrast, not a general statement about Franklin's.
+#93
+Y: It says clearly which species is extinct, the Chinese Paddlefish, and sets it apart from the Largetooth Sawfish.
+-A: It mentions only the sawfish, which is not extinct.
+-B: It says when the paddlefish was last seen but not that it is extinct.
+-C: It says that one of the two was declared extinct but not which one.
+#94
+Y: It gives the reason for the fees: the money covers what earlier participants lost, so the company looks as if it is making money.
+-B: The notes never say that the FTC looks at the fees when it classifies a company.
+-C: It says how participants may see the fees, not why the schemes charge them.
+-D: It says how to recognize a possible pyramid scheme, not why the fees exist.
+#95
+Y: It says what the constructivist paradigm does: it recognizes the part that perspective and subjectivity play in research.
+-A: It is about the pragmatist paradigm.
+-B: It lists the three paradigms and explains none of them.
+-C: It is about paradigms in general.
+#96
+Y: It sets Antipater's list, with two sites from Babylon, against other lists, which keep only the Hanging Gardens.
+-A: It compares lists in general and never mentions Antipater.
+-B: It describes only Antipater's list.
+-D: It compares individual wonders, not Antipater's list with other lists.
+#97
+Y: It explains how the paramecium eats: its oral cilia push food into the oral groove.
+-A: It says that cilia have different functions but not how food is taken in.
+-B: The notes say that locomotor cilia are for swimming. Only the oral cilia push the food.
+-C: It says that one type of cilia is used for eating but not which one or how.
+#98
+Y: It covers the whole history in order: how the Republic was formed, what it was known for, and when it ended.
+-A: It covers only how the Republic was formed.
+-C: It mentions only the navy.
+-D: It mentions only trade.
