@@ -48,3 +48,35 @@ Q70 5% not found (one source gives 39% for all construction): review
 Q72 sea urchins are only occasional at vents (ebsco vent fauna article); replaced by tube worms
 Q77 saddle-billed storks: female yellow eyes, male brown eyes and yellow wattles (Wikipedia, zoonewengland.org)
 Not looked up: Q4 Q6 Q8 Q9 Q10 Q12 Q15 Q16 Q18 Q19 Q20 Q22 Q23 Q25-Q30 Q33-Q37 Q39 Q40 Q42-Q50 Q52 Q54 Q56-Q60 Q62-Q65 Q67-Q69 Q73-Q75 Q80 Q83-Q88
+Q91 Hen 3-1357, images 1996 and 2016, wavy edges and blue filaments gone (science.nasa.gov); "wings" and "aquatic green" not found: review
+Q95 "roots, starchy vegetables and seeds" confirmed (nsf.gov, Harvard Gazette May 2021)
+Q96 Jeanne Calment was not an actress; she appeared briefly as herself in Vincent and Me (1990) at 114 (Wikipedia, guinnessworldrecords.com); sources differ on whose shop (father, uncle, family: Art Newspaper)
+Q97 DeMott quotation confirmed (newsmediarelations.colostate.edu 2015); gas molecules are not particles in the usual sense: review
+Q99 quenching starts from hot solid steel (austenite), not molten; tempering lowers hardness and raises toughness and ductility, not strength (nature.com s41598-017-18917-3, Wikipedia Tempering)
+Q101 quotation not found in search results; the NEA interview exists (arts.gov, American Artscape 2021 no 2): review
+Q103 MIT 2023: quantum rods lined up on DNA origami, for displays and VR; lab stage (news.mit.edu)
+Q109 Lokko: Ghanaian-Scottish architect, curator 2023 (dezeen, labiennale.org); "24" not found: review; name is Venice Biennale of Architecture / Venice Architecture Biennale
+Q108 INN Index 2022: two-thirds of outlets grew web traffic 2018-2021 (inn.org/research/inn-index/inn-index-2022/executive-summary)
+Q110 Viterbo study not found: review
+Q111 "gateway to the 19 Pueblos of New Mexico" used by nps.gov; other sites say over 2,500 (newmexico.org) or over 3,000 (groundworksnm.org) items, 4500 not found: review
+Q114 Wired cover April 1996 confirmed (ted.com, wirednews); main critical book Alone Together is 2011, 15 years later, so "a decade or so" is loose: review
+Q116 quotation confirmed (Rachel J.C. Fu, theconversation 2024)
+Q118 about 60 species plus 8 sea kraits, live young, top reef predators, warming (archive.news.ufl.edu 2018, nationalgeographic.com 2018)
+Q120 opened 9 December 2018, ran to July 2019; "some 240" or "some 250" works; "first comprehensive survey of Sri Lankan art organized by a U.S. museum" (lacma.org); "single most expansive" not found: review
+Q122 Icon Award 2022 confirmed, press release says "monk" (prnewswire), others say nun; the two quotations not found: review
+Q132 the 2019 robot arm "tastes" a chemical (IPTG) with engineered bacteria: ucdavis.edu, nsf.gov; not smell; quotation confirmed in substance (cmu.edu)
+Q134 last rider Millocheau 64h57m (Wikipedia) or 64h47m (bikeraceinfo) behind Garin on total time; the race was in stages
+Q136 100,000 in 2017 only on a wildlife-removal blog; 200,000 in 2022 not found: review
+Q138 Scott did not coin either word; blackmail is 16th century, glamour is early-1700s Scots; he popularized them (merriam-webster.com, dsl.ac.uk)
+Q119 no scholar Prakash Singh found on this subject (Yogendra Singh is the well-known one): review
+Q121 soft portraits, salvaged textiles, giant figures confirmed (labiennale.org, art21.org); also uses leather and fur, so "a single medium" is loose: review
+Q124 Equus about 4 million years ago; died out in the Americas about 13,000-10,000 years ago (pbs.org, livescience.com), not "within the past 10,000 years"
+Q133 8,000 copies, first print run sold out in weeks (irishtimes.com, dawn.com)
+Q93 70 languages in five families confirmed (peterlang.com, Mahidol); Huebner's paper found (LEARN 2019), exact quotation not seen
+Q94 61 percent of extinctions since 1500 on islands (news.mongabay.com, news.ucsc.edu)
+Q104 Cobb: students along the new train tracks at Tahlequah, about 1896-1906, candid (americanindianmagazine.org, pbs.org)
+Q123 war July 1870 to 1871; Prussia led the North German Confederation, formed 1867 (Wikipedia, ebsco.com); Prussia itself was an old kingdom, not a confederation
+Q102 American infants prefer Western meters, Turkish infants accept both (Wikipedia Culture in music cognition, PMC4429809): kept
+Q107 Némirovsky was born in Kyiv in 1903 and wrote in French; David Golder (1929) was her breakthrough (penguinrandomhouse.com, Wikipedia)
+Q137 Ashley Maynard, axolotl brains regrow, 2022 (snopes.com, weforum.org republishing The Conversation)
+Not looked up in Q89-Q145: Q89 Q90 Q92 Q98 Q100 Q105 Q106 Q112 Q113 Q115 Q117 Q125-Q131 Q135 Q139-Q145
