@@ -12,8 +12,8 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 **788 of the 1,315 English questions in the nine OnePrep sets seen so far are live** (243 easy, 295 medium, 250 hard). Six sets are
 finished. The seventh, Rhetorical Synthesis (172 questions), is fully drafted, checked and explained,
 and waits for the user's yes. The eighth, Boundaries (189 questions), has all arrived: 180 are drafted, checked and explained, and 9 are probably
-locked. It waits for the user's yes too. The ninth, Transitions (138 questions), is still arriving: 49 of Q1–Q51 are
-drafted, checked and explained. None of these three sets is live. No Math question is live; all 309 are drafted.
+locked. It waits for the user's yes too. In the ninth, Transitions (138 questions), 136 are
+drafted, checked and explained, and Q11 and Q21 are probably locked. None of these three sets is live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ drafted, checked and explained. None of these three sets is live. No Math questi
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
 | Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; all drafted, checked and explained | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
 | Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; 180 drafted, checked and explained | the 180: 55 / 47 / 78 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. The answer to Q65 was read from a small preview |
-| Transitions | `ENG-PRACTICE-TRA-Qn` (planned) | 0 of 138; 49 drafted, checked and explained | the 49: 18 / 20 / 11 | none yet | Q52–Q138 not sent yet. Q11, Q21 probably locked |
+| Transitions | `ENG-PRACTICE-TRA-Qn` (planned) | 0 of 138; 136 drafted, checked and explained | the 136: 55 / 52 / 29 | none yet | Q11, Q21 probably locked |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
@@ -58,6 +58,7 @@ Q219 (= Q8).
 | 30 Dec | Boundaries Q89–Q145 arrived, with none skipped; all 57 drafted, checked and explained |
 | 30 Dec | Boundaries finished as a draft: Q146–Q189 arrived, with none skipped, and were checked and explained. None of the 180 repeats a live question |
 | 30 Dec | Transitions begun: Q1–Q51 arrived without Q11 and Q21; all 49 drafted, checked and explained. None repeats a live question |
+| 30 Dec | Q52–Q138 arrived, so Transitions is complete except Q11 and Q21: 136 drafted, checked and explained. None repeats a live question |
 
 ## 2. Rules
 
@@ -411,7 +412,7 @@ Q130, Q136, Q151, Q164, Q182. No answer letter changed.
 
 ### Transitions (drafted, not live)
 
-Facts that were wrong, in the 49 questions so far:
+Facts that were wrong:
 
 - Q2: the researcher's name is Caitlin Morgan, not Caitlyn.
 - Q4: the dataset covers the food of 17 penguin species, not 19.
@@ -428,8 +429,34 @@ Facts that were wrong, in the 49 questions so far:
 - Q44: Burke opposed shorter parliaments, so he did not "support term limits". The text now uses his own phrase, "trustees for the people".
 - Q46: the study had 144 sweat donors, not 20.
 - Q47: chinampas are artificial islands; they did not float.
+- Q52: the Michigan study used 48 small tanks, not "a single tank".
+- Q59: Aoua Keita was elected to parliament in 1959, not 1958.
+- Q60: the works that Cassatt modeled on Japanese prints in 1891 are prints, not drawings.
+- Q61: Dictionopolis is a city, not a country.
+- Q65: tasters in the Pepsi Challenge drank from unmarked cups. They were not blindfolded.
+- Q66: helium comes from natural gas wells, not "helium wells".
+- Q71: Norman Lewis made the sandpaper pastels in 1935, not 1936.
+- Q73: Dryden's best-known poetry is satire, so it is not "at most intermittently ironic". The text now speaks of his heroic plays.
+- Q77: matter and antimatter were in balance just after the Big Bang, not before it.
+- Q86: the dating that runs from 3000 to 1520 BCE gives Stonehenge five stages, not six.
+- Q88: Sean Raymond's 2014 system has 36 Earth-like planets. The number 42 is from a later one.
+- Q89: Laurie Anderson narrates *Sisters with Transistors*; she is not one of its subjects. The text now names Clara Rockmore. The film is *A Clockwork Orange*.
+- Q91: Alexandra Schnell reviewed the octopus experiments; she did not design them.
+- Q93: Csiki Weisz saved the negatives, not Robert Capa. The 4,500 are by Capa, Taro and Chim, and hundreds are Taro's.
+- Q96: *Wide Sargasso Sea* has a third narrator, Grace Poole, so the text says "two main narrators".
+- Q99: The Conversation is a website, not a journal.
+- Q113: the Kongo Kingdom lasted from about 1390 to 1914, not 1301 to 1665.
+- Q119: the P-3 Orion first flew in 1959. It entered service in 1962.
+- Q122: Antoine and Sillett say that height alone is a poor guide to biomass. The text now says trunk volume.
+- Q124: a superconductor has no resistance, not "minimal" resistance.
+- Q127: "Kuala Lumpur" means "muddy confluence", not "muddy river basin".
+- Q135: Cheavens and Cregg work at Ohio State University, not the University of Ohio.
+- Q137: the first Pulitzer Prize for fiction came in 1918, so the text says "history and journalism".
 
-Slips only: Q10, Q17, Q18, Q23, Q30. No answer letter changed.
+Names corrected: Q56 (Kennedy Space Center), Q67 (Clayton), Q70 (Lincolniana), Q80 (Woodhull), Q125 (Glen
+Rose), Q136 (Dances for a Variable Population).
+
+Slips only: Q10, Q17, Q18, Q23, Q30, Q79, Q108, Q115, Q116. No answer letter changed.
 
 ## 4. Questions for review
 
@@ -776,16 +803,29 @@ What was not looked up is listed in `drafts/boundaries/bou_checks.txt`.
 | Q44 | Changed | The end of the sentence about Burke was rewritten; the answer, D, is the same |
 | Q40 | Changed | "Float to lower depths" said the opposite of what it meant |
 | Q27 | Changed | "Hair-washing practices" became "massage practices" |
+| Q73 | Changed | "Major poetry" became "heroic plays" |
+| Q89 | Changed | Clara Rockmore replaces Laurie Anderson |
+| Q93 | Changed | The end of the sentence about the rescued negatives was rewritten |
+| Q122 | Changed | The better method is now trunk volume, not height |
 | Q5 | Fact | The Mint's $5 birthstone coins were found for 2016, 2018 and 2020, not for 2015 |
 | Q8 | Fact | Says that the Maya and Aztec civilizations both ended in the 1500s; the last Maya city fell in 1697 |
 | Q12 | Fact | "A pound" is doubtful. Only skulls were found, and sources disagree on the bird's weight |
 | Q15 | Fact | "Knitwork" is doubtful; Taeuber-Arp is known for embroidery and weaving |
 | Q42 | Fact | The Epic of Gilgamesh is Babylonian, built on older Sumerian poems |
 | Q47 | Fact | "Early 2000s"; the project began in 2009 |
+| Q55 | Fact | Aldi's short range is confirmed; the numbers for soap and mayonnaise were not found |
+| Q62 | Fact | The 2022 paper by Khneizer and Desai was not found |
+| Q64 | Fact | That the spikes keep other birds away is the researchers' idea, not proved |
+| Q65 | Fact | "Bitter" is doubtful; both colas are sweet, and Pepsi is sweeter |
+| Q75 | Fact | Vespucci also sailed for Portugal, in 1501–1502 |
+| Q81 | Fact | The Postal Service accepts a stamp with a minor tear; nothing was found on trimmed edges |
+| Q114 | Fact | The five-dimensional universe belongs to one version of the Big Bounce, not to all |
 | Q33 | Answer | Only 30% get it right |
 | Q10 | Answer | Only 36% get it right |
 | Q13 | Answer | Only 38% get it right |
-| Q8, Q9, Q34, Q44 | Answer | Only 41–49% get them right |
+| Q113 | Answer | Only 37% get it right |
+| Q95 | Answer | Only 39% get it right |
+| Q8, Q9, Q34, Q44, Q126, Q135 | Answer | Only 41–49% get them right |
 
 What was not looked up is listed in `drafts/transitions/tra_checks.txt`.
 
@@ -819,7 +859,7 @@ the 180 repeats a live question.
 
 On the drafts branch, in `drafts/transitions/`; its README says what each file is. Skill `transitions`,
 section `expression_of_ideas`. The pool already has 199 on this skill, 194 of them `CB-…`; none of
-the 49 repeats a live question.
+the 136 repeats a live question.
 
 ### Math drafts
 
@@ -939,7 +979,7 @@ Nothing for Boundaries. The user said on 30 December that a question they did no
 locked, so do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71 and Q81. The same goes for
 Transitions Q11 and Q21.
 
-1. Transitions Q52–Q138. After that, one English skill has never been sent: Form, Structure and Sense.
+1. One English skill has never been sent: Form, Structure and Sense.
 2. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
 3. The Explanation for Linear functions Q221.
 
@@ -954,7 +994,7 @@ there may be more. Before fixing any, show the user the restored wording.
 ## 8. Waiting for the user's decision
 
 1. Add the finished Math sets to the live pool?
-2. Add Rhetorical Synthesis (172 questions) and Boundaries (180 questions) to the live pool?
+2. Add Rhetorical Synthesis (172 questions), Boundaries (180 questions) and Transitions (136 questions) to the live pool?
 3. Fix the damaged Maths questions?
 4. Words in Context Q183: is "cocoa" meant to be "coca"?
 5. Words in Context Q66: keep our passage, or put OnePrep's back?
