@@ -951,3 +951,66 @@ A: properties of quartz crystals
 B: properties of quartz crystal's
 C: properties' of quartz crystal's
 D: properties' of quartz crystals'
+
+#146|Caral Supe|easy|93|12|9|20|D
+P: Gradually, archaeologists unearthed new artifacts and ______ about Caral Supe, an ancient city near Peru's coast. Scholar Paul Kosok visited the site of this once-thriving metropolis in 1948. Later, during a 1994 project, archaeologist Ruth Shady began unearthing items that led to new insights.
+A: learned—more
+B: learned. More
+C: learned, more
+D: learned more
+
+#147|Airline questionnaires|hard|88|30|21|47|C
+P: Airline travelers often regard voluntary questionnaires as trivial, but designing a questionnaire to resemble an official boarding document—essentially, a document that is not voluntary—can increase participation ______ the questionnaire during a high-stress interval immediately before takeoff can lead passengers, particularly those afraid of leaving actual requirements unfulfilled, to complete the document.
+A: rates, furthermore distributing
+B: rates, furthermore, distributing
+C: rates. Furthermore, distributing
+D: rates, furthermore. Distributing
+
+#148|Crape myrtles|easy|91|17|11|28|A
+P: Crape myrtle plants exhibit a combination of strong resistances and strong vulnerabilities. These shrubs can withstand dryness and high ______ crape myrtles are vulnerable to mildew, improper pruning, and some insect predators.
+A: acidity, but
+B: acidity,
+C: acidity but
+D: acidity
+
+#149|Dinosaurs and the tropics|hard|66|34|22|53|D
+P: Large plant-eating dinosaurs generally avoided equatorial regions, gravitating to temperate areas and leaving the tropics to smaller carnivorous ______ Jessica Whiteside, a biochemist, resource dispersion explains this pattern: the scattered shrubs of the prehistoric tropics, which experienced harsh high temperatures, could not support larger herbivores.
+A: dinosaurs, instead for
+B: dinosaurs, instead, for
+C: dinosaurs. Instead, for
+D: dinosaurs instead. For
+
+#150|The Devil Wears Prada|hard|40|40|25|1:04|B
+P: While narratives that involve professional machinations, helpless ingenues, and acerbic commentary on materialism strike many as the unique properties of 19th-century ______ 21st-century film—for instance, The Devil Wears Prada with its memorable antihero, fashion mogul Miranda Priestly—adheres to many of the same conventions.
+A: literature
+B: literature,
+C: literature, and
+D: literature and
+
+#151|Pastoral poetry|easy|64|28|18|45|A
+P: Pastoral poetry, with pleasant country landscapes as its key settings and depictions of idealistic shepherds as its key ______ flourished in eras defined by urban growth and cosmopolitan thought. Perhaps the denizens of ancient Rome and Renaissance Italy—two civilizations that gravitated to pastoral writing—saw pastoral writing as an escape from the worries of city life.
+A: characters,
+B: characters, it
+C: characters;
+D: characters: it
+
+#152|Hangzhou fans|hard|65|30|19|48|D
+P: One Chinese city historically famous for its role in the paper-making industry, Hangzhou, rose to prominence centuries ago, as goods flowed along the 1300s Silk Road trading networks. Still, one of this city’s distinctive paper ______ traces its current popularity to a more recent development: the creation of the Wang Xing Ji company in 1875.
+A: products the black-paper fan
+B: products: the black-paper fan
+C: products, the black-paper fan;
+D: products, the black-paper fan,
+
+#153|String theory|medium|79|22|14|38|A
+P: Despite being promoted by physicists and mathematicians like Brian Greene, author of the bestseller The Elegant Universe, string theory remains beset by ______ whether its propositions about the structure of the universe can be experimentally tested or are primarily matters of clever speculation.
+A: questions about
+B: questions; about
+C: questions about:
+D: questions: about
+
+#154|Dinoflagellates|?|?|?|?|?|C
+P: Dinoflagellates, which represent a clade of marine algae, can glow in the ______ do so as a defensive mechanism.
+A: dark, they
+B: dark and, they
+C: dark. They
+D: dark they
