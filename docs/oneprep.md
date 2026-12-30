@@ -11,7 +11,7 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 
 **788 of OnePrep's 988 English questions are live** (243 easy, 295 medium, 250 hard). Six sets are
 finished. The seventh, Rhetorical Synthesis (172 questions), is fully drafted, checked and explained,
-and waits for the user's yes. The eighth, Boundaries (189 questions), is arriving: 79 have their text saved, none checked or explained. Neither set is live. No Math question is live; all 309 are drafted.
+and waits for the user's yes. The eighth, Boundaries (189 questions), is arriving: 79 are drafted, checked and explained. Neither set is live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ and waits for the user's yes. The eighth, Boundaries (189 questions), is arrivin
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
 | Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; all drafted, checked and explained | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
-| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; text of 79 saved | the 79: 23 / 22 / 34 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. Q89–Q189 not sent yet. The answer to Q65 was read from a small preview |
+| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; 79 drafted, checked and explained | the 79: 23 / 22 / 34 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. Q89–Q189 not sent yet. The answer to Q65 was read from a small preview |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
@@ -51,7 +51,7 @@ Q219 (= Q8).
 | 29 Dec | Math drafts begun. While checking for repeats, 73 damaged questions were found in the live Maths pool (section 7) |
 | 30 Dec | Rhetorical Synthesis begun: Q1–Q60 drafted, checked and explained. This file had said that no more English could be added, which was wrong |
 | 30 Dec | Rhetorical Synthesis Q61–Q172 arrived; Q61–Q122 drafted, checked and explained. Boundaries begun: the text of 79 questions saved |
-| 30 Dec | Rhetorical Synthesis finished as a draft: Q123–Q172 checked and explained, and none of the 172 repeats a live question |
+| 30 Dec | Rhetorical Synthesis finished as a draft: Q123–Q172 checked and explained, and none of the 172 repeats a live question. The 79 Boundaries questions sent so far were checked and explained too |
 
 ## 2. Rules
 
@@ -353,9 +353,29 @@ The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
 Q42, Q51, Q57, Q64, Q71, Q72, Q80, Q83, Q89, Q108, Q112, Q113, Q123, Q126, Q132, Q133, Q161, Q164,
 Q167 and Q168.
 
-### Boundaries (text only)
+### Boundaries (drafted, not live)
 
-Nothing has been changed yet. The points to look up are in `drafts/boundaries/bou_checks.txt`.
+Facts that were wrong, in the 79 questions sent so far:
+
+- Q2: Lake Koocanusa is in Montana as well as British Columbia.
+- Q3: kelp is an alga, not a plant.
+- Q4: the humour is black bile, not "bile".
+- Q5: stick charts are from the Marshall Islands, and shells mark the islands, not coral.
+- Q7: NASA ruled out a Moon impact by 2024 YR4 in March 2026.
+- Q17: the artist is Petrit Halilaj; the house was 20 percent larger, not 20 times.
+- Q19: the linguist is John McWhorter, and the talk is "Txtng Is Killing Language. JK!!!"
+- Q32: the fox may have been domesticated; "most likely" was too strong.
+- Q38: the series is the Greater Boston Debate Series.
+- Q54: millipedes are arthropods, not insects.
+- Q55: Warren Buffett no longer writes the yearly letter.
+- Q66: Egyptian geese come from much of Africa, not only Egypt.
+- Q68: Europa Clipper has not reached Europa; it reaches Jupiter in 2030.
+- Q72: sea urchins are rare at hydrothermal vents; now tube worms.
+- Q76: 192 laser beams and a capsule about 2 mm wide; nuclear, not atomic, fusion.
+- Q77: male and female spoonbills have the same coloring, so the bird is now the saddle-billed stork.
+- Q88: Synthetic Cubism was not from 1936–1938; now "works of 1936–1938 such as Guernica".
+
+Slips only: Q9, Q12, Q16, Q20, Q34, Q36, Q50, Q70, Q83, Q84. No answer letter changed.
 
 ## 4. Questions for review
 
@@ -639,6 +659,29 @@ Q38, Q44, Q45, Q47, Q54, Q55, Q60, Q61, Q68, Q70, Q72, Q75, Q77, Q82, Q84, Q85, 
 Q92, Q94, Q95, Q97, Q123, Q124, Q126, Q127, Q129, Q130, Q134, Q135, Q137, Q140, Q141, Q142, Q144,
 Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q169, Q172.
 
+### Boundaries (drafted, not live, not in the totals above)
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q77 | Changed | Spoonbills became saddle-billed storks; the answer, A, is the same |
+| Q16 | Changed | The title is in quotation marks in all four choices, because it has a comma of its own |
+| Q88 | Changed | "Synthetic Cubist phase" was replaced by *Guernica* |
+| Q38 | Changed | "Eliminating free public transit itself" said the opposite of what it meant |
+| Q2 | Fact | Karen Jenni worked on decision analysis at the USGS; "ecological chemist" not confirmed |
+| Q14 | Fact | The 2010 study was by psychologists, and the text says it intrigued sociologists; the failed 2012 repeat not confirmed |
+| Q24 | Fact | The tomato was bred by crossing; "engineered" is loose |
+| Q53 | Fact | The 40,000 also counts archive papers, photographs and books |
+| Q63 | Fact | "Form in the same region of a solar system" is doubtful for comets and planets |
+| Q80 | Fact | Camels are not from northern Africa; the text says only "widely assumed" |
+| Q13 | Unconfirmed | "Directly mentioning issues of price" |
+| Q66 | Unconfirmed | "Up to 500 miles" |
+| Q70 | Unconfirmed | "5% of the world's greenhouse gas emissions" |
+| Q7 | Answer | Only 39% get it right |
+| Q30 | Answer | Only 40% get it right |
+| Q65 | Answer | The key, C, was read from a small preview; it fits the grammar |
+
+What was not looked up is listed in `drafts/boundaries/bou_checks.txt`.
+
 **Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
 Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
 Q183 33%.
@@ -661,9 +704,9 @@ a topic, a student has taken the following notes:" and does not mark italics.
 
 ### Boundaries
 
-On the drafts branch, in `drafts/boundaries/`: `bou_raw.txt` is OnePrep's text and `bou_checks.txt`
-lists what to look up. None of the 79 repeats a live question. Still to do: fact checks, corrections
-and explanations.
+On the drafts branch, in `drafts/boundaries/`; its README says what each file is. Skill `boundaries`,
+section `standard_english_conventions`. The pool already has 219 on this skill, all `CB-…`; none of
+the 79 repeats a live question. New questions need the same checks.
 
 ### Math drafts
 
