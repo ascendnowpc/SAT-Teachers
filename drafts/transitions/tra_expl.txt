@@ -459,3 +459,357 @@ Y: The first sentence says that Mohenjo-daro is not modern at all. The second ma
 -A: "To this end" introduces a step toward a goal, and no goal is named.
 -B: "Otherwise" introduces a different case, but the sentence is about the same city.
 -C: "Regardless" drops the first point, but the city's age supports it.
+
+#80
+Y: The reformers did not quickly win the vote, but some of them became famous anyway. "Nonetheless" marks this contrast.
+-A: "In general" moves to a broad statement, but the next sentence is about certain people.
+-C: Their success did not come after the failure. The two happened in the same period.
+-D: "Furthermore" adds a similar point, but success is the opposite of failure.
+
+#81
+Y: The first sentence says that tiny changes do not spoil a stamp. The second shows one such change, trimmed edges. "For instance" introduces an example.
+-A: "That being said" marks a contrast, but the example supports the rule.
+-B: "By contrast" does not fit for the same reason. The contrast comes later, with "however."
+-D: The sentence gives a new detail and does not repeat the first one.
+
+#82
+Y: The first sentence describes the study at length. The last sentence gives its main point in a few words. "In short" introduces a brief summary.
+-A: "Furthermore" adds a new point, but the last sentence sums up the same one.
+-B: "Meanwhile" means "at the same time," which is not the link here.
+-C: The last sentence agrees with the finding, so there is no contrast.
+
+#83
+Y: Readers do not know that news outlets are losing money. It follows that telling them could lead to donations. "Therefore" marks this conclusion.
+-A: The second idea follows from the first and does not go against it.
+-C: The two ideas are cause and effect, not two matching facts.
+-D: "Secondly" continues a list, and there is no list.
+
+#84
+Y: The passage says that a long tracking shot is hard to sustain. Even a film famous for seeming to have one is really ten shots. "In fact" introduces this strong support.
+-A: "Rather" replaces an idea that was rejected, and nothing was rejected.
+-B: Rope supports the point about difficulty, so there is no contrast.
+-D: "To some extent" weakens a claim, but the example makes the claim stronger.
+
+#85
+Y: The first sentence names a place, the ocean floor. The second says what the fish do in that place. "There" links the two.
+-A: No contrast is made between the two sentences.
+-B: "That being said" also marks a contrast, which does not fit.
+-C: The sentence is about the same fish, and nothing is being compared.
+
+#86
+Y: People assume that Stonehenge was built all at once, but it was built in stages. "Actually" corrects the mistaken idea.
+-A: "There" would only point to the place, but the passage needs to correct an assumption.
+-B: The slow building was not a result of the assumption.
+-D: The second sentence says the opposite of the first and does not restate it.
+
+#87
+Y: The first sentence says that pineapples were valuable. The second gives striking prices to prove it. "In fact" introduces this support.
+-A: The second sentence backs up the first and does not set up a comparison.
+-B: Exact prices are narrower than the first claim, not broader.
+-C: "Subsequently" means "later," but both sentences describe the same period.
+
+#88
+Y: The model is a "fantasy," and such a system is unlikely to exist. "In reality" marks the move from the imagined to the real.
+-A: The passage goes on after this sentence, so it is not a conclusion.
+-B: The sentence judges the model and does not give an example of it.
+-C: "Rather" replaces a rejected idea, but the first sentence only describes the model.
+
+#89
+Y: Rovner could have kept to a few areas, but she covered many. "Instead" shows the choice that she made in place of the other.
+-A: "More broadly" widens a claim, but here one option replaces another.
+-B: "Indeed" makes the first point stronger, but the second sentence goes the other way.
+-C: "To that end" introduces a step toward a goal, but a narrow focus was not her goal.
+
+#90
+Y: The show is fast, physical, and loud. Tired performers and noise problems are to be expected from a show like this. "Naturally, with this format" makes that link.
+-A: The passage does not say that the limits come from the show's long run.
+-C: The routines are planned percussion, so the show is not formless.
+-D: Performers rest "frequently," so the limits are not rare.
+
+#91
+Y: The octopuses did two things: they left harmful situations and looked for ways to ease the harm. "Moreover" adds the second to the first.
+-A: Easing harm that has already happened cannot come before leaving it.
+-B: "Regardless" drops the first point, but the two actions support each other.
+-D: Looking for relief is a second sign of skill, not a result of leaving.
+
+#92
+Y: Interest in third spaces is recent, but the idea dates from 1989. "Nonetheless" marks this contrast.
+-B: "In addition" adds a similar point, but the second point goes against the first.
+-C: "Next" shows a later step, but 1989 is earlier.
+-D: "Furthermore" also adds a similar point, which does not fit.
+
+#93
+Y: Taro's images were almost lost, but her negatives were saved. That is good news, so "fortunately" fits.
+-A: The rescue has not been explained earlier in the passage.
+-C: Saving the images is the opposite of losing them, so it is not a restatement.
+-D: "Likewise" joins two matching ideas, but these two are opposites.
+
+#94
+Y: Aiello makes one point about the field and then adds another. "Moreover" introduces the added point.
+-B: "Regardless" drops the first point, but the second one builds on it.
+-C: "Increasingly" describes growth over time, which the passage does not mention.
+-D: "Finally" ends a longer list, but there are only two points.
+
+#95
+Y: Schmitt names two problems with paywalls: they drive readers away, and they take money from universities. "Moreover" adds the second problem.
+-A: The cost to universities is not a result of losing readers.
+-B: "Regardless" drops the first point, but both points support his view.
+-C: The second problem is new and does not restate the first.
+
+#96
+Y: The novel begins with Antoinette's voice and then "switches over" to her husband's. "Initially" marks the first stage.
+-B: The sentence explains the two narrators and does not go against that idea.
+-C: "Likewise" needs an earlier example to match, and Antoinette is the first.
+-D: "Alternately" needs an earlier option, but none has been given yet.
+
+#97
+Y: The first sentence names a place, mountain meadows. The second says which animal thrives in it. "There" links the two.
+-A: The squirrel's success is what we expect from a safe place, so there is no contrast.
+-B: "From then on" is about time, and no starting time is given.
+-C: "In any case" drops the first point, but the second depends on it.
+
+#98
+Y: The first sentence says that the nervous system is fascinating. The second gives the details: one brain and eight more. "Specifically" introduces details.
+-B: The second sentence describes the animal and does not end an argument.
+-C: "Regardless" drops the first point, but the second explains it.
+-D: "Later on" is about time, which does not matter here.
+
+#99
+Y: The authors say that such accounts are rare exceptions. They then point to one man's case. "Specifically" moves from the claim to a detail.
+-A: "Finally" ends a list, and there is no list.
+-B: "Increasingly" describes growth over time, which does not fit one case.
+-C: Eugster's strength is an exception, so it is not what "normally" happens.
+
+#100
+Y: The passage moves from the past to "more recent" changes. "At present" matches this move to today.
+-A: "By analogy" compares two things that are alike, but this is a second reason.
+-B: The programs also explain the matching style, so there is no contrast.
+-D: The programs add to the earlier cause and do not replace it.
+
+#101
+Y: The first sentence is about common substances in general. The second looks at one of them, oxygen. "In particular" marks this move.
+-A: Oxygen fits the general statement, so there is no contrast.
+-B: Oxygen is an example of the first point, not a separate point.
+-D: "By contrast" does not fit, since oxygen is one of the bonded molecules described.
+
+#102
+Y: Rashomon is loud and dramatic, while Ikiru is quiet and everyday. "In contrast" marks the difference.
+-A: "Likewise" would mean that the two films are alike.
+-B: "Furthermore" adds a similar point, but the films differ.
+-D: Ikiru is a different film, not a restatement of the first.
+
+#103
+Y: The passage lists the steps in order, and this is the first one. "Then" comes in the next sentence. "To begin" fits.
+-A: "Next" needs an earlier step, and there is none.
+-B: "In the end" marks the last step, but another step follows.
+-D: The step explains how to tune and does not contrast with anything.
+
+#104
+Y: Mowing seems necessary, but not mowing can help. "Still" marks this contrast.
+-A: "In addition" adds a similar point, but the second point goes the other way.
+-B: The benefit of not mowing does not result from people's belief in mowing.
+-D: "What's more" also adds a similar point, which does not fit.
+
+#105
+Y: The practice is rare today, but recent examples exist. "However" marks this contrast.
+-B: "In addition" adds a similar point, but the examples go against "rare."
+-C: "By analogy" compares two things that are alike, which the passage does not do.
+-D: "Until then" needs a point in time to refer to, and it would not fit "there are."
+
+#106
+Y: The first advantage is that hunters may be asleep. The second is that some plants bloom at night. "In addition" adds the second.
+-B: Both facts are advantages, so there is no contrast.
+-C: The sentence gives a new advantage and does not sum up.
+-D: "That being said" also marks a contrast, which does not fit.
+
+#107
+Y: Ma Yansong worked with one fashion brand, and Oki Sato worked with another. "Similarly" joins the two matching examples.
+-A: The second example is about a different person and does not restate the first.
+-B: Oki Sato's work is not a detail of Ma Yansong's work.
+-C: "Regardless" drops the first point, but both examples support the same idea.
+
+#108
+Y: Shrimp shells seem a strange choice, but there are good reasons for it. "However" marks this contrast.
+-A: "In addition" adds a similar point, but the reasons go against "strange."
+-B: The shells' useful qualities are not a result of the choice seeming strange.
+-D: "Increasingly" describes growth over time, which the passage does not mention.
+
+#109
+Y: The passage describes the lively steps and then draws out what they lead to: the dance mixes well with others. "Ultimately" introduces this final point.
+-A: "All the same" marks a contrast, but the second sentence builds on the first.
+-C: "Nonetheless" also marks a contrast, which does not fit.
+-D: "Separately" starts an unrelated point, but "this dynamism" refers back to the steps.
+
+#110
+Y: If the mind starts blank, then a child's identity must come from what is learned. "Hence" marks this conclusion.
+-B: "Before then" is about time, but the passage explains a line of reasoning.
+-C: The sentence draws out a further idea and does not just repeat the first.
+-D: The second sentence follows from the first and does not contradict it.
+
+#111
+Y: Nielsen sends money, and so people who find it enough are more likely to answer. "Accordingly" marks this result.
+-A: The sentence gives the effect of the money and does not restate that it is sent.
+-B: The effect is what Nielsen hopes for, so nothing is opposite.
+-D: "Nonetheless" marks a contrast, which does not fit.
+
+#112
+Y: The trees were cut in the early 1900s, and the stumps were studied in 2022. "More recently" marks this move forward in time.
+-A: The study came after the cutting, not before.
+-C: Cutting trees and studying stumps are not similar events.
+-D: The study is not an example of cutting down trees.
+
+#113
+Y: The Igbo clans are one case of a less central system, and the Congo Basin villages are another. "Similarly" joins the two.
+-A: The villages contrast with the Kongo Kingdom, but the link here is to the Igbo clans, which they resemble.
+-B: The villages are not an example of the Igbo clans.
+-D: Nothing says that one system caused the other.
+
+#114
+Y: The new theory has drawn interest, but the older one is still more popular. "Even so" marks this contrast.
+-B: The older theory's popularity is not a result of interest in the new one.
+-C: The second sentence is about a different theory and does not restate the first.
+-D: "Likewise" joins two matching points, but these two pull in opposite directions.
+
+#115
+Y: Equality is usually seen as good, but Vonnegut's story shows it causing harm. "However" marks this contrast.
+-B: "Similarly" would mean that the story agrees with the usual view.
+-C: The story goes against the usual view, so it is not an example of it.
+-D: "Likewise" also joins matching ideas, which does not fit.
+
+#116
+Y: The Nuragic people left no writing, but they left plenty of other evidence. "Though" marks this contrast.
+-A: "Then" shows a next step or a result, which does not fit.
+-B: "Likewise" joins matching points, but having evidence is the opposite of lacking it.
+-D: "Lastly" ends a list, and there is no list.
+
+#117
+Y: The passage names one innovator, Jefferson, and then another, Latrobe, who "also" played a part. "In addition" adds the second.
+-A: "More plausibly" replaces a doubtful claim, but Jefferson's role is not in doubt.
+-B: Latrobe's work is new information and does not restate Jefferson's.
+-C: Latrobe's buildings are not an example of Jefferson's designs.
+
+#118
+Y: Some shows use black-and-white for memories. This one does the opposite. "By contrast" marks the difference.
+-B: The show's choice is not a result of what other shows do.
+-C: "Additionally" adds a similar point, but this show reverses the pattern.
+-D: "Next" shows order, and no order is given.
+
+#119
+Y: Aircraft technology has changed a lot, but some of it has changed little. "Still" marks this contrast.
+-A: "Additionally" adds a similar point, but the second point goes the other way.
+-C: "Furthermore" also adds a similar point, which does not fit.
+-D: "Before then" is about an earlier time, but both sentences cover the same period.
+
+#120
+Y: The first part names a place, the South Pole. The second says what is under the ice in that place. "There" links the two.
+-B: "Granted" admits a point on the other side, but no argument is being made.
+-C: "Conversely" introduces an opposite, and nothing is opposite here.
+-D: Sensors under the ice are what we expect at the South Pole, so there is no contrast.
+
+#121
+Y: Sweet potatoes in Polynesia point to contact, and chicken bones in South America point to it too. "Similarly" joins the two pieces of evidence.
+-A: The chicken bones are a specific find, not a general statement.
+-C: "Regardless" drops the first point, but both finds support the theory.
+-D: The bones are a new piece of evidence and do not restate the first.
+
+#122
+Y: One method is questionable, and another one works better. "Instead" puts the better method in place of the poor one.
+-A: The second method is a different option, not a wider version of the first.
+-B: "In addition" would put the two methods side by side, but only one is useful.
+-D: The value of the second method does not follow from the weakness of the first.
+
+#123
+Y: Bennett wants to dive into flamenco, but she admits that she is an outsider. "Still" marks this contrast.
+-A: Being an outsider does not restate her wish to join in.
+-B: "Likewise" joins matching points, but these two pull in opposite directions.
+-D: Her wish to join in is not the reason that she is an outsider.
+
+#124
+Y: Many superconductors work only in extreme cold. Because of this problem, scientists are looking for better ones. "Accordingly" marks the result.
+-A: The search is a response to the problem and does not contrast with it.
+-B: The search is really happening, so "in theory" does not fit.
+-C: The search has not been mentioned before.
+
+#125
+Y: Areas once under water are rich in fossils. That is why paleontologists work at such sites. "For this reason" marks the result.
+-A: The choice of site is expected, so there is no contrast.
+-B: Nothing is odd about looking for fossils where they are common.
+-D: The site fits the first sentence and does not contrast with it.
+
+#126
+Y: The densest objects get much attention, but very light ones have drawn interest too. "Nonetheless" marks this contrast.
+-B: The passage does not say that the interest came again and again.
+-C: Light objects are the opposite of dense ones, not a specific kind of them.
+-D: Interest in light objects is not a result of interest in dense ones.
+
+#127
+Y: The city shows few signs of its past, but its name still recalls it. "Nonetheless" marks this contrast.
+-B: Keeping the past in the name goes against the first point and does not add to it.
+-C: The second point does not follow from the first.
+-D: The name is a new detail and does not sum up.
+
+#128
+Y: Machu Picchu is famous for being high up, but it is not the highest Inca site. "Nonetheless" marks this contrast.
+-B: Being lower than Cusco is not a result of being famous.
+-C: The sentence limits the first point and does not give an example of it.
+-D: "Next" shows order, and no order is given.
+
+#129
+Y: Ginsberg's poems show a man who admits weakness, but pictures show a powerful figure. "That being said" marks this contrast.
+-B: The pictures do not demonstrate his weakness. They show the opposite.
+-C: "Repeatedly" says how often something happens and does not link the two ideas.
+-D: "For once" means "just this time," but the passage speaks of "much of the imagery."
+
+#130
+Y: The substance has a benefit, but it also harms some people. "Unfortunately" introduces the bad news.
+-A: A benefit and a harm are not similar.
+-B: The harm is a new fact and does not restate the benefit.
+-D: The irritation is not a result of preventing bacteria.
+
+#131
+Y: A qasida can be funny, but it can also have a "different and more idealistic" purpose. "However" marks this difference.
+-B: The second purpose is not a result of the first.
+-C: "Before then" is about time, and no order is given.
+-D: "In consequence" also marks a result, which does not fit.
+
+#132
+Y: The passage promises several clues. This is the first, and the next sentence begins with "Second." "First" fits.
+-A: The sentence gives one of the clues and does not contrast with them.
+-B: "Regardless" drops the first point, but the clue supports it.
+-D: The words "unlike stars" already show the contrast. The link needed is the start of a list.
+
+#133
+Y: The first sentence says that the reality is "more complicated." The second supports this: people do cut medical costs. "In fact" introduces the support.
+-A: "Next" shows order, and no order is given.
+-B: The second sentence adds a new fact and does not sum up.
+-C: The second sentence agrees with "the reality is more complicated," so there is no contrast.
+
+#134
+Y: The course studies jellyfish from nearby lakes. The professor's words support this approach. "Indeed" makes the point stronger.
+-B: The professor praises the approach, so there is no contrast.
+-C: "Finally" ends a list of steps, but her comment is not a step.
+-D: Her comment is about the value of the work and is not an example of it.
+
+#135
+Y: The exercises do little for the person giving thanks, but they still have value for others. "Nonetheless" marks this contrast.
+-B: "Furthermore" adds a similar point, but the value goes against the small effect.
+-C: Having value does not restate having little effect.
+-D: The value is a different point, not a detail of the small effect.
+
+#136
+Y: Professional dancers are not shut out. The opposite happens: their work is valued. "Instead" puts what does happen in place of what does not.
+-A: "Subsequently" means "later," but no order of events is given.
+-B: "Regardless" drops the first point, but the second completes it.
+-C: The second part gives the opposite of being shut out, not something similar to it.
+
+#137
+Y: Nobel died before the first prize in his name, and so did Pulitzer. "Likewise" joins the two matching cases.
+-A: Pulitzer's case is added to Nobel's and does not replace it.
+-B: The two cases match, so there is no contrast.
+-D: "Nevertheless" also marks a contrast, which does not fit.
+
+#138
+Y: Staples believed that her music could help the movement, and so she recorded a song for it. "Thus" marks this result.
+-A: One song in one year is specific, not general.
+-C: The song fits her belief, so there is no contrast.
+-D: "Meanwhile" means "at the same time," but the song came from her belief.
