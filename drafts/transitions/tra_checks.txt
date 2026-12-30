@@ -35,3 +35,36 @@ Q48 University of Utah work on shelled cephalopods confirmed: attheu.utah.edu/fa
 Q49 all five nucleobases found in the Bennu sample: nasa.gov, "NASA's asteroid Bennu sample reveals mix of life's ingredients"
 Q50 Hermitage 1764 confirmed: en.wikipedia.org/wiki/Hermitage_Museum. Smolny not looked up
 Not looked up: Q3, Q6, Q7, Q9, Q10, Q14, Q16, Q17, Q18, Q24, Q25, Q26, Q29, Q30, Q32, Q34, Q36, Q38, Q41, Q47 (dates only partly), Q51
+
+Q52-Q138
+Q52 "a single tank" wrong: 48 tanks: news.umich.edu/a-healthy-but-depleted-herd-predators-decrease-prey-disease-levels-but-also-population-size
+Q54 1928 right; the song's official title is "The Big Rock Candy Mountains": en.wikipedia.org/wiki/Big_Rock_Candy_Mountain
+Q55 Aldi's own-brand, limited range confirmed (two ketchups, chowhound.com/1930864); the soap and mayonnaise counts not found
+Q56 biologists and gliders tracking sharks confirmed: nasa.gov, "Seven facts you may not know about sharks near NASA's Florida spaceport"
+Q57 Vegh and the 1869 dictionary confirmed: blogs.loc.gov/loc/2025/09/snakeskin-bookmarks-yes-really
+Q60 1890 show at the Ecole des Beaux-Arts and Cassatt's 1891 prints confirmed: nga.gov/stories/articles/mary-cassatt-daring-printmaker
+Q61 Dictionopolis is a city, not a country: en.wikipedia.org/wiki/The_Phantom_Tollbooth
+Q62 sham surgery as a placebo confirmed: en.wikipedia.org/wiki/Placebo. Khneizer and Desai's 2022 paper not found
+Q64 spikes in nests confirmed; keeping other birds away is the researchers' idea, not proved: universiteitleiden.nl/en/news/2023/07/rebellious-birds-make-nests-from-anti-bird-spikes
+Q67 Christensen is Clayton; electric cars for teenagers confirmed: christenseninstitute.org/blog/electric-car-market-taking-off-for-teenagers
+Q70 the collection is "Lincolniana"; over 11,000 items right: loc.gov/collections/alfred-whital-stern-lincolniana
+Q82 confirmed: usgs.gov/publications/migrating-mule-deer-compensate-en-route-phenological-mismatches
+Q91 the 2021 octopus pain experiments were Robyn Crook's: pmc.ncbi.nlm.nih.gov/articles/PMC7941037
+Q93 32 of 126 rolls in the "Mexican Suitcase" are Taro's; about 4,500 negatives are by Capa, Taro and Chim together: ICP, artdaily.com/news/30641
+Q112 23 stumps, 2022, 1906 quake confirmed: usgs.gov/news/science-snippet/redwood-tree-stumps-offer-clues-past-earthquakes
+Q135 Cheavens and Cregg are at Ohio State University, not the University of Ohio: news.osu.edu/gratitude-interventions-dont-help-with-depression-anxiety
+Q136 the company is "Dances for a Variable Population"; 2005 right: dvpnyc.org/about
+Q59 elected to parliament in 1959, not 1958: en.wikipedia.org/wiki/Aoua_K%C3%A9ita
+Q65 the cups were plain white and the tasters were not blindfolded: en.wikipedia.org/wiki/Pepsi_Challenge. "Bitter" not supported (both colas are sweet)
+Q80 the name is Woodhull; Dickinson earned up to $20,000 a year, $522,973 in 2025 money: en.wikipedia.org/wiki/Anna_Elizabeth_Dickinson
+Q83 the researchers' study was about paying for online news: lmu.de/en/newsroom/news-overview/news/over-the-paywall.html
+Q87 values of about $8,000 and GBP 11,000 found: tastingtable.com/817462, bbc.com/news/uk-england-53432877
+Q89 Laurie Anderson narrates the film; she is not one of the ten artists: en.wikipedia.org/wiki/Sisters_with_Transistors
+Q95 Schmitt and his film on paywalls confirmed: news.cornell.edu/stories/2018/12/documentarian-take-down-paywalls-open-access-scholarship
+Q97 Belding's ground squirrel and refugia confirmed: pubs.usgs.gov/publication/70211495
+Q104 Contosta and mowing confirmed: unh.edu/news/lazy-lawn-mowers-rejoice-mowing-less-may-be-good-thing
+Q106 Jaynes writes on night insects for EcoWatch: ecowatch.com/insect-activity-day-night-science.html
+Q108 Felts co-founded Cruz Foam (2017), foam from shrimp shells: cnbc.com/2023/02/08/cruz-foam-makes-styrofoam-alternative-from-shrimp-shells-food-waste.html
+Q122 Antoine and Sillett say height alone is a poor predictor; trunk volume and crown size work: geoconnexion.com/in-depth/from-tape-measures-to-space-lasers-quantifying-biomass-of-the-worlds-tallest-forests
+Q123 confirmed: newtownreviewofbooks.com.au/nellie-bennett-only-in-spain-reviewed-by-jody-lee
+Q134 course and Shillington's words confirmed: today.emich.edu/story/story/12206
