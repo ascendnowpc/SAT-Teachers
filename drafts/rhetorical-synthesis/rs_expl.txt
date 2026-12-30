@@ -1,0 +1,300 @@
+#1
+Y: The goal has two parts, the aim and the findings. This choice gives the aim (to chart the evolution of sea angels and sea butterflies) and the finding (they lived through two ancient periods of ocean acidification).
+-A: It gives the finding but spends its opening on shell materials and never says what the research set out to do.
+-B: It repeats that the animals are older than thought but leaves out both the aim and the survival of ocean acidification.
+-D: It gives the method and a vague fact about acidification, not what the team concluded.
+#2
+Y: It makes a general point about how Degas worked on the portrait (from one specific image) and supports it by saying what the image was: a photograph that had circulated on a card.
+-B: The notes never say that the painting refers to Metternich's husband or grandfather.
+-C: It reverses the notes. The card carried a photograph that Degas used, not a reproduction of the painting.
+-D: It is about Metternich's connections, not about Degas's painting.
+#3
+Y: It gives both boiling points, 212 and 548 degrees Fahrenheit, and says which one is higher, so it compares linseed oil with water.
+-B: It compares linseed oil with olive oil and leaves out water.
+-C: It compares olive oil, not linseed oil, with water.
+-D: It is a general remark about oils and never mentions water.
+#4
+Y: The goal is to say where the cherimoya first grew, and this choice names that place, South America.
+-B: It says where the fruit is grown now, not where it first grew.
+-C: It names both continents without saying which came first.
+-D: It describes the fruit's colors and says nothing about where it grew.
+#5
+Y: It covers both thinkers with one general idea: humor serves social purposes. Freud's socially enjoyable expression and Bakhtin's drawing people together both fit it.
+-A: It is about Rabelais, not Bakhtin, and Freud's theory in the notes is not about challenging social norms.
+-B: It explains only Freud's idea, and the notes describe Bakhtin's book as being about laughter, not jokes.
+-C: It says what the two books were but not what the two thinkers' ideas have in common.
+#6
+Y: Both kinds of system start from base salaries in the notes, and this choice names that shared feature.
+-A: Commission belongs to the performance-based example. The tenure-based system does not use it.
+-C: It describes only performance-based compensation, so it notes no similarity.
+-D: Only the tenure-based system rewards length of employment.
+#7
+Y: It gives both main findings: the helper voles normally aided the other voles, and the response weakened when the oxytocin receptor gene was inhibited.
+-B: It gives the aim and one finding but leaves out the oxytocin result.
+-C: It describes how the experiment was set up, not what it found.
+-D: It gives only the gene result and does not mention the voles or their helping.
+#8
+Y: It gives the date of the first octobass, 1850, and says that Big Carl is at least half a century younger, so it compares their ages.
+-A: It compares the kinds of instrument and their size, not their ages.
+-C: It compares a feature of construction, the brass piping.
+-D: It gives a rough date for the octobass but no age for Big Carl.
+#9
+Y: It says what happens on arrival: in 2029 the probe will begin an orbit of Psyche that lasts about two years.
+-A: It covers the journey from 2023 to 2029, not what happens after the probe arrives.
+-B: It gives only the start of the mission.
+-C: It mentions the rocket and the probe but not what the probe will do at Psyche.
+#10
+Y: It answers both parts of the goal: when (1571) and where (near the coast of Greece).
+-A: It says who fought, not when or where.
+-B: It says who won, not when or where.
+-D: It gives the year but not the place, and it does not name the battle.
+#11
+Y: The size of the collection is the number of bottle caps, and this choice gives it: over 101,700.
+-A: It says that there were enough caps for a record but gives no number.
+-C: It describes how the caps are displayed, not how many there are.
+-D: It gives the number of countries, not the number of caps.
+#12
+Y: It uses the red and blue skin on a male mandrill's snout as the example and explains the term: a signal that combines elements to convey information such as dominant status.
+-A: It says that the signals were studied but never explains what one is.
+-B: It mentions a multicomponent signal without saying what it is or how the colors form it.
+-D: It gives the example of the colored patches but does not say what a multicomponent signal does or means.
+#13
+Y: It names the organization that Belyea worked with, the Geological Survey of Canada.
+-A: It gives only the year of Belyea's death.
+-B: It describes the value of Belyea's work but names no organization.
+-D: It gives Belyea's profession but names no organization.
+#14
+Y: It makes a statement about more than one painting, saying that de Chirico's works share long shadows and architectural elements.
+-A: It gives a fact about one painting, not a generalization.
+-B: It is about the artist's life, not the paintings.
+-C: It describes a detail of one painting.
+#15
+Y: It names two specific solids, the tetrahedron and the icosahedron, and gives what their faces share: they are triangles.
+-A: It gives the numbers of faces, which are a difference, and never mentions a similarity.
+-B: It names three solids and makes a statement about all Platonic Solids.
+-D: It is about Platonic Solids in general and names no specific solids.
+#16
+Y: It says what The Fronde is: the collective name for the civil wars fought in France from 1648 to 1653.
+-A: It says that a period of civil war began but never mentions The Fronde.
+-B: It gives a result of The Fronde, not a definition.
+-C: It says when the wars ended but never mentions The Fronde.
+#17
+Y: It gives the methodology (observing the distant planet's orbit) and the conclusion (the planet is possibly an ice giant).
+-A: It gives the conclusion but not how the astronomers reached it.
+-B: It says what astronomers have looked for, not the method or the conclusion of this study.
+-D: It gives the method but does not say what the conclusion was.
+#18
+Y: It states the main finding: under a moderate emissions scenario, small island nations could see sea levels rise by as much as five feet.
+-A: The notes do not say that the ice is melting faster than expected.
+-B: It gives the topics of the research, not what the research found.
+-C: It describes the method, computer models, not the findings.
+#19
+Y: It links the structure to the behavior: the kagome-like arrangement of the atoms makes the crystal redirect electricity.
+-A: It says where the design came from but describes no behavior.
+-C: It describes the structure but not how the crystal behaves.
+-D: It says how the substance would be expected to behave, not how its structure makes it act differently.
+#20
+Y: It shows how age matters in the guidelines: an infant should receive fewer gifts than a five-year-old.
+-A: It lists age as one factor but does not explain what part it plays.
+-B: It mentions the age of the recipient without saying how age should affect the gift.
+-C: The notes do not link interactive gifts to a particular age.
+#21
+Y: A timeline needs a beginning and an end, and this choice gives both: 907 CE and 960 CE, when the Song Dynasty was created.
+-A: It gives the start but not the end.
+-B: It describes the culture and politics of the period and gives no dates.
+-C: It gives both dates but wrongly says that art flourished only after the period ended.
+#22
+Y: It states what the study found: the vast majority of the 403 species grow faster as they get older.
+-A: It gives the size of the study, not its result.
+-C: It compares animals and trees in general and never mentions the study.
+-D: It says only that a study took place.
+#23
+Y: A continuity is something that carried on from one ruler to the next, and both Wadood and Jehanzeb built schools.
+-A: It gives a different action for each ruler, and the notes do not say that Jehanzeb promoted farms and orchards.
+-B: It says that the son followed the father as leader but not that their reforms were alike.
+-D: It describes only Jehanzeb's reforms.
+#24
+Y: It makes a generalization, that Guest has played multiple roles in mockumentary filmmaking, and supports it with the acting and directing in Best in Show.
+-A: It lists two acting roles without a general statement.
+-C: It defines the term and makes a general statement but gives no example to support it.
+-D: It lists facts about two films without a general statement.
+#25
+Y: It says what the scientists do (use seismometers to monitor earthquakes) and tells new readers what Kīlauea is: an active volcano in Hawaii that has erupted repeatedly.
+-B: It describes the work but never names the Kīlauea Volcano.
+-C: It is about how volcanoes are classified and does not mention the scientists' research.
+-D: It introduces the volcano and the observatory but not the research.
+#26
+Y: It explains what a protostar is, gas and dust beginning to cohere into a star with a surrounding disk, and gives EC 53 as the example.
+-A: It mentions the disk but not that a protostar is a star in the making.
+-C: It is about what the researchers learned about silicates, not what a protostar is.
+-D: It says that silicates form throughout the disk, but the notes place them in the hot inner part.
+#27
+Y: It says what phi stands for in the theory: the amount of information held by a system that might be conscious.
+-B: It says only that phi is written as a Greek letter, not what it does.
+-C: The notes do not say that the group formulated a new definition of phi.
+-D: It is about the history of the theory and does not explain what phi measures.
+#28
+Y: It connects the date to the writing of the work: Lönnrot signed the Foreword on February 28, 1835.
+-A: It is about the modern holiday, not the composition of the Kalevala.
+-C: It explains the poem's national importance and the holiday, not the date's place in its composition.
+-D: The notes do not say that Kalevala Day was celebrated in 1835. The holiday recalls that date.
+#29
+Y: It sets Adfree Cities beside an earlier initiative outside the UK, the ban on billboards in Sao Paulo, Brazil.
+-A: It describes Gage's project but no initiative outside the UK.
+-B: Bristol and Norwich are both in the UK.
+-C: It gives an initiative outside the UK but never mentions Gage's work.
+#30
+Y: It introduces Vollaro and states the position, skepticism about whether the anecdote is accurate. It does not retell the story, because the audience already knows it.
+-A: It says that Vollaro wrote about the anecdote but not what the article argued.
+-B: It presents the meeting as a fact that Vollaro reported, but Vollaro doubted it.
+-D: It explains the anecdote, which the audience already knows, and leaves out Vollaro's doubts.
+#31
+Y: The criteria are the factors used for judging, and this choice says that there were ten and names three of them.
+-B: It says that sports were ranked by difficulty but not by what criteria.
+-C: It is about the results, and it reverses them. Boxing was ranked first.
+-D: It says that ratings can be given but not what they are based on.
+#32
+Y: It names a plastic product made with LDPE: disposable plastic bags.
+-A: It compares melting points and names no product.
+-C: The notes say that soda bottles are often made of PET, not LDPE.
+-D: It is about the melting point of PET.
+#33
+Y: It makes a generalization, that the Underground City connects to cultural institutions and businesses, and supports it with examples such as bookstores, restaurants, and the Salle Wilfrid-Pelletier.
+-A: It gives one fact about one theater, not a generalization.
+-B: It makes a generalization but gives no examples to support it.
+-C: It is about the museum's move, not the Underground City as a whole.
+#34
+Y: It names what the stories are mostly about: people of Haitian descent, shown realistically.
+-A: The notes say that the title phrase comes from spoken storytelling, not that the stories are meant to be read aloud.
+-B: It says what kind of book it is and who wrote it, not what it is about.
+-D: It is about the author, not the topic of the collection.
+#35
+Y: It gives the levels of both amino acids in rice: low in lysine and high in methionine.
+-A: It says that foods can be paired but gives no levels for rice.
+-B: It names the two amino acids but does not mention rice.
+-D: It leaves out rice, and it is wrong about beans, which are high in lysine.
+#36
+Y: It gives the reasons from the notes: better shipping networks made tea more accessible, and lower taxes later kept the events appealing.
+-A: It explains that tea was imported, not why tea-drinking events became popular.
+-B: It lists goods linked to the Consumer Revolution and gives no reason.
+-D: It mentions shipping networks but not tea or the events.
+#37
+Y: It compares the two masses: a Wolf-Rayet star can have at least 20 times the mass of the Sun.
+-A: It compares brightness, not mass.
+-C: It says how the star loses mass but does not mention the Sun.
+-D: It compares how the stars end, not their masses.
+#38
+Y: It gives two different uses of the word: a group of geese in flight and an excessively complex situation.
+-A: It gives only one use, a bundle of yarn.
+-B: The word describes the whole flock, not each goose.
+-C: It says that metaphorical uses exist but gives none.
+#39
+Y: It does both parts of the goal: it notes that Ravi Shankar mentored Anoushka Shankar, and it gives an accomplishment of her own, the Grammy nominations.
+-A: It mentions the mentoring, but being well known as a sitar player is something she shares with her father, not a unique accomplishment.
+-C: It is mostly about Ravi Shankar's accomplishments and gives none that are unique to Anoushka Shankar.
+-D: It gives what the two have in common and then more about Ravi Shankar, but no accomplishment of Anoushka Shankar's.
+#40
+Y: It says what younger users would do: help older residents adapt to new technologies.
+-A: In the notes, the younger generations are already adept with technology. The older residents need to adapt.
+-B: It says who lives in the village but not what the younger users do.
+-C: It describes the community as inclusive and does not mention younger users.
+#41
+Y: It gives a trend across the top ten: apart from Israel and New Zealand, all of the countries are in Europe.
+-A: It is about where the data come from, not about the countries.
+-B: It gives the places of two countries, not a trend.
+-C: It mentions only two of the ten countries.
+#42
+Y: It places the observations in time: Fishacre studied the colors of the planets in the medieval period, in a way that looked ahead to Renaissance science.
+-A: Fishacre lived in the medieval period, not during the Renaissance.
+-B: It gives the university and the claim but no historical period.
+-D: It compares Fishacre with other astronomers but names no historical period.
+#43
+Y: It gives two different views: some critics see the influence of artists such as Sol LeWitt, and others see the African landscape.
+-A: It describes the works and mentions no critics.
+-B: It mentions the African landscape but does not present it as a critic's view, and it gives only one view.
+-C: It makes the LeWitt comparison only, without mentioning critics.
+#44
+Y: It names a substance that can be used for the particles, iron, and gives the reason: it can be magnetized.
+-B: It mentions tiny particles but not what they are made of.
+-C: It names a substance for the liquid base, not for the particles.
+-D: It is about how ferrofluids are used.
+#45
+Y: It shows a difference between the two poems: one depicts Greek warriors and political leaders, the other Caribbean fishermen.
+-A: It gives something that the poems have in common, being epics.
+-C: It gives a link between the poems, not a contrast.
+-D: It is only about Omeros.
+#46
+Y: It names a work from an earlier period, The One Thousand and One Nights, and shows Ravishankar's response to it, a retelling called The Storyteller.
+-A: It is about publishing and an informational series, not earlier literature.
+-B: It is about Ravishankar's reputation and names no earlier work.
+-D: It is about original stories and nonfiction, not literature from an earlier time.
+#47
+Y: It sets the two careers against each other: Hamill continued in acting, while Fisher moved to writing.
+-A: It gives a similarity between the two.
+-B: It is only about Hamill.
+-D: It is about Fisher's writing and mentions Hamill only as sharing the same source of fame.
+#48
+Y: It compares the two directly. Perception was one of the ideas Martin used to explain her work, and the student valued really looking at the yard.
+-A: It is only about Martin's own ideas and paintings.
+-B: It describes Martin's paintings and does not mention the student.
+-C: It says what the student did and felt but does not connect it to Martin's own ideas.
+#49
+Y: It makes a general statement about the phrase: it is now applied well beyond television comedies, as the list of arts and entertainment in the notes shows.
+-A: The notes list dining as one area among several, not as the main use.
+-C: It describes the scene in the episode, not the phrase in general.
+-D: It is about the quality of the show, not the phrase.
+#50
+Y: It describes specific designs: dresses with logos and camouflage, and pink and green fabrics.
+-A: It describes the career in general and gives no design.
+-B: The notes do not say that the 1990s designs moved away from commercialism.
+-D: It is about the Target line and Mizrahi's interests, not particular designs.
+#51
+Y: It gives both findings correctly: the slime of littorine snails helps algae grow, and so does the ammonium from littorine and turban snails.
+-B: It says that turban snails leave the helpful slime, but the notes credit only littorine snails, and it leaves out the ammonium.
+-C: It is not what the researchers found. They adjusted the snail populations themselves.
+-D: The notes do not present being herbivorous as a finding, and it does not say how the snails help algae.
+#52
+Y: It quotes words of praise from the study, "indefinable purity and lightness of conception," and applies them to Hawthorne's writing in The Scarlet Letter.
+-B: The quotation is about Hawthorne's life, and the notes do not say that this life was the reason for good writing.
+-C: The quotation describes the form of James's own book, not Hawthorne's writing.
+-D: It contains no quotation, and it praises Hawthorne's temperament rather than the writing.
+#53
+Y: It tells what happened in order: rafts of plant matter drifted away from South America 10 to 15 million years ago and carried lizards to the islands.
+-A: It says where the islands are and where the lizards' ancestors came from, not how they arrived.
+-B: It is about what the lizards became after they arrived, not how they got there.
+-D: It says that both iguanas evolved 15 million years ago, but in the notes they evolved over time after the rafts arrived.
+#54
+Y: It gives two benefits, identical compressions and working well in a moving vehicle, and sets them against a human responder.
+-B: It contradicts the notes, which say that the machine can work in a moving vehicle.
+-C: It explains the machine's name and who uses it, not its benefits.
+-D: It is about the limits of human responders and does not mention the machine.
+#55
+Y: It says where each size ends up: larger components at the top and smaller ones at the bottom.
+-A: It says that the components move but not where they end up.
+-B: It reverses the notes. The large components rise to the top.
+-D: It explains the name and does not say how the components are distributed.
+#56
+Y: It gives both results: about two hours of sleep a day at sea and about ten hours on land.
+-A: It says where the seals were monitored, not what was found.
+-C: It gives the device used, not the findings.
+-D: It is a general statement about EEG readings and does not mention the seals.
+#57
+Y: It names a specific high-risk investment: early-stage startup companies.
+-B: It explains what the concept is used for and gives no investment.
+-C: It states the general rule and gives no example.
+-D: It gives an example of a low-risk investment.
+#58
+Y: It explains what the toy was for: children were taught to use it, and their embarrassment was observed as they played. It also gives new readers the purpose, gauging social awareness.
+-B: It says that the toy was important but not how it was used, and it turns to the number of children.
+-C: It gives a finding and never mentions the toy.
+-D: It mentions a play-based task but not the robot toy.
+#59
+Y: It gives two uses of the lotus: the layout of the whole compound and the carvings on the stupas.
+-A: It mentions the stupas but not the lotus.
+-B: It gives only one use of the lotus, the carvings.
+-D: It gives only one use of the lotus, the carvings.
+#60
+Y: It gives a clear difference: marble statues in Roman temples, terra cotta statues in Etruscan temples.
+-A: It is about which civilization came first, not about temples.
+-B: It gives something true of both, statues of gods and goddesses, and does not show a difference.
+-D: The notes say that Roman temples sometimes had statues on their roofs too.

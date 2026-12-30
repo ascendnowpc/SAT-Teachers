@@ -1,0 +1,34 @@
+# Fact-check log. FIX = a source contradicts OnePrep or it is a plain slip. REVIEW = wording kept, for the user. OK = checked.
+Q1 FIX note 2 + A: adult sea angels have no shell (Smithsonian, UT Marine Science); land snail shells are not calcite in the source (Achatina = aragonite). Say "many other ocean organisms" and "form shells". Quotation and dates OK (EurekAlert 763964).
+Q2 FIX "granddaughter-in-law" -> "granddaughter", "grandfather-in-law" -> "grandfather" (Wikipedia, Deutsche Biographie). Degas from visiting-card photo OK (National Gallery NG3337). REVIEW: A is only loosely a "generalization".
+Q3 FIX "212 Fahrenheit" -> "212 degrees Fahrenheit"; "Linseed" -> "linseed" in A. Values OK (Engineering ToolBox).
+Q4 REVIEW: 2017 Molecular Ecology study (Larranaga) puts the origin in Mesoamerica, not South America; the key depends on the note.
+Q7 FIX note 4: helpers learned to open the door only when the other vole was soaked (Kitano 2022 iScience, PMC8931361).
+Q8 OK. Q9 FIX note 4: the probe, not the rocket, travels to the asteroid (JPL). July 2029 OK.
+Q11 FIX "Bottlecaps" -> "Bottle Caps"; full stop. Record OK (101,733; 183 countries; 1956; 1999).
+Q12 OK (Renoult, Schaefer, Salle, Charpentier 2011 PLoS ONE).
+Q17 FIX "led by Andrew Gould" -> "including Andrew Gould" (Radek Poleski led, OSU news 2014-10-15); B "searched" -> "searched for".
+Q18 FIX Antarctic ice sheet only; five feet is by 2200 (Nature Communications 2025; URI, The Conversation).
+Q19 FIX note 5: Ye says the voids are filled with "a second type of atom" to keep the structure stable, not to change behavior (MIT News 2018-03-19).
+Q20 OK (The Conversation, Dec 2025; title shortened). FIX "five year-old" -> "five-year-old".
+Q22 FIX "forest climates" -> "temperate climates" (Stephenson 2014 Nature); full stop in B.
+Q23 OK on dates (1917, 1926, 1949). FIX "mid 1910s" -> "mid-1910s".
+Q25 FIX "continuously erupting": USGS says the current eruption (since Dec 2024) comes in episodes with pauses -> "erupted repeatedly".
+Q26 FIX silicates form in the hot inner disk and move to the cold outer disk, not out of the system (NASA, Nature Jan 2026).
+Q29 REVIEW: sources say the Adblock network launched Adfree Cities in 2020; Gage is its director, no source calls Gage the founder. FIX C "that has" -> "that have".
+Q33 FIX the MAC closed and moved in 2021, not 2023; first expected to finish in 2024 (Global News, CTV, Time Out).
+Q37 FIX mass is shed by stellar winds, not by burning hydrogen and helium (arXiv 2202.04671); full stop in B.
+Q39 FIX "Anouksha" -> "Anoushka"; "nine" Grammy nominations -> 13 by Nov 2025, Grammy.com lists 14 -> "more than a dozen"; "recording" -> "recordings".
+Q30 REVIEW: could not open Vollaro's article, so "many serious scholars" and "historian" are not confirmed; the article (Winter 2009) and its doubts are.
+Q40 OK (Sukarso, Niken Paramarti Dasuki; name order varies between papers).
+Q42 FIX "Late Medieval" -> "medieval" (1200-1248 is the High Middle Ages); "1200" -> "circa 1200"; "successfully argued" -> "argued" (Fishacre was heavily criticized at the time: The Conversation, via inkl).
+Q46 OK (Penguin India). Q48 REVIEW: the two quotations were not found; FIX "canvas" -> "canvases". 
+Q50 OK (Mizrahi's own site gives 2002). FIX D "one of the several" -> "one of several".
+Q51 OK (UC Irvine, Ecology 2024). Q52 quotations checked in the Gutenberg text.
+Q53 REVIEW: newer studies (Malone 2017, 2025 papers) say the iguanas' ancestors came from Central America. FIX "Land Iguanas" -> "Land iguanas" in D.
+Q57 FIX hyphens (early-stage, high-risk, low-risk) to match the stem.
+Q5 FIX "Francois" -> "François". Q15 FIX "Platonic solids" -> "Platonic Solids" in D. Q41 full stop. Q43 "best known" -> "best-known". Q36 stem "tea drinking" -> "tea-drinking". Q56 full stop in C.
+Q31 FIX boxing 72.735 -> 72.375 (digits swapped; ESPN table as quoted by several sites). Ice hockey 71.750 OK.
+Q56 FIX "Kendall-Barr" -> "Kendall-Bar" (Scripps, UCSC, NSF). About 2 hours at sea, over 10 on land OK; the 2017 start date was not found.
+Q58 OK (49 children is Experiment 1 of 4; Developmental Psychology 2018).
+Q59 OK, lotus layout is UNESCO's description. FIX "islands that makes up" -> "islands that make up".
