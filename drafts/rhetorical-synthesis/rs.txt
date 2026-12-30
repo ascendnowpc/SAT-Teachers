@@ -1461,3 +1461,315 @@ Y: The goal is to introduce both poems to people who already know Pridgett. This
 -A: This tells the audience what they already know about Pridgett and names neither poem.
 -B: This introduces only one of the two poems.
 -D: This also leaves out "The Weary Blues" and names no poet.
+
+#123|Two Treaties of Paris|hard|51|1:01|35|1:39|B
+P: While researching a topic, a student has taken the following notes:\n\n• Multiple treaties that have shaped the role of the US in international affairs have been associated with Paris, the capital of France.\n• The 1783 Treaty of Paris was facilitated by French diplomats.\n• This treaty secured the independence of the US from Britain and expanded the borders of the early US northward, southward, and westward.\n• The 1898 Treaty of Paris was facilitated by France's Ministry of Foreign Affairs.\n• This treaty was instrumental in ending the Spanish-American War and resulted in the loss of Spanish territory (Cuba), as well as the expansion of US influence into Guam, Puerto Rico, and the Philippines.
+S: The student wants to discuss the role of each Treaty of Paris in US territorial expansion. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Much like the 1783 Treaty of Paris, the 1898 treaty of the same name expanded the borders of the US while incorporating some overseas territories, namely Guam, the Philippines, and Puerto Rico in the latter treaty.
+B: Each Treaty of Paris brought new areas under the purview of the US: lands to the north, south, and west of the country in 1783, then territories including Guam and the Philippines in 1898.
+C: While the 1783 Treaty of Paris expanded the borders of the US to encompass new areas, the 1898 Treaty of Paris gave the US full control of former Spanish territories such as Cuba and Puerto Rico.
+D: Both the 1783 Treaty of Paris and the 1898 Treaty of Paris were negotiated in France's capital, and each treaty led to changes in the status of the United States as a result of overseas expansion.
+Y: The goal is the role that each treaty played in expansion. This choice takes the two in turn: lands to the north, south, and west in 1783, then Guam, the Philippines, and other territories in 1898.
+-A: The notes say that the 1898 treaty spread US influence to overseas territories, not that it moved the country's borders. The choice also gives no detail about the 1783 lands.
+-C: The notes say only that Spain lost Cuba. They do not say that the US gained full control of it.
+-D: Only the 1898 treaty involved places overseas. The lands gained in 1783 bordered the early US.
+
+#124|Louis XIV's sayings|hard|83|34|21|52|C
+P: While researching a topic, a student has taken the following notes:\n\n• Louis XIV (1638-1715) ruled as the King of France for more than 72 years.\n• He is famous today both for centralizing political power and for a few short and memorable sayings.\n• One of these sayings is "L'État, c'est moi."\n• This saying translates in English to "I am the state" and is seen as an embodiment of Louis XIV's approach to political power.\n• Another of these sayings is "We shall see."\n• Louis XIV used this saying to maintain an aura of mystery when dealing with requests and negotiations.
+S: The student wants to describe the purpose of one of Louis XIV's sayings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Two of Louis XIV's famous sayings, "L'État, c'est moi" and "We shall see," are notable because they are at once short and memorable.
+B: The King of France for more than 72 years, Louis XIV is now linked to short and memorable sayings, one of which is "L'État, c'est moi," or "I am the state."
+C: By frequently saying "We shall see," Louis XIV handled negotiations and requests by maintaining an aura of mystery.
+D: Known for his short sayings, Louis XIV maintained an air of mystery during negotiations and nonetheless centralized political power in France.
+Y: The goal is the purpose of one saying, meaning what he used it for. The choice names "We shall see" and says that it kept an aura of mystery during requests and negotiations.
+-A: This says that both sayings are short and memorable, not what either one was for.
+-B: This quotes and translates a saying but gives no purpose for it.
+-D: This mentions his air of mystery without linking it to any one saying.
+
+#125|Bob Ross|hard|64|41|23|1:07|C
+P: While researching a topic, a student has taken the following notes:\n\n• Bob Ross hosted the television show The Joy of Painting from 1983 to 1994.\n• Ross encouraged his viewers to paint purely from imagination.\n• During each short episode, Ross created a complete landscape using oil paints.\n• Ross's own paintings of pine trees, mountains, and snowy terrain recall the landscape of Alaska.\n• Ross was stationed in Alaska while serving in the Air Force in the 1960s.
+S: The student wants to emphasize an unusual aspect of Ross's approach to painting. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Having spent part of the 1960s in the Air Force, Bob Ross later turned his attention to landscape painting.
+B: Ross, in The Joy of Painting, demonstrated that a fully formed work of art could be completed in a short timeframe.
+C: Ross's own paintings evoked landscapes from Alaska, despite Ross's emphasis on pure imagination.
+D: Ross created individual paintings while discussing the importance of imagination in episodes of The Joy of Painting.
+Y: The goal is something unusual about how he painted. "Despite" points to it: he told viewers to use pure imagination, yet his own paintings looked like a real place, Alaska.
+-A: This is about his life before the show, not his way of painting.
+-B: This is about how quickly a painting could be finished. It does not present anything about his approach as unexpected.
+-D: This describes what happened in the episodes and points to nothing unusual.
+
+#126|Synthetic audiences|medium|85|30|18|53|D
+P: While researching a topic, a student has taken the following notes:\n\n• Instead of using artificial intelligence (AI) programs to generate content, some marketing and advertising agencies deploy AI to test the appeal of human-generated content.\n• One tool for testing advertising or marketing campaigns in this manner is the "synthetic audience."\n• Synthetic audiences are AI programs and avatars that have been trained on reactions by actual audiences for past marketing campaigns.\n• A synthetic audience can take the form of several discrete AI "individuals" with unique personalities and feedback, though some synthetic audiences aggregate likely responses instead.
+S: The student wants to explain the purpose of a synthetic audience. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Marketers resort to synthetic audiences of different sorts: some provide aggregated feedback, while others bring together individual AI avatars.
+B: Although the content of marketing and advertising campaigns is still generated by humans, AI programs provide companies with a tool known as a "synthetic audience."
+C: In training a synthetic audience, reactions from actual human audiences are processed by an AI program.
+D: A synthetic audience allows an agency to test a marketing or advertising campaign for feedback using an AI program.
+Y: The goal is the purpose of a synthetic audience. This choice says what it is for: testing how people may respond to a marketing or advertising campaign.
+-A: This describes two kinds of synthetic audience, not the reason for using one.
+-B: This says that the tool exists but not what it does.
+-C: This explains how a synthetic audience is trained.
+
+#127|Baudelaire and photography|medium|60|39|21|1:08|C
+P: While researching a topic, a student has taken the following notes:\n\n• French poet and critic Charles Baudelaire (1821-1867) argued that photography should be mostly considered an industry or a technology, not a form of artistic expression.\n• French photographer Félix Nadar (1820-1910) argued that photography should be valued as a form of intense artistic expression, even as photography represented an exciting new technology.\n• Nadar took portrait photographs of major French celebrities, artists, and writers at his Paris studio.\n• One such writer was Baudelaire, who sat for multiple portraits between 1855 and 1862.
+S: The student wants to disprove the idea that Baudelaire was completely hostile to photography. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Both Nadar and Baudelaire believed that photography was a significant form of technology; for his part, Nadar took photographs of French celebrities.
+B: Nadar adhered to the idea that photography should be taken seriously as a form of art, an opinion that was not necessarily shared by poet Charles Baudelaire.
+C: Rather than shunning photography, Baudelaire sat for several portraits taken by Nadar, a major proponent of photography as art.
+D: Baudelaire regarded photography as a form of industry at a time when photographer Félix Nadar was taking portraits of major artists.
+Y: The goal is to disprove the idea that Baudelaire was completely hostile to photography. He sat for several portraits, and "rather than shunning photography" states that point directly.
+-A: This says that he saw photography as technology, which does not show how friendly or hostile he was to it.
+-B: This suggests that he did not share the view of photography as art, which supports the idea instead of disproving it.
+-D: This repeats his doubts about photography and does not say that he sat for any portraits.
+
+#128|Product recalls|hard|84|41|25|1:07|A
+P: While researching a topic, a student has taken the following notes:\n\n• In a product recall, a company must remove faulty products from the market even if those products have already been purchased.\n• Automaker Ford recalled about 13 million possibly unsafe tires on its vehicles in the early 2000s.\n• Appliance maker Keurig recalled nearly 7 million coffee machines in 2014 after learning that the devices had burned consumers.\n• Recalls result in harm to a company's reputation, along with the financial liability of replacing or refunding flawed products.
+S: The student wants to emphasize the problems that a product recall caused for a specific company. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: In the early 2000s, Ford's recall of about 13 million tires hurt the company's image and incurred replacement and repair costs.
+B: Major companies, including Ford and Keurig, have been forced to recall defective products in the recent past.
+C: Keurig's 2014 recall of approximately 7 million coffee machines is one among several widely publicized recalls from the past few decades.
+D: Recalls can be directly connected to flawed or unsafe products, as was the case with roughly 7 million of Keurig's coffee machines.
+Y: The goal is the problems that a recall caused for one company. This choice names Ford and gives two problems: harm to its image and the cost of fixing the products.
+-B: This names two companies and gives no problems that the recalls caused them.
+-C: This says how large and well known the recall by Keurig was, not what harm it did to the company.
+-D: This gives the reason for a recall, not its effect on the company.
+
+#129|Pax|medium|55|42|24|1:08|D
+P: While researching a topic, a student has taken the following notes:\n\n• While researching her illustrated novel Pax, Sarah Pennypacker investigated the communication systems that foxes use in the wild.\n• Foxes signal emotion and call attention to changes in their surroundings using vocal signals such as yaps and barks.\n• Foxes also use body language to communicate emotion.\n• Pennypacker's novel combines descriptions of fox gestures and noises with italicized sentences attributed to her fox characters.\n• These sentences function like dialogue and give further clarity to the emotions of the characters.
+S: The student wants to indicate that Pennypacker's depiction of foxes is realistic. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Pennypacker's research for Pax involved two areas of fox communication: vocal signals and body language.
+B: The fox characters in Pax communicate through italicized statements somewhat similar to dialogue.
+C: In the wild, foxes such as those studied by Pennypacker communicate emotion through vocal signals.
+D: The foxes in Pax employ some of the same bark and yap signals used by foxes in the wild.
+Y: The goal is to show that the foxes in the book are realistic. The match between the barks and yaps in the book and those of wild foxes does that.
+-A: This describes the research, not how the foxes appear in the book.
+-B: The dialogue-like sentences are an invention for the book, so they do not show realism.
+-C: This is only about wild foxes and says nothing about the ones in the book.
+
+#130|Olfactory cilia|medium|70|35|20|1:00|C
+P: While researching a topic, a student has taken the following notes:\n\n• Cilia are cell structures that resemble hairs or threads.\n• In humans and other mammals, olfactory cilia account for the sense of smell.\n• These cilia can be found in the nasal cavity.\n• The loss of the sense of smell can result from a genetic condition.\n• Researchers from the University of Michigan have used a targeted gene therapy to restore the sense of smell in mice.\n• According to the researchers, a comparable therapy could be used to modify the olfactory cilia of humans.
+S: The student wants to explain the gene therapy study and its outcomes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Similar to hairs or threads in appearance, the olfactory cilia have been studied by a research team from the University of Michigan.
+B: Like the olfactory cilia of humans, the olfactory cilia of mice are essential to the sense of smell.
+C: Researchers investigating the olfactory cilia have arrived at a treatment method that could restore the sense of smell in human subjects.
+D: A genetic condition can impair the sense of smell in mammals; naturally, researchers interested in the olfactory cilia have gravitated to gene therapy.
+Y: The goal is to explain the study and its outcomes. This choice says what the researchers worked on and what came of it: a treatment method that could restore the sense of smell in people.
+-A: This describes the cilia and says who studied them but gives no outcome.
+-B: This is a background fact about mice and humans.
+-D: This explains why researchers were interested in gene therapy but not what they found.
+
+#131|US air travel|easy|93|14|8|27|A
+P: While researching a topic, a student has taken the following notes:\n\n• In 1960, roughly 10 percent of all residents of the US had taken a flight on a commercial airplane.\n• Commercial airlines grew considerably in the US between 1960 and 1980.\n• 1970: approximately 50 percent of US residents had taken commercial flights within their lifetime.\n• 1980: approximately 63 percent of US residents had ever taken commercial flights.
+S: The student wants to illustrate a change in the use of US airlines between 1960 and 1980. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: From 1960 to 1980, the percentage of US residents who had taken a commercial flight increased from 10 percent to 63 percent.
+B: By 1970, 50 percent of US residents had taken a commercial flight.
+C: Starting in 1960, commercial airlines experienced considerable growth.
+D: After 1980, the percentage of US residents who had taken a commercial flight increased by 63 percent.
+Y: The goal is a change between 1960 and 1980. The choice gives both years with their figures, 10 percent and 63 percent, so the rise is clear.
+-B: This gives one year only, so no change can be seen.
+-C: This says that airlines grew but gives nothing about how many people used them.
+-D: This misreads the notes. The 63 percent is the share reached by 1980, not an increase after it.
+
+#132|HOPS-315|medium|64|32|16|59|C
+P: While researching a topic, a student has taken the following notes:\n\n• A team of astronomers led by Melissa McClure directly observed the formation of young planets in a distant solar system.\n• The star at the center of this formation is HOPS-315, which is approximately 100,000 to 200,000 years old.\n• Astronomers classify HOPS-315 as a protostar, a type of very young star.\n• McClure and colleagues used the ALMA telescopes in Chile as well as the James Webb Space Telescope to observe the star system.\n• These images indicate that, at present, superheated minerals in a disk of dust-like material surrounding HOPS-315 are condensing to form planets.
+S: The student wants to describe the images gathered by McClure and colleagues. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Superheated minerals can cohere to form planets, as McClure and her colleagues discovered using the James Webb Space Telescope.
+B: HOPS-315 can be found at the center of a distant solar system, and this star is at least 100,000 years old.
+C: Direct observations reveal planets forming from a disk of dust centered on a protostar known as HOPS-315.
+D: McClure and other members of her team of astronomers used the ALMA telescopes in Chile to observe the solar system centered on HOPS-315.
+Y: The goal is to describe the images, meaning what they show. This choice does so: planets forming from a disk of dust around the protostar HOPS-315.
+-A: This makes a general point about how planets form and leaves out both the star and its disk.
+-B: This gives the star's place and age, not what the images show.
+-D: This says which telescopes were used, not what was seen with them.
+
+#133|Bandolier bags|medium|38|37|19|1:05|A
+P: While researching a topic, a student has taken the following notes:\n\n• Various Native American groups located in North America—including the Lenape in the Delaware River region and the Ojibwe in the Great Lakes region—made bandolier bags.\n• A bandolier bag consists of a single large pouch attached to a wide sash, and the sash is worn across the body and over a shoulder.\n• Men wore bandolier bags (for both practical and ceremonial purposes), while women constructed and decorated the bags.\n• Bags were originally decorated with natural materials such as porcupine quills, but manufactured decorations such as glass beads eventually became popular.
+S: The student wants to make and support a generalization about bandolier bags. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The materials used for decorating bandolier bags changed, as natural components such as porcupine quills gave way to manufactured elements such as glass beads.
+B: A bandolier bag is worn across the body, and women were responsible for constructing these bags.
+C: Men and women played different roles in the use of Native American bandolier bags: for the most part, women constructed the bags, yet both men and women wore the bags during ceremonies.
+D: Both the Lenape people and the Ojibwe people created bandolier bags.
+Y: The goal is to make a generalization and support it. The general point is that the decorating materials changed, and the move from porcupine quills to glass beads supports it.
+-B: This puts two separate facts together, and neither one supports the other.
+-C: The notes say that men wore the bags. They do not say that women wore them too.
+-D: This names two groups that made the bags but draws no wider point from them.
+
+#134|Sherp vehicles|hard|63|46|26|1:11|B
+P: While researching a topic, a student has taken the following notes:\n\n• Amphibious vehicles can operate both on land and on the water.\n• Some amphibious vehicles have car-sized wheels for movement on land and boat-like bodies for movement over water.\n• Sherp is a company that produces vehicles with small compartment-like bodies and large tractor-sized wheels.\n• Sherp's vehicles have been advertised both as amphibious vehicles and as all-terrain vehicles.\n• Many Sherp vehicles can navigate boggy and swampy terrain.
+S: The student wants to explain the physical differences between Sherp's vehicles and other amphibious vehicles. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Sherp produces amphibious vehicles that have small compartment-like bodies and large tractor-sized wheels, but some other amphibious vehicles are designed to move on both land and water.
+B: Departing from the boat-like bodies and car-sized wheels of amphibious vehicles, Sherp's vehicles have compartment-like bodies and tractor-sized wheels.
+C: Like other amphibious vehicles, the vehicles that Sherp produces can operate on land and on water, and Sherp's vehicles can also handle boggy terrain.
+D: While vehicles with car-sized wheels and boat-like bodies are classified as amphibious vehicles, Sherp's vehicles have been classified as all-terrain vehicles.
+Y: The goal is the physical differences. This choice compares the same two parts on each: the bodies (boat-like or compartment-like) and the wheels (car-sized or tractor-sized).
+-A: This describes the parts of the Sherp vehicles, but for the others it says only that they move on land and water, which is not a physical difference.
+-C: "Like" introduces a similarity, and the rest is about where the vehicles can go.
+-D: This is about how the vehicles are classified. The notes also say that Sherp's vehicles have been advertised as amphibious.
+
+#135|Sous vide cooking|easy|89|21|13|36|D
+P: While researching a topic, a student has taken the following notes:\n\n• "Sous vide" cooking first appeared in the 1970s.\n• The French term "sous vide" can be roughly translated to "under a vacuum."\n• In sous vide cooking, meats or other foods are vacuum-sealed in a plastic bag.\n• The bag is then placed in a heated water bath.\n• Over time, the heated water cooks the food.
+S: The student wants to specify how food is cooked in the sous vide method. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Sous vide cooking can be traced to the 1970s.
+B: "Sous vide" is a French phrase translated as "under a vacuum," and a vacuum-sealed bag is indeed one component of sous vide cooking.
+C: Meats and other foods can be cooked using the sous vide method.
+D: Food is placed in a vacuum-sealed plastic bag and then cooked in heated water in sous vide cooking.
+Y: The goal is how the food is cooked. This choice gives both steps: the food goes into a vacuum-sealed bag, and heated water then cooks it.
+-A: This says when the method first appeared.
+-B: This explains the name and mentions the bag but leaves out the heated water.
+-C: This says that food can be cooked this way without saying how.
+
+#136|The Waseda sports-viewing study|hard|64|42|24|1:06|A
+P: While researching a topic, a student has taken the following notes:\n\n• Researchers at Waseda University in Japan investigated how viewing sports events can result in psychological benefits.\n• The research team employed three methods for separate stages of the project.\n• In the first stage, the researchers examined self-reported information on wellness and sports viewing for 20,000 people.\n• In the second stage, the researchers performed an online survey of 208 people.\n• In the third stage, the researchers mapped the brain activity of 14 people, using MRI scans to assess how these experiment participants responded to televised sports events.\n• All three stages suggest a correlation between sports viewing and psychological wellness.
+S: The student wants to provide a summary of the methods used in the Waseda University study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: By assessing self-reported information, conducting an online survey, and observing the brain activity of multiple participants, Waseda University researchers evaluated the connection between sports viewing and psychological wellness.
+B: Waseda University researchers administered a survey to 20,000 people, analyzed self-reported data from 208 people, and employed MRI scans to chart the brain activity of 14 people.
+C: Researchers from Waseda University set out to examine a specific issue: the connection between sports viewing and wellness.
+D: At the start of their multi-stage project, the Waseda University researchers considered self-reported information from 20,000 people.
+Y: The goal is a summary of the methods. This choice covers all three: self-reported information, an online survey, and a look at brain activity.
+-B: This mixes up the first two stages. The self-reported data came from 20,000 people, and the online survey had 208.
+-C: This gives the question that the study asked, not its methods.
+-D: This covers the first stage only.
+
+#137|Bottle episodes|hard|54|47|27|1:17|C
+P: While researching a topic, a student has taken the following notes:\n\n• For a scripted television series, the term "bottle episode" refers to an episode that features the show's central characters confined to a single location.\n• The origin of the term "bottle episode" is disputed, but one possible source is Leslie Stevens, a producer on the show The Outer Limits.\n• Stevens praised the efficiency of the bottle episode format as a means of saving time and money during his work on The Outer Limits in the 1960s.\n• A bottle episode can intensify the drama of a series, giving audiences a closer look at favorite characters and showcasing the talents of the actors.
+S: The student wants to explain why Stevens gravitated to bottle episodes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The series The Outer Limits, which Stevens helped to produce, is widely associated with the origins of the term "bottle episode."
+B: Generally, single-location bottle episodes appeal to audiences and executives alike, showcasing potent acting with clarity and efficiency.
+C: Stevens favored bottle episodes because the format saved time and money during his work on The Outer Limits.
+D: While Stevens is widely associated with the bottle episode phenomenon, it is possible that another television executive coined the term "bottle episode."
+Y: The goal is why Stevens liked the format. "Because" introduces his reasons: it saved time and money.
+-A: This is about where the term came from.
+-B: This is a general statement about audiences and executives and does not mention Stevens.
+-D: This is about who may have invented the term, not why Stevens used the format.
+
+#138|Di Stefano on the social contract|medium|83|26|14|48|B
+P: While researching a topic, a student has taken the following notes:\n\n• Social contracts take the form of mutual agreements between individuals who enter into structured groups and communities.\n• Feminist scholars have questioned the assumptions behind the construct of a social contract.\n• Social contract theory became prominent in 1600s and 1700s Enlightenment Europe, where men held most positions of political power.\n• Political scientist Christine Di Stefano argues that Enlightenment versions of the social contract reflect a male-centered worldview.\n• Di Stefano's book Configurations of Masculinity (1991) sets forward this critique.
+S: The student wants to introduce Di Stefano's book to an audience familiar with the idea of a social contract. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: One topic of Di Stefano's book is the idea of a social contract, which can be defined as an agreement between individuals who form a structured social group.
+B: In the 1991 book Configurations of Masculinity, Christine Di Stefano critiques the apparently male-centered Enlightenment notion of a social contract.
+C: Social contracts remain open to criticism from feminist scholars, who see such contracts as male-centered.
+D: Social contract theory, which famously emerged in 1600s and 1700s Enlightenment Europe, has been analyzed by Christine Di Stefano.
+Y: The goal is to introduce the book to people who already know what a social contract is. The choice gives the title, the author, the year, and the argument, and it does not stop to define the term.
+-A: This defines the social contract, which the audience already understands.
+-C: This speaks of feminist scholars in general and mentions neither the author nor the book.
+-D: This names the author but not the book, and it gives background that the audience is likely to know.
+
+#139|Alma Reed|medium|66|23|10|50|C
+P: While researching a topic, a student has taken the following notes:\n\n• The Mexican Revolution took place between 1910 and 1920, leading to a new constitutional government and expanded political rights.\n• Alma Reed was an American journalist based in San Francisco.\n• She advocated voting rights, particularly for women in Mexico.\n• Juana Belén Gutiérrez was a Mexican journalist and essay writer.\n• She advocated voting rights and encouraged political participation during the Revolution.
+S: The student wants to explain Reed's ideals in the context of the Mexican Revolution. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: The goals of the Mexican Revolution aligned with the ambitions of female reformers, some of whom worked as writers.
+B: Alma Reed was invested in the political outcomes of the Revolution, even though she was based in California.
+C: Improved political representation for Mexicans, an issue central to Reed's work, was one outcome of the Revolution.
+D: Like Reed, Juana Belén Gutiérrez promoted democratic values through journalism.
+Y: The goal is Reed's ideals in the context of the Revolution. The choice names what she worked for, better political representation for Mexicans, and links it to a result of the Revolution.
+-A: This speaks of female reformers in general and does not name Reed.
+-B: This says that she cared about the outcomes but not what she believed in.
+-D: This compares her with another journalist and does not mention the Revolution.
+
+#140|Katharine Graham|easy|62|29|16|50|A
+P: While researching a topic, a student has taken the following notes:\n\n• Katharine Graham of The Washington Post was the first female publisher of a major American newspaper.\n• She also became the first female CEO of a Fortune 500 company in the United States.\n• Katharine Graham's father, Eugene Meyer, purchased The Washington Post at a bankruptcy auction in 1933.\n• Graham's husband, Philip Graham, took charge of the paper in 1946.\n• Katharine Graham assumed the leadership of the paper from 1969 to 1979.\n• She presided over the publication of The Washington Post during the Watergate Scandal, shaping the paper into an influential force in investigative journalism.
+S: The student wants to make a generalization about the management of The Washington Post. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Katharine Graham and members of her immediate family played leading roles at The Washington Post.
+B: The Washington Post published significant coverage of the Watergate Scandal.
+C: In 1933, The Washington Post faced bankruptcy but was purchased by Katharine Graham's father.
+D: Katharine Graham is notable for multiple breakthroughs, including becoming the first woman to head a Fortune 500 company.
+Y: The goal is a generalization about how the paper was managed. The father, the husband, and Katharine Graham herself all led it, so the statement that her family played leading roles sums up the notes.
+-B: This is about the paper's news coverage, not its management.
+-C: This is one event from one year, not a general statement.
+-D: This is about her own achievements, not the management of the paper.
+
+#141|Shark reproduction|hard|92|39|25|1:01|D
+P: While researching a topic, a student has taken the following notes:\n\n• A viviparous animal gives birth to live offspring that grow and develop in a mother's body.\n• The silvertip shark is known to be viviparous.\n• An oviparous animal lays eggs in order to produce offspring which develop within and emerge from the eggs.\n• The Indian swellshark is known to be oviparous.\n• An ovoviviparous animal gives birth to offspring that develop in an egg sac contained inside or attached to the mother's body.\n• The nurse shark is known to be ovoviviparous.
+S: The student wants to distinguish ovoviviparous reproduction from oviparous reproduction. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Viviparous animals, unlike ovoviviparous animals and oviparous animals, give birth to live offspring.
+B: While the Indian swellshark is an example of an oviparous animal, the nurse shark is an example of an ovoviviparous animal.
+C: The nurse shark is considered ovoviviparous because it gives birth to live young, but other sharks are known to be either oviparous or viviparous.
+D: An ovoviviparous animal develops offspring in an egg sac that may be found within a mother's body, but an oviparous animal lays eggs that then hatch.
+Y: The goal is to distinguish the two types. The choice says where the offspring develop in each: in an egg sac that may be inside the mother, or in eggs that she lays.
+-A: This separates viviparous animals from the other two and does not tell those two apart.
+-B: This gives an example of each type but does not say how the types differ.
+-C: This describes only the ovoviviparous type and mentions the others without explaining them.
+
+#142|Goffin's cockatoos|medium|84|33|19|55|C
+P: While researching a topic, a student has taken the following notes:\n\n• Antonio J. Osuna-Mascaró, Sabine Tebbich, and colleagues studied the use of tools in Goffin's cockatoo, a bird species native to Indonesia.\n• The team gave ten individual cockatoos a task (opening a box to access a cashew nut) that required two tools to complete.\n• The tools (a stick and a flexible probe) were required to be used in sequence (the stick first, the probe second).\n• Seven of the cockatoos figured out the proper way to use the tools.\n• The team's results suggest that intelligent birds are capable of understanding tools as sets rather than as unrelated though useful items.
+S: The student wants to describe the methodology of the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: In an evaluation of tool usage among Goffin's cockatoos, Osuna-Mascaró, Tebbich, and colleagues arrived at results suggesting that these cockatoos understand tools as forming related sets.
+B: Each of the ten cockatoos in the study by Osuna-Mascaró, Tebbich, and colleagues used two flexible probes to open a box.
+C: Researchers presented ten Goffin's cockatoos with a box containing a cashew and gave them a stick and a flexible probe in order to monitor each cockatoo's tool usage in opening the box.
+D: The ten cockatoos were meant to use a set of tools in a specific sequence, and most of the cockatoos did so successfully.
+Y: The goal is the methodology, meaning how the study was done. The choice gives the ten birds, the box with the cashew, the two tools, and what the team watched for.
+-A: This gives the conclusion, not the method.
+-B: This gets the tools wrong. The birds had a stick and one flexible probe, not two probes.
+-D: This gives the expected order and the result but does not say what the task or the tools were.
+
+#143|Kahalalides|easy|71|24|14|43|C
+P: While researching a topic, a student has taken the following notes:\n\n• Biologists Samantha Mascuch and Julia Kubanek researched the role of Bryopsis algae in Pacific Ocean ecosystems.\n• Toxin-producing bacteria occur in Bryopsis algae.\n• The toxins are known as kahalalides.\n• A sea slug species, Elysia rufescens, consumes Bryopsis algae.\n• The sea slug stores these kahalalides in its body and can use them to defend against predators.
+S: The student wants to identify the organism that produces kahalalides. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Samantha Mascuch and Julia Kubanek have studied organisms that produce kahalalides.
+B: Some of the toxins produced by organisms in Pacific ecosystems are known as kahalalides.
+C: Kahalalides are produced by bacteria found in Bryopsis algae.
+D: Elysia rufescens produces kahalalides in the absence of bacteria.
+Y: The goal is to identify the organism that makes kahalalides. The notes say that toxin-producing bacteria in Bryopsis algae make them, and the choice says exactly that.
+-A: This says who studied the organisms but not which organism it is.
+-B: This gives the name of the toxins and speaks only of "organisms."
+-D: This goes against the notes. The sea slug stores toxins that come from bacteria in the algae.
+
+#144|E-Groups|hard|87|32|21|51|A
+P: While researching a topic, a student has taken the following notes:\n\n• Gerardo Aldana has researched how architecture reflects cultural practices among the ancient Mayans.\n• The Mayan civilization was located in Central America between roughly 250 and 1600 CE and flourished before 900 CE.\n• Aldana has focused on structures called E-Groups, which resemble four-sided pyramids with flattened tops.\n• Many of the known Central American E-Groups were constructed between 1000 BCE and 700 CE.\n• Aldana has noted that Mayan E-Groups had religious significance as ceremonial sites and communal gathering places.
+S: The student wants to indicate when E-Groups were constructed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Construction of E-Groups lasted from roughly 1000 BCE to 700 CE, a time period that includes several centuries when Mayan civilization flourished.
+B: Mayan civilization flourished from 250 to 900 CE and mostly undertook E-Group construction between 900 and 1600 CE.
+C: The focus of research by Gerardo Aldana, E-Groups are pyramidal structures that were used for communal gatherings by the ancient Mayans, who lived in Central America between 250 and 1600 CE.
+D: E-Groups are pyramidal structures with flat top levels, and the Mayans constructed E-Groups in Central America, often importing religious and communal significance to these structures.
+Y: The goal is when E-Groups were built. The choice gives the dates, roughly 1000 BCE to 700 CE, and places them against the years when Mayan civilization flourished.
+-B: This gives the wrong dates. The notes say 1000 BCE to 700 CE, not 900 to 1600 CE.
+-C: The dates here are for Mayan civilization, not for the construction of E-Groups.
+-D: This gives the shape, the place, and the meaning of the structures but no dates.
+
+#145|Richard Macksey's library|medium|74|42|24|1:11|C
+P: While researching a topic, a student has taken the following notes:\n\n• Professor Richard Macksey taught at Johns Hopkins University for over 50 years.\n• He hosted literature and humanities seminars in his own house, once the site of the largest private library in Baltimore.\n• His library was discussed in the New York Times article "A Library the Internet Can't Get Enough Of."\n• The article notes that a widely circulated photograph of Macksey's library is frequently misidentified.\n• Some Internet users believe that the photograph shows a library in Europe.
+S: The student wants to explain the contents of the New York Times story to an audience familiar with Macksey. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: For more than half a century, Richard Macksey led humanities seminars at the large private library in his own house.
+B: "A Library the Internet Can't Get Enough Of" appeared in the New York Times.
+C: In a feature story, the New York Times called attention to a commonly misattributed photograph of Macksey's library.
+D: One image of Macksey's library, which was located in Baltimore, is widely believed to be an image of a European library.
+Y: The goal is what the story says, for people who already know Macksey. The choice reports that the story was about a photograph of his library that is often misidentified, and it does not explain who he was.
+-A: This tells the audience about Macksey himself and does not mention the story.
+-B: This gives the title and the newspaper but nothing about the contents.
+-D: This gives a fact about the photograph without saying that the story reported it.
+
+#146|Ru|medium|60|26|13|52|C
+P: While researching a topic, a student has taken the following notes:\n\n• Kim Thúy published Ru, a book that combines autobiographical sketches and poetic reflections, in 2009.\n• The word "ru" resembles both a French word meaning "stream" and a Vietnamese word meaning "lullaby."\n• Thúy's family originated in Vietnam and immigrated to French Canada.\n• Parts of Ru depict this journey and the difficulties that Thúy's family faced.\n• Other parts of Ru reflect on Thúy's everyday life.\n• Thúy has two sons, both of whom are mentioned in Ru.
+S: The student wants to call attention to specific autobiographical elements of Ru. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Written by an author whose family immigrated to French Canada, Kim Thúy's Ru has both poetic and autobiographical elements.
+B: The word "ru," which gives Kim Thúy's book its title, recalls words from both French and Vietnamese.
+C: In Ru, Kim Thúy draws upon her family's movement from Vietnam to French Canada; she also discusses her two sons.
+D: Depending on which language a reader has in mind, the word "ru" can suggest either a stream or a lullaby.
+Y: The goal is specific autobiographical elements. The choice names two: the family's move from Vietnam to French Canada and her two sons.
+-A: This says that the book has autobiographical elements but does not say what they are.
+-B: This is about the title.
+-D: This is about what the word "ru" suggests in two languages.
+
+#147|The nine Muses|hard|78|48|30|1:18|A
+P: While researching a topic, a student has taken the following notes:\n\n• The nine Muses of classical mythology were patronesses of musical and literary activities.\n• The eighth century B.C. poet Hesiod lists the names for nine different Muses in The Theogony, a work that maps out the ancient Greek system of gods and goddesses.\n• Conventions for representing the nine Muses in sculpture emerged in the third and second centuries B.C.\n• Scholar Maxime Collignon, in the Manual of Mythology in Relation to Greek Art, notes that "the attributes of the several Muses were fixed almost inalterably" during this time.\n• Collignon has further observed that the different Muses normally held "musical instruments," writing devices, and "other objects alluding to the arts and sciences."
+S: The student wants to introduce the role of the Muses while emphasizing their physical attributes. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Nine female figures who supervised the arts, the Muses of ancient Greece were often depicted holding specific instruments and tools for writing.
+B: Memorably depicted in sculpture, the Muses were discussed in Hesiod's Theogony, a tract on the Greek deities.
+C: Although the Greek poet Hesiod described the Muses in the eighth century B.C., sculptural conventions for the Muses remained flexible for at least five hundred years afterwards.
+D: According to Collignon, the Muses came to have "fixed" attributes that alluded "to the arts and sciences" from the third century B.C. onward.
+Y: The goal has two parts, the role of the Muses and their physical attributes. The choice says that they supervised the arts and that they held instruments and writing tools.
+-B: This mentions sculpture and a poem but gives neither their role nor what they held.
+-C: This goes against the notes, which say that the attributes became almost fixed in the third and second centuries B.C.
+-D: This says that the attributes were fixed but never says what they were or what the Muses did.
+
+#148|The Code of Hammurabi|easy|95|18|11|33|D
+P: While researching a topic, a student has taken the following notes:\n\n• The Code of Hammurabi consists of 282 laws and policies.\n• These laws were written and circulated on stone and clay tablets in Mesopotamia around 1750 BCE.\n• A stone version of the Code of Hammurabi is currently on display in the Louvre Museum in Paris.\n• Other tablets with written versions of the Code of Hammurabi are scattered throughout the areas that once comprised Mesopotamia.
+S: The student wants to specify where and how the Code of Hammurabi was first circulated. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+A: Some versions of the Code of Hammurabi were made of stone, while others were made of clay.
+B: Today, one version of the Code of Hammurabi exists in the Louvre Museum.
+C: The Code of Hammurabi consists of 282 different laws.
+D: Around 1750 BCE, stone tablets and clay tablets were used to spread the Code of Hammurabi throughout Mesopotamia.
+Y: The goal is where and how the Code first spread. The choice gives both: throughout Mesopotamia, and on stone and clay tablets.
+-A: This gives the materials but not the place.
+-B: This is about where one version is today.
+-C: This gives the number of laws only.

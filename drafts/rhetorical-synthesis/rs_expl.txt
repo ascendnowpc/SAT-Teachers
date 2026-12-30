@@ -632,3 +632,159 @@ Y: The goal has two parts, a definition and an example. The choice defines the f
 -A: This defines the fallacy but gives no example.
 -C: This lists kinds of sunk costs. It neither defines the fallacy nor gives an example of it.
 -D: This gives two examples but no definition.
+
+#123
+Y: The goal is the role that each treaty played in expansion. This choice takes the two in turn: lands to the north, south, and west in 1783, then Guam, the Philippines, and other territories in 1898.
+-A: The notes say that the 1898 treaty spread US influence to overseas territories, not that it moved the country's borders. The choice also gives no detail about the 1783 lands.
+-C: The notes say only that Spain lost Cuba. They do not say that the US gained full control of it.
+-D: Only the 1898 treaty involved places overseas. The lands gained in 1783 bordered the early US.
+
+#124
+Y: The goal is the purpose of one saying, meaning what he used it for. The choice names "We shall see" and says that it kept an aura of mystery during requests and negotiations.
+-A: This says that both sayings are short and memorable, not what either one was for.
+-B: This quotes and translates a saying but gives no purpose for it.
+-D: This mentions his air of mystery without linking it to any one saying.
+
+#125
+Y: The goal is something unusual about how he painted. "Despite" points to it: he told viewers to use pure imagination, yet his own paintings looked like a real place, Alaska.
+-A: This is about his life before the show, not his way of painting.
+-B: This is about how quickly a painting could be finished. It does not present anything about his approach as unexpected.
+-D: This describes what happened in the episodes and points to nothing unusual.
+
+#126
+Y: The goal is the purpose of a synthetic audience. This choice says what it is for: testing how people may respond to a marketing or advertising campaign.
+-A: This describes two kinds of synthetic audience, not the reason for using one.
+-B: This says that the tool exists but not what it does.
+-C: This explains how a synthetic audience is trained.
+
+#127
+Y: The goal is to disprove the idea that Baudelaire was completely hostile to photography. He sat for several portraits, and "rather than shunning photography" states that point directly.
+-A: This says that he saw photography as technology, which does not show how friendly or hostile he was to it.
+-B: This suggests that he did not share the view of photography as art, which supports the idea instead of disproving it.
+-D: This repeats his doubts about photography and does not say that he sat for any portraits.
+
+#128
+Y: The goal is the problems that a recall caused for one company. This choice names Ford and gives two problems: harm to its image and the cost of fixing the products.
+-B: This names two companies and gives no problems that the recalls caused them.
+-C: This says how large and well known the recall by Keurig was, not what harm it did to the company.
+-D: This gives the reason for a recall, not its effect on the company.
+
+#129
+Y: The goal is to show that the foxes in the book are realistic. The match between the barks and yaps in the book and those of wild foxes does that.
+-A: This describes the research, not how the foxes appear in the book.
+-B: The dialogue-like sentences are an invention for the book, so they do not show realism.
+-C: This is only about wild foxes and says nothing about the ones in the book.
+
+#130
+Y: The goal is to explain the study and its outcomes. This choice says what the researchers worked on and what came of it: a treatment method that could restore the sense of smell in people.
+-A: This describes the cilia and says who studied them but gives no outcome.
+-B: This is a background fact about mice and humans.
+-D: This explains why researchers were interested in gene therapy but not what they found.
+
+#131
+Y: The goal is a change between 1960 and 1980. The choice gives both years with their figures, 10 percent and 63 percent, so the rise is clear.
+-B: This gives one year only, so no change can be seen.
+-C: This says that airlines grew but gives nothing about how many people used them.
+-D: This misreads the notes. The 63 percent is the share reached by 1980, not an increase after it.
+
+#132
+Y: The goal is to describe the images, meaning what they show. This choice does so: planets forming from a disk of dust around the protostar HOPS-315.
+-A: This makes a general point about how planets form and leaves out both the star and its disk.
+-B: This gives the star's place and age, not what the images show.
+-D: This says which telescopes were used, not what was seen with them.
+
+#133
+Y: The goal is to make a generalization and support it. The general point is that the decorating materials changed, and the move from porcupine quills to glass beads supports it.
+-B: This puts two separate facts together, and neither one supports the other.
+-C: The notes say that men wore the bags. They do not say that women wore them too.
+-D: This names two groups that made the bags but draws no wider point from them.
+
+#134
+Y: The goal is the physical differences. This choice compares the same two parts on each: the bodies (boat-like or compartment-like) and the wheels (car-sized or tractor-sized).
+-A: This describes the parts of the Sherp vehicles, but for the others it says only that they move on land and water, which is not a physical difference.
+-C: "Like" introduces a similarity, and the rest is about where the vehicles can go.
+-D: This is about how the vehicles are classified. The notes also say that Sherp's vehicles have been advertised as amphibious.
+
+#135
+Y: The goal is how the food is cooked. This choice gives both steps: the food goes into a vacuum-sealed bag, and heated water then cooks it.
+-A: This says when the method first appeared.
+-B: This explains the name and mentions the bag but leaves out the heated water.
+-C: This says that food can be cooked this way without saying how.
+
+#136
+Y: The goal is a summary of the methods. This choice covers all three: self-reported information, an online survey, and a look at brain activity.
+-B: This mixes up the first two stages. The self-reported data came from 20,000 people, and the online survey had 208.
+-C: This gives the question that the study asked, not its methods.
+-D: This covers the first stage only.
+
+#137
+Y: The goal is why Stevens liked the format. "Because" introduces his reasons: it saved time and money.
+-A: This is about where the term came from.
+-B: This is a general statement about audiences and executives and does not mention Stevens.
+-D: This is about who may have invented the term, not why Stevens used the format.
+
+#138
+Y: The goal is to introduce the book to people who already know what a social contract is. The choice gives the title, the author, the year, and the argument, and it does not stop to define the term.
+-A: This defines the social contract, which the audience already understands.
+-C: This speaks of feminist scholars in general and mentions neither the author nor the book.
+-D: This names the author but not the book, and it gives background that the audience is likely to know.
+
+#139
+Y: The goal is Reed's ideals in the context of the Revolution. The choice names what she worked for, better political representation for Mexicans, and links it to a result of the Revolution.
+-A: This speaks of female reformers in general and does not name Reed.
+-B: This says that she cared about the outcomes but not what she believed in.
+-D: This compares her with another journalist and does not mention the Revolution.
+
+#140
+Y: The goal is a generalization about how the paper was managed. The father, the husband, and Katharine Graham herself all led it, so the statement that her family played leading roles sums up the notes.
+-B: This is about the paper's news coverage, not its management.
+-C: This is one event from one year, not a general statement.
+-D: This is about her own achievements, not the management of the paper.
+
+#141
+Y: The goal is to distinguish the two types. The choice says where the offspring develop in each: in an egg sac that may be inside the mother, or in eggs that she lays.
+-A: This separates viviparous animals from the other two and does not tell those two apart.
+-B: This gives an example of each type but does not say how the types differ.
+-C: This describes only the ovoviviparous type and mentions the others without explaining them.
+
+#142
+Y: The goal is the methodology, meaning how the study was done. The choice gives the ten birds, the box with the cashew, the two tools, and what the team watched for.
+-A: This gives the conclusion, not the method.
+-B: This gets the tools wrong. The birds had a stick and one flexible probe, not two probes.
+-D: This gives the expected order and the result but does not say what the task or the tools were.
+
+#143
+Y: The goal is to identify the organism that makes kahalalides. The notes say that toxin-producing bacteria in Bryopsis algae make them, and the choice says exactly that.
+-A: This says who studied the organisms but not which organism it is.
+-B: This gives the name of the toxins and speaks only of "organisms."
+-D: This goes against the notes. The sea slug stores toxins that come from bacteria in the algae.
+
+#144
+Y: The goal is when E-Groups were built. The choice gives the dates, roughly 1000 BCE to 700 CE, and places them against the years when Mayan civilization flourished.
+-B: This gives the wrong dates. The notes say 1000 BCE to 700 CE, not 900 to 1600 CE.
+-C: The dates here are for Mayan civilization, not for the construction of E-Groups.
+-D: This gives the shape, the place, and the meaning of the structures but no dates.
+
+#145
+Y: The goal is what the story says, for people who already know Macksey. The choice reports that the story was about a photograph of his library that is often misidentified, and it does not explain who he was.
+-A: This tells the audience about Macksey himself and does not mention the story.
+-B: This gives the title and the newspaper but nothing about the contents.
+-D: This gives a fact about the photograph without saying that the story reported it.
+
+#146
+Y: The goal is specific autobiographical elements. The choice names two: the family's move from Vietnam to French Canada and her two sons.
+-A: This says that the book has autobiographical elements but does not say what they are.
+-B: This is about the title.
+-D: This is about what the word "ru" suggests in two languages.
+
+#147
+Y: The goal has two parts, the role of the Muses and their physical attributes. The choice says that they supervised the arts and that they held instruments and writing tools.
+-B: This mentions sculpture and a poem but gives neither their role nor what they held.
+-C: This goes against the notes, which say that the attributes became almost fixed in the third and second centuries B.C.
+-D: This says that the attributes were fixed but never says what they were or what the Muses did.
+
+#148
+Y: The goal is where and how the Code first spread. The choice gives both: throughout Mesopotamia, and on stone and clay tablets.
+-A: This gives the materials but not the place.
+-B: This is about where one version is today.
+-C: This gives the number of laws only.
