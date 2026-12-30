@@ -23,7 +23,7 @@ questions), is arriving: 79 have their text saved, none checked or explained. Ne
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
 | Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; Q1–Q122 drafted, Q123–Q172 text only | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
-| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; text of 79 saved | the 79: 23 / 22 / 34 | none yet | Not sent: Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 and Q89–Q189. The answer to Q65 was read from a small preview |
+| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; text of 79 saved | the 79: 23 / 22 / 34 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. Q89–Q189 not sent yet. The answer to Q65 was read from a small preview |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
@@ -734,8 +734,9 @@ because the pool has only 14 on this skill.
 
 ## 6. Still needed from the user
 
-1. Boundaries Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71 and Q81: Info and Explanation, or word that they are
-   locked. Then Q89–Q189. Every first question of ten has been missing.
+1. Boundaries Q89–Q189: Info and Explanation for each. The user said on 30 December that a question
+   they did not send is probably locked, so do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61,
+   Q71 and Q81, or for later ones skipped inside a batch. List them as probably locked.
 2. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
 3. The Explanation for Linear functions Q221.
 
