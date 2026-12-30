@@ -342,3 +342,66 @@ A: simultaneously,
 B: though,
 C: in consequence,
 D: thus,
+
+#52|Predator and prey|medium|74|29|18|49|A
+P: Predator and prey population dynamics involving large animals can best be observed in the wild. ______ scientists who want to model predatory activity in purely laboratory settings must rely on small—sometimes exceedingly small—organisms. With this premise in mind, University of Michigan scientists constructed a predator-prey ecosystem in a single tank of water, using minuscule fly larvae (predator) and water fleas (prey) as their organisms of choice.
+A: Therefore,
+B: Similarly,
+C: Afterwards,
+D: For instance,
+
+#53|Tristram Shandy film|easy|77|31|18|54|A
+P: In his movie adaptation of the 1759 comic novel Tristram Shandy, director Michael Winterbottom avoided an event-by-event, chapter-by-chapter take on his source in favor of a looser imaginative response. Some scenes, ______ are purely of Winterbottom’s invention but are in the whimsical spirit of his source material; others mostly recreate events from Tristram Shandy, but with ironic twists of Winterbottom’s own.
+A: for instance,
+B: in contrast,
+C: in conclusion,
+D: meanwhile,
+
+#54|Big Rock Candy Mountain|easy|86|18|12|30|A
+P: Harry "Mac" McClintock's 1928 folk song "The Big Rock Candy Mountain" presents a somewhat silly idea of paradise. ______ the lyrics speak of sunny weather, lakes full of stew, and rivers of lemonade—a lazy man's ideal world.
+A: Specifically,
+B: Regardless,
+C: As stated previously,
+D: On a different note,
+
+#55|Aldi|hard|64|35|24|53|B
+P: Aware that abundant choices can perplex consumers rather than offering a pleasing sense of variety, some popular supermarkets rely largely on in-house brands with limited, well-curated options. Aldi, one such chain, normally stocks only two varieties of dishwashing soap; ______ a typical Aldi store only offers two or three types of mayonnaise, mostly under brands developed by Aldi itself.
+A: consequently,
+B: similarly,
+C: for example,
+D: alternately,
+
+#56|Kennedy sharks|hard|77|41|29|60|B
+P: NASA’s Kennedy Spaceport in Florida is associated primarily with the rocket launches that have defined space exploration in the 20th and 21st centuries—not with research involving sharks. Still, projects on the 18 known shark species in the Spaceport vicinity have thrived, often with NASA’s assistance. Marine biologists have collaborated with NASA to ensure that rocket takeoffs do not disturb the sharks’ ecosystem and, ______ have deployed NASA’s unmanned glider drones to carefully monitor shark movements.
+A: more broadly,
+B: furthermore,
+C: however,
+D: for example,
+
+#57|Snakeskin bookmark|medium|72|33|23|49|C
+P: While examining a Persian-Arabic dictionary, book conservation technician Linnea Vegh discovered an unusual bookmark—a piece of snakeskin. It is easy to assume that using dried reptile skin in this manner was an infrequent practice. ______ Vegh's further research indicates that Asian readers, at least in the 1800s, relied on snakeskin bookmarks rather commonly.
+A: In the same spirit,
+B: Of course,
+C: Nevertheless,
+D: Lastly,
+
+#58|Japanese beetles|easy|91|15|10|25|C
+P: Japanese beetles are drawn to warmth and sunlight. ______ you should expect to most readily find these insects in the open during the summer months, particularly on hot afternoons when the sun is directly overhead.
+A: Regardless,
+B: First,
+C: By this logic,
+D: However,
+
+#59|Aoua Keita|easy|83|27|17|45|D
+P: Within her native country of Mali, activist Aoua Keita was a trailblazing figure, creating a trade union for women in 1956 and winning election to Mali’s parliament in 1958. ______ her spirit of initiative would extend well beyond Mali’s borders: in 1962, she worked with leaders from across the continent to establish the influential Pan-African Women’s Organization.
+A: On the one hand,
+B: Previously,
+C: In summary,
+D: Eventually,
+
+#60|Mary Cassatt|?|?|?|?|?|B
+P: In 1890, a substantial showcase of Japanese woodblock prints arrived in Paris’s Ecole des Beaux Arts gallery. Among the attendees was Mary Cassatt, an American artist who was deeply inspired by the stark forms of the woodblock figures. Many of the drawings and paintings that Cassatt produced from 1891 onwards would, ______ exhibit stylistic similarities to the Japanese prints; some even alluded to specific woodblock images.
+A: however,
+B: in consequence,
+C: that said,
+D: firstly,
