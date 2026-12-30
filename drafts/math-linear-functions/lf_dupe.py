@@ -1,6 +1,6 @@
 # closest existing Mathematics questions for each draft, numbers masked: python3 lf_dupe.py [first number]
 import re,subprocess,sys,json,math,collections
-S='/tmp/claude-0/s/897576017903/scratchpad/math/'
+import os; S=os.path.dirname(os.path.abspath(__file__))+'/'
 sql="select json_agg(json_build_object('r',source_ref,'t',coalesce(passage,'')||' '||stem||' '||coalesce((select string_agg(body,' ' order by label) from question_options o where o.question_id=q.id),''))) from questions q where subject='mathematics'"
 pool=json.loads(subprocess.run(['sudo','-u','postgres','psql','-At','-d','sat_local','-c',sql],capture_output=True,text=True,check=True).stdout)
 raw=open(S+'linear_functions_raw.txt').read()

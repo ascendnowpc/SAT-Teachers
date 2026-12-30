@@ -1,5 +1,5 @@
 import re
-S='/tmp/claude-0/s/897576017903/scratchpad/math/'
+import os; S=os.path.dirname(os.path.abspath(__file__))+'/'
 raw={b.split('|')[0]:b for b in re.split(r'^#',open(S+'linear_functions_raw.txt').read(),flags=re.M)[1:]}
 ex={b.split('|')[0]:b for b in re.split(r'^#',open(S+'lf_expl.txt').read(),flags=re.M)[1:]}
 assert set(raw)==set(ex),set(raw)^set(ex)
@@ -248,7 +248,8 @@ assert [c for c in o if v(c,0)==-3 and v(c,4)==5 and v(c,-1)==-5]==[key['198']]
 g=lambda x:7*x-23
 assert g(F(23,7))==0 and g(0)==-23 and g(1)-g(0)==7 and g(8)-g(1)==49 and key['199']=='A'
 assert int(Q['200'][key['200']])==40+800 and 40*800==32000 and 40000+800==40800
-# Q201-Q227 (Q209 not sent)
+# Q201-Q227
+assert F(1000-400,20-0)==30 and 400+30*12==760 and key['209']=='D'   # joining fee 400, then 30 a month
 T={1500:3300,2500:5500,4000:8800}
 o={'A':1650,'B':3300,'C':F('0.45'),'D':F('2.2')}
 assert [c for c in o if all(o[c]*x==y for x,y in T.items())]==[key['201']] and 1650*1500==2475000 and round(1500/3300,2)==0.45

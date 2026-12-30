@@ -1215,6 +1215,12 @@ A: g(x) = (7/3)x + 5
 B: g(x) = 3x - 5
 C: g(x) = 3x + 5
 D: g(x) = (7/3)x - 5
+#209|medium|81|21s|12s|38s|key D|graph above the text: straight line from (0, 400) to (20, 1000); x axis "Month" labelled 4 to 20 by 4, y axis "Total cost (dollars)" labelled 200 to 1200 by 200; grid every 1 month and 100 dollars; axes also named x and y
+The graph represents the total cost, in dollars, of a fitness club membership for x months. The total cost consists of an initial joining fee plus a constant monthly fee. What is the best interpretation of the y-intercept of the graph?
+A: The total cost of the membership for 1 year
+B: The number of months in the membership
+C: The club's monthly fee
+D: The club's initial joining fee
 #210|easy|97|14s|9s|24s|key A|graph between the two paragraphs: straight line from (0, 0) to (10, 500) with dots at (2, 100), (4, 200), (6, 300), (8, 400), (10, 500); x axis "Voltage (volts)" labelled 2 to 10 by 2, y axis "Speed (rpm)" labelled 100 to 500 by 100; grid every 1 volt and 50 rpm; axes also named x and y
 An electric motor rotates at a speed proportional to the input voltage. The graph shows the estimated speed y, in revolutions per minute (rpm), of the motor when the input voltage is x volts.
 

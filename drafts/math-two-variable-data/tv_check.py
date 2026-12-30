@@ -1,7 +1,7 @@
 # recomputes every answer from the measured graph data: python3 tv_check.py
 import re
 from tv_graphs import G
-S='/tmp/claude-0/s/673042355448/scratchpad/math/'
+import os; S=os.path.dirname(os.path.abspath(__file__))+'/'
 raw={int(b.split('|')[0]):b for b in re.split(r'^#',open(S+'two_var_raw.txt').read(),flags=re.M)[1:]}
 ex={int(b.split('|')[0]):b for b in re.split(r'^#',open(S+'tv_expl.txt').read(),flags=re.M)[1:]}
 assert set(raw)==set(ex),set(raw)^set(ex)

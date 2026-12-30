@@ -1,4 +1,4 @@
-Our own explanations, Linear functions Q1-Q227 (Q209 not sent yet). Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
+Our own explanations, Linear functions Q1-Q227. Y = why the key is right, -X = why X is wrong. Question text is in linear_functions_raw.txt.
 #1|C
 Y: The question asks for d when t = 4. Put 4 in for t: d = 40(4) = 160. The train is 160 feet from the light.
 -A: 40 is the distance after 1 second, not 4.
@@ -969,6 +969,11 @@ Y: The number multiplied by x is the slope, 7/3. The number at the end is g(0), 
 -A: This gives g(0) = 5, but g(0) is -5.
 -B: This line has a slope of 3, not 7/3.
 -C: This line has a slope of 3, not 7/3. It also gives g(0) = 5, not -5.
+#209|D
+Y: The y-intercept is where x = 0, before any monthly fees are charged. The total cost there is already $400. So $400 is what a member pays at the start, the club's initial joining fee.
+-A: The total cost for 1 year is the line's value at x = 12, about $760. The y-intercept is at x = 0.
+-B: The number of months is x, on the horizontal axis. The y-intercept is a cost in dollars.
+-C: The monthly fee is the slope, how much the cost goes up each month. From (0, 400) to (20, 1000), that is 600/20 = 30, so the monthly fee is $30.
 #210|A
 Y: Find 5 volts on the x-axis, halfway between 4 and 6. The line is at 250 there, halfway between 200 and 300. You can also check that the speed is 50 rpm for each volt, and 50(5) = 250.
 -B: 200 rpm is the speed at 4 volts.
