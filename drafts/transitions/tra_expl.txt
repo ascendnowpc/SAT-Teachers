@@ -291,3 +291,171 @@ Y: Designers are imagined as always changing, but this idea "is questionable." "
 -A: "Simultaneously" means "at the same time," but the passage needs a contrast.
 -C: The idea is not questionable as a result of being easy to imagine.
 -D: "Thus" also signals a result, but the second sentence goes against the first.
+
+#52
+Y: Large animals are best watched in the wild. For that reason, laboratory scientists have to use small organisms. "Therefore" marks this result.
+-B: "Similarly" joins two matching ideas, but the wild and the laboratory call for different animals.
+-C: "Afterwards" shows time order, but no order of events is given.
+-D: The need for small organisms follows from the first sentence. It is not an example of watching animals in the wild.
+
+#53
+Y: The film responds loosely to the novel. Invented scenes are one example of this, so "for instance" fits.
+-B: Invented scenes match the "looser imaginative response." They do not contrast with it.
+-C: The sentence gives details and does not wrap up the passage.
+-D: "Meanwhile" means "at the same time," which is not the link here.
+
+#54
+Y: The first sentence calls the song's paradise silly. The second gives the exact details: stew, lemonade, and sunshine. "Specifically" moves from the general idea to the details.
+-B: "Regardless" says that the first point does not matter, but the lyrics support it.
+-C: The details have not been stated before.
+-D: The second sentence stays on the same topic.
+
+#55
+Y: Aldi sells few kinds of soap and few kinds of mayonnaise. The second fact matches the first, so "similarly" fits.
+-A: The short list of mayonnaise is not a result of the short list of soap.
+-C: Mayonnaise is not an example of dishwashing soap. It is a second, equal example.
+-D: "Alternately" offers a different option, but both facts show the same thing.
+
+#56
+Y: The biologists protected the sharks' ecosystem and also used gliders to watch the sharks. "Furthermore" adds the second activity.
+-A: Using gliders is a specific activity, not a broader point.
+-C: The two activities go together and do not contrast.
+-D: Tracking sharks with gliders is not an example of limiting harm from rockets.
+
+#57
+Y: People assume that snakeskin bookmarks were rare, but Vegh's research says that they were common. "Nevertheless" marks this contrast.
+-A: The research goes against the assumption, not along with it.
+-B: "Of course" presents the point as expected, but it is a surprise.
+-D: "Lastly" ends a list, and there is no list here.
+
+#58
+Y: Beetles like heat and sun, so it makes sense to look for them on hot afternoons. "By this logic" draws that conclusion.
+-A: "Regardless" drops the first point, but the advice depends on it.
+-B: "First" begins a list, and no list follows.
+-D: The advice agrees with the first sentence, so there is no contrast.
+
+#59
+Y: Keita's early work took place in Mali. Her work across Africa came later, in 1962. "Eventually" shows this order.
+-A: "On the one hand" sets up two opposing sides, which the passage does not have.
+-B: "Previously" would put the 1962 event before the earlier ones.
+-C: The sentence adds a new event and does not sum up.
+
+#60
+Y: Cassatt was deeply inspired by the Japanese prints, and so her own work came to look like them. "In consequence" marks this result.
+-A: The similarity is expected after the inspiration, so there is no contrast.
+-C: "That said" also marks a contrast, which does not fit.
+-D: "Firstly" begins a list, and no list follows.
+
+#61
+Y: The novel aims to build a love of learning. Dictionopolis, where words bring joy, is one example, so "for instance" fits.
+-A: The sentence gives one detail and does not sum up.
+-B: The detail supports the first sentence and does not contrast with it.
+-D: "However" also marks a contrast, which does not fit.
+
+#62
+Y: The first sentence says that other kinds of placebo exist. The second backs this up with a real case, simulated surgery. "In fact" introduces supporting evidence.
+-A: The surgery is itself a placebo. It is not being compared to one.
+-B: The second sentence supports the first and does not go against it.
+-C: "Conversely" introduces an opposite, but the two sentences agree.
+
+#63
+Y: Lish was known for cutting text, yet this story ended up with a longer title. That is the opposite of what we expect, so "ironically" fits.
+-A: The longer title goes against the pattern. It is not one more cut.
+-B: "Naturally" would mean that the longer title was expected.
+-D: "Likewise" would mean that the title was cut too, but it grew.
+
+#64
+Y: The spikes were made to keep birds away, yet birds build nests with them. That is the opposite of their purpose, so "ironically" fits.
+-A: The spikes are one more item in the list, not the opposite of the others.
+-B: The spikes are human-made like the other items, so they do not contrast with them.
+-D: Spikes are a specific item, not a broader idea.
+
+#65
+Y: The passage sets the taste of Coca-Cola against the sugary taste of Pepsi. "In contrast" marks the difference.
+-A: "Similarly" would mean that the two taste alike.
+-C: The sentence about Pepsi does not repeat the one about Coca-Cola.
+-D: Pepsi is not an example of Coca-Cola's taste.
+
+#66
+Y: The supply of helium is limited. As a result, people argue about who should use it. "Thus" marks this result.
+-A: "Eventually" is about time, but the passage explains a cause and its effect.
+-B: "To that end" introduces a step toward a goal, and no goal is named.
+-C: "Conversely" introduces an opposite, but the criticism follows from the limited supply.
+
+#67
+Y: The author admits that the idea was worthwhile and then says that it did not foresee today's industry. "Granted" introduces a point that is admitted before a "but."
+-A: The sentence judges the idea and does not give a detail of it.
+-B: "Likewise" joins two matching points, but this is a comment on one idea.
+-D: The idea and its worth do not contrast. The contrast comes later, with "but."
+
+#68
+Y: Hard woods suit items that must last, and softer woods suit easier items that may not. "Conversely" introduces the opposite case.
+-B: Low-rated wood is not an example of high-rated wood.
+-C: The two cases are opposites, so they are not similar.
+-D: "Subsequently" shows time order, but no order of events is given.
+
+#69
+Y: The first sentence explains call and response. The second shows one case, with a saxophonist and a quartet. "For instance" introduces an example.
+-A: "That having been said" marks a contrast, but the example fits the definition.
+-C: "Nonetheless" also marks a contrast, which does not fit.
+-D: The passage describes one case and does not say how often it happens.
+
+#70
+Y: The collection is "much larger" than expected. The figure of over 11,000 items proves the point, so "in fact" fits.
+-A: "Granted" admits a point on the other side, but the figure supports the claim.
+-B: "That being said" marks a contrast, which does not fit.
+-C: The sentence gives the size of the same collection and makes no new comparison.
+
+#71
+Y: The passage moves from 1936 to the 1940s and 1950s. "Later on" shows the order in time.
+-B: The later works are "very different," so "similarly" does not fit.
+-C: The sentence brings in new works and does not end an argument.
+-D: Nothing says that the early images caused the later change.
+
+#72
+Y: Owls look symmetrical, but their ears are not. "However" marks this contrast.
+-A: "Secondly" continues a list, and there is no list.
+-C: The uneven ears are not a result of the even face.
+-D: "Previously" is about time, which does not matter here.
+
+#73
+Y: Dryden's couplets are rarely ironic, while Johnson's openly mock "heroic" ideas. "By contrast" marks the difference.
+-B: Johnson's use of couplets is not presented as a result of Dryden's.
+-C: "From there" moves to a next step, but the passage compares two poets.
+-D: The two poets differ, so "likewise" does not fit.
+
+#74
+Y: Plants without the gene grow shoots more easily, and so they regenerate more easily. "As a result" marks this effect.
+-B: Growing shoots and regenerating go together, so there is no contrast.
+-C: Regenerating is the effect of sending out shoots, not an example of it.
+-D: "Besides" adds a separate point, but the second point follows from the first.
+
+#75
+Y: Explorers often served the rulers of other countries. Columbus is the first of two examples, so "for one" fits.
+-B: Columbus is a specific case, not a broader statement.
+-C: "Likewise" needs an earlier example to match, and Columbus is the first one.
+-D: "That being said" marks a contrast, but Columbus fits the pattern.
+
+#76
+Y: The blood of horseshoe crabs is one case of a marine animal helping medicine. "For instance" marks it as an example.
+-A: "In general" does not fit a single, specific case.
+-C: The use of the blood is an example of the idea, not a result of it.
+-D: Nothing is being compared in this sentence.
+
+#77
+Y: The balance broke and matter became more common. The universe as we know it came from this change. "As a result" marks the effect.
+-B: "Likewise" joins two matching events, but the second comes from the first.
+-C: "Conversely" introduces an opposite, and nothing is opposite here.
+-D: "Moreover" adds a separate point, but the universe came from the change just described.
+
+#78
+Y: The passage turns from legends about taniwha to real animals, the eels. "In reality" marks this move from story to fact.
+-A: "From there" shows a next step in time or place, which does not fit.
+-B: Real eels are not an example of the serpents in the legends.
+-D: The eels may have inspired the legends. They were not a result of them.
+
+#79
+Y: The first sentence says that Mohenjo-daro is not modern at all. The second makes the point stronger with its age. "In fact" fits.
+-A: "To this end" introduces a step toward a goal, and no goal is named.
+-B: "Otherwise" introduces a different case, but the sentence is about the same city.
+-C: "Regardless" drops the first point, but the city's age supports it.
