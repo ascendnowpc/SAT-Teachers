@@ -447,3 +447,108 @@ A: seawater and
 B: seawater, and
 C: seawater
 D: seawater,
+
+#73|Jessie Isabelle Price|medium|79|12|8|21|A
+P: Veterinary scientist and ______ performed research crucial to understanding how pathogens spread through bird populations. Working at a branch of Cornell University dedicated to the study of waterfowl, Price monitored and then neutralized Pasteurella anatipestifer, a deadly bacterium that afflicted large numbers of ducks.
+A: microbiologist Jessie Isabelle Price
+B: microbiologist, Jessie Isabelle Price
+C: microbiologist Jessie Isabelle Price,
+D: microbiologist, Jessie Isabelle Price,
+
+#74|Telecommunications satellites|easy|70|19|13|30|A
+P: Rather than being repaired when in orbit, telecommunications satellites, which only remain functional for 10–15 years in most ______ must be replaced by new satellite groupings again and again.
+A: cases,
+B: cases
+C: cases—
+D: cases and
+
+#75|Bioaerosols|medium|80|28|18|43|B
+P: At Purdue University, Jae Hong Park supervises the Aerosol Research Lab. Much investigation of these floating, particulate substances and their movement through the atmosphere focuses on industrial aerosols, but Park's work also encompasses bioaerosols—airborne forms of ______ by plants, fungi, and other organisms.
+A: matter; released
+B: matter released
+C: matter, and released
+D: matter and released
+
+#76|Diamond and fusion|medium|69|35|23|56|A
+P: Recently, one precisely-carved diamond has emerged as something more than an item of great beauty. Scientists at California’s National Ignition Facility have directed a laser beam at a diamond the size of a kernel of ______ high-intensity reactions that may someday help humans to produce sustainable energy through atomic fusion.
+A: popcorn, unlocking
+B: popcorn; by unlocking
+C: popcorn. Unlocking
+D: popcorn by unlocking:
+
+#77|Spoonbills|hard|68|29|20|45|A
+P: For some large waterbird species (the flamingo, for example), adult males and adult females are virtually identical in coloration. Male and female spoonbills, though, exhibit slight differences in ______ the male of this species is notable for the dark markings near its eyes and the vivid pink feathers near its wings, while the female lacks the dark markings and has more mute pink features.
+A: coloration:
+B: coloration; as
+C: coloration,
+D: coloration. As
+
+#78|Insulators like metals|hard|82|30|20|48|D
+P: While metals and insulators normally represent mutually exclusive groups of materials, findings released in 2025 by the University of Michigan present what, in the words of the researchers involved, ______ a “really bizarre” exception to this precept. Physicist Lu Li and team now have evidence that some insulators can be made to behave like metals.
+A: constitutes—
+B: constitutes,
+C: constitutes:
+D: constitutes
+
+#79|Samsø Labyrinten|hard|81|21|14|34|D
+P: Located in Denmark, the Samsø Labyrinten maze is notable both for its record-setting proportions and for its judicious use of natural resources. The attraction itself is large ______ ten full-sized soccer fields could fit inside it, and the site of this greenery-based maze—Samsø Island—relies on wind power for energy production.
+A: enough,
+B: enough, that
+C: enough
+D: enough that
+
+#80|Camel statues in China|hard|83|33|22|51|D
+P: Widely assumed to be indigenous to northern Africa, camels spread across the ancient world, and works of statuary depicting camels in fact ______ tombs of Chinese dignitaries, for instance, were often part of elaborate installations with pathways flanked by sculptures; stone figures of resting camels have been located along these walkways.
+A: appeared, in China the
+B: appeared in China, the
+C: appeared in. China, the
+D: appeared in China. The
+
+#82|Earthsea|easy|71|17|10|30|D
+P: The world of fantasy ______ Earthsea series departs from the genre’s tendency to recall European cultures. Her principal characters, as she emphasizes in the “Afterword” to A Wizard of Earthsea, have complexions that range from “various shades of copper and brown” and shade “into black.”
+A: author, Ursula K. Le Guin’s
+B: author Ursula K. Le Guin’s,
+C: author, Ursula K. Le Guin’s,
+D: author Ursula K. Le Guin’s
+
+#83|Margaret Fuller|easy|62|27|16|44|C
+P: Like several of the other members of the Transcendentalist ______ premised on questioning traditional institutions and celebrated independent intuition—Margaret Fuller penned autobiographical tracts, including works of nature writing. However, while other Transcendentalists hailed the landscapes of New England, Fuller rendered the rugged character of Midwestern states such as Illinois in her 1844 publication Summer on the Lakes.
+A: movement, a school of thought,
+B: movement, a school of thought
+C: movement—a school of thought
+D: movement, a school of thought—
+
+#84|Orla Kiely|medium|94|12|9|20|D
+P: Few creative professionals specialize in the fine points of umbrellas, but ______ Orla Kiely did at one point release an umbrella series for sale on her website. This project was short lived; eventually, Kiely returned primarily to envisioning boldly patterned handbags and garments.
+A: designer—
+B: designer:
+C: designer,
+D: designer
+
+#85|The Red Wheelbarrow|medium|92|23|16|34|A
+P: William Carlos Williams’s famously cryptic poem “The Red Wheelbarrow” challenges readers to find hidden meanings in a simple description of a red wheelbarrow near a group of white ______ readers who search too hard to “uncover” the poem’s essence may risk implausible or absurd interpretations.
+A: chickens, but
+B: chickens but
+C: chickens,
+D: chickens
+
+#86|Rafting mammals|medium|78|20|12|34|D
+P: Evolutionary biologists resort to the ______ how some mammals colonized distant ecosystems: large bodies of vegetation would break off from a mainland and allow any mammals onboard to stay alive while rafting to a new habitat—for instance, from continental southeast Africa to the island of Madagascar.
+A: theory of “rafting” events, to explain
+B: theory, of “rafting” events, to explain
+C: theory of “rafting” events to explain,
+D: theory of “rafting” events to explain
+
+#87|Haruki Murakami|medium|50|36|23|56|C
+P: As tempting as it can be to trace similarities between novelist Haruki Murakami and some of his candid and emotional first-person narrators, the temptation should be ______ part because Murakami himself has warned readers that his own life is not meant to be confused with the lives of his most famous characters, such as the narrator of Norwegian Wood.
+A: resisted in,
+B: resisted. In
+C: resisted, in
+D: resisted; in
+
+#88|Picasso's color|hard|51|37|22|1:00|B
+P: Virtuosic in his color choices, some of which are regarded by art historians as refreshingly unconventional, Pablo Picasso actually abandoned vibrant colors of any sort in his ______ his 1908–1912 Analytic Cubist phase and then again in a 1936–1938 Synthetic Cubist phase, though the reasons for such restraint were quite different in each stylistic period.
+A: paintings, from
+B: paintings from
+C: paintings: from
+D: paintings, and from
