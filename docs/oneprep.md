@@ -9,11 +9,9 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 
 ## 1. Where things stand
 
-**788 of the 1,315 English questions in the nine OnePrep sets seen so far are live** (243 easy, 295 medium, 250 hard). Six sets are
-finished. The seventh, Rhetorical Synthesis (172 questions), is fully drafted, checked and explained,
-and waits for the user's yes. The eighth, Boundaries (189 questions), has all arrived: 180 are drafted, checked and explained, and 9 are probably
-locked. It waits for the user's yes too. In the ninth, Transitions (138 questions), 136 are
-drafted, checked and explained, and Q11 and Q21 are probably locked. None of these three sets is live. No Math question is live; all 309 are drafted.
+**1,276 of the 1,315 English questions in the nine OnePrep sets seen so far are live** (394 easy, 482
+medium, 400 hard). All nine sets are finished. One English skill, Form, Structure and Sense, has never
+been sent. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -23,13 +21,13 @@ drafted, checked and explained, and Q11 and Q21 are probably locked. None of the
 | Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31, Q41, Q51, Q61 locked; 6 repeats |
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
-| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; all drafted, checked and explained | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
-| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; 180 drafted, checked and explained | the 180: 55 / 47 / 78 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. The answer to Q65 was read from a small preview |
-| Transitions | `ENG-PRACTICE-TRA-Qn` (planned) | 0 of 138; 136 drafted, checked and explained | the 136: 55 / 52 / 29 | none yet | Q11, Q21 probably locked |
+| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` | 172 of 172 | 41 / 88 / 43 | 0124 | None. The answer to Q116 was read from a small preview |
+| Boundaries | `ENG-PRACTICE-BOU-Qn` | 180 of 189 | 55 / 47 / 78 | 0125 | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. The answer to Q65 was read from a small preview |
+| Transitions | `ENG-PRACTICE-TRA-Qn` | 136 of 138 | 55 / 52 / 29 | 0126 | Q11, Q21 probably locked |
 
-The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
-has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
-Q219 (= Q8).
+The 39 missing are 22 locked on OnePrep (the user confirmed the last 14), 11 probably locked
+(Boundaries 9, Transitions 2) and 6 repeats that OnePrep has twice: Words in Context Q42 (= Q37), Q75
+(= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and Q219 (= Q8).
 
 | Math set | Drafted | Still needed |
 | --- | --- | --- |
@@ -37,9 +35,9 @@ Q219 (= Q8).
 | Two-variable data | 71 of 71 | the Info tab for Q44 (accuracy and times) |
 | Evaluating statistical claims | 11 of 11 | nothing from OnePrep; our explanations are not written |
 
-- **English pool:** 2,632 questions, 1,844 `CB-…` and 788 OnePrep. Next position: **2633**.
+- **English pool:** 3,120 questions, 1,844 `CB-…` and 1,276 OnePrep. Next position: **3121**.
 - **Maths pool:** 1,844 questions, all `CB-…`. Next position: **1845**.
-- **Next migration number: 0124.**
+- **Next migration number: 0127.**
 
 ### What happened
 
@@ -59,6 +57,7 @@ Q219 (= Q8).
 | 30 Dec | Boundaries finished as a draft: Q146–Q189 arrived, with none skipped, and were checked and explained. None of the 180 repeats a live question |
 | 30 Dec | Transitions begun: Q1–Q51 arrived without Q11 and Q21; all 49 drafted, checked and explained. None repeats a live question |
 | 30 Dec | Q52–Q138 arrived, so Transitions is complete except Q11 and Q21: 136 drafted, checked and explained. None repeats a live question |
+| 30 Dec | The user said to put all three live. 0124: 172 Rhetorical Synthesis. 0125: 180 Boundaries. 0126: 136 Transitions. Live and a local rebuild match exactly. While loading, one old year was found in our explanation of Transitions Q71 and fixed |
 
 ## 2. Rules
 
@@ -69,7 +68,8 @@ Q219 (= Q8).
    in section 4.
 3. Check every fact, and check literary quotations against the original book.
 4. Write our own explanation. OnePrep shows only the first step of its own. Format:
-   `Why X is correct: …`, a blank line, `Why the others are wrong`, then `A: …` lines.
+   `Why X is correct: …`, a blank line, `Why the others are wrong`, then `A: …` lines. When a
+   correction changes the text, check that the explanation does not still use the old word.
 5. Never change an answer letter without asking. None has been changed so far.
 6. Copy the format of 0121. Pace is easy 55, medium 75, hard 100 seconds (Math: 75, 95, 120).
    The difficulty is OnePrep's label, and OnePrep's accuracy and timing go in the staff-only
@@ -79,7 +79,7 @@ Q219 (= Q8).
 8. Before going live: check for repeats of existing questions, run
    `tools/local-db/rebuild.sh practice_pool`, apply the migration, then compare live with local
    using `cmpe.sql` and `poole.sql`. A large migration may have to be applied in parts.
-9. List every correction in the migration's header comment, as 0113–0122 do.
+9. List every correction in the migration's header comment, as 0113–0126 do.
 10. Commit and push to `main` as sneha, both author and committer (copy the identity from
     `git log`), with no Co-Authored-By or Claude-Session lines and no pull request.
 11. Back up drafts on the branch `claude/pensive-carson-w8j5qx`, under `drafts/`. The user asked
@@ -89,7 +89,10 @@ Q219 (= Q8).
 Tools, in `drafts/command-of-evidence/`: `build121.py`–`build123.py` build the migration,
 `figt.py` and `figu.py` draw tables, `figc.py` draws charts, `dupe.py` finds repeats, `quotes.py`
 checks quotations, and `cmpe.sql` and `poole.sql` compare live with local. The scripts have old
-scratch paths to update.
+scratch paths to update. On the drafts branch, `drafts/going-live/` has the newer versions, used for
+0124–0126: `build124.py` builds the migrations and the small parts for the live database,
+`part_loader.sql` loads a part and skips any question that was copied wrongly, and `compare.sql`
+compares live with local.
 
 ## 3. What OnePrep got wrong
 
@@ -289,9 +292,8 @@ missing words are not listed here; the header of each migration has the full lis
 No corrections were made, and there is no record that these 48 were fact-checked as the later sets
 were.
 
-### Rhetorical Synthesis (drafted, not live)
+### Rhetorical Synthesis (0124)
 
-Every change is in `drafts/rhetorical-synthesis/rs_corr.txt`; copy it to the migration's header.
 Facts that were wrong:
 
 - Q1: calcite shells belong to many other ocean organisms, not to land snails.
@@ -360,7 +362,7 @@ The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
 Q42, Q51, Q57, Q64, Q71, Q72, Q80, Q83, Q89, Q108, Q112, Q113, Q123, Q126, Q132, Q133, Q161, Q164,
 Q167 and Q168.
 
-### Boundaries (drafted, not live)
+### Boundaries (0125)
 
 Facts that were wrong, in the 180 questions:
 
@@ -410,7 +412,7 @@ Facts that were wrong, in the 180 questions:
 Slips only: Q9, Q12, Q16, Q20, Q34, Q36, Q50, Q70, Q83, Q84, Q91, Q92, Q97, Q102, Q106, Q109, Q118, Q119,
 Q130, Q136, Q151, Q164, Q182. No answer letter changed.
 
-### Transitions (drafted, not live)
+### Transitions (0126)
 
 Facts that were wrong:
 
@@ -460,7 +462,7 @@ Slips only: Q10, Q17, Q18, Q23, Q30, Q79, Q108, Q115, Q116. No answer letter cha
 
 ## 4. Questions for review
 
-**222 of the 788 live questions have an open note.**
+**356 of the 1,276 live questions have an open note.**
 
 All are live. When one is settled, delete its row and lower the totals here and in the table below.
 
@@ -472,7 +474,10 @@ All are live. When one is settled, delete its row and lower the totals here and 
 | Words in Context | 2 | 1 | 0 | 33 | 43 | 79 |
 | Central Ideas and Details | 0 | 7 | 5 | 13 | 21 | 46 |
 | Command of Evidence | 0 | 2 | 24 | 14 | 35 | 75 |
-| **All** | **2** | **21** | **30** | **60** | **109** | **222** |
+| Rhetorical Synthesis | 0 | 17 | 8 | 16 | 16 | 57 |
+| Boundaries | 0 | 7 | 10 | 17 | 14 | 48 |
+| Transitions | 0 | 7 | 9 | 13 | 0 | 29 |
+| **All** | **2** | **52** | **57** | **106** | **139** | **356** |
 
 - **Ask:** needs an answer from the user.
 - **Changed:** our wording or choices differ a lot from OnePrep's. Check it reads well.
@@ -674,28 +679,14 @@ No open notes. The final report says every error found was fixed.
 The figures in the charts of Q80–Q112 were not checked at all. Only the questions named above are
 counted.
 
-<!-- review:end -->
-
-### Rhetorical Synthesis (drafted, not live, not in the totals above)
+### Rhetorical Synthesis
 
 | Question | Type | Why |
 | --- | --- | --- |
 | Q39 | Changed | The answer, B, now says "more than a dozen" nominations; the number can still rise |
-| Q69 | Kept | "36 questions" and "mountain biking" were not found in a source |
-| Q76 | Kept | The eagle with a snake is described for the 1877 version |
-| Q80 | Kept | The painter's costume may simply be old-fashioned |
 | Q81, Q93, Q96, Q99 | Changed | The wording of the correct answer changed, not its letter |
-| Q83 | Kept | The 3D printers and sewing machines are used in the library, not borrowed |
-| Q88 | Kept | Only 36% correct on OnePrep |
-| Q90 | Kept | The exact 400,000 and 16,000 were not found |
-| Q109 | Kept | The mother and the "shoestring budget" were not found in a source |
-| Q112 | Kept | "551 million" was not checked; 37% correct |
 | Q113 | Changed | Year dropped; 28% correct |
-| Q116 | Check | The answer, B, was read from a small preview |
-| Q119 | Kept | The 2024 find and the exact regions were not confirmed |
-| Q120 | Kept | The colors of each species were not checked |
 | Q121 | Changed | The answer, C, now says 720; the number can change at the next election |
-| Q122 | Kept | "The Weary Blues" was first published in 1925, not 1923, by some accounts, and the answer says "nine years apart" |
 | Q128 | Changed | The answer, A, now says "about 13 million tires"; the 6.5 million was Firestone's own recall |
 | Q132 | Changed | The answer, C, now says "protostar" |
 | Q138 | Changed | The answer, B, now has the book's right title |
@@ -705,9 +696,19 @@ counted.
 | Q166 | Changed | The answer, C, now says 12,000 |
 | Q170 | Changed | The answer, C, now says "the MVP Cell-03 samples" |
 | Q171 | Changed | The answer, A, now says "as large as" and "as massive" |
+| Q42 | Changed | The answer, C, now says "medieval period" |
+| Q88 | Answer | Only 36% correct on OnePrep |
+| Q116 | Answer | The answer, B, was read from a small preview |
 | Q133 | Answer | Only 38% get it right |
 | Q150 | Answer | Rated medium, but only 20% get it right |
 | Q168 | Answer | Rated medium, but only 26% get it right |
+| Q2 | Answer | A is a detail about one portrait, only loosely a "generalization" |
+| Q6 | Answer | Rated medium, but only 35% get it right |
+| Q28 | Answer | Rated medium, but only 33% get it right |
+| Q76 | Fact | The eagle with a snake is described for the 1877 version |
+| Q80 | Fact | The painter's costume may simply be old-fashioned |
+| Q83 | Fact | The 3D printers and sewing machines are used in the library, not borrowed |
+| Q122 | Fact | "The Weary Blues" was first published in 1925, not 1923, by some accounts, and the answer says "nine years apart" |
 | Q124 | Fact | Historians doubt that Louis XIV said "L'État, c'est moi" |
 | Q140 | Fact | Katharine Graham as the "first female publisher" was not checked |
 | Q155 | Fact | Later studies did not confirm the link between brain size and bowers; 80% and 10% not found |
@@ -715,18 +716,20 @@ counted.
 | Q163 | Fact | Sources name VHS, then VCDs, then DVDs; DVDs in the 1990s not confirmed |
 | Q164 | Fact | Potters usually call the first step "centering" and the shaping "throwing" |
 | Q167 | Fact | The animal categories are worded differently in the usual translations |
-| Q131 | Unconfirmed | 10% and 50%; the 63% is given for 1977 in one source |
-| Q147 | Unconfirmed | The quotations |
-| Q158 | Unconfirmed | "One fifth" of the second group |
-| Q42 | Changed | The answer, C, now says "medieval period" |
-| Q2 | Answer | A is a detail about one portrait, only loosely a "generalization" |
-| Q6 | Answer | Rated medium, but only 35% get it right |
-| Q28 | Answer | Rated medium, but only 33% get it right |
 | Q4 | Fact | A 2017 study puts the cherimoya's origin in Mesoamerica; the answer says South America |
 | Q17 | Fact | The planet was found by microlensing; "observations of the orbit" is loose |
 | Q25 | Fact | Volcanoes can also be extinct, not only active or dormant |
 | Q29 | Fact | Gage directs Adfree Cities; no source says Gage founded it, and the answer says so |
 | Q53 | Fact | Newer studies say the iguanas' ancestors came from Central America, not South America |
+| Q69 | Unconfirmed | "36 questions" and "mountain biking" were not found in a source |
+| Q90 | Unconfirmed | The exact 400,000 and 16,000 were not found |
+| Q109 | Unconfirmed | The mother and the "shoestring budget" were not found in a source |
+| Q112 | Unconfirmed | "551 million" was not checked; 37% correct |
+| Q119 | Unconfirmed | The 2024 find and the exact regions were not confirmed |
+| Q120 | Unconfirmed | The colors of each species were not checked |
+| Q131 | Unconfirmed | 10% and 50%; the 63% is given for 1977 in one source |
+| Q147 | Unconfirmed | The quotations |
+| Q158 | Unconfirmed | "One fifth" of the second group |
 | Q8 | Unconfirmed | "60 feet of brass piping" |
 | Q27 | Unconfirmed | The "ReCCognition Study Group" |
 | Q30 | Unconfirmed | "Many serious scholars", and Vollaro as a historian; the article could not be opened |
@@ -740,7 +743,7 @@ Q38, Q44, Q45, Q47, Q54, Q55, Q60, Q61, Q68, Q70, Q72, Q75, Q77, Q82, Q84, Q85, 
 Q92, Q94, Q95, Q97, Q123, Q124, Q126, Q127, Q129, Q130, Q134, Q135, Q137, Q140, Q141, Q142, Q144,
 Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q169, Q172.
 
-### Boundaries (drafted, not live, not in the totals above)
+### Boundaries
 
 | Question | Type | Why |
 | --- | --- | --- |
@@ -748,6 +751,18 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 | Q16 | Changed | The title is in quotation marks in all four choices, because it has a comma of its own |
 | Q88 | Changed | "Synthetic Cubist phase" was replaced by *Guernica* |
 | Q38 | Changed | "Eliminating free public transit itself" said the opposite of what it meant |
+| Q123 | Changed | The end of the last sentence was rewritten; the answer, C, is the same |
+| Q160 | Changed | Now "an invention made for Caroline Hampton Halsted" |
+| Q183 | Changed | The end of the sentence was rewritten around the two explosions; the answer, B, is the same |
+| Q163 | Answer | Only 35% get it right |
+| Q182 | Answer | Only 40% get it right, though it is rated medium; some style guides would accept D ("unpopular; but such") |
+| Q150, Q181 | Answer | Only 40% and 44% get them right |
+| Q128 | Answer | Only 32% get it right; B ("cracks, though;") is grammatical and wrong only in meaning. Heat guns and paint sanders on cracked oil paintings were not confirmed |
+| Q114 | Answer | Only 38% get it right. "Within a decade or so" is loose: Sherry Turkle's critical book came 15 years after the 1996 cover |
+| Q117 | Answer | Rated easy, but only 42% get it right |
+| Q7 | Answer | Only 39% get it right |
+| Q30 | Answer | Only 40% get it right |
+| Q65 | Answer | The key, C, was read from a small preview; it fits the grammar |
 | Q2 | Fact | Karen Jenni worked on decision analysis at the USGS; "ecological chemist" not confirmed |
 | Q14 | Fact | The 2010 study was by psychologists, and the text says it intrigued sociologists; the failed 2012 repeat not confirmed |
 | Q24 | Fact | The tomato was bred by crossing; "engineered" is loose |
@@ -756,17 +771,13 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 | Q80 | Fact | Camels are not from northern Africa; the text says only "widely assumed" |
 | Q97 | Fact | Calls the gas molecules in car exhaust "particles" |
 | Q111 | Fact | "Roughly 4500 artifacts"; other sites say over 2,500 or over 3,000 |
-| Q114 | Fact | "Within a decade or so": Sherry Turkle's critical book came 15 years after the 1996 cover |
 | Q121 | Fact | "A single medium: repurposed fabric"; Tau Lewis also uses leather and fur |
 | Q122 | Fact | Jeong Kwan is called a monk in the award's press release and a nun elsewhere; "monk" was kept |
-| Q123 | Changed | The end of the last sentence was rewritten; the answer, C, is the same |
-| Q160 | Changed | Now "an invention made for Caroline Hampton Halsted" |
-| Q183 | Changed | The end of the sentence was rewritten around the two explosions; the answer, B, is the same |
 | Q149 | Fact | The study blames an unstable climate and wildfires; "scattered shrubs" is loose |
 | Q169 | Fact | Later studies dispute that the inner core turns faster |
-| Q170 | Fact | Philippa Perry says the reasons for lateness are complex; "fundamental personality traits" is loose |
+| Q170 | Fact | Philippa Perry says the reasons for lateness are complex; "fundamental personality traits" is loose. Only 45% get it right |
 | Q171 | Fact | The rats used are now named *Cricetomys ansorgei*, not *C. gambianus*; that they smell cancer is not confirmed |
-| Q176 | Fact | The Guardian's article does say "critically endangered"; the official list says Endangered |
+| Q176 | Fact | The Guardian's article does say "critically endangered"; the official list says Endangered. Only 42% get it right |
 | Q180 | Fact | The pheromone lure is mainly the USDA's work; the USGS tested live females and mammal scents, and neither helped |
 | Q188 | Fact | The maker calls it the largest *digital* camera; the text says larger than any camera |
 | Q13 | Unconfirmed | "Directly mentioning issues of price" |
@@ -776,7 +787,6 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 | Q93 | Unconfirmed | The exact words quoted from Thom Huebner; the figures are right |
 | Q119 | Unconfirmed | No scholar called Prakash Singh was found on this subject |
 | Q120 | Unconfirmed | "Single most expansive showcase"; LACMA says "first comprehensive survey" by a U.S. museum |
-| Q128 | Unconfirmed | Heat guns and paint sanders on cracked oil paintings |
 | Q129 | Unconfirmed | Why styluses did not catch on |
 | Q136 | Unconfirmed | 200,000 raccoons in Toronto in 2022 |
 | Q147 | Unconfirmed | No study was found of airline questionnaires made to look like official papers |
@@ -784,31 +794,28 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 | Q152 | Unconfirmed | Hangzhou's paper-making industry and its place on the "1300s Silk Road" |
 | Q178 | Unconfirmed | That *A Void* drops more vowels as it goes on |
 | Q185 | Unconfirmed | That the bacterium lives in the insects' "saliva" |
-| Q163 | Answer | Only 35% get it right |
-| Q182 | Answer | Only 40% get it right, though it is rated medium; some style guides would accept D ("unpopular; but such") |
-| Q150, Q170, Q176, Q181 | Answer | Only 40–45% get them right |
-| Q128 | Answer | Only 32% get it right; B ("cracks, though;") is grammatical and wrong only in meaning |
-| Q114 | Answer | Only 38% get it right |
-| Q117 | Answer | Rated easy, but only 42% get it right |
-| Q7 | Answer | Only 39% get it right |
-| Q30 | Answer | Only 40% get it right |
-| Q65 | Answer | The key, C, was read from a small preview; it fits the grammar |
 
-What was not looked up is listed in `drafts/boundaries/bou_checks.txt`.
+What was not looked up is listed in `drafts/boundaries/bou_checks.txt`, on the drafts branch.
 
-### Transitions (drafted, not live, not in the totals above)
+### Transitions
 
 | Question | Type | Why |
 | --- | --- | --- |
-| Q44 | Changed | The end of the sentence about Burke was rewritten; the answer, D, is the same |
+| Q44 | Changed | The end of the sentence about Burke was rewritten; the answer, D, is the same. Only 49% get it right |
 | Q40 | Changed | "Float to lower depths" said the opposite of what it meant |
 | Q27 | Changed | "Hair-washing practices" became "massage practices" |
 | Q73 | Changed | "Major poetry" became "heroic plays" |
 | Q89 | Changed | Clara Rockmore replaces Laurie Anderson |
 | Q93 | Changed | The end of the sentence about the rescued negatives was rewritten |
 | Q122 | Changed | The better method is now trunk volume, not height |
+| Q33 | Answer | Only 30% get it right |
+| Q10 | Answer | Only 36% get it right |
+| Q13 | Answer | Only 38% get it right |
+| Q113 | Answer | Only 37% get it right |
+| Q95 | Answer | Only 39% get it right |
+| Q9, Q34, Q126, Q135 | Answer | Only 41–46% get them right |
 | Q5 | Fact | The Mint's $5 birthstone coins were found for 2016, 2018 and 2020, not for 2015 |
-| Q8 | Fact | Says that the Maya and Aztec civilizations both ended in the 1500s; the last Maya city fell in 1697 |
+| Q8 | Fact | Says that the Maya and Aztec civilizations both ended in the 1500s; the last Maya city fell in 1697. Only 47% get it right |
 | Q12 | Fact | "A pound" is doubtful. Only skulls were found, and sources disagree on the bird's weight |
 | Q15 | Fact | "Knitwork" is doubtful; Taeuber-Arp is known for embroidery and weaving |
 | Q42 | Fact | The Epic of Gilgamesh is Babylonian, built on older Sumerian poems |
@@ -820,14 +827,10 @@ What was not looked up is listed in `drafts/boundaries/bou_checks.txt`.
 | Q75 | Fact | Vespucci also sailed for Portugal, in 1501–1502 |
 | Q81 | Fact | The Postal Service accepts a stamp with a minor tear; nothing was found on trimmed edges |
 | Q114 | Fact | The five-dimensional universe belongs to one version of the Big Bounce, not to all |
-| Q33 | Answer | Only 30% get it right |
-| Q10 | Answer | Only 36% get it right |
-| Q13 | Answer | Only 38% get it right |
-| Q113 | Answer | Only 37% get it right |
-| Q95 | Answer | Only 39% get it right |
-| Q8, Q9, Q34, Q44, Q126, Q135 | Answer | Only 41–49% get them right |
 
-What was not looked up is listed in `drafts/transitions/tra_checks.txt`.
+What was not looked up is listed in `drafts/transitions/tra_checks.txt`, on the drafts branch.
+
+<!-- review:end -->
 
 **Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
 Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
@@ -835,31 +838,13 @@ Q183 33%.
 
 **Rated easy but under 60% correct, not counted above:** Cross-Text Q9, Q47; Text Structure Q55,
 Q64, Q66, Q71; Inferences Q73, Q96; Words in Context Q70, Q131, Q153 (39%), Q158, Q162; Central
-Ideas Q25, Q52, Q68, Q100; Command of Evidence Q172.
+Ideas Q25, Q52, Q68, Q100; Command of Evidence Q172; Rhetorical Synthesis Q102; Boundaries Q3, Q109,
+Q123; Transitions Q61, Q102, Q106.
 
 **What this list may miss:** it was put together from the sessions' reports. The final Inferences
 and Text Structure reports were read, but not every batch report before them.
 
 ## 5. Drafts: what to know before building
-
-### Rhetorical Synthesis
-
-On the drafts branch, in `drafts/rhetorical-synthesis/`; its README says what each file is. Skill
-`rhetorical_synthesis`, section `expression_of_ideas`. The pool already has 209 on this skill, all
-`CB-…`; none of the 172 repeats one. The pool writes the notes as "• " lines under "While researching
-a topic, a student has taken the following notes:" and does not mark italics.
-
-### Boundaries
-
-On the drafts branch, in `drafts/boundaries/`; its README says what each file is. Skill `boundaries`,
-section `standard_english_conventions`. The pool already has 219 on this skill, 213 of them `CB-…`; none of
-the 180 repeats a live question.
-
-### Transitions
-
-On the drafts branch, in `drafts/transitions/`; its README says what each file is. Skill `transitions`,
-section `expression_of_ideas`. The pool already has 199 on this skill, 194 of them `CB-…`; none of
-the 136 repeats a live question.
 
 ### Math drafts
 
@@ -994,11 +979,10 @@ there may be more. Before fixing any, show the user the restored wording.
 ## 8. Waiting for the user's decision
 
 1. Add the finished Math sets to the live pool?
-2. Add Rhetorical Synthesis (172 questions), Boundaries (180 questions) and Transitions (136 questions) to the live pool?
-3. Fix the damaged Maths questions?
-4. Words in Context Q183: is "cocoa" meant to be "coca"?
-5. Words in Context Q66: keep our passage, or put OnePrep's back?
-6. Take `drafts/` off `main`? The user asked for drafts to stay off it, and pull request 102 merged
+2. Fix the damaged Maths questions?
+3. Words in Context Q183: is "cocoa" meant to be "coca"?
+4. Words in Context Q66: keep our passage, or put OnePrep's back?
+5. Take `drafts/` off `main`? The user asked for drafts to stay off it, and pull request 102 merged
    them on 29 December.
 
 Do none of these without a yes.
