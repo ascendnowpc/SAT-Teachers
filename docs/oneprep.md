@@ -11,7 +11,8 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 
 **788 of OnePrep's 988 English questions are live** (243 easy, 295 medium, 250 hard). Six sets are
 finished. The seventh, Rhetorical Synthesis (172 questions), is fully drafted, checked and explained,
-and waits for the user's yes. The eighth, Boundaries (189 questions), is arriving: 136 are drafted, checked and explained. Neither set is live. No Math question is live; all 309 are drafted.
+and waits for the user's yes. The eighth, Boundaries (189 questions), has all arrived: 180 are drafted, checked and explained, and 9 are probably
+locked. It waits for the user's yes too. Neither set is live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +23,7 @@ and waits for the user's yes. The eighth, Boundaries (189 questions), is arrivin
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
 | Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; all drafted, checked and explained | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
-| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; 136 drafted, checked and explained | the 136: 39 / 38 / 59 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. Q146–Q189 not sent yet. The answer to Q65 was read from a small preview |
+| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; 180 drafted, checked and explained | the 180: 55 / 47 / 78 | none yet | Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 probably locked. The answer to Q65 was read from a small preview |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
@@ -53,6 +54,7 @@ Q219 (= Q8).
 | 30 Dec | Rhetorical Synthesis Q61–Q172 arrived; Q61–Q122 drafted, checked and explained. Boundaries begun: the text of 79 questions saved |
 | 30 Dec | Rhetorical Synthesis finished as a draft: Q123–Q172 checked and explained, and none of the 172 repeats a live question. The 79 Boundaries questions sent so far were checked and explained too |
 | 30 Dec | Boundaries Q89–Q145 arrived, with none skipped; all 57 drafted, checked and explained |
+| 30 Dec | Boundaries finished as a draft: Q146–Q189 arrived, with none skipped, and were checked and explained. None of the 180 repeats a live question |
 
 ## 2. Rules
 
@@ -356,7 +358,7 @@ Q167 and Q168.
 
 ### Boundaries (drafted, not live)
 
-Facts that were wrong, in the 136 questions sent so far:
+Facts that were wrong, in the 180 questions:
 
 - Q2: Lake Koocanusa is in Montana as well as British Columbia.
 - Q3: kelp is an alga, not a plant.
@@ -387,9 +389,22 @@ Facts that were wrong, in the 136 questions sent so far:
 - Q134: the 64-hour gap in the 1903 Tour was in total time, not in finishing the race.
 - Q138: Walter Scott popularized "blackmail" and "glamour"; he did not coin them.
 - Q141: Rubens was a Baroque painter, not a Renaissance one.
+- Q148: the insects that harm crape myrtles are pests, not "predators".
+- Q149: Jessica Whiteside is a geochemist, not a biochemist.
+- Q154: dinoflagellates are mostly marine, not only marine.
+- Q160: rubber surgical gloves were made for Caroline Hampton; she did not invent them. William Halsted ordered them.
+- Q168: hydrogen from inside 'Oumuamua is a proposed explanation, not something that "has become evident".
+- Q169: the study was about the solid inner core, not "molten matter", and it is from 1996, not "new".
+- Q174: Li, Menegatti and Crook work in chemical engineering, not biochemistry.
+- Q175: the cattle tooth was studied through its DNA, not under a microscope.
+- Q176: the Chacoan peccary is listed as Endangered, not critically endangered.
+- Q180: the python lures use pheromones, not "reproductive hormones".
+- Q183: NGC 4753 is not "home to two white dwarf stars"; two white dwarfs were seen exploding there, and only the explosions are that bright.
+- Q185: froghoppers suck sap; they do not munch leaves.
+- Q187: Inanna is the Sumerian name and Ishtar the later one; Wolkstein was a folklorist and Kramer an Assyriologist, not classicists; the place is Sumer.
 
 Slips only: Q9, Q12, Q16, Q20, Q34, Q36, Q50, Q70, Q83, Q84, Q91, Q92, Q97, Q102, Q106, Q109, Q118, Q119,
-Q130, Q136. No answer letter changed.
+Q130, Q136, Q151, Q164, Q182. No answer letter changed.
 
 ## 4. Questions for review
 
@@ -693,6 +708,15 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 | Q121 | Fact | "A single medium: repurposed fabric"; Tau Lewis also uses leather and fur |
 | Q122 | Fact | Jeong Kwan is called a monk in the award's press release and a nun elsewhere; "monk" was kept |
 | Q123 | Changed | The end of the last sentence was rewritten; the answer, C, is the same |
+| Q160 | Changed | Now "an invention made for Caroline Hampton Halsted" |
+| Q183 | Changed | The end of the sentence was rewritten around the two explosions; the answer, B, is the same |
+| Q149 | Fact | The study blames an unstable climate and wildfires; "scattered shrubs" is loose |
+| Q169 | Fact | Later studies dispute that the inner core turns faster |
+| Q170 | Fact | Philippa Perry says the reasons for lateness are complex; "fundamental personality traits" is loose |
+| Q171 | Fact | The rats used are now named *Cricetomys ansorgei*, not *C. gambianus*; that they smell cancer is not confirmed |
+| Q176 | Fact | The Guardian's article does say "critically endangered"; the official list says Endangered |
+| Q180 | Fact | The pheromone lure is mainly the USDA's work; the USGS tested live females and mammal scents, and neither helped |
+| Q188 | Fact | The maker calls it the largest *digital* camera; the text says larger than any camera |
 | Q13 | Unconfirmed | "Directly mentioning issues of price" |
 | Q66 | Unconfirmed | "Up to 500 miles" |
 | Q70 | Unconfirmed | "5% of the world's greenhouse gas emissions" |
@@ -703,6 +727,14 @@ Q145, Q149, Q150, Q152, Q154, Q157, Q160, Q161, Q162, Q164, Q165, Q167, Q168, Q1
 | Q128 | Unconfirmed | Heat guns and paint sanders on cracked oil paintings |
 | Q129 | Unconfirmed | Why styluses did not catch on |
 | Q136 | Unconfirmed | 200,000 raccoons in Toronto in 2022 |
+| Q147 | Unconfirmed | No study was found of airline questionnaires made to look like official papers |
+| Q148 | Unconfirmed | That crape myrtles stand "high acidity" |
+| Q152 | Unconfirmed | Hangzhou's paper-making industry and its place on the "1300s Silk Road" |
+| Q178 | Unconfirmed | That *A Void* drops more vowels as it goes on |
+| Q185 | Unconfirmed | That the bacterium lives in the insects' "saliva" |
+| Q163 | Answer | Only 35% get it right |
+| Q182 | Answer | Only 40% get it right, though it is rated medium; some style guides would accept D ("unpopular; but such") |
+| Q150, Q170, Q176, Q181 | Answer | Only 40–45% get them right |
 | Q128 | Answer | Only 32% get it right; B ("cracks, though;") is grammatical and wrong only in meaning |
 | Q114 | Answer | Only 38% get it right |
 | Q117 | Answer | Rated easy, but only 42% get it right |
@@ -736,7 +768,7 @@ a topic, a student has taken the following notes:" and does not mark italics.
 
 On the drafts branch, in `drafts/boundaries/`; its README says what each file is. Skill `boundaries`,
 section `standard_english_conventions`. The pool already has 219 on this skill, 213 of them `CB-…`; none of
-the 136 repeats a live question. New questions need the same checks.
+the 180 repeats a live question.
 
 ### Math drafts
 
@@ -852,11 +884,11 @@ because the pool has only 14 on this skill.
 
 ## 6. Still needed from the user
 
-1. Boundaries Q146–Q189: Info and Explanation for each. The user said on 30 December that a question
-   they did not send is probably locked, so do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61,
-   Q71 and Q81, or for later ones skipped inside a batch. List them as probably locked.
-2. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
-3. The Explanation for Linear functions Q221.
+Nothing for Boundaries. The user said on 30 December that a question they did not send is probably
+locked, so do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71 and Q81.
+
+1. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
+2. The Explanation for Linear functions Q221.
 
 ## 7. Damaged questions in the live Maths pool
 
@@ -869,7 +901,7 @@ there may be more. Before fixing any, show the user the restored wording.
 ## 8. Waiting for the user's decision
 
 1. Add the finished Math sets to the live pool?
-2. Add Rhetorical Synthesis (172 questions) to the live pool?
+2. Add Rhetorical Synthesis (172 questions) and Boundaries (180 questions) to the live pool?
 3. Fix the damaged Maths questions?
 4. Words in Context Q183: is "cocoa" meant to be "coca"?
 5. Words in Context Q66: keep our passage, or put OnePrep's back?
