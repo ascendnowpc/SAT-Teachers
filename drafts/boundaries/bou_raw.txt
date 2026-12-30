@@ -125,3 +125,325 @@ A: sculptures partake
 B: sculptures partaking
 C: sculptures which partake
 D: sculptures, which partake
+
+#22|Hudson River eels|easy|88|18|12|29|A
+P: Some research projects seek to chart all stages of an eel's ______ the Hudson River Eel Project focuses on the juvenile stage of "glass eels," which can be found in estuaries.
+A: existence, but
+B: existence but
+C: existence,
+D: existence
+
+#23|Song of Solomon|easy|87|16|11|27|D
+P: Some literary critics regard Song of Solomon (1977) as Toni ______ novel. Nonetheless, Morrison remains better known for other titles, particularly The Bluest Eye (1970) and Beloved (1987).
+A: Morrison's, most accomplished,
+B: Morrison's, most accomplished
+C: Morrison's most accomplished,
+D: Morrison's most accomplished
+
+#24|Scarlet Sunrise tomato|easy|92|11|8|20|A
+P: Plant scientists at Rutgers University have ______ a new tomato variety known as the Scarlet Sunrise. This golden-skinned tomato, with its ovular shape, represents the culmination of a project begun in 2012.
+A: engineered
+B: engineered,
+C: engineered;
+D: engineered—
+
+#25|Postmodernism|medium|88|15|9|28|D
+P: Philosophical "postmodernism" can be defined as a ______ universalizing principles that explain the entire realm of experience—social, political, normative, and otherwise. What this definition does not fully evoke is the proactive emphasis on a diversity of perspectives that can make a postmodern perspective exciting to thinkers and their audiences.
+A: rejection: of
+B: rejection of:
+C: rejection, of
+D: rejection of
+
+#26|Islamic architecture in Europe|hard|78|32|21|52|A
+P: Placing Europe-based masterpieces of Islamic architecture, such as the Alhambra complex in Spain, in a context of cosmopolitan exchange preoccupies many art ______ this comparative task should not detract from the unique properties of these magnificent structures.
+A: historians, but
+B: historians but
+C: historians,
+D: historians, however,
+
+#27|Trees for paper|hard|49|37|23|59|B
+P: Large portions of the world's paper supply originate from relatively common softwood trees—pines, firs, and spruces. These do not represent the only trees harvested for the sake of paper ______ hardwood species such as aspens and birches, as well as some exotic varieties of eucalyptus, can be useful in paper manufacturing.
+A: production, however,
+B: production, however:
+C: production, however
+D: production: however,
+
+#28|ASML|hard|60|34|21|57|B
+P: Many sectors of the economy consist of multiple companies that compete to provide roughly similar services. Semiconductor manufacturing is ______ in some cases, a single firm produces virtually all of a single equipment type and could not be replaced by another firm, as is true of ASML, a Netherlands-based company that produces almost all of the extreme ultraviolet lithography machines in the world.
+A: different, though
+B: different, though:
+C: different and though,
+D: different though
+
+#29|Goats' pupils|easy|76|16|10|28|A
+P: Goats' rectangular pupils, which allow these animals to spot ______ provide goats with exceptional peripheral vision. Capabilities of this sort are essential in allowing goats to become alert to danger as they graze.
+A: predators,
+B: predators
+C: predators;
+D: predators; and
+
+#30|Tetrachromacy|hard|40|39|26|1:01|D
+P: Tetrachromacy is a condition that allows those born with it to perceive colors invisible to most ______ for artist Concetta Antico, a likely source of inspiration. In a feature for the British Broadcasting Corporation, Antico explained that when she looks at pebbles most people would see as uniform gray, the "little stones jump out" with "oranges, yellows, greens, blues and pinks."
+A: observers and;
+B: observers. And
+C: observers; and
+D: observers and,
+
+#32|Dusicyon avus|hard|81|30|20|47|D
+P: By reassessing evidence from a 1991 archaeological dig in Argentina, researchers Ophélie Lebrasseur and Cinthia Abbona have reclassified the remains of a large foxlike animal and have further determined that this ______ was most likely domesticated by humans 1,500 years ago.
+A: species now, identified as Dusicyon avus,
+B: species now identified, as Dusicyon avus
+C: species, now identified as Dusicyon avus
+D: species, now identified as Dusicyon avus,
+
+#33|Deep-sea eels|easy|63|17|10|29|D
+P: Eels with distinctively structured mouths and ______ can be found in deep regions of the Pacific Ocean—700 feet below the surface and lower. The gulper eel, for instance, has wide wedge-like jaws that help it to gather prey, while the snipe eel has an elongated, sharply pointed mouth.
+A: jaws;
+B: jaws,
+C: jaws—
+D: jaws
+
+#34|Rare stamps|hard|70|31|19|52|B
+P: Many rare postage stamps, some specialists are well ______ a considerable portion of their value as collector’s items from seemingly defective features, prime among them small graphics configured in illogical yet memorable ways. A plane, for instance, flies upside-down in the prized “Inverted Jenny” stamp issued in 1918.
+A: aware derive
+B: aware, derive
+C: aware, derive that
+D: aware derive that
+
+#35|3D movies|medium|80|28|18|43|C
+P: Even as more movies embrace 3D visuals for their theatrical runs, some critics remain unimpressed by the format or, at least, wary of 3D for specific genres of cinema. Linda Holmes of National Public Radio takes the latter approach, arguing that 3D filmmaking is acceptable enough for low-budget suspense movies but questioning whether ______
+A: is the format appropriate for colorful animated films?
+B: is the format appropriate for colorful animated films.
+C: the format is appropriate for colorful animated films.
+D: the format is appropriate for colorful animated films?
+
+#36|The Book of Optics|hard|63|33|21|52|A
+P: Ibn al-Haytham’s treatise The Book of Optics, despite appearing in the 11th century CE, describes a device that resembles some of the cameras that appeared in Europe in the ______ European inventors were aware of Ibn’s writing remains rather unclear.
+A: 1800s. Whether
+B: 1800s; Whether
+C: 1800s, whether
+D: 1800s whether
+
+#37|Nan Madol|hard|45|47|31|1:13|D
+P: The architectural marvel Nan Madol served as a ceremonial and administrative center in Micronesia between 1200 and 1500 CE. Technically a network of 100 island-like structures, Nan Madol consists of heavy basalt slabs positioned atop coral ______ art historians note, were exceptionally difficult to quarry, transport, and lift into place.
+A: foundations and these slabs,
+B: foundations, and these slabs
+C: foundations and, these slabs
+D: foundations, and these slabs,
+
+#38|Free public transportation|medium|50|37|24|57|A
+P: At a 2021 symposium on free public transportation convened by the Boston Greater Debate Series, participating speakers weighed whether eliminating public transit fares helps bus ______ train or streetcar conductors to operate more efficiently. Eliminating free public transit itself was not debated as intensely: after all, over 100 cities in the US have partially fare-free systems.
+A: drivers and
+B: drivers, and
+C: drivers
+D: drivers;
+
+#39|Carnivorous sea sponge|hard|52|45|29|1:11|D
+P: Ongoing exploration of oceanic trenches has yielded discoveries of idiosyncratic species, one of which is among the worms, sea stars, and sponges that Michelle Taylor and colleagues found in ______ researchers detected a carnivorous sea sponge of the Chondrocladia genus. Known to feed on crustaceans, this sea sponge has bulb-like appendages that have yet to be fully analyzed.
+A: 2025 that year. These
+B: 2025, that year: these
+C: 2025 that year, these
+D: 2025: that year, these
+
+#40|Vaporware|hard|73|20|12|37|A
+P: “Vaporware” is a ______ of overpromising on product development and underdelivering on ultimate results—namely, the existence of the product itself. Indeed, a vaporware product will be publicized to investors and even the public without materializing as anything more than the “vapor” of memos and marketing jargon.
+A: term for a corporate practice
+B: term, for a corporate practice
+C: term for a corporate practice,
+D: term, for a corporate practice,
+
+#42|Suspended coffee|easy|76|23|15|36|B
+P: Those who participate in "suspended coffee"—paying a coffee shop for an extra drink or food item, which will then be given to a person in ______ not always aware of the origins of this practice. Popular throughout Europe, suspended coffee began during World War II in the Italian city of Naples.
+A: need are—
+B: need—are
+C: need are
+D: need; are
+
+#43|Edith Widder|medium|83|18|11|33|A
+P: Contact with new deep sea species may hinge on subtle features of the tools employed by explorers themselves, as the experience of ______ suggests. Hoping to create an undersea spotlight that would not repel animals, she replaced the customary long-range blue light in one device with a lower-range red light—which, to her gratification, proved less intrusive.
+A: oceanographer Edith Widder
+B: oceanographer, Edith Widder,
+C: oceanographer, Edith Widder
+D: oceanographer Edith Widder,
+
+#44|Miyama|hard|82|35|22|52|D
+P: Miyama, which is located in the Kyoto region of Japan, is a modern-day village like no other, composed primarily of structures topped with thatched roofs. The current residents of Miyama have long-range sprinkler systems to keep the flammable grass thatching from igniting, but the greater obstacle to the village’s survival is demographic: the population is simultaneously dwindling and growing older. If this trend continues, ______
+A: will there be enough caretakers for Miyama roofs in the next generation.
+B: caretakers for Miyama roofs will be there enough in the next generation?
+C: caretakers for Miyama roofs will be there enough in the next generation.
+D: will there be enough caretakers for Miyama roofs in the next generation?
+
+#45|Rings that formed planets|medium|88|24|16|40|C
+P: According to collaborating scientists Konstantin Batygin and Alessandro Morbidelli, the planets in our solar system could have ______ an inner ring, where smaller rocky planets cohered, and an outer ring, where the gas giants took shape. Systems dominated by large rocky planets, as Batygin and Morbidelli acknowledge, could have formed differently.
+A: formed: in two “rings” of material
+B: formed in; two “rings” of material,
+C: formed in two “rings” of material:
+D: formed, in two “rings” of material;
+
+#46|Ashish Gupta|medium|77|30|19|49|C
+P: Fashion designer Ashish Gupta gravitates to striking pinks, blues, and greens, crafting pieces that accentuate these tie-dye shades with ______ Gupta’s attention-grabbing style subtly combines cultural influences that appear rather distant, from opulent shades of India’s traditional saris to the pastels favored by British and American teenagers in the 1950s.
+A: sequins, however;
+B: sequins, however
+C: sequins. However,
+D: sequins, however,
+
+#47|Zinc in meteorites|easy|86|24|16|38|B
+P: Researchers led by Rayssa Martins and Sven Kuthning discovered that there are variations in the zinc isotopes found on ______ meteorite's point of origin (inner or outer Solar System) was one factor that could explain these differences.
+A: meteorites, a
+B: meteorites. A
+C: meteorites a
+D: meteorites. Although a
+
+#48|Beowulf|easy|85|22|15|37|D
+P: The Old English poem Beowulf may have appeared to be little more than a rousing adventure tale to some of its earliest ______ modern critics relish the narrative’s complex themes and imagery. As the poem enters its later stages especially, questing episodes are posed against intricate, tempered speeches on loss and legacy.
+A: audiences
+B: audiences,
+C: audiences yet
+D: audiences, yet
+
+#49|The Giant Arc|hard|63|32|21|52|C
+P: One premise of the standard model of the universe’s formation is that matter does not concentrate too heavily in any one region of the cosmos. This tenet has been challenged, ______ the discovery of vast and super-concentrated galaxy clusters, including the Giant Arc first documented by Alexia Lopez in 2021.
+A: though, by:
+B: though by,
+C: though, by
+D: though; by
+
+#50|The Rise of the Novel|medium|61|44|29|1:06|D
+P: Rise of the Novel, critic Ian Watt’s influential book-length analysis of the evolution of English prose in the 1700s, attributes the development of the modern realistic novel itself to the innovations of three very different authors: Daniel Defoe, who crafted the meticulous first-person novel Robinson Crusoe; ______ and Samuel Richardson, who created the moralistic novels Clarissa and Pamela.
+A: Henry Fielding; who wrote Tom Jones, a sprawling comic narrative;
+B: Henry Fielding, who wrote Tom Jones; a sprawling comic narrative;
+C: Henry Fielding, who wrote Tom Jones, a sprawling comic narrative,
+D: Henry Fielding, who wrote Tom Jones, a sprawling comic narrative;
+
+#52|Julian Bond|easy|76|24|16|40|B
+P: The legacy of politician and activist Julian Bond reveals television as a valuable medium for social consciousness. In the 1960s and 1970s, Bond frequently discussed the Civil Rights Movement in broadcast ______ he revisited the struggle for racial equality as the narrator of the 1987 television documentary Eyes on the Prize.
+A: interviews and
+B: interviews, and
+C: interviews
+D: interviews,
+
+#53|Museum of the Home|easy|91|12|8|19|D
+P: Located in London, the Museum of the Home boasts a ______ of approximately 40,000 objects. All of them are everyday items meant to educate visitors about domestic life from the seventeenth century onwards.
+A: collection,
+B: collection—
+C: collection;
+D: collection
+
+#54|Permian giants|easy|84|14|9|24|D
+P: During the Permian Period, which ended 252 million years ______ land-based insects attained masses and proportions that dwarf those of their still-living counterparts. An abundance of atmospheric oxygen could have turbocharged growth, helping the Permian relatives of today’s millipedes to attain weights of over 100 pounds.
+A: ago
+B: ago, and
+C: ago and
+D: ago,
+
+#55|Warren Buffett's letters|medium|69|24|14|41|D
+P: A select few business and administrative messages—for instance, the ruminative annual letters that famed ______ sends to shareholders in his company, Berkshire Hathaway—can rise to enduring status, but corporate communications are mostly context-specific and often quickly forgotten.
+A: investor, Warren Buffett
+B: investor Warren Buffett,
+C: investor, Warren Buffett,
+D: investor Warren Buffett
+
+#56|YZ Ceti b|medium|46|22|14|38|C
+P: Recently observed radio signals from one distant ______ hint at a surprising parallel between this faraway celestial body and Earth itself. Though YZ Ceti b orbits a red dwarf star in just two days, this exoplanet could possess the sort of magnetic field that is one of Earth’s distinctive traits.
+A: planet YZ Ceti b,
+B: planet, YZ Ceti b
+C: planet, YZ Ceti b,
+D: planet; YZ Ceti b
+
+#57|Ducks and geese|hard|64|36|25|56|C
+P: Prospective owners of ducks and geese should consider how these birds fit into their lifestyle because, although waterfowl are resistant to disease and form easygoing flocks (in part because ducks and geese are both inherently social ______ these same birds (particularly geese) can be active at unusual times of the night.
+A: animals):
+B: animals), while
+C: animals),
+D: animals)
+
+#58|Barcelona superblocks|easy|70|28|19|45|B
+P: To create a more appealing cityscape while curbing air pollution and noise pollution, Barcelona’s city officials began closing off city streets to car traffic in 2016. Two breakthroughs resulted: the ______ as tree-lined urban walkways and the simplification of the remaining car routes, which now run alongside extra-long “superblocks” of buildings.
+A: repurposing of car lanes,
+B: repurposing of car lanes
+C: repurposing, of car lanes,
+D: repurposing, of car lanes
+
+#59|Chimpanzee foraging|hard|55|40|25|1:02|B
+P: Seen in many cases as a process that reinforces intra-group hierarchies, foraging among chimpanzees is ______ an activity that becomes remarkably labor-intensive, comprising roughly six to eight hours of a given chimpanzee's daily activity.
+A: also, though
+B: also, though,
+C: also; though,
+D: also, though;
+
+#60|Buy Nothing Day|hard|41|33|21|53|B
+P: True to its name, National Buy Nothing Day encourages consumers to refrain from new purchases for 24 ______ the efficacy of such restraint—particularly over the long term—is open to dispute. Buy Nothing Day is arguably too fleeting to change ingrained spending habits and may, by briefly stifling purchases, inadvertently prompt consumers to make catch-up purchases after the 24 hours conclude.
+A: hours; though
+B: hours, though
+C: hours,
+D: hours, though,
+
+#62|Tlamatinime|hard|75|33|22|50|C
+P: Historians of the Aztec Empire have consistently attributed much of the intellectual, philosophical, and civic leadership of this polity to tlamatinime, men bearing a title literally translated as “knowers of ______ scholar Jongsoo Lee contends that the uniquely religious roles of the tlamatinime have been largely overlooked or downplayed.
+A: things,”
+B: things”
+C: things,” but
+D: things” but
+
+#63|Comets and planets|easy|84|17|11|28|A
+P: Both size and composition distinguish comets from ______ are much smaller than planets, though both celestial bodies form in the same region of a solar system. Moreover, comets contain large amounts of ice, while the composition of a planet will be more dominated by gas or rock.
+A: planets. Comets
+B: planets comets
+C: planets, comets
+D: planets and, comets
+
+#64|Emperor Taizu|easy|76|23|15|36|C
+P: Legendary even now for unifying China during a period of intense factional conflict, the ______ founded the long-lived Song Dynasty in the middle of the tenth century CE. Yet wise governance is only part of Taizu’s legend: his simple lifestyle, personal bravery, and canny negotiating abilities all form parts of his mythos.
+A: emperor—known as Taizu
+B: emperor known as—Taizu
+C: emperor known as Taizu
+D: emperor known—as Taizu—
+
+#65|Eisenhower|medium|69|33|22|51|C
+P: With the election of Republican Dwight Eisenhower in 1952, an unbroken 20 years of Democratic presidential administrations came to an end. Eisenhower nonetheless continued the emphasis on infrastructure and outreach championed by his Democratic ______ in fact oversaw the creation of the Interstate Highway System and the Department of Health, Education and Welfare.
+A: predecessors
+B: predecessors, he
+C: predecessors; he
+D: predecessors:
+
+#66|Egyptian geese|easy|91|12|9|19|D
+P: Known to fly up to 500 miles to reach new nesting grounds, Egyptian geese can ______ many different environments. Geese of this species (Alopochen aegyptiaca) have thrived in the US—despite their Egyptian origins.
+A: flourish. In
+B: flourish, in
+C: flourish and in
+D: flourish in
+
+#67|Kori bustard|hard|65|24|15|40|D
+P: The world’s heaviest animal capable of flight is the ______ a species native to the grasslands of Africa and quite different from the world’s other massive flying birds, such as eagles. Male eagles weigh much less than females, but male Kori bustards—which can weigh in at 42 pounds—are twice as large as their female counterparts.
+A: bird, known as the Kori bustard
+B: bird known as the Kori bustard;
+C: bird known as the Kori bustard
+D: bird known as the Kori bustard,
+
+#68|Europa's ridges|hard|86|19|13|31|A
+P: Recently, researchers have noticed parallels between ice ridges in Greenland’s geography and ______ can be observed on Europa, one of Jupiter’s moons. These similarities suggest the presence of liquid water, and the team behind NASA’s Europa Clipper mission is currently bouncing radio waves off Europa’s surface, hoping that this “radargram” method will clarify the moon’s composition.
+A: ridges that
+B: ridges
+C: ridges, that
+D: ridges,
+
+#69|AI at colleges|hard|78|32|21|51|C
+P: Colleges find themselves in the difficult position of dissuading students from AI usage to avoid ethical issues while, somewhat conversely, acknowledging AI usage as a valid professional skill. Unregulated AI adoption leads to dilemmas in originality and academic ______ universities seemingly sanction AI by teaching AI literacy as a meaningful attainment.
+A: integrity, nonetheless,
+B: integrity nonetheless:
+C: integrity. Nonetheless,
+D: integrity; nonetheless;
+
+#70|House construction|easy|62|24|16|38|D
+P: The house construction industry currently accounts for 5% of the world’s greenhouse gas ______ materials from demolished houses can biodegrade slowly, ultimately clogging landfills. Now, to address these environmental concerns, researchers are partnering with towns and cities to promote “deconstructible” materials that can be reused in new structures rather than simply disregarded.
+A: emissions
+B: emissions and
+C: emissions,
+D: emissions, and
+
+#72|Hydrothermal vents|hard|52|23|14|38|A
+P: Located in the deep reaches of the world’s oceans, hydrothermal vents are produced by the interaction of ______ magma, and conditions around the vents include temperatures that can rise to 700 degrees Fahrenheit and emissions of toxic metals such as manganese. Nonetheless, various organisms—including shrimp and sea urchins—have successfully adapted to these conditions.
+A: seawater and
+B: seawater, and
+C: seawater
+D: seawater,

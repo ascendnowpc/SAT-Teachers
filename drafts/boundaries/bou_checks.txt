@@ -9,3 +9,8 @@ Q15 "gold, copper, and their compounds"; Q16 title is Speak, Memory (comma) and 
 Q17 name is Petrit Halilaj, not Halilaj Petrit; house scale "20 times larger" to check
 Q19 the speaker is John McWhorter, not James; "flippantly-titled" hyphen
 Q20 MamaRay 2020; "AfroFuturism" -> Afrofuturism
+Not sent up to Q72: Q21, Q31, Q41, Q51, Q61, Q71 (with Q1 and Q11: every "first of ten" was skipped). Q65 Explanation tab not sent; its key C is read from the small preview in the Q65 Info shot.
+Q23, Q66 have italics in OnePrep (titles, species name); pool text carries no italics.
+To check: Q24 Rutgers tomato year; Q32 "most likely domesticated" (study: companion / pet?); Q36 "Ibn's writing" -> Ibn al-Haytham's; Q38 series name + "Eliminating free public transit"
+Q42 origin date of caffe sospeso; Q45 two rings; Q50 title is The Rise of the Novel; Q53 40,000 objects; Q54 millipedes are not insects, Arthropleura dates
+Q55 Buffett stopped writing the letters?; Q63 "same region"; Q66 "Egyptian origins"; Q67 weights; Q68 Europa Clipper has not reached Jupiter; Q70 "disregarded" -> discarded; Q72 sea urchins
