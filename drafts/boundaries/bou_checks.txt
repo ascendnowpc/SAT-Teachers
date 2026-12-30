@@ -19,3 +19,32 @@ To check: Q75 lab name; Q76 "precisely-carved" hyphen, capsule size, one beam or
 Q79 ten soccer fields; Q80 camels' origin; Q82 Afterword quotations; Q83 "premised on questioning ... and celebrated" -> celebrating, full title; Q84 umbrella project, "short lived" -> short-lived; Q88 Synthetic Cubism was about 1912-1914, not 1936-1938
 The user said a question not sent is probably locked: do not ask again for Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81.
 Repeat check, 30 Dec: 7-word overlap against all live English questions; no repeats in the 79
+
+LOOKED UP (30 Dec)
+Q2 Karen Jenni was a USGS decision scientist on the Lake Koocanusa selenium framework, 2017 (usgs.gov); the lake is in Montana and British Columbia. "ecological chemist" not confirmed
+Q3 kelp used urea and ammonium at equal rates (news.ucsb.edu/2018/019009); kelp is an alga, not a plant
+Q5 stick charts are from the Marshall Islands (loc.gov, ocean.si.edu); shells mark the islands, not coral
+Q17 Petrit Halilaj is the artist (surname Halilaj); 2010 work rebuilt his parents' new house, which was 20 percent larger than the old one, not 20 times (Wikipedia, artforum)
+Q7 NASA ruled out a 2032 Moon impact by 2024 YR4 on 5 March 2026 (science.nasa.gov/solar-system/asteroids/2024-yr4); the text must say it was once thought possible
+Q13 the study is about sellers taking less from buyers who share a connection (Journal of Marketing Research 2024); "directly mentioning issues of price" not found: review
+Q14 the 2010 study is Lee and Schwarz, psychologists (Science 328:709); a failed 2012 replication not confirmed: review
+Q24 Scarlet Sunrise begun in 2012 (sebsnjaesnews.rutgers.edu); bred by traditional crossing, "engineered" is loose
+Q50 the title is The Rise of the Novel (own knowledge)
+Q54 millipedes are not insects: arthropods (own knowledge)
+Q32 the fox may have been domesticated or kept as a pet, a possibility and not "most likely" (livescience.com, phys.org 10 April 2024)
+Q38 the series is the Greater Boston Debate Series, 2021 (news.harvard.edu)
+Q53 "around 40,000 objects, archive materials, photographs and books" (museumofthehome.org.uk): kept
+Q55 Buffett no longer writes the letter; Greg Abel wrote the one of 28 Feb 2026 (fortune.com)
+Q66 Egyptian geese are from Africa south of the Sahara and the Nile valley (own knowledge); 500 miles not looked up
+Q68 Europa Clipper launched in October 2024 and reaches Jupiter in 2030 (own knowledge)
+Q88 Synthetic Cubism was about 1912-1914, not 1936-1938; Guernica (1937) is in gray, black and white (own knowledge)
+Q76 192 beams; the diamond capsule is about 2 mm wide, smaller than a popcorn kernel (physicstoday.aip.org); nuclear, not atomic, fusion
+Q77 male and female roseate spoonbills have the same coloring (USGS, allaboutbirds, natureworks); the male is slightly larger
+Q78 "really bizarre" is Lu Li's phrase (sciencedaily 251108083908)
+Q79 60,000 square meters, "12 soccer fields" by one tourist site (visitsamsoe.dk): ten fit, kept
+Q82 the afterword says "various shades of copper and brown, shading into black" (quoted by patheos.com): kept
+Q66 native to Africa south of the Sahara and the Nile valley (fws.gov, Wikipedia); 500 miles not found: review
+Q70 5% not found (one source gives 39% for all construction): review
+Q72 sea urchins are only occasional at vents (ebsco vent fauna article); replaced by tube worms
+Q77 saddle-billed storks: female yellow eyes, male brown eyes and yellow wattles (Wikipedia, zoonewengland.org)
+Not looked up: Q4 Q6 Q8 Q9 Q10 Q12 Q15 Q16 Q18 Q19 Q20 Q22 Q23 Q25-Q30 Q33-Q37 Q39 Q40 Q42-Q50 Q52 Q54 Q56-Q60 Q62-Q65 Q67-Q69 Q73-Q75 Q80 Q83-Q88
