@@ -10,8 +10,9 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 ## 1. Where things stand
 
 **788 of OnePrep's 988 English questions are live** (243 easy, 295 medium, 250 hard). Six sets are
-finished. The seventh, Rhetorical Synthesis (172 questions), started arriving on 30 December: Q1–Q60
-are drafted and none are live. No Math question is live; all 309 are drafted.
+finished. The seventh, Rhetorical Synthesis (172 questions), has all arrived: Q1–Q122 are drafted, and
+Q123–Q172 have their text saved but are not checked or explained. The eighth, Boundaries (189
+questions), is arriving: 79 have their text saved, none checked or explained. Neither set is live. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +22,8 @@ are drafted and none are live. No Math question is live; all 309 are drafted.
 | Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31, Q41, Q51, Q61 locked; 6 repeats |
 | Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
 | Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
-| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; Q1–Q60 drafted | drafted: 19 / 27 / 14 | none yet | Q61–Q172 not sent yet |
+| Rhetorical Synthesis | `ENG-PRACTICE-RHS-Qn` (planned) | 0 of 172; Q1–Q122 drafted, Q123–Q172 text only | all 172: 41 / 88 / 43 | none yet | Nothing to send. The answer to Q116 was read from a small preview |
+| Boundaries | `ENG-PRACTICE-BOU-Qn` (planned) | 0 of 189; text of 79 saved | the 79: 23 / 22 / 34 | none yet | Not sent: Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71, Q81 and Q89–Q189. The answer to Q65 was read from a small preview |
 
 The 28 missing from the six finished sets are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
 has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
@@ -49,6 +51,7 @@ Q219 (= Q8).
 | 29 Dec | 0121–0123: 193 Command of Evidence, with redrawn tables and charts |
 | 29 Dec | Math drafts begun. While checking for repeats, 73 damaged questions were found in the live Maths pool (section 7) |
 | 30 Dec | Rhetorical Synthesis begun: Q1–Q60 drafted, checked and explained. This file had said that no more English could be added, which was wrong |
+| 30 Dec | Rhetorical Synthesis Q61–Q172 arrived; Q61–Q122 drafted, checked and explained. Boundaries begun: the text of 79 questions saved |
 
 ## 2. Rules
 
@@ -282,7 +285,7 @@ were.
 ### Rhetorical Synthesis (drafted, not live)
 
 Every change is in `drafts/rhetorical-synthesis/rs_corr.txt`; copy it to the migration's header.
-Facts that were wrong, Q1–Q60:
+Facts that were wrong, Q1–Q122:
 
 - Q1: calcite shells belong to many other ocean organisms, not to land snails.
 - Q2: Pauline von Metternich was Klemens's granddaughter, not granddaughter-in-law.
@@ -301,10 +304,37 @@ Facts that were wrong, Q1–Q60:
 - Q39: "Anoushka", not "Anouksha", and more than a dozen Grammy nominations, not nine.
 - Q42: 1200–1248 is not the Late Medieval period, and Fishacre's argument was not accepted at the time.
 - Q56: "Kendall-Bar", not "Kendall-Barr".
+- Q62: one shared disk surrounds all three stars, not one disk per star.
+- Q63: the other telescope found the disk, not the star.
+- Q65: quillwork never stopped, and beads mostly took over in the mid-1800s.
+- Q67: the Met lists the mural as not on view now.
+- Q71: 180 bird cards and 40 to 70 minutes, as the publisher says.
+- Q74: the New Deal was announced in 1932 and began in 1933.
+- Q78: the Newbery Medal is for children's literature.
+- Q81: an octopus has arms, not tentacles, and uses two of them for the sea snake.
+- Q87: Cézanne painted no subject hundreds of times, and met Hortense around 1869.
+- Q93: the sawfish also lives in rivers and lakes.
+- Q96: Antipater named the walls of Babylon, not the Ishtar Gate.
+- Q98: the members were provinces, not republics.
+- Q99: Catalonia is in northeastern Spain, and was only briefly an independent republic.
+- Q100: Stakhanov worked in Soviet Ukraine, not Russia.
+- Q105: Georg Bendemann is a merchant, not a clerk.
+- Q106: 52-card decks did not first appear in France.
+- Q110: cobalt's compounds are not all nickel-based.
+- Q113: *Black Cloud* is not from 2018, so the year is dropped.
+- Q114: Cascade VII is over ten feet wide, not eight.
+- Q116: aerosols are solid or liquid particles, not gas.
+- Q120: most peacock spider species have the flap, not every one.
+- Q121: the European Parliament has 720 members, not 700.
 
 Slips only (spelling, hyphens, full stops, grammar): Q3, Q5, Q11, Q15, Q20, Q23, Q29, Q36, Q41, Q43,
-Q48, Q50, Q53, Q57, Q59. The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
-Q42, Q51 and Q57.
+Q48, Q50, Q53, Q57, Q59, Q64, Q66, Q69, Q73, Q75, Q79, Q89, Q91, Q92, Q108, Q115, Q119, Q122. The opening line "While researching a topic…" was missing in Q20, Q26, Q40,
+Q42, Q51, Q57, Q64, Q71, Q72, Q80, Q83, Q89, Q108, Q112, Q113, Q123, Q126, Q132, Q133, Q161, Q164,
+Q167 and Q168.
+
+### Boundaries (text only)
+
+Nothing has been changed yet. The points to look up are in `drafts/boundaries/bou_checks.txt`.
 
 ## 4. Questions for review
 
@@ -529,6 +559,21 @@ counted.
 | Question | Type | Why |
 | --- | --- | --- |
 | Q39 | Changed | The answer, B, now says "more than a dozen" nominations; the number can still rise |
+| Q69 | Kept | "36 questions" and "mountain biking" were not found in a source |
+| Q76 | Kept | The eagle with a snake is described for the 1877 version |
+| Q80 | Kept | The painter's costume may simply be old-fashioned |
+| Q81, Q93, Q96, Q99 | Changed | The wording of the correct answer changed, not its letter |
+| Q83 | Kept | The 3D printers and sewing machines are used in the library, not borrowed |
+| Q88 | Kept | Only 36% correct on OnePrep |
+| Q90 | Kept | The exact 400,000 and 16,000 were not found |
+| Q109 | Kept | The mother and the "shoestring budget" were not found in a source |
+| Q112 | Kept | "551 million" was not checked; 37% correct |
+| Q113 | Changed | Year dropped; 28% correct |
+| Q116 | Check | The answer, B, was read from a small preview |
+| Q119 | Kept | The 2024 find and the exact regions were not confirmed |
+| Q120 | Kept | The colors of each species were not checked |
+| Q121 | Changed | The answer, C, now says 720; the number can change at the next election |
+| Q122 | Kept | "The Weary Blues" was first published in 1925, not 1923, by some accounts, and the answer says "nine years apart" |
 | Q42 | Changed | The answer, C, now says "medieval period" |
 | Q2 | Answer | A is a detail about one portrait, only loosely a "generalization" |
 | Q6 | Answer | Rated medium, but only 35% get it right |
@@ -547,7 +592,8 @@ counted.
 | Q58 | Unconfirmed | The exact quotation "displayed significantly more embarrassment" |
 
 Not looked up, only judged from general knowledge: Q5, Q10, Q14, Q15, Q16, Q21, Q24, Q34, Q35, Q36,
-Q38, Q44, Q45, Q47, Q54, Q55, Q60.
+Q38, Q44, Q45, Q47, Q54, Q55, Q60, Q61, Q68, Q70, Q72, Q75, Q77, Q82, Q84, Q85, Q86, Q88, Q89, Q91,
+Q92, Q94, Q95, Q97.
 
 **Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
 Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
@@ -566,8 +612,13 @@ and Text Structure reports were read, but not every batch report before them.
 
 On the drafts branch, in `drafts/rhetorical-synthesis/`; its README says what each file is. Skill
 `rhetorical_synthesis`, section `expression_of_ideas`. The pool already has 209 on this skill, all
-`CB-…`; none of Q1–Q60 repeats one. The pool writes the notes as "• " lines under "While researching
+`CB-…`; none of Q1–Q60 repeats one. Q61–Q172 still need the full repeat check. The pool writes the notes as "• " lines under "While researching
 a topic, a student has taken the following notes:" and does not mark italics.
+
+### Boundaries
+
+On the drafts branch, in `drafts/boundaries/`: `bou_raw.txt` is OnePrep's text and `bou_checks.txt`
+lists what to look up. Still to do: fact checks, corrections, explanations and the repeat check.
 
 ### Math drafts
 
@@ -683,7 +734,8 @@ because the pool has only 14 on this skill.
 
 ## 6. Still needed from the user
 
-1. Rhetorical Synthesis Q61–Q172: Info and Explanation for each.
+1. Boundaries Q1, Q11, Q21, Q31, Q41, Q51, Q61, Q71 and Q81: Info and Explanation, or word that they are
+   locked. Then Q89–Q189. Every first question of ten has been missing.
 2. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
 3. The Explanation for Linear functions Q221.
 
