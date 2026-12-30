@@ -1,0 +1,643 @@
+# OnePrep Questions
+
+Everything about the OnePrep questions in our practice pools: what is in, what was wrong, what
+still needs a person to look at it, and what is missing.
+
+**If you are a Claude session working on OnePrep: read this file first, follow the rules in
+section 2, and update the file in the same push as any change.** Section 9 says what to update.
+Read it from `main`. Everything here was gathered on 30 December 2026.
+
+## 1. Where things stand
+
+**788 of OnePrep's 816 English questions are live** (243 easy, 295 medium, 250 hard). No Math
+question is live; 267 of 309 are drafted.
+
+| English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
+| --- | --- | --- | --- | --- | --- |
+| Cross-Text Connections | `ENG-PRACTICE-CTC-Qn` | 48 of 53 | 14 / 17 / 17 | 0065 | Q11 locked; Q21, Q31, Q41, Q51 not sent |
+| Text Structure and Purpose | `ENG-PRACTICE-TSP-Qn` | 115 of 118 | 26 / 53 / 36 | 0113, 0114 | Q11, Q21, Q31 locked |
+| Inferences | `ENG-PRACTICE-INF-Qn` | 107 of 108 | 22 / 46 / 39 | 0115–0118 | Q11 locked |
+| Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31 locked; Q41, Q51, Q61 not sent; 6 repeats |
+| Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 not sent |
+| Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 not sent |
+
+The 28 missing are 8 locked on OnePrep, 14 never sent (some may be locked too) and 6 repeats that
+OnePrep has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94),
+Q203 (= Q74) and Q219 (= Q8).
+
+| Math set | Drafted | Still needed |
+| --- | --- | --- |
+| Linear functions | 226 of 227 | Q209; the Info tab for Q193, Q196, Q211, Q212; the Explanation for Q221 |
+| Two-variable data | 30 of 71 | Q31–Q71 |
+| Evaluating statistical claims | 11 of 11 | nothing from OnePrep; our explanations are not written |
+
+- **English pool:** 2,632 questions, 1,844 `CB-…` and 788 OnePrep. Next position: **2633**.
+- **Maths pool:** 1,844 questions, all `CB-…`. Next position: **1845**.
+- **Next migration number: 0124.**
+
+### What happened
+
+| Date | What |
+| --- | --- |
+| 27 Oct 2026 | 0065: 48 Cross-Text questions, from screen recordings |
+| 26–27 Dec | 0113: 115 Text Structure questions. 0114: two facts fixed (Q41, Q111) |
+| 27 Dec | 0115, 0116: 107 Inferences questions |
+| 27 Dec | 0117 reworded seven Inferences questions because no source was found. The user asked whether OnePrep's version should stand, so 0118 put its wording back, except where a source contradicts it. **This set the rule: no source is not the same as wrong** |
+| 28 Dec | 0119: 207 Words in Context. 0120: 118 Central Ideas |
+| 29 Dec | 0121–0123: 193 Command of Evidence, with redrawn tables and charts |
+| 29 Dec | Math drafts begun. While checking for repeats, 73 damaged questions were found in the live Maths pool (section 7) |
+
+## 2. Rules
+
+1. The user sends screenshots, usually Info and Explanation for each question. Old screenshots are
+   often sent again; handle only the new ones.
+2. Keep OnePrep's wording, numbers and answer unless a source contradicts it or the text has a
+   plain slip. If you only failed to find a source, keep OnePrep's wording and list the question
+   in section 4.
+3. Check every fact, and check literary quotations against the original book.
+4. Write our own explanation. OnePrep shows only the first step of its own. Format:
+   `Why X is correct: …`, a blank line, `Why the others are wrong`, then `A: …` lines.
+5. Never change an answer letter without asking. None has been changed so far.
+6. Copy the format of 0121. Pace is easy 55, medium 75, hard 100 seconds (Math: 75, 95, 120).
+   The difficulty is OnePrep's label, and OnePrep's accuracy and timing go in the staff-only
+   rationale.
+7. Redraw tables and graphs as PNGs in `apps/web/public/question-figures/eng/`, in the style of
+   those already there.
+8. Before going live: check for repeats of existing questions, run
+   `tools/local-db/rebuild.sh practice_pool`, apply the migration, then compare live with local
+   using `cmpe.sql` and `poole.sql`. A large migration may have to be applied in parts.
+9. List every correction in the migration's header comment, as 0113–0122 do.
+10. Commit and push to `main` as sneha, both author and committer (copy the identity from
+    `git log`), with no Co-Authored-By or Claude-Session lines and no pull request.
+11. Back up drafts on the branch `claude/pensive-carson-w8j5qx`, under `drafts/`. The user asked
+    for drafts to stay off `main`; pull request 102 merged them there anyway (section 8).
+12. Tell the user every change and everything that needs review, in short numbered points.
+
+Tools, in `drafts/command-of-evidence/`: `build121.py`–`build123.py` build the migration,
+`figt.py` and `figu.py` draw tables, `figc.py` draws charts, `dupe.py` finds repeats, `quotes.py`
+checks quotations, and `cmpe.sql` and `poole.sql` compare live with local. The scripts have old
+scratch paths to update.
+
+## 3. What OnePrep got wrong
+
+The facts OnePrep had wrong, all fixed. **No answer letter changed.** Spelling, punctuation and
+missing words are not listed here; the header of each migration has the full list.
+
+### Text Structure and Purpose (0113, 0114)
+
+- Q41: the first Channel tunnel dig ran 1881–1882, not 1875–1876.
+- Q111: "Preparation" (1909) was published as by Effie Smith; whether that is Effie Waller Smith is
+  disputed.
+- Wrong dates or facts were also fixed in Q40, Q50, Q52, Q59, Q74, Q84, Q88, Q92, Q99, Q108 and
+  Q113. What each one said before was not recorded.
+- Stray page numbers were removed from 17 passages. In six questions "underlined sentence" became
+  "underlined portion" (Q13, Q85, Q99, Q104, Q113, Q114).
+
+### Inferences (0115, 0116, 0118)
+
+- Q1: there was no Persian Empire around 1000 BCE.
+- Q2: *Araucarioxylon arizonicum* is one extinct conifer, not all petrified wood.
+- Q5: the Ecuador amber held midges, not mosquitoes, and points to a humid forest.
+- Q7: hoatzins can fly, if barely.
+- Q8: Karen Lloyd's remark was about the deep subsurface, not the rhizosphere.
+- Q9: Laurence Maslon's real words come from a 2014 essay.
+- Q10: rival chiefdoms, not towns, before Shaka.
+- Q12: the Glacier Park Lodge is at the edge of the park, not in it.
+- Q13: elasipodids walk on tube feet.
+- Q15: the Frick is not on Museum Mile.
+- Q16: the journal had the wrong name.
+- Q17: no Lichtenstein painting of Monroe could be found.
+- Q18: the Aztecs lived in central Mexico, not Central America; Evans is an archaeologist.
+- Q20: octopuses live in dens, not nests.
+- Q22: HR is human resources.
+- Q24: congestion pricing does not generally aim to change which vehicles people own.
+- Q25: Dalí's images are ants on a watch and elephants on stilt-like legs.
+- Q26: cones and rods were mixed up; "olo" is what its makers consider a new color.
+- Q27: the window tax began in England and Wales in 1696, and in Scotland later.
+- Q29: pythons removed; the date is about 34 million years ago.
+- Q30: 35 minerals, not 38.
+- Q32: the Qing limited foreign contact only at times.
+- Q33: Paris got a network of boulevards, not a grid.
+- Q34: *Chronicle of a Summer* was by Rouch and Edgar Morin.
+- Q38: Soto wrote of the San Joaquin Valley, not the Southwest.
+- Q39: gharials have about 110 teeth, and live in northern India and Nepal.
+- Q40: the camera tracks moving targets and makes no composite images.
+- Q43: the ads were seen too briefly, not too small.
+- Q44: 344 genes, in long-lived birds; a 2018 study.
+- Q45: the wrappers are red, silver and blue.
+- Q48: *The Presentation of Self* is from 1956; *Stigma* is a later book.
+- Q50: a career of about 50 years, not 60.
+- Q51: East Asian calligraphy, not only Japanese.
+- Q53: Pokémon began with video games, not cards.
+- Q55: leopard cats had vanished centuries before domestic cats came, so they were not displaced.
+- Q56: the Carnegie Unit dates from 1906 and counts class time.
+- Q59: the paper is from 2020, not 2018, and the idea is called the threshold model.
+- Q62: persimmons hold compounds the body turns into vitamin A.
+- Q63: the silver was uncoined, so there was no "coinage"; the Ming dates were wrong.
+- Q66: Macpherson borrowed from real Gaelic ballads.
+- Q67: the 2025 paper is a review of existing studies.
+- Q69: the US parallel is the separation of powers.
+- Q70: New Comedy is from around 300 BCE, not 200.
+- Q74: the Gallaudet Eleven were not all students, and the US Navy took part.
+- Q75: Sprinkle was a Pentagon mathematician, not an electrical engineer.
+- Q77: the study is about water-intensive trees, not large ones.
+- Q78: 18 bottles a uniform, almost 2 billion in all.
+- Q79: the Altair had no keyboard or screen.
+- Q80: Whitehead's essay is "How to Write".
+- Q82: capture theories of the Moon were proposed, not popular.
+- Q83: Atlantic bluefin only; Pacific bluefin is another species.
+- Q84: the piñata stick stands for virtue, not love.
+- Q87: the isopod was already full-grown when it stopped eating.
+- Q88: the mother narrates and gives Maggie the quilts.
+- Q89: the Mexica are not "long-vanished"; Nahuatl is still spoken.
+- Q92: the study was of soil moisture in the southern Great Plains.
+- Q93: dodecahedrons come mainly from the northwest of the empire.
+- Q94: Somadi Sosrohadi had the wrong name.
+- Q95: water hyacinth cuts light and oxygen; floodwaters carry it.
+- Q96: goldfish are a species, not a breed.
+- Q97: the figures are writers, merchants and beggars, not actors.
+- Q99: lines in *Hamlet* were cut or reordered.
+- Q101: the study was of memory and included 7-year-olds.
+- Q102: Treptow is at the Brooklyn Museum.
+- Q103: over 2 billion USD goes uncollected; the 20 billion total could not be found.
+- Q106: red feathers get their color from pigment, not structure.
+- Q107: not every novel reader was from the leisure class.
+- Q108: craters date a surface, not always the whole planet.
+
+### Words in Context (0119)
+
+- Q12: other genes can stand in for ATG4D in some cells, perhaps not in neurons.
+- Q17: the poem is older than 1920, so no year is given.
+- Q25: *The Gardener* is a 1913 collection, not a 1915 poem.
+- Q29: John Rennie Short is at the University of Maryland, Baltimore County.
+- Q35: the officials who mock Akaky are colleagues, not his supervisors.
+- Q37: Voyager 1 takes about 300 years to reach the *inner* edge of the Oort Cloud.
+- Q38: "The Snow-Storm" is from 1841, not 1847.
+- Q44: the report is biennial, not biannual.
+- Q45: cutting boards and bottle tops, not "appliances such as cutting boards and microwaves".
+- Q50: Chiara Daraio is an engineer, not a biologist.
+- Q56: the paper covers the 1600s, not the 1700s.
+- Q57: Sherpas are Nepal's climbers, not Tibet's.
+- Q62: Emerson declined to join Brook Farm; Hawthorne was a director of finance.
+- Q66: OnePrep said about 70% of US dairy and egg farmers were women; women ran 14% of US farms in
+  2007 (USDA).
+- Q69: Keyman is software made by SIL, not a company.
+- Q79: the rats came with guano mining, not European explorers.
+- Q83: the story is from 1909, not 1890.
+- Q84: the 1905 protests began before Russia had lost the war.
+- Q89: "Patterns" is from 1915, not 1921.
+- Q97: the play is from 1902, not 1903.
+- Q99: the glove, wrench and toothbrush are in Earth's orbit, not on the Moon.
+- Q101: Anne Carnein is a German artist, not Netherlands-based.
+- Q110: the Nok kept using stone tools alongside iron.
+- Q115: terra-cotta figurines, not stone.
+- Q118: "electrically polarized", not "charge carrying".
+- Q122: the poem is from 1851.
+- Q123: the name is Tomio Maruyama.
+- Q131: "thick shafts", not "wide bases".
+- Q146: 1815, not 1835.
+- Q150: more than 20 fragments, and the scars lasted months, in the atmosphere.
+- Q154: the gas is in the sealed tubes that hold the rock samples.
+- Q155: 1862, not 1876.
+- Q173: 1897, not 1898.
+- Q175: Sir Oliver is a visitor posing as a moneylender.
+- Q187: off Labrador, not Newfoundland.
+- Q191: a frog, but not a tree frog.
+- Q193: Rem Koolhaas, not Remy.
+- Q205: Earth rotates, not revolves.
+- Q212: a tea house is a *chashitsu*; *shitsu* is only "room".
+
+### Central Ideas and Details (0120)
+
+- Q6: the platyctene species come from finds published in 2018 and 2022.
+- Q14: the title is *Queer Little People*.
+- Q15: "Middle Ages", not "late Middle Ages".
+- Q17: 59 species, not 52.
+- Q23: a lunar month is a cycle of phases.
+- Q26: 1895, not 1913.
+- Q29: a railway line, not a station.
+- Q36: collected in 1922, not 1924.
+- Q41: Han van Meegeren, not Hans.
+- Q53: the finds are molds for amulets, not coins.
+- Q57: 1999, not "the early 2000s".
+- Q60: an 1860 novella, not an 1862 novel.
+- Q61: *Hercules Oetaeus* is only traditionally attributed to Seneca.
+- Q63: the audiences are those of London's theaters, not of Shakespeare alone.
+- Q69: the story was collected in 1896, not 1869.
+- Q71: "The Western Emigrant", from an 1849 collection.
+- Q78: Stan Lee was Marvel's writer and editor, not its founder.
+- Q81: the 8th century, not the 6th.
+- Q82: 1949–1954, not 1949.
+- Q87: the painting is *Office in a Small City*.
+- Q88: a novella, not a novel.
+- Q92: Christopher Kyba is a researcher, not Globe at Night's founder.
+- Q94: the view of what causes stagflation is some historians', not a settled fact.
+- Q99: the novel is *Another Country*.
+- Q102: Jamie Hewlett is a comic artist, not a musician.
+- Q103: the green and brown hypotheses are other biologists', not the Barcelona team's.
+- Q108: two Italian universities, not three.
+- Q114: the 2019 show was an exhibition, not a retrospective.
+
+### Command of Evidence (0121, 0122)
+
+- Q6: Julia Alvarez was born in New York, so not "her native country".
+- Q10: the project is *Artificial Life Coach*.
+- Q18: the table covers 2023–2025, and X is at 21–22%.
+- Q23: what aphids give ants is sugar-rich, not protein-rich.
+- Q25: Christminster is a university city, not one college.
+- Q26: Dragon already flies crews, and Gateway is paused.
+- Q44: the book is *The Heir*, not *Challenge*.
+- Q50: the 30 km maximum is not a fact, so it is now conditional.
+- Q68: BCE; the surname is Li.
+- Q88: an essay from a book published in 1859.
+- Q106: Kuhn trained as a physicist.
+- Q115: messenger RNA, not messenger proteins, delivered to the liver.
+- Q116: not 2024, when Suez and Panama traffic was far lower.
+- Q117: an 1834 English translation; the novel is older.
+- Q118: heights of 1,000–3,000 meters, not 10,000–30,000.
+- Q119: published in English in 1916.
+- Q124: "species", not "breed".
+- Q125: written in 1830 and first published in 1896.
+- Q131: Gordon lives in New York and is not visiting.
+- Q140: the 1873 Vienna event was a World's Fair (*Weltausstellung*).
+- Q142: Austen calls Uppercross a village, not a small town.
+- Q145: Parker Solar Probe reached 692,000 km/h, not 635,300.
+- Q150: the poem was published in 1773, not 1771.
+- Q154: Reynolds's tube lay flat, so not "downwards".
+- Q157: the Manx tail is the dominant expression; the two were swapped.
+- Q170: Miss Kirkman is Hamilton's ally, not his assistant.
+- Q175: the Colosseum was completed in 80 CE, not 72.
+- Q179: the story is "Life of Ma Parker".
+- Q180: indium's density is 7.3, not 22.6.
+- Quotations were matched to the books in Q9, Q27, Q86, Q127, Q133, Q186, Q187 and Q188.
+
+### Cross-Text Connections (0065)
+
+No corrections were made, and there is no record that these 48 were fact-checked as the later sets
+were.
+
+## 4. Questions for review
+
+**222 of the 788 live questions have an open note.**
+
+All are live. When one is settled, delete its row and lower the totals here and in the table below.
+
+| Set | Ask | Changed | Answer | Fact | Unconfirmed | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cross-Text Connections | 0 | 1 | 0 | 0 | 2 | 3 |
+| Text Structure and Purpose | 0 | 0 | 0 | 0 | 0 | 0 |
+| Inferences | 0 | 10 | 1 | 0 | 8 | 19 |
+| Words in Context | 2 | 1 | 0 | 33 | 43 | 79 |
+| Central Ideas and Details | 0 | 7 | 5 | 13 | 21 | 46 |
+| Command of Evidence | 0 | 2 | 24 | 14 | 35 | 75 |
+| **All** | **2** | **21** | **30** | **60** | **109** | **222** |
+
+- **Ask:** needs an answer from the user.
+- **Changed:** our wording or choices differ a lot from OnePrep's. Check it reads well.
+- **Answer:** the key holds, but it is weak, another choice is tempting, or the rating looks odd.
+- **Fact:** a source disagrees, or the wording is loose. OnePrep's was kept.
+- **Unconfirmed:** no source was found, or nobody looked. OnePrep's was kept.
+
+<!-- review:start -->
+
+### Cross-Text Connections
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q34 | Unconfirmed | The underlined sentence was not legible; it was worked out from the explanation |
+| Q42 | Unconfirmed | The reasons the wrong choices are wrong were never opened on OnePrep |
+| Q14 | Changed | Uses OnePrep's written explanation, not the usual steps |
+
+### Text Structure and Purpose
+
+No open notes. The final report says every error found was fixed.
+
+### Inferences
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q55 | Changed | Cats in China: the ending and all four choices are ours |
+| Q103 | Changed | Road tolls: money figures replaced and the correct choice reworded |
+| Q77 | Changed | Trees and drought: choices A, C and D reworded to match the study |
+| Q92 | Changed | Rain follows the plow: choices A, B and D reworded to match the study. 29% correct |
+| Q24, Q78, Q87, Q88 | Changed | One choice reworded in each (D, C, D, B) after a fact was fixed |
+| Q17 | Changed | Lichtenstein taken out, so the passage compares Warhol and Rosenquist only |
+| Q71 | Changed | A museum quotation nobody could find was replaced by a real one |
+| Q59 | Answer | D says critics find the model "difficult to fundamentally overturn"; the passage only hints at it. 33% correct |
+| Q49 | Unconfirmed | How carpet patterns move people |
+| Q70 | Unconfirmed | New Comedy "seldom staged", and its link to sitcoms |
+| Q86 | Unconfirmed | The 1998 Zao Wou-Ki painting could not be found |
+| Q89 | Unconfirmed | The project's work with present-day Spanish speakers |
+| Q98 | Unconfirmed | The scene of Kayapo chiefs travelling by airplane |
+| Q100 | Unconfirmed | What Parisa Gazerani's paper says about data privacy |
+| Q104, Q105 | Unconfirmed | General claims, not looked up |
+
+### Words in Context
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q183 | Ask | Should "cocoa" be "coca"? |
+| Q66 | Ask | We rewrote the passage because OnePrep's 70% figure was wrong. Keep ours, or put the original back? |
+| Q99 | Changed | Sentence reordered; golf balls are now the example of an object on the Moon |
+| Q4 | Fact | *Vathek*: "hardly support himself", but two editions say "could not support" |
+| Q22 | Fact | Calls the Young Adventurers a "detective agency"; in the book they are adventurers for hire |
+| Q36 | Fact | One source says Okuni's troupe also included men; touring the countryside not confirmed |
+| Q48 | Fact | 4,125 exoplanets is dated; NASA now lists 4,803 |
+| Q60 | Fact | "Healing agent" is generous: tested only in mouse cells. Muscle-cell example not found |
+| Q63 | Fact | Says 1771; sources say first printed in 1772 |
+| Q71 | Fact | Says cable breaks were rare; early cables were often broken by anchors |
+| Q72 | Fact | Ghana Television job: sources give 1964 or 1965 |
+| Q77 | Fact | The play had a co-writer, George Cram Cook, who is not named |
+| Q78 | Fact | Latest gibbon count is 44, not "45 or so"; macaque number not confirmed |
+| Q79 | Fact | Sources give 6,000 or 7,000 rats |
+| Q91 | Fact | Study accepted in 2021, published in 2023; it measured brand relationships, not loyalty |
+| Q93 | Fact | "The Panther" was written 1902–03 and collected in 1907 |
+| Q96 | Fact | Asperities are contact points between surfaces, not "points of tension" |
+| Q98 | Fact | Warm winters mean less spring growth overall, not specifically for the fungi |
+| Q117 | Fact | 1950s setting; some guides say 1930s. 26% correct |
+| Q124 | Fact | Title page says 1858, but the book came out in 1859 |
+| Q139 | Fact | "Innovation", where "intervention" is usual |
+| Q148 | Fact | Loose description of a virtual power plant |
+| Q169 | Fact | That Sor Juana learned Nahuatl is doubted |
+| Q172 | Fact | The earliest dictionaries listed hard words |
+| Q181 | Fact | Groups Jean de Meun, who is medieval, with "Renaissance writers" |
+| Q182 | Fact | Calls rayon "flexible", but its elastic recovery is low |
+| Q184 | Fact | Dates the abstract Kandinsky to 1920; he painted abstracts in the early 1910s |
+| Q192 | Fact | Calls Carlos Fuentes a historian; he was mainly a novelist |
+| Q193 | Fact | The Lagos plan was never built or published |
+| Q194 | Fact | 1804 is the first American edition |
+| Q195 | Fact | Garlic bread has "no Italian equivalent", but it comes from bruschetta |
+| Q197 | Fact | "Haphazardly shaped" is loose for graupel |
+| Q201 | Fact | An Ojibwe dictionary disputes the "good berry" translation |
+| Q205 | Fact | 2,150 gigatons was an earlier estimate |
+| Q210 | Fact | "Topography" is loose; "turbulent" is used twice |
+| Q215 | Fact | Calls Malevich Russia's; he may have been born in Kyiv |
+| Q18 | Unconfirmed | "Realistic social behaviors" quotation; the 2013 study was not found |
+| Q32 | Unconfirmed | Young frogs' colors rest on a breeder's page |
+| Q34 | Unconfirmed | Tom Wolfe's "glass boxes" quotation |
+| Q53 | Unconfirmed | Sources differ on how old the ginkgo lineage is |
+| Q55 | Unconfirmed | Exactly 17 Leonardo paintings: only a weak source |
+| Q59 | Unconfirmed | 1916 date; the edition checked is copyright 1920 |
+| Q73 | Unconfirmed | "Without protective padding" |
+| Q80 | Unconfirmed | Gertrude Stein's place in the book |
+| Q87 | Unconfirmed | The claim about Irish authors |
+| Q102 | Unconfirmed | "Straw-like bristles" on capybaras |
+| Q105 | Unconfirmed | 1849 date for the sketch |
+| Q106 | Unconfirmed | "Practicality" as the reason for hiring French sculptors |
+| Q108 | Unconfirmed | Says "States"; only New Jersey confirmed |
+| Q122 | Unconfirmed | The 1851 text was not opened. Rated easy, but 41% correct |
+| Q128 | Unconfirmed | Chinese and Indian ingredients |
+| Q129 | Unconfirmed | *Sinners* not found described as a comedy |
+| Q130 | Unconfirmed | Psychologists in the exhibition |
+| Q132 | Unconfirmed | Feluccas in Morocco |
+| Q135 | Unconfirmed | The comparison of *Vinyl* and *Mad Men* |
+| Q141 | Unconfirmed | Kayla Truth's ancestry |
+| Q147 | Unconfirmed | "Hour-long" waits |
+| Q161 | Unconfirmed | Mammedaty's death |
+| Q162 | Unconfirmed | Menon's 1953 essay |
+| Q163 | Unconfirmed | Chinese rappers |
+| Q167 | Unconfirmed | The link between Hadid and Wright |
+| Q170 | Unconfirmed | "Things that are fixed" quotation |
+| Q180 | Unconfirmed | Pink in the Albers work |
+| Q189 | Unconfirmed | "Ultimate aim" quotation |
+| Q208 | Unconfirmed | That Ottoman tools are still used |
+| Q8, Q15, Q16, Q20, Q26, Q30, Q39, Q52, Q58, Q64, Q107, Q112, Q143, Q159 | Unconfirmed | General knowledge or general claims; not looked up |
+
+### Central Ideas and Details
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q53 | Changed | Coins became amulet molds, and "commerce" became "craft production" in the correct choice |
+| Q17 | Changed | 52 became 59, and choice A was reworded because OnePrep's wrong choice was true |
+| Q94 | Changed | Stagflation: the cause is now "some historians have argued" |
+| Q6, Q54 | Changed | Dates and facts reworded |
+| Q15, Q23 | Changed | Fixed from general knowledge, not looked up |
+| Q69 | Answer | The answer says "empty", but the excerpt never does. Adding the story's next lines ("singularly deserted") would be fairer |
+| Q88 | Answer | 37% correct; A is tempting |
+| Q93 | Answer | 21% correct; the answer holds |
+| Q104 | Answer | Credits Riegel with the gummy bear's current form, which came later |
+| Q121 | Answer | 43% correct; A is tempting. "No longer living" is stronger than the paper |
+| Q35 | Fact | "Decades away" may be out of date |
+| Q38 | Fact | One of the four fastest stars has a helium atmosphere |
+| Q52 | Fact | Shares four lines with an existing "Morning Joy" question |
+| Q57 | Fact | "Most participants" is a stretch; it was about half |
+| Q58 | Fact | Wording is from the 1896 edition; the 1864 date rests on one blog |
+| Q61 | Fact | Who wrote *Hercules Oetaeus*, and when, is disputed |
+| Q63 | Fact | 15,000 a week is for all London theaters; Douglas Trevor source not confirmed |
+| Q65 | Fact | Calls South Dakota Robinson's "home state"; born in Wisconsin |
+| Q76 | Fact | "Greater ability to regulate electron flow" is not supported |
+| Q77 | Fact | 1903 is the New York edition; London's was reviewed in 1902 |
+| Q81 | Fact | The 8th-century date is approximate |
+| Q95 | Fact | "Autobiographical novel" here, "memoir" in another question in the bank |
+| Q114 | Fact | The co-creator, Rubén Santantonín, is not mentioned |
+| Q10 | Unconfirmed | Sturtevant details (1960 name change, Wesselmann) |
+| Q24 | Unconfirmed | The link between Takanaka and techno |
+| Q50 | Unconfirmed | The 2019 and 2022 projects |
+| Q56 | Unconfirmed | "Something for everyone" as Barnum's words |
+| Q59 | Unconfirmed | The Orwell passage was not checked |
+| Q71 | Unconfirmed | Only the opening lines were checked |
+| Q72 | Unconfirmed | *Spacemanship*: arrows and colors |
+| Q78 | Unconfirmed | The Stan Lee cameo rests on one book review |
+| Q82 | Unconfirmed | "Masterpiece" and the sunflowers |
+| Q89 | Unconfirmed | The salamander comparison |
+| Q91 | Unconfirmed | Gortat's quotation |
+| Q99 | Unconfirmed | Which Baldwin novel Katsura illustrated |
+| Q115 | Unconfirmed | Ella Fitzgerald and the microphone |
+| Q116 | Unconfirmed | The Ottoman dates |
+| Q118 | Unconfirmed | The "recent" sea star genome |
+| Q3, Q8, Q18, Q19, Q22, Q105 | Unconfirmed | Not looked up |
+
+### Command of Evidence
+
+| Question | Type | Why |
+| --- | --- | --- |
+| Q122 | Changed | Tennis-ball bars redrawn: OnePrep's second bar shows about 39%, but its answer says 40–50% |
+| Q128 | Changed | "Circa 820" is our own estimate |
+| Q12 | Answer | A is nearly right: that solo also fills most of its track. Solo lengths not confirmed |
+| Q20 | Answer | 41% correct; D is tempting |
+| Q27 | Answer | The correct choice shortens Cavendish's sentence slightly |
+| Q60 | Answer | Italy's ratio falls 9 points a year, so it would pass 60% in about 9 years, which weakens the passage. The US figure is a forecast (actual about 121%) |
+| Q104 | Answer | 25% correct. Chart not checked |
+| Q112 | Answer | Mentions a meteorite older than the Sun; only its grains are |
+| Q134 | Answer | 47% correct. C's first half also describes one people spreading, and the Hawaii and Easter Island dates are earlier than a major study's (about 1190–1290) |
+| Q138 | Answer | Rated easy, but 40% correct; B is tempting |
+| Q173 | Answer | A is a little ambiguous: 15° is the best temperature shown for psychrophiles |
+| Q48, Q49, Q68, Q69, Q71, Q77, Q80, Q83, Q111, Q113, Q117, Q123, Q124, Q130, Q136 | Answer | Low accuracy, 31–53%. Q111 is rated easy. Figures also not confirmed in Q48, Q71, Q77, Q80, Q83, Q111, Q113, Q130, Q136, and Q124's rise in wild gaur |
+| Q40 | Fact | No 2025 *Lowercase* album was found |
+| Q139 | Fact | The real *Vivian Grey* is quite political, though the stem says "if true" |
+| Q144 | Fact | The edition checked is worded slightly differently |
+| Q146 | Fact | Loose on metamorphic rock |
+| Q147 | Fact | Murray's title is *Oedipus King of Thebes* |
+| Q148 | Fact | The answer covers price and goats, not speed |
+| Q161 | Fact | "Handles their workings" is loose |
+| Q162 | Fact | A, B and D cut Austen's sentences short; 1794 is only approximate |
+| Q169 | Fact | Bogotá added about 52 miles of lanes during 2020 itself, not after |
+| Q171 | Fact | KTNN is a commercial station; the passage implies nonprofits |
+| Q178 | Fact | Trends not confirmed, except the purple urchin's. Maine's green urchins were declining in 2025 |
+| Q180 | Fact | Low-density metals "shrinking as they cool" is loose |
+| Q189 | Fact | Percentages not confirmed, and they do not add to 100 |
+| Q197 | Fact | The real index compares web content with internet users; the passage describes it differently |
+| Q52 | Unconfirmed | Erosion rates; 100–800 for the Arctic may be high |
+| Q36 | Unconfirmed | Where the name "fly ash" comes from |
+| Q96 | Unconfirmed | The depth finding |
+| Q13, Q18, Q22, Q26, Q29, Q30 | Unconfirmed | Copies sold; daily use; densities; oxygen totals; dinosaur speeds; percentages |
+| Q35, Q39, Q47, Q51, Q53, Q55, Q63, Q64, Q65, Q74, Q76 | Unconfirmed | Table or chart figures. Q47 is seasons 2–4; Q53 is 1739 |
+| Q116, Q118, Q132 | Unconfirmed | Figures. For Q132, only the density |
+| Q140, Q143, Q152, Q163, Q175, Q182 | Unconfirmed | Object counts; dates; the 2009 count; resistivities; capacities (the baths are usually given as 1,600); densities and growth rates |
+| Q145 | Unconfirmed | Cassini and Mariner speeds; sources vary on Helios 2 |
+| Q164 | Unconfirmed | Demaubus |
+| Q194 | Unconfirmed | *Zero Canyon* |
+| Q181, Q195, Q196 | Unconfirmed | Not checked online |
+
+The figures in the charts of Q80–Q112 were not checked at all. Only the questions named above are
+counted.
+
+<!-- review:end -->
+
+**Low accuracy on OnePrep, not counted above:** Cross-Text Q10 31%; Text Structure Q34 29%, Q48 32%;
+Inferences Q66 26%; Words in Context Q115 26%, Q137 31%, Q198 32%; Command of Evidence Q174 27%,
+Q183 33%.
+
+**Rated easy but under 60% correct, not counted above:** Cross-Text Q9, Q47; Text Structure Q55,
+Q64, Q66, Q71; Inferences Q73, Q96; Words in Context Q70, Q131, Q153 (39%), Q158, Q162; Central
+Ideas Q25, Q52, Q68, Q100; Command of Evidence Q172.
+
+**What this list may miss:** it was put together from the sessions' reports. The final Inferences
+and Text Structure reports were read, but not every batch report before them.
+
+## 5. Math drafts: what to know before building
+
+Nothing here is live. Raw text, explanations and checks are in `drafts/math-linear-functions/`,
+`drafts/math-two-variable-data/` and `drafts/math-statistical-claims/`. Every Linear and
+Two-variable answer was recomputed and matches OnePrep, except that OnePrep's key for Linear Q221 was
+never seen, so B is ours.
+
+**To decide:** the `source_ref` pattern (an idea: `MATH-PRACTICE-<set>-Qn`).
+
+**Format, from the live Maths pool:** `subject` is `mathematics`; the whole question goes in
+`stem` with no passage; plain text such as `2^(x)`, `≤` and an ASCII minus. A typed answer uses
+`answer_kind = 'entry'` and `question_keys.accepted`. Linear drafts write `(2/5)x` and the pool
+writes `1/4x`, so make them match. Skills: `linear_functions` (section `algebra`);
+`two_variable_data_models_and_scatterplots` and
+`evaluating_statistical_claims_observational_studies_and_experiments` (section
+`problem_solving_and_data_analysis`).
+
+### Linear functions
+
+- **Text we changed:** Q21, Q28, Q46 (≤ and ≥), Q41 (h(x)), Q53 ($1,200), Q64, Q81, Q89 (added
+  "g(x) ="), Q118 ($57.50), Q189 (stray gap), Q192 (comma).
+- **Not really linear:** Q21 and Q54 show curves; Q162 is a parabola and a line.
+- **Odd content:** Q28's line continues left of x = 0; Q43's account goes below 0; in Q82, sales
+  fall as ads rise; Q142's line is drawn too steep; Q198 could say "The graph of the linear
+  function p is shown, where y = p(x)."
+- **Rating looks wrong, harder than its label:** easy at Q46 38%, Q93 64%, Q107 53%, Q227 69%;
+  medium at Q70 34%, Q71 39%, Q218 40%.
+- **Rating looks wrong, easier than its label:** medium at 93–97% in Q58, Q96, Q113, Q128, Q133,
+  Q143, Q150, Q158, Q165, Q177, Q181; hard at 84–93% in Q83, Q122, Q147, Q188.
+- **Near copies:** Q62 and Q66; Q96 and Q31; Q59 and Q116, and Q48 and Q111, with different
+  ratings; Q161 (medium) and the pool's CB-3122fc7b (hard).
+- **Typed answers:** Q15 165, Q17 67, Q18 29, Q19 7, Q33 20, Q35 35, Q44 885, Q49 90, Q50 30,
+  Q57 40, Q73 23/2, Q83 57/2, Q87 26/5, Q88 36, Q90 79, Q94 12, Q100 51, Q102 4, Q105 7, Q109 9,
+  Q115 14, Q120 5700, Q122 -40, Q124 117, Q130 4, Q131 1008, Q138 13, Q154 2650, Q161 239, Q165 45,
+  Q167 1/18, Q174 100, Q180 40, Q185 150, Q206 4, Q214 8, Q215 125, Q216 4, Q219 75, Q226 69.
+- **Tables to draw:** Q20, Q35, Q47, Q56, Q58, Q64, Q67, Q83, Q114, Q115, Q117, Q129, Q137, Q145,
+  Q147, Q149, Q176, Q177, Q188, Q189, Q201, Q202, Q221. The choices are tables in Q2, Q30, Q92 and
+  Q103.
+- **Table contents not in the raw file's headers:**
+  - Q92, x then k(x): A 5, 58; 10, 116; 15, 174. B 5, 5; 10, 10; 15, 15. C 5, 58; 10, 58; 15, 58.
+    D 5, 0; 10, 0; 15, 0.
+  - Q103, x then h(x): A 0, 0; 2, 6; 4, 12. B 0, 0; 2, 16; 4, 32. C 0, 3; 2, 19; 4, 35. D 0, 8;
+    2, 14; 4, 20.
+  - Q188, x then f(x): -5, 9; -3, 15; -1, 21; 1, 27.
+- **Picture position:** between paragraphs in Q58, Q64, Q107, Q123, Q140, Q176, Q177, Q210 and
+  Q221; above the text in Q188 and Q202.
+
+| Graph | Draw |
+| --- | --- |
+| Q21 | y = 400 - 10(x - 5)² |
+| Q28 | y = 2x - 4, axes -10 to 10 |
+| Q50 | y = 10x + 30, to just past x = 8 |
+| Q54 | curve through (0, 250), (1, 216), (2, 183), (3, 150), (4, 120), (5, 97), (6, 78), (7, 62), (8, 50) |
+| Q59 | line (-4, 1) to (6, 6), dots at (0, 3) and (4, 5) |
+| Q60 | line (-6, -6) to (6, 0), dots at (0, -3) and (6, 0) |
+| Q95 | y = (9/14)x + 9 |
+| Q97 | line through (0, 4) and (6, 0) |
+| Q106 | (0, 0) to (600, 120), K and kPa |
+| Q107 | (0, 50) to (7.5, 275), hours and dollars |
+| Q116 | rising line, crossing just left of x = -8 and just above y = 9 |
+| Q118 | line through (1, 100) and (4, 225) |
+| Q123 | from (0, 0) through (2, 150) and (4, 300), seconds and requests |
+| Q125 | (-5, -0.5) to (5, 4.5) |
+| Q140 | y = 4x + 120, x from 0 to 50, exactly through 240 |
+| Q142 | y = (1/2)x + 3 |
+| Q152 | v = 4t with dots, axes relabeled t and v |
+| Q180 | y = 5x + 40, hours and dollars |
+| Q186 | y = 0.05x, K and atm |
+| Q198 | y = 2x - 3, axes -5 to 5 |
+| Q210 | (0, 0) to (10, 500), a dot every 2 V, volts and rpm |
+
+### Two-variable data, Q1–Q30
+
+- Graph data, measured from the screenshots, is in `tv_graphs.py`.
+- **Text we changed:** Q18, 0 ≤ x ≤ 9 became 8.
+- **Pictures to fix when drawing:** Q1, Q2 and Q19 have uneven axes; Q15's axis jumps; Q16 is not a
+  true exponential; Q17's 2011 dot is misplaced; Q26 has a needless break mark.
+- **Review:** Q4 mentions 10 stations but shows only the line (plan: add 10 dots); Q17 has no 2019
+  dot; Q30's "Marketing spend (1000s)" has no unit. Ratings look odd in Q11 (medium, 43%), Q13
+  (easy, 55%), Q16 (hard, 82%) and Q26 (easy, 63%).
+- **Typed answers:** Q18 7.5, Q22 6.
+- No exact copies of pool questions. Some differ only in their numbers and choices: Q8 CB-5f3ee607,
+  Q12 CB-1adb39f0, Q14 and Q29 CB-d230e963, Q21 CB-9a144a01, Q23 CB-03a16790.
+
+### Evaluating statistical claims
+
+All 11 are reworded versions of `CB-…` questions already in the pool. Adding them was recommended,
+because the pool has only 14 on this skill.
+
+## 6. Still needed from the user
+
+1. Math: Two-variable data Q31–Q71.
+2. Math: Linear functions Q209; the Info tab for Q193, Q196, Q211 and Q212; the Explanation for Q221.
+3. English, sent or confirmed as locked: Command of Evidence Q11, Q21, Q31, Q41; Central Ideas Q11,
+   Q21, Q31; Words in Context Q41, Q51, Q61; Cross-Text Q21, Q31, Q41, Q51.
+
+## 7. Damaged questions in the live Maths pool
+
+These are `CB-…` questions, not OnePrep's. They were found on 29–30 December 2026 while checking for
+repeats: **73 damaged, plus 7 with a stray "?-"**. Some have scrambled numbers in a data list,
+some have letters run together, and some have lost the question itself. Nothing has been changed.
+The list is in `drafts/math-pool-damage/list.txt`. The scans looked for known patterns only, so
+there may be more. Before fixing any, show the user the restored wording.
+
+## 8. Waiting for the user's decision
+
+1. Add the finished Math sets to the live pool?
+2. Fix the damaged Maths questions?
+3. Words in Context Q183: is "cocoa" meant to be "coca"?
+4. Words in Context Q66: keep our passage, or put OnePrep's back?
+5. Take `drafts/` off `main`? The user asked for drafts to stay off it, and pull request 102 merged
+   them on 29 December.
+
+Do none of these without a yes.
+
+## 9. Keeping this file true
+
+In the same push as the work:
+
+- **A migration goes live:** update both tables in section 1, the pool positions, the next migration
+  number and "What happened".
+- **A fact is corrected:** add it to section 3, and to the migration's header.
+- **A question needs a person's eye:** add a row to section 4, and raise its totals.
+- **A review question is settled:** delete its row, and lower the totals.
+- **Drafts grow, or something missing arrives:** update sections 1, 5 and 6.
+- **The user decides something:** remove it from section 8, and record a new rule in section 2.
+
+Count from the live database, not from memory:
+
+```sql
+select split_part(source_ref, '-Q', 1) as set, difficulty, count(*)
+from questions
+where source_ref like 'ENG-PRACTICE-%'
+group by 1, 2
+order by 1, 2;
+```

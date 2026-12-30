@@ -31,6 +31,8 @@ Supporting material:
 - [English Diagnostic Key Review](reference/english-diagnostic-key-review.md) — where every
   loaded key came from: the seven printed answers that were wrong, and the 40 written from
   scratch
+- [OnePrep Questions](oneprep.md) — what is live from OnePrep, what it got wrong, the questions
+  still to review and why, and what is missing. Read it before any OnePrep work, and update it after
 - [`schema/schema.sql`](schema/schema.sql) — proposed DDL
 - [`schema/rls.sql`](schema/rls.sql) — proposed row-level security, plus the nine tests that
   form the security contract
