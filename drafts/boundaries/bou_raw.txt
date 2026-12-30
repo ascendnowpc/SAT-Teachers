@@ -616,9 +616,338 @@ B: the cloud properties that the particle affects?
 C: the cloud properties that the particle affects.
 D: which cloud properties does the particle affect?
 
-#98|Concrete poems|?|?|?|?|?|A
+#98|Concrete poems|medium|82|20|13|33|A
 P: Shaped like the objects that they describe, concrete poems may seem quirky, gimmicky, and unique to the recent ______ their premises date back to the late Renaissance at the very least. George Herbert’s 1633 composition “Easter Wings,” for example, features lyrics molded into schematic v-like shapes—the wings of the title.
 A: past, yet
 B: past yet
 C: past
 D: past,
+
+#99|Quenching steel|easy|86|22|14|34|B
+P: Solid steel achieves sturdiness and flexibility as a result of a two-part process. First, molten steel is hardened in a rapid cooling known as ______ after the quenched steel has hardened fully, it is reheated in a "tempering" stage that improves the steel's strength and ductility.
+A: "quenching" and second
+B: "quenching." Second,
+C: "quenching" second
+D: "quenching, second
+
+#100|Bioethics|hard|65|42|27|1:05|D
+P: Bioethics, as a formal field of study, at times defies easy classification within university departments. Already an area that would naturally be of interest to practicing doctors (who would flock to medical schools) and genomicists (who would more likely perform ______ it is also the province of humanist scholars, who trace some tenets of bioethical thought to the Greek philosopher Aristotle.
+A: research in biology departments)
+B: research) in biology departments;
+C: research in biology departments,
+D: research in biology departments),
+
+#101|Vicky Holt Takamine|medium|70|22|14|35|D
+P: Vicky Holt Takamine—an expert teacher of time-honored Hawaiian ______ regards her work as a combination of art and activism. In an interview with the National Endowment for the Arts, she asserted that hula is a “tool for organizing community around issues that are facing Native Hawaiians.”
+A: dances—particularly the hula,
+B: dances particularly—the hula,
+C: dances, particularly the hula,
+D: dances, particularly the hula—
+
+#102|Infants and musical meter|hard|70|23|15|39|B
+P: Because research has shown that infants prefer the musical meters (e.g. the number of beats per measure) of their parents’ cultures against the musical meters of other ______ it is likely that the brains of developing fetuses register, in some capacity, the music that the fetuses are exposed to during the latter part of pregnancy.
+A: cultures, so
+B: cultures,
+C: cultures so
+D: cultures
+
+#103|DNA and 3D imaging|hard|54|41|27|1:04|A
+P: Future breakthroughs in three-dimensional imaging, some of which could enhance consumer products from tablets to flat screen televisions, may be premised on a common biological structure—namely, the scaffolding of ______ of the molecule, indeed, have shown promising preliminary results when used to structure light rod arrays in virtual reality devices.
+A: DNA. Strands
+B: DNA; as strands
+C: DNA, strands
+D: DNA strands
+
+#104|Jennie Ross Cobb|medium|65|38|25|59|B
+P: Photographer Jennie Ross Cobb produced images that trace how the Cherokee Nation of Oklahoma adapted to modernity. These photographs of Cobb’s fellow Cherokees are valuable for much more than their historical or ethnographic value; indeed, by capturing her subjects as they ambled to ______ Cobb succeeded in introducing a spontaneous, candid sensibility into the often stately photography of the late 1800s.
+A: school, or wandered along railroad tracks
+B: school or wandered along railroad tracks,
+C: school or wandered along railroad tracks
+D: school, or wandered along railroad tracks,
+
+#105|Claws and convergent evolution|easy|75|22|15|35|A
+P: The evolution of the claws of insect-eating mammals represents a ______ process by which different species exhibit similar biological structures. Here, the savannah-based giant anteater and species like the aardvark developed claws with comparable uses.
+A: case of convergent evolution—a
+B: case of convergent evolution a
+C: case—of convergent evolution a
+D: case—of convergent evolution—a
+
+#106|Nebulae|medium|52|29|19|48|D
+P: Nebulae can signify one of two converse conditions. While some of these vast clouds of cosmic clouds and dust, such as the Nebula M16 (the so-called "Eagle Nebula"), are hotbeds of star ______ nebulae appear throughout the known universe in the aftermath of the destruction of highly mature late stage stars.
+A: formation yet
+B: formation, yet
+C: formation
+D: formation,
+
+#107|Irène Némirovsky|medium|40|38|23|1:01|D
+P: Ukrainian author Irène Némirovsky excelled at crafting protagonists granted immense responsibilities and haunted by conflicting ______ from the self-sabotaging title character of her breakthrough novel David Golder to the conflicted, cagey narrator of The Courilof Affair.
+A: duties and
+B: duties, and
+C: duties;
+D: duties,
+
+#108|Nonprofit news|medium|82|23|16|37|D
+P: Nonprofit news outlets tend to be smaller and more localized than their larger, profit-driven counterparts; however, in the recent past, these relatively small-scale organizations have exhibited ______ that surprise some commentators. Web traffic to nonprofit sites has also experienced uptrends, according to the 2022 Institute for Nonprofit News Index Report.
+A: traits of growth, and stability
+B: traits, of growth and stability
+C: traits, of growth and stability,
+D: traits of growth and stability
+
+#109|Lesley Lokko|easy|55|18|12|30|C
+P: In promoting breakthrough African architecture, Lesley ______ of Ghanaian-Scottish descent, has become an advocate for young innovators even in traditional settings. She curated the revered 2023 Venice Biennale in Architecture—using this stint to increase representation of African architects, some as young as 24, in the showcase.
+A: Lokko, an architect,
+B: Lokko an architect,
+C: Lokko, an architect
+D: Lokko an architect
+
+#110|Rainfall in Viterbo|hard|62|31|19|51|B
+P: Gauging the role of rainfall in Viterbo, Italy, a team of researchers took an extensive series of precipitation measurements between 1995 and 2005. These scientists did not monitor the rain on a continuous ______ they set out a device that registered rainfall at thirty-minute intervals, an acceptable approach given the intermittent patterning of the rain itself.
+A: basis; though,
+B: basis, though;
+C: basis. Though
+D: basis, though,
+
+#111|Indian Pueblo Cultural Center|medium|81|24|16|38|D
+P: The Indian Pueblo Cultural Center of Albuquerque acknowledges and promotes the fact that the term “Pueblo” encompasses a variety of ______ the Center calls itself a “gateway to the 19 Pueblos of New Mexico” and uses this framework of multiple Pueblo tribes when introducing visitors to the roughly 4500 artifacts in its collection.
+A: traditions, indeed
+B: traditions, indeed,
+C: traditions indeed,
+D: traditions; indeed,
+
+#112|Modern stained glass|easy|76|18|12|30|B
+P: Stained glass, long associated with the church windows of distant ______ actually was the material of choice for some outstanding modern artisans and artists, including Georg Meistermann (1911–1990) of Germany.
+A: centuries
+B: centuries,
+C: centuries, and
+D: centuries and
+
+#113|The Namesake on film|hard|59|36|24|55|D
+P: Among the challenges faced by director Mira Nair in her 2006 adaptation of Jhumpa Lahiri’s novel The Namesake was the matter of how to convincingly “reverse-age” the actor, Kal Penn, ______ Entering his late twenties during filming, Penn was tasked with depicting his character at significantly earlier life stages; these included a series of tumultuous teenage years.
+A: was cast to play Lahiri’s protagonist?
+B: was cast to play Lahiri’s protagonist.
+C: cast to play Lahiri’s protagonist?
+D: cast to play Lahiri’s protagonist.
+
+#114|Sherry Turkle|hard|38|28|19|43|C
+P: In the past three decades, shifting norms surrounding digital technologies and social media have caused social psychologists to revise their opinions; the case of one such ______ is instructive. In 1996, she appeared in a Wired Magazine cover story as an apparent proponent of new communication media, only to emerge—within a decade or so—as a pointed critic of the same technologies.
+A: expert; Sherry Turkle
+B: expert, Sherry Turkle
+C: expert, Sherry Turkle,
+D: expert Sherry Turkle,
+
+#115|Jaguar sports cars|medium|75|18|11|31|B
+P: Celebrated even now by automotive journalists as objects of great ______ the earliest Jaguar sports cars to reach the United States were not necessarily intended for everyday use. Accordingly, much Jaguar branding and advertising emphasized the cars’ aesthetic properties and—somewhat oddly, in light of rumors that Jaguars were technically unreliable—the cars’ prowess in professional racing.
+A: beauty
+B: beauty,
+C: beauty but
+D: beauty, but
+
+#116|Formula 1 and tourism|hard|52|36|23|58|A
+P: Professor Rachel J.C. Fu specializes in the tourism and hospitality industries, areas of the world economy that, in the years ahead, could be stimulated by events such as Formula 1 motor races, which Fu (herself a Formula 1 enthusiast) links to such ______ “expanded broadcasting rights, sponsorship deals, and a growing global fan base.”
+A: assets as
+B: assets, as
+C: assets as:
+D: assets as,
+
+#117|Douglass and photography|easy|42|32|21|51|D
+P: Frederick Douglass, who escaped from slavery to become an author and activist, discerned the power of photography in fighting prejudice. He praised the camera’s ability to objectively record the prowess and composure of African-American intellectuals, politicians, and ______ Douglass himself was photographed over 160 times.
+A: educators and,
+B: educators,
+C: educators
+D: educators, and
+
+#118|Sea snakes|hard|65|32|21|50|D
+P: A 2018 feature article by biologist Harvey Lillywhite calls attention to the more than 60 species of sea snakes, animals which give birth to live young, span a considerable range of Pacific and Indian ocean shorelines, and serve as top-tier predators in coral reef ecosystems. Sea snakes are also somewhat at ______ changes in ocean temperature in fact imperil these reptiles.
+A: risk,
+B: risk, which
+C: risk: which
+D: risk:
+
+#119|Prakash Singh|hard|57|37|25|58|C
+P: Social scientists based in India have been skeptical of the applicability of European modes to Asian community, family, and government contexts, but Prakash Singh, while sharing some of these doubts, promotes a rather different ______ the selective incorporation of theories such as those of French thinker Emile Durkheim into analyses of India's social conditions.
+A: approach, and
+B: approach;
+C: approach—
+D: approach
+
+#120|The Jeweled Isle|hard|48|38|24|58|D
+P: In 2019, the Los Angeles County Museum of Art (LACMA) organized what was then the single most expansive showcase of items from Sri Lanka—the exhibition "The Jeweled Isle," which considered a stunning range of media, artistic contexts, and ideological ______ of approximately 240 items, the LACMA display spanned nearly 2000 years of Sri Lanka’s history.
+A: influences consisting
+B: influences—that consisting
+C: influences—consisting
+D: influences. Consisting
+
+#121|Tau Lewis|hard|70|28|18|46|B
+P: Jamaican-Canadian artist Tau Lewis conveys her multifaceted vision through a single ______ repurposed fabric, which Lewis then fashions into works ranging from wall-mounted and mask-like compositions that she calls “soft portraits” to an installation centered on a single gargantuan figure and adorned with hanging strands of cloth.
+A: medium; of
+B: medium:
+C: medium: of
+D: medium
+
+#122|Jeong Kwan|medium|77|12|8|22|C
+P: Without any formal training as a chef, Buddhist ______ has won accolades such as a 2022 Icon Award for her cuisine, which Kwan herself premises on bringing “spiritual and mental energy together” and “maximizing the taste and nutrition from plant-based ingredients.”
+A: monk, Jeong Kwan,
+B: monk, Jeong Kwan
+C: monk Jeong Kwan
+D: monk Jeong Kwan,
+
+#123|Franco-Prussian War|easy|59|30|19|49|C
+P: The Franco-Prussian War of 1871 ended in a resounding defeat for France. At the time, this outcome had the power to ______ France was, after all, a preeminent military force and cultural center, while Prussia (the forerunner of modern Germany) was a more recently-formed entity best understood as a loose confederation of provinces.
+A: surprise; because
+B: surprise: and
+C: surprise.
+D: surprise
+
+#124|Horses in the Americas|easy|95|15|10|24|A
+P: Horses spread through the Americas during the Age of Exploration, but this proliferation is best understood as a human-driven reintroduction, not an absolute first appearance. Ancestors of modern horses could be ______ in the Western Hemisphere around 4 million years ago, only to disappear within the past 10,000 years.
+A: found
+B: found:
+C: found;
+D: found—
+
+#125|The dawn chorus|hard|80|33|21|52|D
+P: Every year, weather watchers eagerly await clues to the onset of spring, at times anticipating personal favorites among ______ of these individuals find the phenomenon of the “dawn chorus”—in which songbirds loudly make their presence known in a morningtime search for food and mates—especially gratifying.
+A: them, for instance, some
+B: them for instance: some
+C: them, for instance. Some
+D: them. For instance, some
+
+#126|Hand washing|medium|90|22|15|33|C
+P: Public outreach involving large ads at transit stops and free clinics at local festivals has greatly reduced the spread of contagious illnesses in modern ______ the most effective way to prevent most infectious diseases within urban populations is, arguably, simple hand washing.
+A: cities
+B: cities but
+C: cities, but
+D: cities,
+
+#127|Nickelodeons|hard|51|40|27|1:00|B
+P: Nickelodeons began appearing throughout the US around 1905. Designed to provide inexpensive and informal entertainment, these storefront movie houses ran films on a continuous loop. Patrons could stop in at any ______ parts of a movie would not matter much since, after all, the films were carefree entertainment and could loop back around in any case.
+A: time and “missing”
+B: time. “Missing”
+C: time. When “missing”
+D: time, “missing”
+
+#128|Craquelure|hard|32|42|26|1:07|A
+P: The cracks that naturally emerge in applied oil paint over time can be removed by a few different means. Heat guns and paint sanders can both eliminate these ______ some artists and collectors prize such crack networks, or craquelure, as signs of pedigree and sources of aesthetic interest.
+A: cracks, though
+B: cracks, though;
+C: cracks: though
+D: cracks, though,
+
+#129|Styluses|hard|64|36|22|59|A
+P: The popularity of pencils in academic settings never translated to the use of styluses (small pencil-like ______ tablet and smartphone technologies, a phenomenon driven in part by a distaste for styluses among product designers and in part by the rapidity with which consumers could misplace styluses.
+A: implements) with
+B: implements):
+C: implements), with
+D: implements)—with
+
+#130|Hart Crane's The Bridge|hard|41|35|22|55|D
+P: Fashioned as an American epic, Hart Crane’s 1930 long-form poem The Bridge is notable for the sheer number of time periods and cultures that it borrows images and ______ the Aztecs before contact with Europe, Chesapeake-based Native Americans during the arrival of the first English expeditions, and 20th century New Yorkers of a variety of backgrounds.
+A: allusions from
+B: allusions, from
+C: allusions: from
+D: allusions from:
+
+#131|McMurdo Dry Valleys|easy|83|25|15|41|A
+P: In Antarctica's McMurdo Dry Valleys, the ground is not covered with snow. For climate scientists, the anomalous state of the Valleys makes these ______ testing grounds for hypotheses about temperature fluctuations.
+A: regions fascinating
+B: regions, fascinating
+C: regions; fascinating
+D: regions—fascinating
+
+#132|Soft robots|hard|81|32|20|51|A
+P: So-called “soft” robots combine standard automated technology with pliable materials that are inspired by organic substances—but ______ A team of engineers has developed a soft robotic arm that displays rudimentary smell-like capabilities when presented with specific chemicals and could be the forerunner of “soft biohybrid robots that can adapt their abilities to sense, feel and move,” in the words of team member Carmel Majidi.
+A: is it possible to impart organically-inspired “senses” to these robots as well?
+B: is it possible to impart organically-inspired “senses” to these robots as well.
+C: possibly organically-inspired “senses” is imparted to these robots as well.
+D: possibly organically-inspired “senses” are imparted to these robots as well?
+
+#133|Translating Finnegans Wake|medium|43|39|25|1:02|C
+P: James Joyce’s experimental novel Finnegans Wake is widely considered untranslatable, teeming with invented words and puzzling syntax that perplex readers of the English original. Translations have been ______ the most commercially and linguistically successful of these is arguably Dai Congrong’s assured Chinese rendition, which rapidly sold out all 8000 copies in its first print run.
+A: attempted nonetheless
+B: attempted; nonetheless;
+C: attempted nonetheless;
+D: attempted nonetheless,
+
+#134|The first Tour de France|easy|74|21|13|34|A
+P: Cyclist placements in the Tour de France have been analyzed using temporal comparisons. For example, in the inaugural (1903) ______ the first-place cyclist concluded the race 64 hours before the cyclist who placed last.
+A: competition,
+B: competition:
+C: competition—
+D: competition;
+
+#135|Dachshunds|easy|85|14|9|22|D
+P: According to some dog breeders, well-proportioned dachshunds follow an ______ "golden ratio." Ideally, a dachshund's body will be twice as long as it is high.
+A: anatomical:
+B: anatomical,
+C: anatomical—
+D: anatomical
+
+#136|Toronto's raccoons|hard|85|31|21|49|C
+P: Perhaps the most unusual distinction that Toronto has earned is its status as “The Raccoon Capital of the World.” Indeed, the city’s raccoons have been widespread recently, with the count estimated at 100,000 in 2017 and then at 200,000 ______ instead of directly reducing the raccoon count, Toronto now promotes measures—warning visitors against feeding raccoons, for example—to discourage the raccoons from becoming bothersome.
+A: in 2022, now:
+B: in 2022, now
+C: in 2022. Now,
+D: in 2022, now,
+
+#137|Brain plasticity|hard|40|41|25|1:07|D
+P: Modern neuroscience is premised on the idea that the human brain retains a high level of plasticity, or ______ proves capable of adjusting its core functions in response to stresses and stimuli. According to developmental biologist Ashley Maynard, some salamanders have an even more radical form of plasticity: they can regenerate entire portions of their brains.
+A: adaptability and over time
+B: adaptability and, over time,
+C: adaptability and, over time
+D: adaptability, and, over time,
+
+#138|Walter Scott's words|easy|67|22|15|36|D
+P: Nineteenth century novelist Walter Scott may not be especially widely read at present. However, he coined words that remain in wide ______ of the most prominent of these are "blackmail" and "glamour."
+A: circulation two
+B: circulation and two
+C: circulation, two
+D: circulation. Two
+
+#139|Football's golden age|easy|76|19|13|30|D
+P: Sometimes, sports must wait decades after their founding to truly flourish. Take football in the United ______ first intercollegiate football game took place in 1869, but the first "golden age" of football is widely understood as beginning around 1920.
+A: States the
+B: States? The
+C: States! the
+D: States. The
+
+#140|Relief carving|easy|75|19|12|30|C
+P: Relief carvings in stone can be classified as either "high" or "low" based on the depth of the carving itself. While low-relief carvings are slightly raised from a ______ high-relief carvings feature articulated figures and require the removal of much more stone.
+A: surface
+B: surface;
+C: surface,
+D: surface—
+
+#141|Rubens's studio|hard|61|36|23|57|D
+P: Peter Paul Rubens, a prolific Flemish Renaissance painter, did not create all elements of the paintings attributed to ______ they had reviewed a sketch of Rubens’s intended composition, artists employed in Rubens’s painting studio would render the image on a canvas that could stretch twenty feet wide, and Rubens himself would later provide the final embellishments.
+A: him after
+B: him:
+C: him, after
+D: him: after
+
+#142|Green ocean water|hard|72|33|22|53|C
+P: Ocean water’s greenish color results, in several cases, from the presence of phytoplankton in a fundamentally healthy ______ various pollutants also occasion instances of ocean water taking on a greenish hue, unfortunately.
+A: ecosystem and
+B: ecosystem,
+C: ecosystem;
+D: ecosystem
+
+#143|Luck or skill in investing|easy|90|18|12|28|D
+P: Questions abound about whether success in investment is the ______ of luck or of genuine skill. A legendary investor may indeed make a few visionary bets on companies, sectors, or asset categories. Still, what guides such successful outcomes?
+A: product, and
+B: product and
+C: product,
+D: product
+
+#144|Super-Earths|hard|63|32|21|49|D
+P: Planets throughout the universe are often described through comparisons to planets within the solar system itself—conveniently though not always accurately. For example, any ______ is known as a “super-Earth” even though some of its traits are not necessarily Earth-like. Several known super-Earths may not in fact have atmospheres.
+A: planet, larger than Earth but smaller than Neptune
+B: planet, larger than Earth but smaller than Neptune,
+C: planet larger than Earth but smaller than Neptune,
+D: planet larger than Earth but smaller than Neptune
+
+#145|Piezoelectricity|medium|81|23|15|35|A
+P: A tendency to generate an electric charge due to the application of pressure—a phenomenon known as “piezoelectricity”—is one of the most intriguing ______ generally. Piezoelectric properties help to explain why quartz has been so useful in some devices—for instance, wristwatches.
+A: properties of quartz crystals
+B: properties of quartz crystal's
+C: properties' of quartz crystal's
+D: properties' of quartz crystals'
