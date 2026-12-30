@@ -56,9 +56,72 @@ B: violinist, David Harrington
 C: violinist, David Harrington,
 D: violinist David Harrington,
 
-#10|Klara and the Sun|?|?|?|?|?|D
+#10|Klara and the Sun|hard|56|37|24|59|D
 P: Kazuo Ishiguro’s 2021 release Klara and the Sun is, like its author’s earlier novels The Remains of the Day ______ an understated character study of a protagonist devoted to serving others—in this case, Klara herself, an “Artificial Friend” who inhabits a fanciful future society.
 A: (1989) and Never Let Me Go (2005)
 B: (1989) and Never Let Me Go (2005):
 C: (1989), and Never Let Me Go (2005),
 D: (1989) and Never Let Me Go (2005),
+
+#12|Ancient Greek structures|hard|49|44|29|1:08|B
+P: With the ancient Greeks, how many of what we now regard as classical artistic and civic structures first emerged during the best-known cultural moments (for instance, the fifth through third centuries BCE in Athens) instead ______ The case for earlier origin points is considerable: fifth century Athens relied on customs passed down from Greece’s tenth through eighth century BCE Geometric Period.
+A: of originally appearing in earlier eras.
+B: of originally appearing in earlier eras?
+C: they originally appeared in earlier eras?
+D: they originally appeared in earlier eras.
+
+#13|Buying vintage items|easy|68|41|27|1:07|B
+P: Buying collectable antiques and treasured vintage items can require savvy negotiation, but marketing researchers Kate Christensen and Suzanne Shu have found that vintage buyers should not adopt a distant posture. Instead, note the researchers, establishing an emotional connection with a ______ directly mentioning issues of price, and acknowledging the object’s own emotional value are keys to securing a lower price.
+A: seller; discussing an object’s intriguing past,
+B: seller, discussing an object’s intriguing past,
+C: seller, discussing an object’s intriguing past;
+D: seller; discussing an object’s intriguing past;
+
+#14|Handwashing and clear thinking|hard|59|33|21|51|C
+P: On the basis of one suggestive 2010 experiment, there is a possible causal association between handwashing and clearer thinking. Because that experiment’s seemingly farfetched connection of two disparate activities quickly intrigued ______ a new team attempted to replicate the 2010 foray’s results around 2012, only to find that handwashing did not, in new trials, result in lucid thoughts.
+A: sociologists
+B: sociologists and
+C: sociologists,
+D: sociologists, and
+
+#15|The color of metals|hard|79|27|18|41|A
+P: With the prominent exceptions of gold, copper, and their compounds, the vast majority of metals are naturally gray or silver in color. What accounts for this prevalence is less a matter of basic chemistry and more a matter of ______ Specific electrons absorb photons, or discrete units of light, to yield these nearly ubiquitous silvery colors.
+A: the quantum mechanics that governs atomic particles.
+B: the quantum mechanics that governs atomic particles?
+C: does quantum mechanics govern atomic particles?
+D: does quantum mechanics govern atomic particles.
+
+#16|Speak, Memory|medium|57|26|16|44|D
+P: Published in an early version in 1951 and then in its definitive form in 1966, the ______ recounts Russian-American author Vladimir Nabokov’s early years and intellectual maturation while registering how geopolitical events (particularly the Russian Revolution of 1917) impacted Nabokov's family.
+A: autobiography Speak Memory,
+B: autobiography—Speak Memory
+C: autobiography, Speak Memory
+D: autobiography Speak Memory
+
+#17|Petrit Halilaj|hard|74|33|21|52|B
+P: Halilaj Petrit’s artworks rescale familiar forms—flowers, leaves, peacock feathers—to massive multiples of their original ______ the Kosovo-born artist, such rescaling can serve a precise autobiographical purpose. One 2010 installation is a scale model of a house built by Petrit’s parents, scaled 20 times larger than the actual home.
+A: sizes, moreover for
+B: sizes. For
+C: sizes, moreover; for
+D: sizes for
+
+#18|Global Neuronal Workspace Theory|easy|67|22|14|37|D
+P: Global Neuronal Workspace Theory (GNWT) offers one framework for explaining consciousness and higher-order thinking. Emphasizing the connections between brain ______ GNWT relies on the work of researchers such as Stanislas Dehaene and Bernard Baars.
+A: regions
+B: regions:
+C: regions;
+D: regions,
+
+#19|McWhorter on texting|medium|54|43|28|1:05|A
+P: The idea that text message abbreviations have resulted in a “debased” form of communication has been challenged by James McWhorter. In one 2013 TED Talk lecture—the flippantly-titled “Txting Is Killing Language. JK!!!”—McWhorter gathered complaints about the debasement of spelling and ______ some are directly relevant to texting, while others date back hundreds of years, indicating that contemporary technologies are hardly the root causes of slipshod writing.
+A: grammar;
+B: grammar, with
+C: grammar,
+D: grammar: with
+
+#20|Wangechi Mutu|hard|56|32|20|51|D
+P: Kenyan American artist Wangechi Mutu’s paintings and ______ of expressive modes ranging from collage art to surrealism, sometimes divide critics eager to argue that a single work mostly resides in a single form of artistry—as in the case of the 2020 sculpture MamaRay, with its fusion of legend, political commentary, and AfroFuturism.
+A: sculptures partake
+B: sculptures partaking
+C: sculptures which partake
+D: sculptures, which partake
