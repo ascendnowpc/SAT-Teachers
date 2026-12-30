@@ -9,25 +9,25 @@ Read it from `main`. Everything here was gathered on 30 December 2026.
 
 ## 1. Where things stand
 
-**788 of OnePrep's 816 English questions are live** (243 easy, 295 medium, 250 hard). No Math
-question is live; 308 of 309 are drafted.
+**788 of OnePrep's 816 English questions are live** (243 easy, 295 medium, 250 hard), and no more can
+be added. No Math question is live; all 309 are drafted.
 
 | English set | `source_ref` | Live | Easy / medium / hard | Migrations | Missing |
 | --- | --- | --- | --- | --- | --- |
-| Cross-Text Connections | `ENG-PRACTICE-CTC-Qn` | 48 of 53 | 14 / 17 / 17 | 0065 | Q11 locked; Q21, Q31, Q41, Q51 not sent |
+| Cross-Text Connections | `ENG-PRACTICE-CTC-Qn` | 48 of 53 | 14 / 17 / 17 | 0065 | Q11, Q21, Q31, Q41, Q51 locked |
 | Text Structure and Purpose | `ENG-PRACTICE-TSP-Qn` | 115 of 118 | 26 / 53 / 36 | 0113, 0114 | Q11, Q21, Q31 locked |
 | Inferences | `ENG-PRACTICE-INF-Qn` | 107 of 108 | 22 / 46 / 39 | 0115–0118 | Q11 locked |
-| Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31 locked; Q41, Q51, Q61 not sent; 6 repeats |
-| Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 not sent |
-| Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 not sent |
+| Words in Context | `ENG-PRACTICE-WIC-Qn` | 207 of 219 | 105 / 53 / 49 | 0119 | Q11, Q21, Q31, Q41, Q51, Q61 locked; 6 repeats |
+| Central Ideas and Details | `ENG-PRACTICE-CID-Qn` | 118 of 121 | 33 / 45 / 40 | 0120 | Q11, Q21, Q31 locked |
+| Command of Evidence | `ENG-PRACTICE-COE-Qn` | 193 of 197 | 43 / 81 / 69 | 0121–0123 | Q11, Q21, Q31, Q41 locked |
 
-The 28 missing are 8 locked on OnePrep, 14 never sent (some may be locked too) and 6 repeats that
-OnePrep has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94),
-Q203 (= Q74) and Q219 (= Q8).
+The 28 missing are 22 locked on OnePrep (the user confirmed the last 14) and 6 repeats that OnePrep
+has twice: Words in Context Q42 (= Q37), Q75 (= Q58), Q142 (= Q121), Q199 (= Q94), Q203 (= Q74) and
+Q219 (= Q8).
 
 | Math set | Drafted | Still needed |
 | --- | --- | --- |
-| Linear functions | 226 of 227 | Q209; the Info tab for Q193, Q196, Q211, Q212; the Explanation for Q221 |
+| Linear functions | 227 of 227 | the Info tab for Q193, Q196, Q211, Q212; the Explanation for Q221 |
 | Two-variable data | 71 of 71 | the Info tab for Q44 (accuracy and times) |
 | Evaluating statistical claims | 11 of 11 | nothing from OnePrep; our explanations are not written |
 
@@ -509,7 +509,7 @@ and Text Structure reports were read, but not every batch report before them.
 
 Nothing here is live. Raw text, explanations and checks are in `drafts/math-linear-functions/`,
 `drafts/math-two-variable-data/` and `drafts/math-statistical-claims/`. **Use the drafts branch
-(section 2, rule 11): `main` has Two-variable Q1–Q30 only.** Every Linear and
+(section 2, rule 11): `main` has no Linear Q209 and only Two-variable Q1–Q30.** Every Linear and
 Two-variable answer was recomputed and matches OnePrep, except that OnePrep's key for Linear Q221 was
 never seen, so B is ours.
 
@@ -575,6 +575,7 @@ writes `1/4x`, so make them match. Skills: `linear_functions` (section `algebra`
 | Q180 | y = 5x + 40, hours and dollars |
 | Q186 | y = 0.05x, K and atm |
 | Q198 | y = 2x - 3, axes -5 to 5 |
+| Q209 | (0, 400) to (20, 1000), months and dollars |
 | Q210 | (0, 0) to (10, 500), a dot every 2 V, volts and rpm |
 
 ### Two-variable data
@@ -618,10 +619,8 @@ because the pool has only 14 on this skill.
 
 ## 6. Still needed from the user
 
-1. Math: the Info tab for Two-variable data Q44 (accuracy and times).
-2. Math: Linear functions Q209; the Info tab for Q193, Q196, Q211 and Q212; the Explanation for Q221.
-3. English, sent or confirmed as locked: Command of Evidence Q11, Q21, Q31, Q41; Central Ideas Q11,
-   Q21, Q31; Words in Context Q41, Q51, Q61; Cross-Text Q21, Q31, Q41, Q51.
+1. The Info tab for Two-variable data Q44, and for Linear functions Q193, Q196, Q211 and Q212.
+2. The Explanation for Linear functions Q221.
 
 ## 7. Damaged questions in the live Maths pool
 
