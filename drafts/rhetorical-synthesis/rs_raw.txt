@@ -642,3 +642,96 @@ A: Before Roman civilization dominated the Italian peninsula, the same landmass 
 B: Statues of gods and goddesses were frequently featured in Roman temples; the Etruscans positioned statues of such deities on the roofs of temples.
 C: The statues that appeared in Roman temples were made of marble, while the makers of Etruscan temples favored terra cotta statues.
 D: Both the Etruscans and the Romans created temples, but only the Etruscans placed statues on temple roofs.
+
+#61|Papier-mâché|hard|86|40|24|1:05|C
+N: Papier-mâché is a material frequently used in arts and crafts projects.
+N: It consists of wastepaper fragments in a liquefied mixture of glue, flour, or other somewhat adhesive substances.
+N: A papier-mâché coating can be spread over a mold or a wire scaffolding.
+N: When it hardens, the papier-mâché layer retains the form of the mold or scaffolding.
+N: Papier-mâché can be created using old strips of newspaper and an inexpensive bottle of glue.
+N: Finely ground paper for papier-mâché and complete papier-mâché kits can also be bought on the Internet.
+G: describe the final result of a papier-mâché art project
+A: Papier-mâché can be produced from strips of newspaper mixed with glue, though papier-mâché ingredients are also sold online.
+B: Among the possible components of a papier-mâché mixture are flour and glue, and this mixture can then be spread over a wire scaffolding.
+C: After papier-mâché is spread over a mold, the papier-mâché itself hardens, ultimately forming a surface that retains the shape of the mold.
+D: A common material in arts and crafts projects, papier-mâché can be formed from various household substances mixed with paper fragments; the papier-mâché is then spread over a mold or scaffolding.
+
+#62|GW Orionis|medium|89|31|18|53|B
+N: Located approximately 1,300 light-years from Earth, the GW Orionis star system consists of three stars.
+N: At the center of the system, two stars orbit one another.
+N: A more distant third star orbits these two central stars.
+N: This unusual arrangement impacted the alignment of the vast ring of material (known as a "protoplanetary disk") surrounding each of the stars.
+N: A ring of this sort normally surrounds a relatively young star and contains dust and gas that will eventually form into planets.
+G: describe the arrangement of the stars in the GW Orionis system
+A: A protoplanetary disk surrounds each star in the GW Orionis system, and the presence of such a disk indicates that each one of the stars is relatively young.
+B: Three stars, two of which orbit each other in a central pair and the third of which orbits the central two, form the GW Orionis system.
+C: Unusual in the configuration of its stars, the GW Orionis star system is located roughly 1,300 light-years from Earth.
+D: Taking the form of a vast ring of material, the protoplanetary disk of each star in the GW Orionis system consists of gas and dust.
+
+#63|WISPIT 2b|medium|85|36|20|1:00|B
+N: Astronomers discovered the protoplanet WISPIT 2b using the Magellan 2 Telescope at Chile's Las Campanas Observatory.
+N: The star orbited by this protoplanet, WISPIT 2, was discovered using a different telescope based in Chile.
+N: The Magellan 2 Telescope relied on an optical imaging system called MagAO-X, which provides direct images of celestial bodies and registered WISPIT 2b as a purple dot.
+N: Images from the MagAO-X optical system suggest the presence of another protoplanet in the WISPIT 2 system.
+N: This second protoplanet registers as a red dot in the images.
+G: describe how WISPIT 2b and the second protoplanet appear in the MagAO-X images
+A: Using the MagAO-X system, astronomers determined the appearance of WISPIT 2b, as well as the appearance of a second protoplanet.
+B: MagAO-X visuals register a purple dot and a red dot; these dots signify WISPIT 2b and a second protoplanet, respectively.
+C: The protoplanet WISPIT 2b orbits the star WISPIT 2, and now a second protoplanet has been detected orbiting the same star.
+D: Both WISPIT 2b and a second protoplanet were detected by a research team at Chile's Las Campanas observatory.
+
+#64|Seasons on Neptune|medium|48|43|27|1:08|A
+N: Like Earth, the planet Neptune has an axial tilt, which places its axis of rotation at a diagonal slant relative to a straight-line distance between the plane and the Sun.
+N: An axial tilt results in seasonal patterns for a planet.
+N: Neptune's four seasons parallel Earth's but last roughly 40 Earth years each.
+N: Neptune itself requires approximately 165 Earth years to orbit the Sun.
+G: refute the idea that seasonal patterns on Earth and Neptune are entirely incompatible
+A: Earth and Neptune have four distinct seasons each, in part due to each planet's axial tilt.
+B: Like Earth, Neptune has an axial tilt that creates irregularity in its seasonal patterns.
+C: Each season on Neptune lasts 40 Earth years.
+D: Neptune's orbit is tilted away from the Sun and requires 165 Earth years to complete.
+
+#65|Quills and glass beads|easy|88|26|14|47|D
+N: Until the end of the 1800s, Native American tribes based in the Great Plains used porcupine quills to decorate clothes, drums, and shoes.
+N: Quills would be dyed different colors and then attached to animal hides to form bands of color.
+N: Glass beads began to replace porcupine quills in some of these decorations.
+N: Some Great Plains artisans also began to favor cotton textiles over animal hides but retained traditional tribal decorations.
+G: explain a change in artistic and decorative practices
+A: Porcupine quills can be dyed different colors and used for ornamental purposes.
+B: Native American artisans from the Great Plains decorated a variety of items using porcupine quills.
+C: Traditionally, porcupine quills were used to decorate drums and shoes made of animal hides.
+D: Over time, some Great Plains artisans began using glass beads instead of porcupine quills to decorate clothing.
+
+#66|Jim Jarmusch's Paterson|medium|58|38|21|1:02|A
+N: Director Jim Jarmusch's 2016 film Paterson depicts the day to day life of a bus driver who lives in the small city of Paterson, New Jersey.
+N: Jarmusch's protagonist is named Paterson, in an intentional play on wording.
+N: Many scenes, including one in which Paterson visits a waterfall, were filmed on location in Paterson itself.
+N: Some other scenes, particularly those that depict Paterson driving along his bus route, were filmed in other locations.
+N: Sites in New York State (particularly Yonkers and Queens) were used for these scenes outside Paterson.
+G: make a generalization about the locations where Paterson was filmed
+A: Jarmusch did not rely exclusively on onsite filming when depicting scenes that presumably take place in the city of Paterson.
+B: Directed by Jim Jarmusch, the film Paterson portrays everyday events in the life of a bus driver who lives in Paterson, New Jersey.
+C: The character Paterson drives along his bus route at a few different points in the film.
+D: Yonkers was one location that Jarmusch used for certain scenes in Paterson.
+
+#67|Benton's America Today|medium|81|40|25|1:04|A
+N: Thomas Hart Benton's ten-panel mural America Today was commissioned in 1930.
+N: Benton's mural depicts scenes of industry, agriculture, and urban development in various regions of the United States.
+N: The mural was initially installed in the New School for Social Research in Greenwich Village, a neighborhood in New York City.
+N: At present, America Today is on display at the Metropolitan Museum of Art in New York City.
+G: note a similarity between the first location where America Today was displayed and the mural's current location
+A: Both the New School for Social Research and the Metropolitan Museum of Art are in New York City.
+B: Initially, America Today was on display at the New School for Social Research in Greenwich Village.
+C: Located in New York City, the Metropolitan Museum of Art is the current home of America Today.
+D: Like the Metropolitan Museum of Art, the New School for Social Research is a museum.
+
+#68|Polystyrene|medium|77|29|17|48|B
+N: Polystyrene is a plastic polymer that can be manufactured to serve a variety of purposes in packing and insulation.
+N: Expanded polystyrene (EPS) can be molded into cups, containers, and peanuts.
+N: Extruded polystyrene (XPS) takes the form of a foam and is commonly used in insulation.
+N: Manufacturing each form of polystyrene necessitates the purchase of specialized industrial machines, consumes significant amounts of energy, and requires time-consuming supervision for effective quality control.
+G: specify a disadvantage of polystyrene manufacturing
+A: Despite the energy needs for production of EPS and XPS, both of these polymers can be manufactured at low cost.
+B: To manufacture EPS or XPS, significant expenditures of energy and time-intensive quality control supervision are required.
+C: XPS cannot be molded into cups or containers, while EPS can serve a variety of purposes.
+D: The use of specialized industrial machines in EPS and XPS manufacturing leads to low-quality polystyrene products.
