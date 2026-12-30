@@ -735,3 +735,360 @@ A: Despite the energy needs for production of EPS and XPS, both of these polymer
 B: To manufacture EPS or XPS, significant expenditures of energy and time-intensive quality control supervision are required.
 C: XPS cannot be molded into cups or containers, while EPS can serve a variety of purposes.
 D: The use of specialized industrial machines in EPS and XPS manufacturing leads to low-quality polystyrene products.
+
+#69|Team building|medium|63|53|33|1:25|D
+N: Julien Pollack and Petr Matous of the University of Sydney have investigated the role of team building activities in the modern workplace.
+N: In an article for The Conversation, they argue that team adventure-based team events (such as mountain biking trips) may be a distraction from work-based goals.
+N: They argue that the most effective team-building events emphasize building on existing relationships to maximize trust and efficiency.
+N: For one team event, Pollack and Matous encourage employers to pair off employees who already depend on one another.
+N: The employees would discuss 36 questions from a curated list to build familiarity and confidence in communication.
+G: explain a problem with some forms of team building to an audience familiar with Pollack and Matous’s research
+A: Pollack and Matous, in their research on workplace dynamics, have noted that team building strategies vary in effectiveness.
+B: Among the most important team building strategies are those that build and reinforce positive communication habits, note Pollack and Matous.
+C: As Pollack and Matous explain, simply pairing employees to discuss questions can be a valuable team building experience.
+D: For Pollack and Matous, adventure-based team building diverts energy from meaningful objectives.
+
+#70|Op Art|easy|84|20|12|35|D
+N: "Op Art" refers to a form of painting that uses simple shapes to create optical illusions.
+N: Many Op Art paintings feature simple black and white geometric shapes.
+N: These shapes curve and align in ways that create the impression of three-dimensional movement.
+N: UK-based painter Bridget Riley (born 1931) is a pioneering figure in Op Art.
+G: describe the common features of Op Art paintings
+A: Bridget Riley is one prominent figure in Op Art.
+B: Op Art is a form of painting that emerged in the twentieth century.
+C: Many of the paintings created by artists affiliated with Op Art are three-dimensional.
+D: Op Art paintings feature black and white geometric shapes that create the sensation of three-dimensional movement.
+
+#71|Wingspan|hard|47|1:05|42|1:37|C
+N: The strategy board game Wingspan requires one to five players, each of whom must focus on building a nature preserve for a group of birds.
+N: Wingspan players earn cards—representing over 180 different bird species—and use combinations of cards to unlock new benefits and abilities for their preserves.
+N: A typical game of Wingspan will last 60 to 90 minutes.
+N: Board game critics have praised the game's use of accurate information for the habitats, feeding habits, and behavioral patterns of various birds.
+N: In the online version of Wingspan, recordings of bird calls accompany the cards for various birds.
+G: demonstrate that Wingspan features accurate information about birds
+A: In a game of Wingspan, a given player will earn cards that are both central to the gameplay and provide factual information for between 60 and 90 bird species.
+B: The board game Wingspan requires a player to build a nature preserve for birds, a task that is achieved by gathering cards and researching how birds benefit the preserve itself.
+C: The card-based version of Wingspan can expose players to valid information about the feeding habits of birds, while the online version incorporates bird call recordings.
+D: In Wingspan, a player can learn much about the habitats and feeding habits of dozens of birds, all with the goal of gathering 180 bird species in a single bird preserve.
+
+#72|Corona of sonnets|medium|67|30|15|57|C
+N: A corona is a poem sequence consisting of either seven or fourteen sonnets (poems with fourteen lines).
+N: Each sonnet in a single corona repeats lines (usually its first line and its final line) from the other sonnets that surround it.
+N: Example: In a seven-sonnet corona, the first line of the seventh sonnet will be identical to the final line of the sixth sonnet.
+N: Example: In the same corona, the final line of the seventh sonnet will be identical to the first line of the first sonnet.
+G: define a corona
+A: If a corona takes the form of a seven-poem sequence, the first line of the seventh poem will be identical to the final line of the sixth poem.
+B: There can be as many as fourteen sonnets in a corona.
+C: In poetry, a corona is a composition that consists of multiple sonnets, with the final line of a given sonnet repeated as the first line of the sonnet that follows.
+D: A corona consists of fourteen sonnets, each of which consists of seven to fourteen lines; typically, a pattern of repeated first and last lines will connect adjacent poems in the corona.
+
+#73|Early calculators|medium|76|40|23|1:06|D
+N: Education technology writers Anuli Akanegbu and Ricky Ribeiro documented the development of different calculators throughout history.
+N: The information that they compiled was published in a 2012 article.
+N: The article lists a 1773 device by German inventor Philip Matthaus Hahn as the “first functional calculator.”
+N: The article lists an 1820 device by French inventor Charles Xavier Thomas de Colmar as the “first commercially produced mechanical calculator.”
+N: de Colmar’s device is known as the Arithmometer.
+G: specify how Akanegbu and Ribeiro’s article classifies de Colmar’s device
+A: Hahn’s 1773 functional calculator and de Colmar’s 1820 calculator are described in Anuli Akanegbu and Ricky Ribeiro’s article.
+B: A 2012 article by Anuli Akanegbu and Ricky Ribeiro classifies various early calculators, including de Colmar’s
+C: Philip Matthaus Hahn developed a device that, according to Akanegbu and Ribeiro, is best understood as the “first functional calculator.”
+D: According to Akanegbu and Ribeiro’s article, de Colmar’s Arithmometer is the “first commercially produced mechanical calculator.”
+
+#74|The New Deal and the Fair Deal|medium|92|29|16|49|A
+N: Franklin Roosevelt served as president of the US from 1933 to 1945.
+N: 1933: Roosevelt announced the New Deal, a group of programs designed to address mass unemployment during the Great Depression and to reform the US financial system.
+N: Harry S. Truman served as president of the US from 1945 to 1953.
+N: 1949: Truman announced the Fair Deal, a set of initiatives meant to improve conditions in US cities, combat racial discrimination, and promote economic growth.
+G: compare the aims of the New Deal and the Fair Deal
+A: While the New Deal centered on financial reforms and measures meant to counter unemployment, the Fair Deal prioritized racial equality alongside economic outcomes.
+B: Financial reforms and measures meant to directly combat racial injustice guided the New Deal and the Fair Deal alike.
+C: Promoted by Franklin Roosevelt, the New Deal guided US economic policy from 1933 onwards, only to be replaced by the Fair Deal, which was proposed by Harry S. Truman.
+D: The New Deal appeared during the Great Depression, and the Fair Deal was similarly designed to reform the US financial system during a period of mass unemployment.
+
+#75|Applicant Tracking Systems|medium|93|24|14|42|A
+N: When evaluating job applicants, large companies sometimes use digital programs that scan resumes and note patterns within information.
+N: Large numbers of resumes are loaded into an Applicant Tracking System (ATS) program.
+N: The ATS then assigns rankings to resumes that fit certain criteria, particularly key words indicating skills or experiences that an employer wishes to see in a prospective employee.
+N: Resumes that earn high rankings are subjected to human review within a hiring department.
+N: Resumes that earn low rankings are disregarded
+G: summarize how an ATS works
+A: An ATS ranks large numbers of resumes, using key words determined by an employer to select high-ranking resumes for human review and disregard low-ranking resumes.
+B: Employers who use ATS technology may do so in order to note trends or patterns among resumes.
+C: Based on the ratings assigned by an ATS, low-ranking resumes can be disregarded.
+D: A large company will sometimes use a digital program in order to systematically evaluate many applicants, and an Applicant Tracking System (ATS) is one program of this sort.
+
+#76|José María Velasco|medium|72|34|21|56|C
+N: José María Velasco became famous for his paintings of Mexico's natural landscape.
+N: Landscape painting was a popular genre in the late 1800s and early 1900s, the same period when Velasco created several major works.
+N: The 1882 oil painting The Valley of Mexico Viewed from Santa Isabel Hill is one respected Velasco landscape.
+N: This painting features an image of an eagle clutching a snake, and art historians see this image as a symbol of Mexican nationhood.
+N: Since 1823, the Mexican flag has featured an eagle clutching a snake, though this image has existed in a few different versions.
+G: draw a connection between the Mexican flag and a painting by Velasco
+A: The Mexican flag and Velasco's The Valley of Mexico Viewed from Santa Isabel Hill are both known to exist in a few different versions.
+B: Velasco's The Valley of Mexico Viewed from Santa Isabel Hill was painted towards the end of the 1800s; the Mexican flag had been altered decades earlier.
+C: Like the post-1823 Mexican flag, The Valley of Mexico Viewed from Santa Isabel Hill depicts an eagle clutching a snake.
+D: According to art historians, an eagle clutching a snake is a symbol of Mexican nationhood.
+
+#77|True Grit|hard|75|52|33|1:21|C
+N: Charles Portis (1933-2020) wrote the novel True Grit, which was published in 1968.
+N: Portis’s novel is narrated by Mattie Ross, a woman who is looking back on an adventure from her youth in Arkansas.
+N: There have been two film adaptations of True Grit, one directed by Henry Hathaway (1969) and another directed by Joel and Ethan Coen (2010).
+N: According to some commentators, the 1969 version downplays Mattie’s perspective in favor of the perspectives of other characters.
+N: The 2010 version emphasizes Mattie’s perspective and features Mattie in voiceover narration that reproduces several of her statements in the original novel.
+G: refute the claim that both film versions of True Grit neglect Mattie’s perspective
+A: Mattie Ross is in fact featured in a voiceover narration in the 1969 adaptation of True Grit.
+B: Other characters take precedence over Mattie Ross, the protagonist of Charles Portis’s True Grit, in the 1969 film adaptation of this novel.
+C: Though downplayed in the 1969 adaptation of True Grit, Mattie’s point of view is central to the 2010 adaptation.
+D: Commentators have argued that the earliest film version of True Grit downplays Mattie Ross’s perspective.
+
+#78|A Wrinkle in Time|easy|93|16|10|27|A
+N: Madeleine L'Engle published the fantasy and adventure novel A Wrinkle in Time in 1962.
+N: L'Engle's novel won the Newbery Medal, an award for excellence in young adult literature.
+N: A film adaptation of A Wrinkle in Time was released in 2018.
+N: The adaptation was directed by Ava DuVernay.
+G: specify who wrote the novel A Wrinkle in Time
+A: The fantasy and adventure novel A Wrinkle in Time was written by Madeleine L'Engle.
+B: Ava DuVernay directed the film adaptation of A Wrinkle in Time.
+C: Published in 1962, A Wrinkle in Time is a fantasy and adventure novel.
+D: Several decades after its initial publication, A Wrinkle in Time became the basis of a feature film, which was released in 2018.
+
+#79|Rotaxanes|medium|91|32|18|55|C
+N: Rotaxanes are custom-engineered molecules capable of being directed towards specialized goals.
+N: Molecules of this sort are also known as "molecular machines."
+N: A rotaxane normally assumes the shape of a long, thin strand with two bulky “stopper” molecules as the end.
+N: This shape has been described as “dumbbell-like.”
+N: A ring-shaped component moves along the strand in response to changes in external conditions, such as light intensity and pH.
+G: describe the structure of a typical rotaxane
+A: Referred to as “molecular machines,” rotaxanes are specialized molecules that respond to stimuli in their environment.
+B: One of the components of a rotaxane is a ring-like structure that changes shape in response to external stimuli.
+C: A rotaxane consists of a thin strand and two “stopper” components that form a “dumbbell-like” shape; a ring-like formation moves along the thin strand.
+D: With its two “stopper-like” components, a rotaxane can perform movements in response to changes in conditions such as light intensity.
+
+#80|Vermeer's Allegory of Painting|medium|73|38|22|1:05|A
+N: Dutch painter Johannes Vermeer completed a canvas known as The Allegory of Painting between 1666 and 1668.
+N: In the scene depicted in this work, a man in the clothing of Vermeer's time period paints a female model dressed as a figure from ancient mythology.
+N: The mythical figure has commonly been identified as Clio, the ancient Muse (a type of minor deity) of history.
+N: The man in the painting could represent Vermeer himself.
+N: Instead of presenting a head-on view that unquestionably identifies the man as Vermeer, The Allegory of Painting depicts the painter as seen from the back.
+G: refute the claim that the man in The Allegory of Painting is definitely Vermeer
+A: Because the painter in The Allegory of Painting is seen from the back, this figure is not unquestionably identifiable as Vermeer.
+B: One of the figures in The Allegory of Painting is represented in clothing that would have been popular in Vermeer's time, but the other figure wears a costume meant to recall ancient mythology.
+C: Vermeer's The Allegory of Painting represents a female model dressed as an ancient Muse; a second figure in the scene is identifiable as a painter.
+D: In The Allegory of Painting, one of the figures is most likely the Dutch painter Johannes Vermeer.
+
+#81|The mimic octopus|easy|84|23|14|39|A
+N: The majestic mimic octopus (Thaumoctopus mimicus) copies the movements and appearances of other ocean dwellers.
+N: Individuals of this octopus species change color and shape dramatically.
+N: A majestic mimic octopus can use one of its tentacles to imitate a sea snake.
+N: The same octopus can also reconfigure its body to mimic a flounder or another seabed-dwelling fish.
+G: explain how the majestic mimic octopus imitates another sea creature
+A: Using its tentacle, a majestic mimic octopus can copy the form of a sea snake.
+B: The majestic mimic octopus can imitate other animals that dwell in the ocean.
+C: Some animals that the majestic mimic octopus imitates can change form and shape themselves.
+D: Flounder have sometimes been confused for majestic mimic octopuses.
+
+#82|Catfish barbels|medium|88|27|17|45|B
+N: The "whiskers" of a catfish are actually fleshy appendages known as barbels.
+N: Barbels are covered in sense receptors that are comparable to taste buds.
+N: Using barbels to detect small chemical changes in nearby water can help catfish to locate prey.
+N: Recent research on the Japanese sea catfish (Plotosus japonicus) indicates that these catfish rely on barbels to detect slight changes in pH levels.
+N: These changes can indicate that prey is nearby.
+N: The research resulted from a collaboration between Louisiana State University biologist John Caprio and scientists at Japan's Kagoshima University.
+G: explain how catfish use barbels to detect prey
+A: John Caprio has studied how the Japanese sea catfish (Plotosus japonicus) detects prey in its environment.
+B: Barbels respond to chemical changes, such as variations in pH levels, that alert catfish to the presence of prey nearby.
+C: The sense receptors that cover the barbels of catfish can be compared to taste buds.
+D: Catfish "whiskers," or barbels, are fleshy appendages that help catfish to find prey.
+
+#83|A library-centric economy|medium|83|33|18|58|A
+N: Published in the Georgetown Environmental Law Review in 2023, an article by Philip Vachon envisions a "library-centric economy."
+N: An economy of this sort would eliminate the production of little-used or superfluous goods by centering on borrowing as a central transaction.
+N: Vachon's 2023 article argues that libraries could effectively host more goods than books and digital media.
+N: Libraries could grant access to 3D printers and sewing machines as part of borrowing programs.
+N: Other hubs of activities, such as cafes and social spaces where people repair consumer goods, would complement the activities of the library-centric economy.
+G: specify the types of goods that a "library-centric economy" would circulate
+A: Books, sewing machines, and 3D printers are among the items that would be circulated under the arrangements that Vachon envisions.
+B: Vachon's idea of a library-centric economy entails the circulation of goods for borrowing rather than for direct ownership of individual items.
+C: The goods circulated in a library-centric economy could make their way to repair cafes.
+D: Under Vachon's conception, it could be possible to circulate goods and digital media without producing goods that are eventually considered unnecessary.
+
+#84|The Ambassadors and Cosmos|hard|86|37|24|59|C
+N: The Ambassadors (published 1903) is a novel by American author Henry James.
+N: It is narrated in third person by a narrator who knows the thoughts and feelings of the main character, Lambert Strether.
+N: Critics have noted that The Ambassadors is largely uneventful, sometimes construing this lack of incident or change as a flaw of the narrative.
+N: Cosmos (published 1965) is a novel by Polish author Witold Gombrowicz.
+N: It is narrated in first person by a main character who obsesses over a large number of mundane details.
+N: This character’s fixation on unremarkable events is part of the novel’s humor.
+G: contrast the narrators of The Ambassadors and Cosmos
+A: The narrator of The Ambassadors emphasizes a main character’s observations of small events in a narrative that may seem unexciting, as does the narrator of Cosmos.
+B: Although The Ambassadors has been criticized for being uneventful, Cosmos uses an uneventful narrative for the sake of humor.
+C: Henry James’s The Ambassadors features a third-person narrator, but Gombrowicz’s Cosmos, for its part, features a first-person narrator.
+D: James’s The Ambassadors (published 1903) and Gombrowicz’s Cosmos (published 1965) are two novels with storylines that can seem unremarkable or uneventful.
+
+#85|Iltizām|medium|75|25|15|43|D
+N: Based in modern-day Turkey but controlling vast areas in Asia, Africa, and Europe, the Ottoman Empire implemented a tax system known as iltizām.
+N: Iltizām originated during the rule of Sultan Mehmed II in the fifteenth century.
+N: Under iltizām, a local official or powerful family could bid for the exclusive right to collect taxes in a specific area.
+N: The winning bidder, or mültazim, would keep a portion of any tax revenue collected as a form of payment.
+N: Iltizām taxation led to corruption and was officially abolished in the nineteenth century.
+G: explain how iltizām operated
+A: Iltizām, a tax collection system, was first introduced by Sultan Mehmed II.
+B: Due to the corruption that resulted from its implementation, iltizām was eventually discontinued.
+C: Within the Ottoman Empire, iltizām was initiated as a way of controlling vast territories in Africa, Asia, and Europe.
+D: Local officials and families would bid for the right to collect taxes and then keep some of the tax revenue under iltizām.
+
+#86|Mira A and Mira B|medium|61|32|16|56|D
+N: Mira is a star system made up of two stars, Mira A and Mira B.
+N: Mira A (also called Omicron Ceti) is a red giant star that exhibits considerable fluctuations in brightness.
+N: This star emits mass and energy through an outflow known as stellar wind.
+N: Mira B (also called VZ Ceti) is a white dwarf star, or a star that has most likely entered the final stage of its life cycle.
+N: This star continues to glow as the result of contact with energized particles from Mira A's stellar wind.
+G: describe the connection between Mira A and Mira B in the context of stellar wind
+A: Mira A, or Omicron Ceti, glows because its stellar wind interacts with Mira B.
+B: Stellar wind, an outflow of energized particles, has been detected in the vicinity of Mira A.
+C: Once stars such as Mira A and Mira B enter the final stages of their life cycles, they emit stellar wind.
+D: Mira B glows because it is reached by stellar wind from Mira A.
+
+#87|Cézanne's portraits of his wife|hard|75|53|34|1:20|D
+N: French painter Paul Cezanne influenced representational art in the late 1800s and early 1900s through his experiments with stark color and geometric form.
+N: He revisited subjects frequently, painting hundreds of versions of a single landscape or a single portrait subject.
+N: Cezanne’s wife, Hortense, was born in 1850 and was a nineteen year-old assistant bookbinder when she met Cézanne.
+N: Among Cezanne’s many images of his wife are four related paintings depicting Madame Cézanne in a red dress.
+N: Today, these “red dress” paintings are split among museums in four locations: Sao Paulo, Basel, Chicago, and New York City.
+G: indicate a similarity between Cezanne’s portraits of his wife and Cezanne’s paintings of other subjects
+A: Cezanne’s wife Hortense is the subject of four paintings now split among museums in Sao Paulo, Basel, Chicago, and New York City.
+B: In the mid 1800s, Cezanne met his future wife, Hortense; his many images of her would include four paintings of Hortense in a red dress.
+C: Often, Cezanne produced multiple images of the same landscape or portrait subject, experimenting with stark color and geometric form.
+D: Cezanne frequently created multiple images of portrait subjects, including his wife Hortense, who was depicted in a red dress in four paintings.
+
+#88|Sachiko Kazama|medium|36|38|19|1:09|A
+N: Woodblock print artist Sachiko Kazama was born in 1972.
+N: Her works are meticulously detailed black-and-white images.
+N: Many of her compositions allude to social changes (industrialization, military technology production) while incorporating images (mountains, lakes, fish) from nature.
+N: Kazama maintains an artist's blog that focuses on everyday events in her life, including experiences observing art and nature.
+G: make and support a generalization about Kazama's activities
+A: Kazama addresses nature in multiple formats, observing nature on her blog and using landscape images in her woodblock prints.
+B: Kazama creates woodblock images based on a range of topics: she draws upon her personal life and upon broad ideas about industrialization.
+C: Each woodblock print that Kazama creates is meticulously detailed, and some of these prints depict fish, mountains, and lakes.
+D: Kazama is a woodblock print artist; she also posts on a personal blog that records events from her everyday life.
+
+#89|José de San Martín|easy|85|20|12|36|C
+N: Jose de San Martin lived from 1778 to 1850.
+N: During his lifetime, revolutions swept through North America, South America, and Europe.
+N: San Martin became a respected military commander in South America.
+N: Many regions of South America were ruled by Spain during the late 1700s and early 1800s.
+N: San Martin's leadership during campaigns in the Andes Mountains helped Chile and Peru to secure independence from Spain.
+G: specify the regions that San Martin helped to liberate
+A: San Martin led military campaigns during an era of global revolutions; some of these campaigns enabled countries to achieve independence from Spanish rule.
+B: San Martin was a respected military commander.
+C: By leading campaigns in the Andes Mountains, San Martin played a role in obtaining independence for Chile and Peru.
+D: Spain dominated regions of South America during San Martin's lifetime.
+
+#90|Beetles of the Amazon canopy|hard|69|45|29|1:09|B
+N: Insect biologists Susan Kirmse and Caroline S. Chaboo have investigated biodiversity among beetles in the Amazon rainforest.
+N: The Amazon forest canopy is an upper layer of vegetation formed by the tops of trees.
+N: Several of the trees in the canopy either have flowers of their own or act as supports for flowering plants.
+N: Kirmse and Chaboo have focused on beetles that dwell in flowering trees.
+N: The researchers note that there are almost 16,000 distinct tree species in the Amazon.
+N: Their findings indicate that there could be as many as 400,000 beetle species in these trees.
+G: introduce Kirmse and Chaboo’s findings to an audience unfamiliar with the Amazon forest canopy
+A: Kirmse and Chaboo investigated the trees of the Amazon forest canopy, and several of these trees support various sorts of flowers as well as groups of beetles.
+B: According to Kirmse and Chaboo, up to 400,000 beetle species could inhabit the flowering trees of the Amazon rainforest’s canopy, an upper layer formed by treetop vegetation.
+C: In the Amazon forest canopy, an upper layer of vegetation that consists primarily of treetops, there are almost 16,000 different tree species, some of which are inhabited by beetles.
+D: Kirmse and Chaboo, in assessing the biodiversity of the Amazon rainforest, determined that the canopy could be home to 400,000 beetle species.
+
+#91|Super Sentai and Power Rangers|easy|75|35|18|1:02|A
+N: Haim Saban is a successful media producer and investor.
+N: In the 1980s, Saban discovered the live-action television show Super Sentai during a business trip in Japan.
+N: Super Sentai features masked heroes and giant robots fighting mythical monsters.
+N: Saban licensed episodes of Super Sentai in order to reproduce the action sequences, with dialogue in English instead of in Japanese.
+N: He then cast American teenagers for separate scenes, with some teenagers playing “unmasked” versions of the masked heroes.
+N: Saban’s efforts resulted in the series Power Rangers, which debuted in 1993.
+G: emphasize a specific difference between Super Sentai and Saban’s television series
+A: To create Power Rangers, Saban licensed action sequences from Super Sentai, replacing the Japanese dialogue with English voice acting.
+B: Saban discovered Super Sentai during a business trip in Japan and developed a plan for repurposing the series for English language television.
+C: Saban’s reworking of elements from Super Sentai culminated in 1993, when Power Rangers premiered.
+D: Masked heroes from Super Sentai reappeared in the action scenes in Power Rangers.
+
+#92|Franklin's quotation on reputation|medium|73|43|23|1:10|A
+N: The quotation "It takes many good deeds to build a good reputation, and only one bad one to lose it" is attributed to eighteenth century writer, inventor, and political leader Benjamin Franklin.
+N: Comparable quotations have been attributed to other individuals.
+N: The quotation "It takes a lifetime to build a good reputation, but you can lose it in a minute" is attributed to twentieth century comedian Will Rogers.
+N: The quotation "It takes 20 years to build a reputation and five minutes to ruin it" is attributed to twentieth and twenty-first century businessman Warren Buffett.
+N: All of these quotations emphasize the time and discipline necessary to maintain a good reputation.
+G: make a general statement about Franklin's quotation
+A: Franklin's statement about building and losing a good reputation resembles statements by people from later in history.
+B: Franklin noted that one bad deed can compromise a reputation, an effect that businessman Warren Buffett attributed to five minutes of ruinous activity.
+C: Various quotations from Will Rogers and Warren Buffett emphasize the importance of maintaining an outstanding reputation over time.
+D: Benjamin Franklin notes that "many good deeds" contribute to a good reputation, but Rogers and Buffett conceived of the same idea in terms of time.
+
+#93|Chinese paddlefish and largetooth sawfish|medium|71|34|21|55|D
+N: The Chinese Paddlefish can grow to 23 feet in length.
+N: It was last seen in the wild in 2003.
+N: This freshwater fish was declared extinct in 2020.
+N: The Largetooth Sawfish can grow to 23 feet in length.
+N: It is one of the species on display at the National Aquarium in Baltimore.
+N: This saltwater fish is currently classified as critically endangered.
+G: indicate which of the two species is considered extinct
+A: Classified as critically endangered, the Largetooth Sawfish can nonetheless be seen by visitors to the National Aquarium.
+B: The Chinese Paddlefish was last seen in the wild in 2003; the Largetooth Sawfish, for its part, is on display in an aquarium in Baltimore.
+C: Individual Largetooth Sawfish and Chinese Paddlefish could both grow to a 23-foot maximum length; one of these species was declared extinct in 2020.
+D: In contrast to the saltwater Largetooth Sawfish, the freshwater Chinese Paddlefish has been declared extinct.
+
+#94|Pyramid schemes|hard|84|43|26|1:09|A
+N: A standard “pyramid scheme” enlists participants who are duped into believing that a company is making money.
+N: These participants often sell the company’s products and recruit other participants.
+N: New participants pay an entrance or startup fee, sometimes to buy product inventory.
+N: This money is simply being passed on to earlier participants who have lost money, often by paying the fees.
+N: The Federal Trade Commission (FTC) investigates pyramid schemes.
+N: A company classified as a pyramid scheme by the FTC can face legal prosecution.
+G: explain why pyramid schemes charge fees for participants
+A: By charging startup fees, pyramid schemes create an illusion of financial health by covering losses incurred by early participants.
+B: The fees charged by pyramid schemes are one factor that the FTC considers when arriving at a classification.
+C: Participants in pyramid schemes may see the fees as a necessity for buying inventory, though the methods of pyramid schemes can vary.
+D: A company that relies on a growing base of salespeople who must pay participation and inventory fees may, in fact, be a pyramid scheme.
+
+#95|The constructivist paradigm|easy|81|22|13|40|D
+N: Social science paradigms offer frameworks and principles for conducting research.
+N: The positivist paradigm emphasizes measurement and objectivity in research findings.
+N: The constructivist paradigm calls attention to the role of subjectivity and perspective in social science findings.
+N: The pragmatist paradigm promotes the idea of varying and combining social science methods, depending on the nature of a given research project.
+G: explain the constructivist paradigm
+A: Social science research is sometimes conducted under a pragmatist paradigm.
+B: One social science paradigm is the positivist paradigm, while others include the constructivist paradigm and the pragmatist paradigm.
+C: Various paradigms offer frameworks for social science research.
+D: Under a constructivist paradigm for social science investigation, perspective and subjectivity are acknowledged in research.
+
+#96|Antipater's list of wonders|hard|62|50|32|1:19|C
+N: Antipater of Sidon was a Greek author who lived in the second century B.C.E.
+N: He composed a list of the seven wonders of the ancient world, highlighting notable monuments and works of public architecture.
+N: Two sites from ancient Babylon, the Hanging Gardens and the Ishtar Gate, appeared on Antipater’s list.
+N: Other lists include the Hanging Gardens but omit the Ishtar Gate in favor of monuments more directly inspired by ancient Greece.
+N: The Temple of Artemis at Ephesus, the Colossus of Rhodes, and the Statue of Zeus at Olympia were all products of Greek art.
+G: contrast Antipater’s list of wonders with other lists
+A: While some lists of the seven wonders of the ancient world include two monuments from Babylon, others prioritize sites from ancient Greece.
+B: A list composed by Antipater includes two of Babylon’s cultural and architectural achievements, the Ishtar Gate and the Hanging Gardens.
+C: The Hanging Gardens and Ishtar Gate appear on Antipater’s list; different observers listed only the Hanging Gardens among the seven wonders.
+D: Two of the seven wonders listed by Antipater were located in Babylon; other cited wonders, such as the Statue of Zeus at Olympia, were products of ancient Greek culture.
+
+#97|How a paramecium feeds|medium|68|30|17|51|D
+N: A paramecium is a single-celled organism that can be found in watery environments.
+N: These organisms swim using thousands of hair-like appendages called locomotor cilia, which a paramecium moves back and forth.
+N: A paramecium also has a second type of cilia that are used for consuming food rather than for movement.
+N: These large cilia are known as oral cilia and help to push food to an opening known as the oral groove.
+G: describe how a paramecium consumes food
+A: A paramecium is a single-celled organism that uses cilia, which are hair-like appendages, for different functions.
+B: By beating its locomotor cilia and oral cilia, a paramecium sends food into its oral groove.
+C: Although a paramecium has two types of cilia, oral cilia and locomotor cilia, only one of these types directly enables the paramecium to consume food.
+D: A paramecium feeds by moving its oral cilia, which direct food into the oral groove.
+
+#98|The Dutch Republic|easy|72|22|13|40|B
+N: The Dutch Republic was formed as the result of an agreement between seven smaller republics and various territories.
+N: A 1579 agreement known as the Union of Utrecht played a pivotal role in consolidating these republics and territories.
+N: The Dutch Republic had a powerful navy and was a leader in international trade in the 1600s and much of the 1700s.
+N: In 1795, the government of the Dutch Republic was dissolved, ending the Republic's period of dominance.
+G: summarize the history of the Dutch Republic
+A: There were seven smaller republics that eventually formed the Dutch Republic, in part by combining with various territories through the 1579 Union of Utrecht.
+B: Formed by the 1579 Union of Utrecht, the Dutch Republic was noted for naval power and trade leadership until 1795, when the Republic was dissolved.
+C: The Dutch Republic had a powerful navy from the 1600s to the 1700s.
+D: International trade was central to the activities of the Dutch Republic.
