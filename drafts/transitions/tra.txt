@@ -585,3 +585,1047 @@ Y: Designers are imagined as always changing, but this idea "is questionable." "
 -A: "Simultaneously" means "at the same time," but the passage needs a contrast.
 -C: The idea is not questionable as a result of being easy to imagine.
 -D: "Thus" also signals a result, but the second sentence goes against the first.
+
+#52|Predator and prey|medium|74|29|18|49|A
+P: Predator and prey population dynamics involving large animals can best be observed in the wild. ______ scientists who want to model predatory activity in purely laboratory settings must rely on small—sometimes exceedingly small—organisms. With this premise in mind, University of Michigan scientists constructed a predator-prey ecosystem in small tanks of water, using minuscule fly larvae (predator) and water fleas (prey) as their organisms of choice.
+S: Which choice completes the text with the most logical transition?
+A: Therefore,
+B: Similarly,
+C: Afterwards,
+D: For instance,
+Y: Large animals are best watched in the wild. For that reason, laboratory scientists have to use small organisms. "Therefore" marks this result.
+-B: "Similarly" joins two matching ideas, but the wild and the laboratory call for different animals.
+-C: "Afterwards" shows time order, but no order of events is given.
+-D: The need for small organisms follows from the first sentence. It is not an example of watching animals in the wild.
+
+#53|Tristram Shandy film|easy|77|31|18|54|A
+P: In his movie adaptation of the 1759 comic novel Tristram Shandy, director Michael Winterbottom avoided an event-by-event, chapter-by-chapter take on his source in favor of a looser imaginative response. Some scenes, ______ are purely of Winterbottom's invention but are in the whimsical spirit of his source material; others mostly recreate events from Tristram Shandy, but with ironic twists of Winterbottom's own.
+S: Which choice completes the text with the most logical transition?
+A: for instance,
+B: in contrast,
+C: in conclusion,
+D: meanwhile,
+Y: The film responds loosely to the novel. Invented scenes are one example of this, so "for instance" fits.
+-B: Invented scenes match the "looser imaginative response." They do not contrast with it.
+-C: The sentence gives details and does not wrap up the passage.
+-D: "Meanwhile" means "at the same time," which is not the link here.
+
+#54|Big Rock Candy Mountain|easy|86|18|12|30|A
+P: Harry "Mac" McClintock's 1928 folk song "The Big Rock Candy Mountain" presents a somewhat silly idea of paradise. ______ the lyrics speak of sunny weather, lakes full of stew, and rivers of lemonade—a lazy man's ideal world.
+S: Which choice completes the text with the most logical transition?
+A: Specifically,
+B: Regardless,
+C: As stated previously,
+D: On a different note,
+Y: The first sentence calls the song's paradise silly. The second gives the exact details: stew, lemonade, and sunshine. "Specifically" moves from the general idea to the details.
+-B: "Regardless" says that the first point does not matter, but the lyrics support it.
+-C: The details have not been stated before.
+-D: The second sentence stays on the same topic.
+
+#55|Aldi|hard|64|35|24|53|B
+P: Aware that abundant choices can perplex consumers rather than offering a pleasing sense of variety, some popular supermarkets rely largely on in-house brands with limited, well-curated options. Aldi, one such chain, normally stocks only two varieties of dishwashing soap; ______ a typical Aldi store only offers two or three types of mayonnaise, mostly under brands developed by Aldi itself.
+S: Which choice completes the text with the most logical transition?
+A: consequently,
+B: similarly,
+C: for example,
+D: alternately,
+Y: Aldi sells few kinds of soap and few kinds of mayonnaise. The second fact matches the first, so "similarly" fits.
+-A: The short list of mayonnaise is not a result of the short list of soap.
+-C: Mayonnaise is not an example of dishwashing soap. It is a second, equal example.
+-D: "Alternately" offers a different option, but both facts show the same thing.
+
+#56|Kennedy sharks|hard|77|41|29|60|B
+P: NASA's Kennedy Space Center in Florida is associated primarily with the rocket launches that have defined space exploration in the 20th and 21st centuries—not with research involving sharks. Still, projects on the 18 known shark species near the center have thrived, often with NASA's assistance. Marine biologists have collaborated with NASA to ensure that rocket takeoffs do not disturb the sharks' ecosystem and, ______ have deployed NASA's unmanned glider drones to carefully monitor shark movements.
+S: Which choice completes the text with the most logical transition?
+A: more broadly,
+B: furthermore,
+C: however,
+D: for example,
+Y: The biologists protected the sharks' ecosystem and also used gliders to watch the sharks. "Furthermore" adds the second activity.
+-A: Using gliders is a specific activity, not a broader point.
+-C: The two activities go together and do not contrast.
+-D: Tracking sharks with gliders is not an example of limiting harm from rockets.
+
+#57|Snakeskin bookmark|medium|72|33|23|49|C
+P: While examining a Persian-Arabic dictionary, book conservation technician Linnea Vegh discovered an unusual bookmark—a piece of snakeskin. It is easy to assume that using dried reptile skin in this manner was an infrequent practice. ______ Vegh's further research indicates that Asian readers, at least in the 1800s, relied on snakeskin bookmarks rather commonly.
+S: Which choice completes the text with the most logical transition?
+A: In the same spirit,
+B: Of course,
+C: Nevertheless,
+D: Lastly,
+Y: People assume that snakeskin bookmarks were rare, but Vegh's research says that they were common. "Nevertheless" marks this contrast.
+-A: The research goes against the assumption, not along with it.
+-B: "Of course" presents the point as expected, but it is a surprise.
+-D: "Lastly" ends a list, and there is no list here.
+
+#58|Japanese beetles|easy|91|15|10|25|C
+P: Japanese beetles are drawn to warmth and sunlight. ______ you should expect to most readily find these insects in the open during the summer months, particularly on hot afternoons when the sun is directly overhead.
+S: Which choice completes the text with the most logical transition?
+A: Regardless,
+B: First,
+C: By this logic,
+D: However,
+Y: Beetles like heat and sun, so it makes sense to look for them on hot afternoons. "By this logic" draws that conclusion.
+-A: "Regardless" drops the first point, but the advice depends on it.
+-B: "First" begins a list, and no list follows.
+-D: The advice agrees with the first sentence, so there is no contrast.
+
+#59|Aoua Keita|easy|83|27|17|45|D
+P: Within her native country of Mali, activist Aoua Keita was a trailblazing figure, creating a trade union for women in 1956 and winning election to Mali's parliament in 1959. ______ her spirit of initiative would extend well beyond Mali's borders: in 1962, she worked with leaders from across the continent to establish the influential Pan-African Women's Organization.
+S: Which choice completes the text with the most logical transition?
+A: On the one hand,
+B: Previously,
+C: In summary,
+D: Eventually,
+Y: Keita's early work took place in Mali. Her work across Africa came later, in 1962. "Eventually" shows this order.
+-A: "On the one hand" sets up two opposing sides, which the passage does not have.
+-B: "Previously" would put the 1962 event before the earlier ones.
+-C: The sentence adds a new event and does not sum up.
+
+#60|Mary Cassatt|easy|68|28|14|50|B
+P: In 1890, a substantial showcase of Japanese woodblock prints arrived in Paris's École des Beaux-Arts gallery. Among the attendees was Mary Cassatt, an American artist who was deeply inspired by the stark forms of the woodblock figures. Many of the prints and paintings that Cassatt produced from 1891 onwards would, ______ exhibit stylistic similarities to the Japanese prints; some even alluded to specific woodblock images.
+S: Which choice completes the text with the most logical transition?
+A: however,
+B: in consequence,
+C: that said,
+D: firstly,
+Y: Cassatt was deeply inspired by the Japanese prints, and so her own work came to look like them. "In consequence" marks this result.
+-A: The similarity is expected after the inspiration, so there is no contrast.
+-C: "That said" also marks a contrast, which does not fit.
+-D: "Firstly" begins a list, and no list follows.
+
+#61|Phantom Tollbooth|easy|57|26|16|44|C
+P: A love of learning is one of the qualities that Norton Juster's novel The Phantom Tollbooth seeks to cultivate. ______ the book transports its protagonist to a fantasy city called Dictionopolis—where words and knowledge of word histories inspire joy and adventure, not boredom.
+S: Which choice completes the text with the most logical transition?
+A: In summary,
+B: By contrast,
+C: For instance,
+D: However,
+Y: The novel aims to build a love of learning. Dictionopolis, where words bring joy, is one example, so "for instance" fits.
+-A: The sentence gives one detail and does not sum up.
+-B: The detail supports the first sentence and does not contrast with it.
+-D: "However" also marks a contrast, which does not fit.
+
+#62|Placebos|medium|66|36|23|59|D
+P: Placebos classically assume the form of sugar pills administered during experiments to gauge the efficacy of actual medications by contrast, though other placebo types exist. ______ Gebran Khneizer and Roshani Desai note in a 2022 paper that performing a simulated surgery under experimental conditions counts as a placebo.
+S: Which choice completes the text with the most logical transition?
+A: By analogy,
+B: However,
+C: Conversely,
+D: In fact,
+Y: The first sentence says that other kinds of placebo exist. The second backs this up with a real case, simulated surgery. "In fact" introduces supporting evidence.
+-A: The surgery is itself a placebo. It is not being compared to one.
+-B: The second sentence supports the first and does not go against it.
+-C: "Conversely" introduces an opposite, but the two sentences agree.
+
+#63|Carver and Lish|medium|72|42|27|64|C
+P: American short story writer Raymond Carver worked closely with editor Gordon Lish, who frequently eliminated large portions of Carver's narratives, facilitating the minimalistic style that became Carver's trademark. For example, Lish recommended considerable reductions to a story originally titled "Beginners," though this text, ______ assumed a much longer title in its final version: "What We Talk About When We Talk About Love."
+S: Which choice completes the text with the most logical transition?
+A: in addition,
+B: naturally,
+C: ironically,
+D: likewise,
+Y: Lish was known for cutting text, yet this story ended up with a longer title. That is the opposite of what we expect, so "ironically" fits.
+-A: The longer title goes against the pattern. It is not one more cut.
+-B: "Naturally" would mean that the longer title was expected.
+-D: "Likewise" would mean that the title was cut too, but it grew.
+
+#64|Magpie spikes|hard|71|28|18|44|C
+P: Clever, resourceful birds such as magpies and crows incorporate a variety of human-made materials—bits of string, fragments of plastic, and, ______ arrays of metal spikes meant to repel birds—when building their nests. These spikes help magpies both to structure other nesting materials and to ward off other bird species.
+S: Which choice completes the text with the most logical transition?
+A: conversely,
+B: in contrast,
+C: ironically,
+D: more broadly,
+Y: The spikes were made to keep birds away, yet birds build nests with them. That is the opposite of their purpose, so "ironically" fits.
+-A: The spikes are one more item in the list, not the opposite of the others.
+-B: The spikes are human-made like the other items, so they do not contrast with them.
+-D: Spikes are a specific item, not a broader idea.
+
+#65|Pepsi Challenge|easy|90|23|15|37|B
+P: In the 1975 Pepsi Challenge, a Pepsi representative would present a consumer with unmarked taste-test samples of Pepsi and Coca-Cola and then ask the consumer's preference. Coca-Cola is bitter rather than sweet in small doses; Pepsi, ______ delivers a highly sugary taste that, in tiny sips, can seem much more appealing. The Challenge exploited these features, giving Pepsi a rather easy win.
+S: Which choice completes the text with the most logical transition?
+A: similarly,
+B: in contrast,
+C: in other words,
+D: for instance,
+Y: The passage sets the taste of Coca-Cola against the sugary taste of Pepsi. "In contrast" marks the difference.
+-A: "Similarly" would mean that the two taste alike.
+-C: The sentence about Pepsi does not repeat the one about Coca-Cola.
+-D: Pepsi is not an example of Coca-Cola's taste.
+
+#66|Helium|hard|63|43|28|66|D
+P: Not necessarily a resource facing impending shortages, helium still experiences supply constraints contingent upon its primary means of sourcing (extraction from natural gas wells). ______ in apportioning helium, those who harvest this gas for somewhat frivolous reasons (inflating birthday party balloons) are liable to criticisms from those whose uses (medical equipment operation) seem more exigent.
+S: Which choice completes the text with the most logical transition?
+A: Eventually,
+B: To that end,
+C: Conversely,
+D: Thus,
+Y: The supply of helium is limited. As a result, people argue about who should use it. "Thus" marks this result.
+-A: "Eventually" is about time, but the passage explains a cause and its effect.
+-B: "To that end" introduces a step toward a goal, and no goal is named.
+-C: "Conversely" introduces an opposite, but the criticism follows from the limited supply.
+
+#67|Christensen electric cars|hard|67|39|27|61|C
+P: Innovative, industry-shaping products can have their genesis in small-scale concepts. Decades ago, for instance, management expert Clayton Christensen floated the idea that electric cars could be used primarily to help first-time drivers slowly master the roads; ______ this would be a worthwhile purpose, but hardly a foreshadowing of the expansive electric car industry of today.
+S: Which choice completes the text with the most logical transition?
+A: in particular,
+B: likewise,
+C: granted,
+D: nonetheless,
+Y: The author admits that the idea was worthwhile and then says that it did not foresee today's industry. "Granted" introduces a point that is admitted before a "but."
+-A: The sentence judges the idea and does not give a detail of it.
+-B: "Likewise" joins two matching points, but this is a comment on one idea.
+-D: The idea and its worth do not contrast. The contrast comes later, with "but."
+
+#68|Janka ratings|medium|50|36|24|54|A
+P: Janka ratings indicate the hardness of a particular type of wood, thus aiding artisans in determining the best options for a given project. Higher Janka ratings indicate harder woods appropriate for durable items that would require strenuous carvings; ______ it would be best to use a lower-rated wood for an item that is easy to craft but less likely to last.
+S: Which choice completes the text with the most logical transition?
+A: conversely,
+B: for example,
+C: similarly,
+D: subsequently,
+Y: Hard woods suit items that must last, and softer woods suit easier items that may not. "Conversely" introduces the opposite case.
+-B: Low-rated wood is not an example of high-rated wood.
+-C: The two cases are opposites, so they are not similar.
+-D: "Subsequently" shows time order, but no order of events is given.
+
+#69|Call and response|medium|79|27|18|44|B
+P: Jazz music depends on a format known as "call and response," which involves promptings ("calls") by one instrument or group of instruments that then lead to creative melodies or improvisations ("responses") by another. ______ a particular set of "call" notes by a saxophonist may lead to a "response" by other musicians in a jazz quartet.
+S: Which choice completes the text with the most logical transition?
+A: That having been said,
+B: For instance,
+C: Nonetheless,
+D: Repeatedly,
+Y: The first sentence explains call and response. The second shows one case, with a saxophonist and a quartet. "For instance" introduces an example.
+-A: "That having been said" marks a contrast, but the example fits the definition.
+-C: "Nonetheless" also marks a contrast, which does not fit.
+-D: The passage describes one case and does not say how often it happens.
+
+#70|Lincolniana|medium|78|26|17|43|D
+P: One might naturally assume that a library collection devoted to a US president would comprise a few hundred items. The Alfred Whital Stern Collection of "Lincolniana" at the Library of Congress is much larger; ______ the collection consists of over 11,000 items, all of them somehow related to the life of one of the most beloved presidents—Abraham Lincoln.
+S: Which choice completes the text with the most logical transition?
+A: granted,
+B: that being said,
+C: by comparison,
+D: in fact,
+Y: The collection is "much larger" than expected. The figure of over 11,000 items proves the point, so "in fact" fits.
+-A: "Granted" admits a point on the other side, but the figure supports the claim.
+-B: "That being said" marks a contrast, which does not fit.
+-C: The sentence gives the size of the same collection and makes no new comparison.
+
+#71|Norman Lewis|easy|94|21|14|34|A
+P: In 1935, Norman Lewis created a group of pastel-on-sandpaper images of African artifacts, including animal figurines and carved masks. ______ in the 1940s and 1950s, this innovative African American artist crafted very different works—paintings such as City Night (1949), which depicts American urban life with a network of ominous, nearly abstract patterns.
+S: Which choice completes the text with the most logical transition?
+A: Later on,
+B: Similarly,
+C: In conclusion,
+D: For this reason,
+Y: The passage moves from 1936 to the 1940s and 1950s. "Later on" shows the order in time.
+-B: The later works are "very different," so "similarly" does not fit.
+-C: The sentence brings in new works and does not end an argument.
+-D: Nothing says that the early images caused the later change.
+
+#72|Owl ears|easy|91|17|11|30|B
+P: Owls appear to have perfectly symmetrical heads and faces; ______ a closer look at the ear positioning of some owl species reveals an underlying asymmetry. Unevenly positioned ears—one higher than the other—enable owls to intercept slightly different sound signals and thus locate prey more effectively.
+S: Which choice completes the text with the most logical transition?
+A: secondly,
+B: however,
+C: in consequence,
+D: previously,
+Y: Owls look symmetrical, but their ears are not. "However" marks this contrast.
+-A: "Secondly" continues a list, and there is no list.
+-C: The uneven ears are not a result of the even face.
+-D: "Previously" is about time, which does not matter here.
+
+#73|Dryden and Johnson|hard|62|44|29|66|A
+P: In frequently employing the heroic couplet—that is, a structure consisting of two rhymed lines approximating the effect of a cogent saying—John Dryden's heroic plays prove at most intermittently ironic or subversive. ______ Samuel Johnson's deployment of such couplets expressly undermines "heroic" pretensions in The Vanity of Human Wishes.
+S: Which choice completes the text with the most logical transition?
+A: By contrast,
+B: Thus,
+C: From there,
+D: Likewise,
+Y: The couplets in Dryden's plays are rarely ironic, while Johnson's openly mock "heroic" ideas. "By contrast" marks the difference.
+-B: Johnson's use of couplets is not presented as a result of Dryden's.
+-C: "From there" moves to a next step, but the passage compares two poets.
+-D: The two poets differ, so "likewise" does not fit.
+
+#74|WOX13|medium|89|29|19|46|A
+P: Plant regeneration begins with sending out new shoots or extensions, a process that can be inhibited by a gene known as WOX13. As researchers from Japan's Nara Institute of Science and Technology have discovered, this gene can be suppressed; WOX13-inhibited plants will send forth shoots more easily and will, ______ regenerate more readily.
+S: Which choice completes the text with the most logical transition?
+A: as a result,
+B: contrarily,
+C: for instance,
+D: besides,
+Y: Plants without the gene grow shoots more easily, and so they regenerate more easily. "As a result" marks this effect.
+-B: Growing shoots and regenerating go together, so there is no contrast.
+-C: Regenerating is the effect of sending out shoots, not an example of it.
+-D: "Besides" adds a separate point, but the second point follows from the first.
+
+#75|Columbus and Vespucci|medium|63|30|19|49|A
+P: During the Age of Exploration, explorers from one Catholic-dominated country (including Spain, Portugal, and Italy) would lend their services to the monarchs of another. Christopher Columbus, ______ came from Italy but completed his voyages under Spanish patronage; Amerigo Vespucci similarly hailed from Italy and was sponsored by the Spanish monarchy.
+S: Which choice completes the text with the most logical transition?
+A: for one,
+B: speaking more broadly,
+C: likewise,
+D: that being said,
+Y: Explorers often served the rulers of other countries. Columbus is the first of two examples, so "for one" fits.
+-B: Columbus is a specific case, not a broader statement.
+-C: "Likewise" needs an earlier example to match, and Columbus is the first one.
+-D: "That being said" marks a contrast, but Columbus fits the pattern.
+
+#76|Hydractinia|hard|67|36|23|58|B
+P: Biomedical researchers are well aware that marine arthropods can help to develop medical treatments—that the blood of horseshoe crabs can be used to gauge drug safety in medical trials, ______ Now, however, scientists interested in the medicine of longevity are turning to an adjacent organism: Hydractinia symbiolongicarpus, a tiny, tubular invertebrate that regenerates rapidly and is found on the shells of hermit crabs.
+S: Which choice completes the text with the most logical transition?
+A: in general.
+B: for instance.
+C: for this reason.
+D: in comparison.
+Y: The blood of horseshoe crabs is one case of a marine animal helping medicine. "For instance" marks it as an example.
+-A: "In general" does not fit a single, specific case.
+-C: The use of the blood is an example of the idea, not a result of it.
+-D: Nothing is being compared in this sentence.
+
+#77|Matter and antimatter|hard|96|25|19|36|A
+P: A new theory posits that a violation of balance or "parity" between matter and antimatter was central to the origins of the cosmos. Just after the formative event known as the Big Bang, matter and antimatter were held in balance, but, with a disruption of this symmetry, matter became more prevalent. ______ the universe as we know it came into being.
+S: Which choice completes the text with the most logical transition?
+A: As a result,
+B: Likewise,
+C: Conversely,
+D: Moreover,
+Y: The balance broke and matter became more common. The universe as we know it came from this change. "As a result" marks the effect.
+-B: "Likewise" joins two matching events, but the second comes from the first.
+-C: "Conversely" introduces an opposite, and nothing is opposite here.
+-D: "Moreover" adds a separate point, but the universe came from the change just described.
+
+#78|Taniwha|medium|62|35|22|55|C
+P: Legends maintain that giant serpent-like creatures known as taniwha once lurked in waterways of New Zealand—and perhaps still do. ______ large and intimidating animals like the longfin eel glide through New Zealand's rivers and have done so for generations, and the presence of these eels, perhaps, inspired the first taniwha myths long ago.
+S: Which choice completes the text with the most logical transition?
+A: From there,
+B: For instance,
+C: In reality,
+D: As a result,
+Y: The passage turns from legends about taniwha to real animals, the eels. "In reality" marks this move from story to fact.
+-A: "From there" shows a next step in time or place, which does not fit.
+-B: Real eels are not an example of the serpents in the legends.
+-D: The eels may have inspired the legends. They were not a result of them.
+
+#79|Mohenjo-daro|hard|86|26|17|43|D
+P: Regularized criteria for constructing new buildings and extensive infrastructure define modern cities—but the metropolis of Mohenjo-daro in Pakistan is by no means modern. ______ it is a 4500-year-old site that fascinates today's archaeologists, who have determined that Mohenjo-daro boasted standardized dimensions for the bricks used in city buildings, an orderly grid-like layout for city blocks, and an extensive sewer and drainage system.
+S: Which choice completes the text with the most logical transition?
+A: To this end,
+B: Otherwise,
+C: Regardless,
+D: In fact,
+Y: The first sentence says that Mohenjo-daro is not modern at all. The second makes the point stronger with its age. "In fact" fits.
+-A: "To this end" introduces a step toward a goal, and no goal is named.
+-B: "Otherwise" introduces a different case, but the sentence is about the same city.
+-C: "Regardless" drops the first point, but the city's age supports it.
+
+#80|Dickinson and Woodhull|hard|68|37|23|57|B
+P: The female reformers of the 1800s did not readily achieve one of their central collective goals—ensuring women's suffrage in the United States. ______ several of these voting rights proponents rose to national prominence, sometimes reaching different milestones in women's rights. Suffragist Anna Elizabeth Dickinson commanded audiences as a lecturer, earning the equivalent of almost $500,000 a year in today's dollars. Activist Victoria Woodhull, for her part, ran for president in 1872.
+S: Which choice completes the text with the most logical transition?
+A: In general,
+B: Nonetheless,
+C: Afterwards,
+D: Furthermore,
+Y: The reformers did not quickly win the vote, but some of them became famous anyway. "Nonetheless" marks this contrast.
+-A: "In general" moves to a broad statement, but the next sentence is about certain people.
+-C: Their success did not come after the failure. The two happened in the same period.
+-D: "Furthermore" adds a similar point, but success is the opposite of failure.
+
+#81|Postage stamps|easy|62|23|14|38|C
+P: Some tiny modifications to US postage stamps do not invalidate the stamps themselves. ______ a stamp can still be used if its edges have been slightly altered (perhaps trimmed for neatness or to fit the edge of an envelope). More dramatic modifications, however, render a stamp unusable.
+S: Which choice completes the text with the most logical transition?
+A: That being said,
+B: By contrast,
+C: For instance,
+D: To repeat,
+Y: The first sentence says that tiny changes do not spoil a stamp. The second shows one such change, trimmed edges. "For instance" introduces an example.
+-A: "That being said" marks a contrast, but the example supports the rule.
+-B: "By contrast" does not fit for the same reason. The contrast comes later, with "however."
+-D: The sentence gives a new detail and does not repeat the first one.
+
+#82|Mule deer|hard|88|32|23|45|D
+P: While monitoring migratory mule deer in the Wyoming desert, researchers from the United States Geological Survey observed that deer will reach key sites at the same time regardless of whether the deer start early, late, or at the expected time in the migration season, with late-starting deer speeding up their pace and early-starting deer slowing theirs. ______ start time does not meaningfully determine a mule deer's date of arrival.
+S: Which choice completes the text with the most logical transition?
+A: Furthermore,
+B: Meanwhile,
+C: In contrast,
+D: In short,
+Y: The first sentence describes the study at length. The last sentence gives its main point in a few words. "In short" introduces a brief summary.
+-A: "Furthermore" adds a new point, but the last sentence sums up the same one.
+-B: "Meanwhile" means "at the same time," which is not the link here.
+-C: The last sentence agrees with the finding, so there is no contrast.
+
+#83|Paid journalism|medium|81|40|25|62|B
+P: Media and communications specialists Neil Thurman and Bartosz Wilczek have investigated the mechanisms behind paid digital journalism. Many otherwise conscientious and engaged readers, the researchers found, are simply unaware of revenue declines at media outlets. ______ simply alerting these readers to the revenue drops and to the possibility that quality informative or investigative journalism will be compromised could lead to donations.
+S: Which choice completes the text with the most logical transition?
+A: Nonetheless,
+B: Therefore,
+C: Similarly,
+D: Secondly,
+Y: Readers do not know that news outlets are losing money. It follows that telling them could lead to donations. "Therefore" marks this conclusion.
+-A: The second idea follows from the first and does not go against it.
+-C: The two ideas are cause and effect, not two matching facts.
+-D: "Secondly" continues a list, and there is no list.
+
+#84|Rope|hard|63|37|25|56|C
+P: In the cinematic technique known as a tracking shot, a single camera follows a character's movements for an extended, uninterrupted period. This is a difficult technique to sustain, in part because a true tracking shot must follow a single unbroken "take" of a scene. ______ one of the few films formatted to seem like a single tracking shot, Alfred Hitchcock's Rope (1948), is really ten tracking shots spliced together to create the illusion of continuity.
+S: Which choice completes the text with the most logical transition?
+A: Rather,
+B: Nonetheless,
+C: In fact,
+D: To some extent,
+Y: The passage says that a long tracking shot is hard to sustain. Even a film famous for seeming to have one is really ten shots. "In fact" introduces this strong support.
+-A: "Rather" replaces an idea that was rejected, and nothing was rejected.
+-B: Rope supports the point about difficulty, so there is no contrast.
+-D: "To some extent" weakens a claim, but the example makes the claim stronger.
+
+#85|Sea toads|easy|71|21|13|34|D
+P: Fish species known as sea toads or coffinfish can be found on the ocean floor, at depths of nearly two miles below the surface. ______ these fish propel themselves by pushing their paddle-like fins against rocks and gravel, appearing to "walk" along the bottom of the sea.
+S: Which choice completes the text with the most logical transition?
+A: For contrast,
+B: That being said,
+C: By comparison,
+D: There,
+Y: The first sentence names a place, the ocean floor. The second says what the fish do in that place. "There" links the two.
+-A: No contrast is made between the two sentences.
+-B: "That being said" also marks a contrast, which does not fit.
+-C: The sentence is about the same fish, and nothing is being compared.
+
+#86|Stonehenge|easy|76|22|14|35|C
+P: It seems natural to assume that Stonehenge—the iconic ancient site in Wiltshire, England—was constructed in a single stage based on a coherent plan. ______ Stonehenge was built gradually, over five stages that extended from 3000 to 1520 BCE.
+S: Which choice completes the text with the most logical transition?
+A: There,
+B: Consequently,
+C: Actually,
+D: In other words,
+Y: People assume that Stonehenge was built all at once, but it was built in stages. "Actually" corrects the mistaken idea.
+-A: "There" would only point to the place, but the passage needs to correct an assumption.
+-B: The slow building was not a result of the assumption.
+-D: The second sentence says the opposite of the first and does not restate it.
+
+#87|Pineapples|medium|65|32|21|50|D
+P: Up to the first decades of the 1800s, pineapples were valuable commodities in Europe, due in part to the difficulty of importing well-preserved pineapples from warm regions of North and South America. ______ pineapples successfully grown in Europe itself were rare enough to be valued at 8,000 to 14,000 dollars in today's money.
+S: Which choice completes the text with the most logical transition?
+A: In comparison,
+B: More broadly,
+C: Subsequently,
+D: In fact,
+Y: The first sentence says that pineapples were valuable. The second gives striking prices to prove it. "In fact" introduces this support.
+-A: The second sentence backs up the first and does not set up a comparison.
+-B: Exact prices are narrower than the first claim, not broader.
+-C: "Subsequently" means "later," but both sentences describe the same period.
+
+#88|Fantasy solar system|easy|86|23|14|39|D
+P: Around 2014, astronomer Sean Raymond proposed a "fantasy" solar system with 36 Earth-like planets in its habitable zone. ______ such a configuration of carefully synchronized planets is unlikely to ever exist. Still, in its own whimsical way, Raymond's model provokes bold ideas about the limits of planetary formation.
+S: Which choice completes the text with the most logical transition?
+A: In conclusion,
+B: For instance,
+C: Rather,
+D: In reality,
+Y: The model is a "fantasy," and such a system is unlikely to exist. "In reality" marks the move from the imagined to the real.
+-A: The passage goes on after this sentence, so it is not a conclusion.
+-B: The sentence judges the model and does not give an example of it.
+-C: "Rather" replaces a rejected idea, but the first sentence only describes the model.
+
+#89|Sisters with Transistors|medium|74|29|18|46|D
+P: Director Lisa Rovner could have focused on only a few realms of musical expression in Sisters with Transistors, her 2020 documentary surveying the role of women in electronic music. ______ she decided to span genres, formats, and media, profiling everyone from theremin player Clara Rockmore to composer Wendy Carlos, who contributed electronic music to the film scores of The Shining and A Clockwork Orange.
+S: Which choice completes the text with the most logical transition?
+A: More broadly,
+B: Indeed,
+C: To that end,
+D: Instead,
+Y: Rovner could have kept to a few areas, but she covered many. "Instead" shows the choice that she made in place of the other.
+-A: "More broadly" widens a claim, but here one option replaces another.
+-B: "Indeed" makes the first point stronger, but the second sentence goes the other way.
+-C: "To that end" introduces a step toward a goal, but a narrow focus was not her goal.
+
+#90|STOMP|medium|58|37|22|59|B
+P: STOMP, a musical showcase that premiered in 1991, incorporates brooms, boxes, trashcan lids, and other everyday objects into fast-paced, physically intense percussion routines.\n\n______ the show faces limitations: regular performers must rest frequently, and finding a rehearsal space in an area where noise will not disturb people nearby is another obstacle.
+S: Which choice completes the text with the most logical transition?
+A: Still, as a result of its longevity,
+B: Naturally, with this format,
+C: In fact, due to this formlessness,
+D: However, in rare cases,
+Y: The show is fast, physical, and loud. Tired performers and noise problems are to be expected from a show like this. "Naturally, with this format" makes that link.
+-A: The passage does not say that the limits come from the show's long run.
+-C: The routines are planned percussion, so the show is not formless.
+-D: Performers rest "frequently," so the limits are not rare.
+
+#91|Octopus pain|hard|80|35|24|53|C
+P: In a series of experiments reviewed by Alexandra Schnell and colleagues, octopuses, crabs, and other sea creatures were subjected to stimuli known to induce mild pain in mammals. Octopuses in particular exhibited sensitive responses and critical thinking: these intelligent cephalopods learned to quickly withdraw from harmful scenarios and, ______ to seek out ways to alleviate any harmful effects already incurred.
+S: Which choice completes the text with the most logical transition?
+A: before then,
+B: regardless,
+C: moreover,
+D: for this reason,
+Y: The octopuses did two things: they left harmful situations and looked for ways to ease the harm. "Moreover" adds the second to the first.
+-A: Easing harm that has already happened cannot come before leaving it.
+-B: "Regardless" drops the first point, but the two actions support each other.
+-D: Looking for relief is a second sign of skill, not a result of leaving.
+
+#92|Third spaces|easy|83|21|13|36|A
+P: The idea of "third spaces"—welcoming social venues distinct from work and home—has recently stimulated enormous interest. ______ the concept is not new: sociologist Ray Oldenburg pioneered the discussion of "third spaces" in his 1989 book The Great Good Place.
+S: Which choice completes the text with the most logical transition?
+A: Nonetheless,
+B: In addition,
+C: Next,
+D: Furthermore,
+Y: Interest in third spaces is recent, but the idea dates from 1989. "Nonetheless" marks this contrast.
+-B: "In addition" adds a similar point, but the second point goes against the first.
+-C: "Next" shows a later step, but 1989 is earlier.
+-D: "Furthermore" also adds a similar point, which does not fit.
+
+#93|Gerda Taro|medium|94|28|19|44|B
+P: Remarkably talented at capturing scenes of unpretentious emotion, photojournalist Gerda Taro provided astute coverage of the daily realities of the Spanish Civil War. Many of her images were almost lost to history after her untimely death in 1937; ______ Csiki Weisz, who ran Robert Capa's darkroom, rescued hundreds of Taro's negatives, preserving her legacy.
+S: Which choice completes the text with the most logical transition?
+A: as previously explained,
+B: fortunately,
+C: in other words,
+D: likewise,
+Y: Taro's images were almost lost, but her negatives were saved. That is good news, so "fortunately" fits.
+-A: The rescue has not been explained earlier in the passage.
+-C: Saving the images is the opposite of losing them, so it is not a restatement.
+-D: "Likewise" joins two matching ideas, but these two are opposites.
+
+#94|Quantum biology|medium|86|31|21|49|A
+P: Quantum biology borrows concepts from quantum physics, the study of extremely small particles and their anomalous behavior, in multiple respects. As quantum biologist Clarice Aiello explains, her field is dedicated to minuscule cellular and organic units. ______ she explains, quantum biologists are interested in how phenomena in classic quantum physics affect minute biological processes, such as the replication of DNA.
+S: Which choice completes the text with the most logical transition?
+A: Moreover,
+B: Regardless,
+C: Increasingly,
+D: Finally,
+Y: Aiello makes one point about the field and then adds another. "Moreover" introduces the added point.
+-B: "Regardless" drops the first point, but the second one builds on it.
+-C: "Increasingly" describes growth over time, which the passage does not mention.
+-D: "Finally" ends a longer list, but there are only two points.
+
+#95|Paywalls|hard|39|53|34|83|D
+P: Jason Schmitt, a Clarkson University professor, has argued that the liabilities of charging readers to access specialist-produced research extend beyond the obvious detriments to intellectual exchange. For Schmitt, paywalling research indeed drives away interested yet cost-averse readers; ______ paywalls enrich publishers at the expense of universities, which divert funding from actual research in order to remove paywalls for students.
+S: Which choice completes the text with the most logical transition?
+A: in consequence,
+B: regardless,
+C: in other words,
+D: moreover,
+Y: Schmitt names two problems with paywalls: they drive readers away, and they take money from universities. "Moreover" adds the second problem.
+-A: The cost to universities is not a result of losing readers.
+-B: "Regardless" drops the first point, but both points support his view.
+-C: The second problem is new and does not restate the first.
+
+#96|Wide Sargasso Sea|medium|79|30|19|49|A
+P: Jean Rhys's Wide Sargasso Sea employs two main narrators, each of whom depicts events that transpire in Jamaica, Dominica, and England during the 1830s and 1840s. ______ the novel presents events from the perspective of Antoinette Cosway, who grows up in the Caribbean. Rhys's narration then switches over to Antoinette's husband, who hails from Europe.
+S: Which choice completes the text with the most logical transition?
+A: Initially,
+B: Nevertheless,
+C: Likewise,
+D: Alternately,
+Y: The novel begins with Antoinette's voice and then "switches over" to her husband's. "Initially" marks the first stage.
+-B: The sentence explains the two narrators and does not go against that idea.
+-C: "Likewise" needs an earlier example to match, and Antoinette is the first.
+-D: "Alternately" needs an earlier option, but none has been given yet.
+
+#97|Climate refugia|medium|70|33|21|55|D
+P: Environmental scientists Toni Lyn Morelli and Diana Stralberg study "climate change refugia," places where the effects of rising global temperatures are less pronounced—for instance, specific meadows in the Sierra Nevada mountain range. ______ Belding's ground squirrel—a species often threatened by habitat loss—thrives in conditions offered by "refugia."
+S: Which choice completes the text with the most logical transition?
+A: Nevertheless,
+B: From then on,
+C: In any case,
+D: There,
+Y: The first sentence names a place, mountain meadows. The second says which animal thrives in it. "There" links the two.
+-A: The squirrel's success is what we expect from a safe place, so there is no contrast.
+-B: "From then on" is about time, and no starting time is given.
+-C: "In any case" drops the first point, but the second depends on it.
+
+#98|Giant Pacific octopus|easy|94|15|10|26|A
+P: The nervous system of the giant Pacific octopus (Enteroctopus dofleini) has a fascinating structure. ______ this animal possesses a central brain and eight secondary "brains" that govern the movements of its limbs, presenting a contrast to the nervous systems of many other animals.
+S: Which choice completes the text with the most logical transition?
+A: Specifically,
+B: In conclusion,
+C: Regardless,
+D: Later on,
+Y: The first sentence says that the nervous system is fascinating. The second gives the details: one brain and eight more. "Specifically" introduces details.
+-B: The second sentence describes the animal and does not end an argument.
+-C: "Regardless" drops the first point, but the second explains it.
+-D: "Later on" is about time, which does not matter here.
+
+#99|Older weightlifters|easy|84|28|18|45|D
+P: Media stories of older men performing amazing weightlifting feats have given rise to the idea that men's bodies become stronger with age, yet, writing on the website The Conversation, professors Philip Atherton and Daniel Wilkinson of the University of Nottingham argue that such accounts are anomalies. ______ they cite the case of 96-year-old weightlifter Charles Eugster, whose remarkable physical condition is an exception to the tendency of men's bodies to lose strength beyond the age of 40.
+S: Which choice completes the text with the most logical transition?
+A: Finally,
+B: Increasingly,
+C: Normally,
+D: Specifically,
+Y: The authors say that such accounts are rare exceptions. They then point to one man's case. "Specifically" moves from the claim to a detail.
+-A: "Finally" ends a list, and there is no list.
+-B: "Increasingly" describes growth over time, which does not fit one case.
+-C: Eugster's strength is an exception, so it is not what "normally" happens.
+
+#100|Italian cities|medium|76|35|22|55|C
+P: What explains the relative homogeneity of architectural style within a single Italian city? In the past, a powerful Renaissance family would undertake a building initiative that regularized a given city's building style. More recent adjustments are also crucial: ______ Italian cities maintain rigorous preservation programs to maintain large numbers of edifices.
+S: Which choice completes the text with the most logical transition?
+A: by analogy,
+B: nonetheless,
+C: at present,
+D: instead,
+Y: The passage moves from the past to "more recent" changes. "At present" matches this move to today.
+-A: "By analogy" compares two things that are alike, but this is a second reason.
+-B: The programs also explain the matching style, so there is no contrast.
+-D: The programs add to the earlier cause and do not replace it.
+
+#101|Oxygen molecules|medium|72|28|17|48|C
+P: Some of the most prevalent substances in our atmosphere exist not in free-floating atoms but in the form of bonded molecules. ______ Earth-bound oxygen forms molecules that are both diatomic (made up of two atoms) and homoatomic (made up of a single type of atom) because it is too unstable to exist in large quantities of uncoupled atoms.
+S: Which choice completes the text with the most logical transition?
+A: Nevertheless,
+B: In addition,
+C: In particular,
+D: By contrast,
+Y: The first sentence is about common substances in general. The second looks at one of them, oxygen. "In particular" marks this move.
+-A: Oxygen fits the general statement, so there is no contrast.
+-B: Oxygen is an example of the first point, not a separate point.
+-D: "By contrast" does not fit, since oxygen is one of the bonded molecules described.
+
+#102|Kurosawa|easy|58|28|16|49|C
+P: Akira Kurosawa's 1950 film Rashomon transports its viewers to a time of lawlessness in ancient Japan, using frequent close-ups and pounding music in a manner that verges on melodrama. Two years later, Kurosawa released Ikiru, a drama that, ______ quietly conveys the everyday disappointments of a middle-class, middle-aged man as he contemplates the direction of his life.
+S: Which choice completes the text with the most logical transition?
+A: likewise,
+B: furthermore,
+C: in contrast,
+D: in other words,
+Y: Rashomon is loud and dramatic, while Ikiru is quiet and everyday. "In contrast" marks the difference.
+-A: "Likewise" would mean that the two films are alike.
+-B: "Furthermore" adds a similar point, but the films differ.
+-D: Ikiru is a different film, not a restatement of the first.
+
+#103|Violin tuning|easy|95|18|11|33|C
+P: Tuning an instrument like a violin requires a few steps. ______ use a tuning fork or other instrument to adjust a single string based on a reference note. Then, coordinate the tuning of the other strings by playing two notes at a time.
+S: Which choice completes the text with the most logical transition?
+A: Next,
+B: In the end,
+C: To begin,
+D: By way of contrast,
+Y: The passage lists the steps in order, and this is the first one. "Then" comes in the next sentence. "To begin" fits.
+-A: "Next" needs an earlier step, and there is none.
+-B: "In the end" marks the last step, but another step follows.
+-D: The step explains how to tune and does not contrast with anything.
+
+#104|Mowing|easy|82|17|11|27|C
+P: Mowing a lawn seems like a necessity for many homeowners. ______ not mowing a lawn can be beneficial. As explained by ecological scientist Alexandra Contosta, leaving some areas unmowed or infrequently mowed allows important pollinators such as bees to thrive.
+S: Which choice completes the text with the most logical transition?
+A: In addition,
+B: As a result,
+C: Still,
+D: What's more,
+Y: Mowing seems necessary, but not mowing can help. "Still" marks this contrast.
+-A: "In addition" adds a similar point, but the second point goes the other way.
+-B: The benefit of not mowing does not result from people's belief in mowing.
+-D: "What's more" also adds a similar point, which does not fit.
+
+#105|Elizabeth Costello|easy|68|22|14|37|A
+P: Naming a work of fiction after its principal character was a common practice in the eighteenth and nineteenth centuries but has become a rare convention in the present day. ______ there are fairly recent examples of this practice, such as J.M. Coetzee's 2003 novel Elizabeth Costello.
+S: Which choice completes the text with the most logical transition?
+A: However,
+B: In addition,
+C: By analogy,
+D: Until then,
+Y: The practice is rare today, but recent examples exist. "However" marks this contrast.
+-B: "In addition" adds a similar point, but the examples go against "rare."
+-C: "By analogy" compares two things that are alike, which the passage does not do.
+-D: "Until then" needs a point in time to refer to, and it would not fit "there are."
+
+#106|Nocturnal insects|easy|55|28|17|46|A
+P: Nocturnal insects enjoy special advantages for a variety of reasons. Predators that may be active during the day could be more likely to be sleeping at night. ______ as Cristen Hemingway Jaynes notes, some insects feed upon plants that bloom at night.
+S: Which choice completes the text with the most logical transition?
+A: In addition,
+B: Contrastingly,
+C: In summary,
+D: That being said,
+Y: The first advantage is that hunters may be asleep. The second is that some plants bloom at night. "In addition" adds the second.
+-B: Both facts are advantages, so there is no contrast.
+-C: The sentence gives a new advantage and does not sum up.
+-D: "That being said" also marks a contrast, which does not fit.
+
+#107|Architects and fashion|easy|87|20|13|32|D
+P: Several famous architects have collaborated with fashion brands. For instance, architect Ma Yansong contributed his sense of form to a line of Fendi handbags. ______ architect Oki Sato designed various items in partnership with the brand Louis Vuitton.
+S: Which choice completes the text with the most logical transition?
+A: In other words,
+B: In particular,
+C: Regardless,
+D: Similarly,
+Y: Ma Yansong worked with one fashion brand, and Oki Sato worked with another. "Similarly" joins the two matching examples.
+-A: The second example is about a different person and does not restate the first.
+-B: Oki Sato's work is not a detail of Ma Yansong's work.
+-C: "Regardless" drops the first point, but both examples support the same idea.
+
+#108|Cruz Foam|medium|80|30|20|48|C
+P: Engineer John Felts co-founded the sustainable materials company Cruz Foam to create quality alternatives to single-use plastics. So far, the company's signature invention is a packing foam that incorporates discarded shrimp shells. The choice seems strange; ______ shrimp shells biodegrade easily and are rich in chitin, a polymer that gives packing foam necessary strength and structure.
+S: Which choice completes the text with the most logical transition?
+A: in addition,
+B: hence,
+C: however,
+D: increasingly,
+Y: Shrimp shells seem a strange choice, but there are good reasons for it. "However" marks this contrast.
+-A: "In addition" adds a similar point, but the reasons go against "strange."
+-B: The shells' useful qualities are not a result of the choice seeming strange.
+-D: "Increasingly" describes growth over time, which the passage does not mention.
+
+#109|Schottische|medium|68|31|20|49|B
+P: Hailing from Bohemia (a region mostly consisting of territory in the modern Czech Republic), the dance known as the Schottische requires its participants to complete a pattern of steps and hops. ______ this dynamism explains some of the Schottische's adaptability to other dance traditions—such as US-based jazz—reliant on successions of lively movements.
+S: Which choice completes the text with the most logical transition?
+A: All the same,
+B: Ultimately,
+C: Nonetheless,
+D: Separately,
+Y: The passage describes the lively steps and then draws out what they lead to: the dance mixes well with others. "Ultimately" introduces this final point.
+-A: "All the same" marks a contrast, but the second sentence builds on the first.
+-C: "Nonetheless" also marks a contrast, which does not fit.
+-D: "Separately" starts an unrelated point, but "this dynamism" refers back to the steps.
+
+#110|Locke|medium|67|28|17|47|A
+P: For the Enlightenment philosopher John Locke, the mind of an infant could be understood as a tabula rasa ("blank slate") awaiting basic information. ______ under Locke's conception of knowledge and experience, a child's identity would be formed largely through guidance absorbed over time and would be free of any influences independent of these inputs.
+S: Which choice completes the text with the most logical transition?
+A: Hence,
+B: Before then,
+C: In summary,
+D: By way of contradiction,
+Y: If the mind starts blank, then a child's identity must come from what is learned. "Hence" marks this conclusion.
+-B: "Before then" is about time, but the passage explains a line of reasoning.
+-C: The sentence draws out a further idea and does not just repeat the first.
+-D: The second sentence follows from the first and does not contradict it.
+
+#111|Nielsen|medium|79|34|22|55|C
+P: To spur higher rates of participation in its surveys, the media and television assessment company Nielsen often sends prospective participants direct monetary incentives. Mailed Nielsen survey forms often include a few dollars in cash. ______ recipients who feel that this money is sufficient compensation for their time are more likely to complete the survey.
+S: Which choice completes the text with the most logical transition?
+A: In other words,
+B: On the contrary,
+C: Accordingly,
+D: Nonetheless,
+Y: Nielsen sends money, and so people who find it enough are more likely to answer. "Accordingly" marks this result.
+-A: The sentence gives the effect of the money and does not restate that it is sent.
+-B: The effect is what Nielsen hopes for, so nothing is opposite.
+-D: "Nonetheless" marks a contrast, which does not fit.
+
+#112|Redwood stumps|easy|71|26|14|46|B
+P: Several massive, centuries-old redwood trees were cut down in northern California in the early 1900s. ______ the stumps of 23 of these trees have furnished earth and environmental scientists with useful evidence. In 2022, researchers from the United States Geological Survey investigated these gigantic tree stumps to better understand a 1906 earthquake that impacted several of the redwoods.
+S: Which choice completes the text with the most logical transition?
+A: Before then,
+B: More recently,
+C: Similarly,
+D: For example,
+Y: The trees were cut in the early 1900s, and the stumps were studied in 2022. "More recently" marks this move forward in time.
+-A: The study came after the cutting, not before.
+-C: Cutting trees and studying stumps are not similar events.
+-D: The study is not an example of cutting down trees.
+
+#113|Kongo and Igbo|hard|37|43|29|66|C
+P: Historically, some African civilizations such as the Kongo Kingdom (about 1390-1914) revolved around hereditary heads of state and centralized government. However, sophisticated political structures also developed from less hierarchical approaches. The Igbo clans of West Africa represent one instance of a loose federation; ______ the landlocked villages of the Congo Basin represented a decentralized model very different from the seaside Kongo Kingdom's.
+S: Which choice completes the text with the most logical transition?
+A: by contrast,
+B: for example,
+C: similarly,
+D: as a result,
+Y: The Igbo clans are one case of a less central system, and the Congo Basin villages are another. "Similarly" joins the two.
+-A: The villages contrast with the Kongo Kingdom, but the link here is to the Igbo clans, which they resemble.
+-B: The villages are not an example of the Igbo clans.
+-D: Nothing says that one system caused the other.
+
+#114|Big Bounce|easy|81|23|15|38|A
+P: Recently, physicists have been intrigued by a theory known as the "Big Bounce," which indicates that the universe emerged in a five-dimensional space and that time has no single origin. ______ the older theory of the "Big Bang" remains more popular among these experts.
+S: Which choice completes the text with the most logical transition?
+A: Even so,
+B: Consequently,
+C: In other words,
+D: Likewise,
+Y: The new theory has drawn interest, but the older one is still more popular. "Even so" marks this contrast.
+-B: The older theory's popularity is not a result of interest in the new one.
+-C: The second sentence is about a different theory and does not restate the first.
+-D: "Likewise" joins two matching points, but these two pull in opposite directions.
+
+#115|Harrison Bergeron|easy|72|22|15|36|A
+P: Equality has frequently been construed as a fundamental principle of justice and progress. ______ Kurt Vonnegut's futuristic satire "Harrison Bergeron" imagines how pursuing equality—in a corrupted form—can cause suffering.
+S: Which choice completes the text with the most logical transition?
+A: However,
+B: Similarly,
+C: For instance,
+D: Likewise,
+Y: Equality is usually seen as good, but Vonnegut's story shows it causing harm. "However" marks this contrast.
+-B: "Similarly" would mean that the story agrees with the usual view.
+-C: The story goes against the usual view, so it is not an example of it.
+-D: "Likewise" also joins matching ideas, which does not fit.
+
+#116|Nuragic people|easy|84|24|16|39|C
+P: The Italian island of Sardinia was once inhabited by the Nuragic people, whose civilization flourished around 1800 B.C.E. This group did not leave written records of any sort. Historians, ______ have an abundance of other evidence concerning Nuragic customs, culture, and architecture, from the meticulously detailed metal figurines that Nuragic artisans crafted to the Nuragic stone structures that dot Sardinia's landscape today.
+S: Which choice completes the text with the most logical transition?
+A: then,
+B: likewise,
+C: though,
+D: lastly,
+Y: The Nuragic people left no writing, but they left plenty of other evidence. "Though" marks this contrast.
+-A: "Then" shows a next step or a result, which does not fit.
+-B: "Likewise" joins matching points, but having evidence is the opposite of lacking it.
+-D: "Lastly" ends a list, and there is no list.
+
+#117|Neoclassical architecture|medium|60|30|19|48|D
+P: Neoclassical architecture in the early US represents a broad-based movement but is associated with a few major innovators. Perhaps most famously, president Thomas Jefferson designed significant Neoclassical works. ______ churches, houses, and assembly halls by architect Benjamin Henry Latrobe—who collaborated with Jefferson—also played a guiding role.
+S: Which choice completes the text with the most logical transition?
+A: More plausibly,
+B: In other words,
+C: For instance,
+D: In addition,
+Y: The passage names one innovator, Jefferson, and then another, Latrobe, who "also" played a part. "In addition" adds the second.
+-A: "More plausibly" replaces a doubtful claim, but Jefferson's role is not in doubt.
+-B: Latrobe's work is new information and does not restate Jefferson's.
+-C: Latrobe's buildings are not an example of Jefferson's designs.
+
+#118|Better Call Saul|easy|74|22|15|35|A
+P: Some television shows use black-and-white footage for a character's memories and color footage for recent events in a character's life. ______ the award-winning drama Better Call Saul portrays its protagonist's memories in color and his more recent conflicts in black-and-white.
+S: Which choice completes the text with the most logical transition?
+A: By contrast,
+B: Therefore,
+C: Additionally,
+D: Next,
+Y: Some shows use black-and-white for memories. This one does the opposite. "By contrast" marks the difference.
+-B: The show's choice is not a result of what other shows do.
+-C: "Additionally" adds a similar point, but this show reverses the pattern.
+-D: "Next" shows order, and no order is given.
+
+#119|P-3 Orion|easy|70|21|13|35|B
+P: Aeronautic technologies have evolved considerably over the past fifty years. ______ several of the technologies that surveillance planes use to detect submersibles have changed relatively little. One such plane, the P-3 Orion, entered service in 1962 and to this day continues to spot underwater objects in high-stakes scenarios.
+S: Which choice completes the text with the most logical transition?
+A: Additionally,
+B: Still,
+C: Furthermore,
+D: Before then,
+Y: Aircraft technology has changed a lot, but some of it has changed little. "Still" marks this contrast.
+-A: "Additionally" adds a similar point, but the second point goes the other way.
+-C: "Furthermore" also adds a similar point, which does not fit.
+-D: "Before then" is about an earlier time, but both sentences cover the same period.
+
+#120|IceCube|medium|87|27|18|45|A
+P: Rather than detecting visible light signatures, the IceCube Observatory specializes in detecting neutrinos, interstellar particles that are normally invisible but that can help scientists to produce images of galaxies and nebulae. The Observatory is situated at the South Pole; ______ the Observatory's array of neutrino-detecting sensors runs underneath the solid ice of the terrain.
+S: Which choice completes the text with the most logical transition?
+A: there,
+B: granted,
+C: conversely,
+D: nevertheless,
+Y: The first part names a place, the South Pole. The second says what is under the ice in that place. "There" links the two.
+-B: "Granted" admits a point on the other side, but no argument is being made.
+-C: "Conversely" introduces an opposite, and nothing is opposite here.
+-D: Sensors under the ice are what we expect at the South Pole, so there is no contrast.
+
+#121|Polynesian contact|easy|81|30|18|49|B
+P: Scholars have cited the exchange of specific types of goods to support the theory that Polynesian explorers reached South America before Spanish and Portuguese explorers did. Excavations of Polynesian settlements have revealed the remains of sweet potatoes, which were likely imported from the Americas. ______ the presence of chicken bones in excavations of South American sites suggests trade with Polynesians, who could have introduced chickens to parts of the continent.
+S: Which choice completes the text with the most logical transition?
+A: In general,
+B: Similarly,
+C: Regardless,
+D: In other words,
+Y: Sweet potatoes in Polynesia point to contact, and chicken bones in South America point to it too. "Similarly" joins the two pieces of evidence.
+-A: The chicken bones are a specific find, not a general statement.
+-C: "Regardless" drops the first point, but both finds support the theory.
+-D: The bones are a new piece of evidence and do not restate the first.
+
+#122|Forest biomass|hard|83|36|25|53|C
+P: Determining the total biomass of a forest is a matter of determining which measurements actually correlate with biomass and which, in contrast, at first seem useful but are actually uninformative. As plant biologists Marie Antoine and Steve Sillett explain, assessing individual trees' near-the-ground diameters to estimate a forest's total biomass is a questionable method; ______ measuring the trunk volumes of individual trees provides useful inferences of biomass.
+S: Which choice completes the text with the most logical transition?
+A: more broadly,
+B: in addition,
+C: instead,
+D: by this logic,
+Y: One method is questionable, and another one works better. "Instead" puts the better method in place of the poor one.
+-A: The second method is a different option, not a wider version of the first.
+-B: "In addition" would put the two methods side by side, but only one is useful.
+-D: The value of the second method does not follow from the weakness of the first.
+
+#123|Only in Spain|easy|61|24|14|43|C
+P: Nellie Bennett's memoir Only in Spain records its author's desire to immerse herself in the challenges of Spain's flamenco dancing scene. ______ Bennett acknowledges that she is a cultural outsider. She is not Spanish but Australian, and she took up flamenco as a reprieve from her normal routines.
+S: Which choice completes the text with the most logical transition?
+A: In other words,
+B: Likewise,
+C: Still,
+D: For this very reason,
+Y: Bennett wants to dive into flamenco, but she admits that she is an outsider. "Still" marks this contrast.
+-A: Being an outsider does not restate her wish to join in.
+-B: "Likewise" joins matching points, but these two pull in opposite directions.
+-D: Her wish to join in is not the reason that she is an outsider.
+
+#124|Superconductors|hard|74|29|20|45|D
+P: Superconductors are substances that enable the flow of electricity with maximum efficiency and no resistance, but many of these materials (which include metal compounds such as copper oxide) only exhibit their superconducting properties at extremely low temperatures. ______ material scientists and engineers are searching for ways to create superconductors that are not so situation specific.
+S: Which choice completes the text with the most logical transition?
+A: By contrast,
+B: In theory,
+C: As noted,
+D: Accordingly,
+Y: Many superconductors work only in extreme cold. Because of this problem, scientists are looking for better ones. "Accordingly" marks the result.
+-A: The search is a response to the problem and does not contrast with it.
+-B: The search is really happening, so "in theory" does not fit.
+-C: The search has not been mentioned before.
+
+#125|Glen Rose Formation|easy|87|23|15|38|C
+P: Areas that were once covered by oceans but now are dry often abound in fossil deposits. ______ paleontologists have focused their energies on sites like the Glen Rose Formation in Central Texas, which was underwater during the Cretaceous Period and is now the location of many marine life fossils.
+S: Which choice completes the text with the most logical transition?
+A: Nevertheless,
+B: Oddly enough,
+C: For this reason,
+D: In contrast,
+Y: Areas once under water are rich in fossils. That is why paleontologists work at such sites. "For this reason" marks the result.
+-A: The choice of site is expected, so there is no contrast.
+-B: Nothing is odd about looking for fossils where they are common.
+-D: The site fits the first sentence and does not contrast with it.
+
+#126|Marshmallow planet|medium|43|32|21|50|A
+P: Much attention has been paid to the most stunningly dense bodies scattered throughout the universe, from black holes to neutron stars. ______ incredibly low-density celestial objects such as TOI-3757 b, a "marshmallow planet" that would (hypothetically at least) float in water, have recently garnered interest among astronomers.
+S: Which choice completes the text with the most logical transition?
+A: Nonetheless,
+B: Repeatedly,
+C: More specifically,
+D: As a result,
+Y: The densest objects get much attention, but very light ones have drawn interest too. "Nonetheless" marks this contrast.
+-B: The passage does not say that the interest came again and again.
+-C: Light objects are the opposite of dense ones, not a specific kind of them.
+-D: Interest in light objects is not a result of interest in dense ones.
+
+#127|Kuala Lumpur|medium|64|35|22|56|A
+P: Kuala Lumpur began its existence in 1857 as a river outpost for a few dozen tin miners. The home of 1400-foot skyscrapers and Malaysia's capital, the Kuala Lumpur of today does not bear many obvious physical signs of such humble origins. It does hold onto its past, ______ by virtue of its name: "Kuala Lumpur" means "muddy confluence" in Malay.
+S: Which choice completes the text with the most logical transition?
+A: nonetheless,
+B: in addition,
+C: by this logic,
+D: in summary,
+Y: The city shows few signs of its past, but its name still recalls it. "Nonetheless" marks this contrast.
+-B: Keeping the past in the name goes against the first point and does not add to it.
+-C: The second point does not follow from the first.
+-D: The name is a new detail and does not sum up.
+
+#128|Machu Picchu|easy|84|23|14|39|A
+P: Machu Picchu, an architectural marvel of the vanished Inca Empire, has garnered much attention for its position high in the Andes Mountains. ______ it is not by any means the Inca site located at the greatest height above sea level. The remains of Cusco, the Inca capital, can be found 3,000 feet above Machu Picchu.
+S: Which choice completes the text with the most logical transition?
+A: Nonetheless,
+B: In consequence,
+C: For example,
+D: Next,
+Y: Machu Picchu is famous for being high up, but it is not the highest Inca site. "Nonetheless" marks this contrast.
+-B: Being lower than Cusco is not a result of being famous.
+-C: The sentence limits the first point and does not give an example of it.
+-D: "Next" shows order, and no order is given.
+
+#129|Allen Ginsberg|medium|65|33|20|55|A
+P: Allen Ginsberg's poetry reads as the writing of a self-deprecating author—a man refreshingly capable of admitting his own weaknesses. ______ much of the imagery surrounding Ginsberg construes him as a powerful visionary, as exemplified by one photograph of Ginsberg reading his works to a large assembly of admirers.
+S: Which choice completes the text with the most logical transition?
+A: That being said,
+B: To demonstrate,
+C: Repeatedly,
+D: For once,
+Y: Ginsberg's poems show a man who admits weakness, but pictures show a powerful figure. "That being said" marks this contrast.
+-B: The pictures do not demonstrate his weakness. They show the opposite.
+-C: "Repeatedly" says how often something happens and does not link the two ideas.
+-D: "For once" means "just this time," but the passage speaks of "much of the imagery."
+
+#130|Sodium metabisulfite|easy|83|18|12|30|C
+P: Sodium metabisulfite can be applied to fruits in order to prevent bacterial growth. ______ this substance also causes skin irritation and allergic reactions for some people.
+S: Which choice completes the text with the most logical transition?
+A: Similarly,
+B: In other words,
+C: Unfortunately,
+D: As a result,
+Y: The substance has a benefit, but it also harms some people. "Unfortunately" introduces the bad news.
+-A: A benefit and a harm are not similar.
+-B: The harm is a new fact and does not restate the benefit.
+-D: The irritation is not a result of preventing bacteria.
+
+#131|Qasida|easy|83|22|14|36|A
+P: In traditional Arabic verse, the form known as a qasida may serve a variety of purposes. This sort of long poem can revolve around sarcastic or humorous themes. ______ a qasida can also fulfill a different and more idealistic purpose, such as praising the beauties of life in the desert.
+S: Which choice completes the text with the most logical transition?
+A: However,
+B: As a result,
+C: Before then,
+D: In consequence,
+Y: A qasida can be funny, but it can also have a "different and more idealistic" purpose. "However" marks this difference.
+-B: The second purpose is not a result of the first.
+-C: "Before then" is about time, and no order is given.
+-D: "In consequence" also marks a result, which does not fit.
+
+#132|Spotting satellites|easy|72|25|16|40|C
+P: Those who routinely observe the night sky can use several clues to distinguish orbiting satellites (such as those used in telecommunications) from stars and comets. ______ unlike stars, satellites move across the sky. Second, satellites give off more distinct light and move more rapidly than comets do.
+S: Which choice completes the text with the most logical transition?
+A: On the other hand,
+B: Regardless,
+C: First,
+D: In contrast,
+Y: The passage promises several clues. This is the first, and the next sentence begins with "Second." "First" fits.
+-A: The sentence gives one of the clues and does not contrast with them.
+-B: "Regardless" drops the first point, but the clue supports it.
+-D: The words "unlike stars" already show the contrast. The link needed is the start of a list.
+
+#133|Medical expenses|easy|81|18|12|31|D
+P: Certain medical procedures are believed to be in high demand regardless of economic conditions, but the reality is more complicated. ______ many people reduce their medical expenses during economic downturns.
+S: Which choice completes the text with the most logical transition?
+A: Next,
+B: In summary,
+C: By contrast,
+D: In fact,
+Y: The first sentence says that the reality is "more complicated." The second supports this: people do cut medical costs. "In fact" introduces the support.
+-A: "Next" shows order, and no order is given.
+-B: The second sentence adds a new fact and does not sum up.
+-C: The second sentence agrees with "the reality is more complicated," so there is no contrast.
+
+#134|Michigan jellyfish|hard|75|38|27|56|A
+P: What's the best way to study jellyfish in Michigan—a state without a seaside? The answer to this question, for researchers at Eastern Michigan University, is twofold: seek out the lesser-known freshwater jellyfish in Michigan's lakes, then investigate these creatures through an intensive lab-based course. ______ notes biology professor Cara Shillington, such work gives students "a better idea of what it means to be a scientist" through local resourcefulness.
+S: Which choice completes the text with the most logical transition?
+A: Indeed,
+B: Nevertheless,
+C: Finally,
+D: For example,
+Y: The course studies jellyfish from nearby lakes. The professor's words support this approach. "Indeed" makes the point stronger.
+-B: The professor praises the approach, so there is no contrast.
+-C: "Finally" ends a list of steps, but her comment is not a step.
+-D: Her comment is about the value of the work and is not an example of it.
+
+#135|Thankfulness exercises|medium|46|41|25|66|A
+P: Voicing a growing consensus within psychology, Jennifer Cheavens and David Cregg of Ohio State University have asserted that thankfulness exercises do not primarily benefit the person giving thanks. Writers of thank-you notes exhibit trifling increases in personal happiness, for instance. Cheavens and Cregg claim that there is value, ______ to such exercises, which can strengthen social relationships and raise the happiness of the person being thanked.
+S: Which choice completes the text with the most logical transition?
+A: nonetheless,
+B: furthermore,
+C: in other words,
+D: more specifically,
+Y: The exercises do little for the person giving thanks, but they still have value for others. "Nonetheless" marks this contrast.
+-B: "Furthermore" adds a similar point, but the value goes against the small effect.
+-C: Having value does not restate having little effect.
+-D: The value is a different point, not a detail of the small effect.
+
+#136|Dances for a Variable Population|medium|79|26|17|44|D
+P: Conceived by choreographer and dance teacher Naomi Goldberg Haas in 2005, the troupe Dances for a Variable Population (DVP) promotes classes and performances by older adults without formal dance training. Professional dancers are not automatically excluded; ______ their contributions are valued alongside those of DVP's core of senior participants.
+S: Which choice completes the text with the most logical transition?
+A: subsequently,
+B: regardless,
+C: similarly,
+D: instead,
+Y: Professional dancers are not shut out. The opposite happens: their work is valued. "Instead" puts what does happen in place of what does not.
+-A: "Subsequently" means "later," but no order of events is given.
+-B: "Regardless" drops the first point, but the second completes it.
+-C: The second part gives the opposite of being shut out, not something similar to it.
+
+#137|Nobel and Pulitzer|medium|90|28|18|46|C
+P: Two of the most significant awards in modern writing—the Nobel Prize and the Pulitzer Prize—bear the names of individuals who would not live to see the first awards be issued. Celebrated chemist Alfred Nobel died in 1896, and the first Nobel Prize for Literature was issued in 1901. ______ Joseph Pulitzer died in 1911, and the first several Pulitzer Prizes in history and journalism were themselves awarded roughly half a decade later, in 1917.
+S: Which choice completes the text with the most logical transition?
+A: Instead,
+B: Nonetheless,
+C: Likewise,
+D: Nevertheless,
+Y: Nobel died before the first prize in his name, and so did Pulitzer. "Likewise" joins the two matching cases.
+-A: Pulitzer's case is added to Nobel's and does not replace it.
+-B: The two cases match, so there is no contrast.
+-D: "Nevertheless" also marks a contrast, which does not fit.
+
+#138|Mavis Staples|easy|89|21|13|36|B
+P: Soul and gospel singer Mavis Staples felt that her music could be valuable to the Civil Rights Movement's mission of fighting discrimination. ______ in 1965, she recorded and released the song "Freedom Highway," inspired in part by the marches for racial equality then taking place in Selma, Alabama.
+S: Which choice completes the text with the most logical transition?
+A: Generally,
+B: Thus,
+C: By contrast,
+D: Meanwhile,
+Y: Staples believed that her music could help the movement, and so she recorded a song for it. "Thus" marks this result.
+-A: One song in one year is specific, not general.
+-C: The song fits her belief, so there is no contrast.
+-D: "Meanwhile" means "at the same time," but the song came from her belief.

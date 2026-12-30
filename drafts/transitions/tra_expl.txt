@@ -419,7 +419,7 @@ Y: Owls look symmetrical, but their ears are not. "However" marks this contrast.
 -D: "Previously" is about time, which does not matter here.
 
 #73
-Y: Dryden's couplets are rarely ironic, while Johnson's openly mock "heroic" ideas. "By contrast" marks the difference.
+Y: The couplets in Dryden's plays are rarely ironic, while Johnson's openly mock "heroic" ideas. "By contrast" marks the difference.
 -B: Johnson's use of couplets is not presented as a result of Dryden's.
 -C: "From there" moves to a next step, but the passage compares two poets.
 -D: The two poets differ, so "likewise" does not fit.

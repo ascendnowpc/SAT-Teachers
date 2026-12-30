@@ -1,5 +1,7 @@
 # Transitions drafts (not live)
 
+136 of 138 questions, all checked and explained. Q11 and Q21 were not sent (probably locked).
+
 - `tra_raw.txt`: OnePrep's text exactly as sent.
 - `tra_expl.txt`: our explanations.
 - `tra_fix.py`: applies the corrections and checks the format. It writes `tra.txt` (the finished draft) and `tra_corr.txt` (the changes).

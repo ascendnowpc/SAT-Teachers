@@ -76,3 +76,36 @@ Q92 1989 right: en.wikipedia.org/wiki/Ray_Oldenburg
 Q93 Capa's darkroom manager, Csiki Weisz, took the negatives out of Paris: fstoppers.com/originals/inside-mexican-suitcase-spanish-civil-war-negatives-lost-68-years-903865
 Q96 there is a third narrator, Grace Poole: en.wikipedia.org/wiki/Wide_Sargasso_Sea
 Q99 the article is "Old man strength: is dad really stronger?" (2016) on The Conversation, a website: theconversation.com/old-man-strength-is-dad-really-stronger-62846
+Q56 eighteen shark types confirmed (same NASA page); the site is the Kennedy Space Center
+Q63 "Beginners" and Lish's cuts confirmed: newyorker.com/magazine/2007/12/24/beginners
+Q66 helium comes with natural gas, not from separate helium wells: en.wikipedia.org/wiki/Helium, blm.gov/programs/energy-and-minerals/helium
+Q71 the sandpaper pastels are from 1935: moma.org/collection/works/451131
+Q74 confirmed: eurekalert.org/news-releases/994388
+Q75 Vespucci also sailed for Portugal (1501-02): en.wikipedia.org/wiki/Amerigo_Vespucci. Text is right for 1499-1500
+Q77 the Big Bang itself made matter and antimatter in equal amounts, so the balance was after it, not before: home.cern/news/news/physics/new-piece-matter-antimatter-puzzle
+Q79 about 2500 BCE right: en.wikipedia.org/wiki/Mohenjo-daro
+Q81 a stamp with a minor tear can be used, a mutilated one cannot; trimmed edges not mentioned: pe.usps.com/text/csr/PS-281.htm
+Q88 Raymond's 2014 system had 36 habitable worlds; 42 (in one orbit) is from a later one: kottke.org/14/05/building-the-ultimate-solar-system, gigazine.net/gsc_news/en/20231204-ultimate-solar-system
+Q91 Schnell co-wrote the 2021 LSE review of over 300 studies: eprints.lse.ac.uk/115994
+Q105 2003, Q102 1950 and 1952, Q109 Bohemia, Q115, Q117, Q118 confirmed on their Wikipedia pages
+Q107 Ma Yansong and Fendi: dezeen.com/2024/01/22/ma-yansong-fendi-trainers-bags-news. Oki Sato (Nendo) and Louis Vuitton: elle.in, "An homage to classics"
+Q111 cash with Nielsen surveys confirmed: mediapost.com/publications/article/73982, clark.com/make-money/nielsen-survey
+Q113 Kongo lasted from about 1390 to 1914: en.wikipedia.org/wiki/Kingdom_of_Kongo
+Q114 the five-dimensional version is one form of the idea: sciencefocus.com/space/big-bang-wasnt-beginning2
+Q116 about 1800 BCE and no written records confirmed: en.wikipedia.org/wiki/Nuragic_civilization
+Q119 first flight 1959, in service 1962: en.wikipedia.org/wiki/Lockheed_P-3_Orion
+Q121 chicken bones confirmed (disputed evidence): en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories
+Q124 resistance is exactly zero: en.wikipedia.org/wiki/Superconductivity
+Q125 "Glen Rose", shallow sea, Cretaceous: en.wikipedia.org/wiki/Glen_Rose_Formation
+Q126 density 0.27 g/cm3, less than water: en.wikipedia.org/wiki/TOI-3757_b
+Q127 the name means "muddy confluence"; 1857 right: en.wikipedia.org/wiki/Kuala_Lumpur
+Q128 3,399 m and 2,430 m, about 3,200 ft apart: en.wikipedia.org/wiki/Cusco, en.wikipedia.org/wiki/Machu_Picchu
+Q130 preservative confirmed: en.wikipedia.org/wiki/Sodium_metabisulfite
+Q131 desert opening confirmed: en.wikipedia.org/wiki/Qasida
+Q138 1965 confirmed; she sang it with the Staple Singers: en.wikipedia.org/wiki/Freedom_Highway_(The_Staple_Singers_album)
+Q53 Winterbottom's film confirmed: en.wikipedia.org/wiki/Tristram_Shandy:_A_Cock_and_Bull_Story
+Q73 Dryden is best known for satire (Mac Flecknoe), so the text now speaks of his heroic plays: en.wikipedia.org/wiki/John_Dryden
+Q78 one taniwha is described as a white eel: en.wikipedia.org/wiki/Taniwha
+Q120 at the South Pole confirmed: en.wikipedia.org/wiki/IceCube_Neutrino_Observatory
+Q137 the prize for the novel began in 1918; the history and journalism prizes began in 1917: en.wikipedia.org/wiki/Pulitzer_Prize_for_the_Novel, en.wikipedia.org/wiki/Pulitzer_Prize_for_History
+Not looked up in Q52-Q138: Q58, Q68, Q69, Q72, Q94, Q98, Q100, Q101, Q103, Q110, Q129, Q132, Q133
