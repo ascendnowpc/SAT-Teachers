@@ -538,3 +538,346 @@ A: To this end,
 B: Otherwise,
 C: Regardless,
 D: In fact,
+
+#80|Dickinson and Woodhull|hard|68|37|23|57|B
+P: The female reformers of the 1800s did not readily achieve one of their central collective goals—ensuring women’s suffrage in the United States. ______ several of these voting rights proponents rose to national prominence, sometimes reaching different milestones in women’s rights. Suffragist Anna Elizabeth Dickinson commanded audiences as a lecturer, earning the equivalent of almost $500,000 a year in today’s dollars. Activist Victoria Woodhall, for her part, ran for president in 1872.
+A: In general,
+B: Nonetheless,
+C: Afterwards,
+D: Furthermore,
+
+#81|Postage stamps|easy|62|23|14|38|C
+P: Some tiny modifications to US postage stamps do not invalidate the stamps themselves. ______ a stamp can still be used if its edges have been slightly altered (perhaps trimmed for neatness or to fit the edge of an envelope). More dramatic modifications, however, render a stamp unusable.
+A: That being said,
+B: By contrast,
+C: For instance,
+D: To repeat,
+
+#82|Mule deer|hard|88|32|23|45|D
+P: While monitoring migratory mule deer in the Wyoming desert, researchers from the United States Geological Survey observed that deer will reach key sites at the same time regardless of whether the deer start early, late, or at the expected time in the migration season, with late-starting deer speeding up their pace and early-starting deer slowing theirs. ______ start time does not meaningfully determine a mule deer’s date of arrival.
+A: Furthermore,
+B: Meanwhile,
+C: In contrast,
+D: In short,
+
+#83|Paid journalism|medium|81|40|25|62|B
+P: Media and communications specialists Neil Thurman and Bartosz Wilczek have investigated the mechanisms behind paid digital journalism. Many otherwise conscientious and engaged readers, the researchers found, are simply unaware of revenue declines at media outlets. ______ simply alerting these readers to the revenue drops and to the possibility that quality informative or investigative journalism will be compromised could lead to donations.
+A: Nonetheless,
+B: Therefore,
+C: Similarly,
+D: Secondly,
+
+#84|Rope|hard|63|37|25|56|C
+P: In the cinematic technique known as a tracking shot, a single camera follows a character’s movements for an extended, uninterrupted period. This is a difficult technique to sustain, in part because a true tracking shot must follow a single unbroken “take” of a scene. ______ one of the few films formatted to seem like a single tracking shot, Alfred Hitchcock’s Rope (1948), is really ten tracking shots spliced together to create the illusion of continuity.
+A: Rather,
+B: Nonetheless,
+C: In fact,
+D: To some extent,
+
+#85|Sea toads|easy|71|21|13|34|D
+P: Fish species known as sea toads or coffinfish can be found on the ocean floor, at depths of nearly two miles below the surface. ______ these fish propel themselves by pushing their paddle-like fins against rocks and gravel, appearing to "walk" along the bottom of the sea.
+A: For contrast,
+B: That being said,
+C: By comparison,
+D: There,
+
+#86|Stonehenge|easy|76|22|14|35|C
+P: It seems natural to assume that Stonehenge—the iconic ancient site in Wiltshire, England—was constructed in a single stage based on a coherent plan. ______ Stonehenge was built gradually, over six stages that extended from 3000 to 1520 BCE.
+A: There,
+B: Consequently,
+C: Actually,
+D: In other words,
+
+#87|Pineapples|medium|65|32|21|50|D
+P: Up to the first decades of the 1800s, pineapples were valuable commodities in Europe, due in part to the difficulty of importing well-preserved pineapples from warm regions of North and South America. ______ pineapples successfully grown in Europe itself were rare enough to be valued at 8,000 to 14,000 dollars in today’s money.
+A: In comparison,
+B: More broadly,
+C: Subsequently,
+D: In fact,
+
+#88|Fantasy solar system|easy|86|23|14|39|D
+P: Around 2014, astronomer Sean Raymond proposed a "fantasy" solar system with 42 Earth-like planets in its habitable zone. ______ such a configuration of carefully synchronized planets is unlikely to ever exist. Still, in its own whimsical way, Raymond's model provokes bold ideas about the limits of planetary formation.
+A: In conclusion,
+B: For instance,
+C: Rather,
+D: In reality,
+
+#89|Sisters with Transistors|medium|74|29|18|46|D
+P: Director Lisa Rovner could have focused on only a few realms of musical expression in Sisters with Transistors, her 2020 documentary surveying the role of women in electronic music. ______ she decided to span genres, formats, and media, profiling everyone from instrument maker and violinist Laurie Anderson to composer Wendy Carlos, who contributed electronic music to the film scores of The Shining and Clockwork Orange.
+A: More broadly,
+B: Indeed,
+C: To that end,
+D: Instead,
+
+#90|STOMP|medium|58|37|22|59|B
+P: STOMP, a musical showcase that premiered in 1991, incorporates brooms, boxes, trashcan lids, and other everyday objects into fast-paced, physically intense percussion routines.\n\n______ the show faces limitations: regular performers must rest frequently, and finding a rehearsal space in an area where noise will not disturb people nearby is another obstacle.
+A: Still, as a result of its longevity,
+B: Naturally, with this format,
+C: In fact, due to this formlessness,
+D: However, in rare cases,
+
+#91|Octopus pain|hard|80|35|24|53|C
+P: In a series of experiments designed by Alexandra Schnell and colleagues, octopuses, crabs, and other sea creatures were subjected to stimuli known to induce mild pain in mammals. Octopuses in particular exhibited sensitive responses and critical thinking: these intelligent cephalopods learned to quickly withdraw from harmful scenarios and, ______ to seek out ways to alleviate any harmful effects already incurred.
+A: before then,
+B: regardless,
+C: moreover,
+D: for this reason,
+
+#92|Third spaces|easy|83|21|13|36|A
+P: The idea of “third spaces”—welcoming social venues distinct from work and home—has recently stimulated enormous interest. ______ the concept is not new: sociologist Ray Oldenburg pioneered the discussion of “third spaces” in his 1989 book The Great Good Place.
+A: Nonetheless,
+B: In addition,
+C: Next,
+D: Furthermore,
+
+#93|Gerda Taro|medium|94|28|19|44|B
+P: Remarkably talented at capturing scenes of unpretentious emotion, photojournalist Gerda Taro provided astute coverage of the daily realities of the Spanish Civil War. Many of her images were almost lost to history after her untimely death in 1937; ______ her colleague Robert Capa rescued over 4,000 of Taro's negatives, preserving her legacy.
+A: as previously explained,
+B: fortunately,
+C: in other words,
+D: likewise,
+
+#94|Quantum biology|medium|86|31|21|49|A
+P: Quantum biology borrows concepts from quantum physics, the study of extremely small particles and their anomalous behavior, in multiple respects. As quantum biologist Clarice Aiello explains, her field is dedicated to minuscule cellular and organic units. ______ she explains, quantum biologists are interested in how phenomena in classic quantum physics affect minute biological processes, such as the replication of DNA.
+A: Moreover,
+B: Regardless,
+C: Increasingly,
+D: Finally,
+
+#95|Paywalls|hard|39|53|34|83|D
+P: Jason Schmitt, a Clarkson University professor, has argued that the liabilities of charging readers to access specialist-produced research extend beyond the obvious detriments to intellectual exchange. For Schmitt, paywalling research indeed drives away interested yet cost-averse readers; ______ paywalls enrich publishers at the expense of universities, which divert funding from actual research in order to remove paywalls for students.
+A: in consequence,
+B: regardless,
+C: in other words,
+D: moreover,
+
+#96|Wide Sargasso Sea|medium|79|30|19|49|A
+P: Jean Rhys's Wide Sargasso Sea employs two narrators, each of whom depicts events that transpire in Jamaica, Dominica, and England during the 1830s and 1840s. ______ the novel presents events from the perspective of Antoinette Cosway, who grows up in the Caribbean. Rhys's narration then switches over to Antoinette's husband, who hails from Europe.
+A: Initially,
+B: Nevertheless,
+C: Likewise,
+D: Alternately,
+
+#97|Climate refugia|medium|70|33|21|55|D
+P: Environmental scientists Toni Lyn Morelli and Diana Stralberg study "climate change refugia," places where the effects of rising global temperatures are less pronounced—for instance, specific meadows in the Sierra Nevada mountain range. ______ Belding's ground squirrel—a species often threatened by habitat loss—thrives in conditions offered by "refugia."
+A: Nevertheless,
+B: From then on,
+C: In any case,
+D: There,
+
+#98|Giant Pacific octopus|easy|94|15|10|26|A
+P: The nervous system of the giant Pacific octopus (Enteroctopus dofleini) has a fascinating structure. ______ this animal possesses a central brain and eight secondary "brains" that govern the movements of its limbs, presenting a contrast to the nervous systems of many other animals.
+A: Specifically,
+B: In conclusion,
+C: Regardless,
+D: Later on,
+
+#99|Older weightlifters|easy|84|28|18|45|D
+P: Media stories of older men performing amazing weightlifting feats have given rise to the idea that men’s bodies become stronger with age, yet, writing in the journal The Conversation, professors Philip Atherton and Daniel Wilkinson of the University of Nottingham argue that such accounts are anomalies. ______ they cite the case of 96 year-old weightlifter Charles Eugster, whose remarkable physical condition is an exception to the tendency of men’s bodies to lose strength beyond the age of 40.
+A: Finally,
+B: Increasingly,
+C: Normally,
+D: Specifically,
+
+#100|Italian cities|medium|76|35|22|55|C
+P: What explains the relative homogeneity of architectural style within a single Italian city? In the past, a powerful Renaissance family would undertake a building initiative that regularized a given city's building style. More recent adjustments are also crucial: ______ Italian cities maintain rigorous preservation programs to maintain large numbers of edifices.
+A: by analogy,
+B: nonetheless,
+C: at present,
+D: instead,
+
+#101|Oxygen molecules|medium|72|28|17|48|C
+P: Some of the most prevalent substances in our atmosphere exist not in free-floating atoms but in the form of bonded molecules. ______ Earth-bound oxygen forms molecules that are both diatomic (made up of two atoms) and homoatomic (made up of a single type of atom) because it is too unstable to exist in large quantities of uncoupled atoms.
+A: Nevertheless,
+B: In addition,
+C: In particular,
+D: By contrast,
+
+#102|Kurosawa|easy|58|28|16|49|C
+P: Akira Kurosawa’s 1950 film Rashomon transports its viewers to a time of lawlessness in ancient Japan, using frequent close-ups and pounding music in a manner that verges on melodrama. Two years later, Kurosawa released Ikiru, a drama that, ______ quietly conveys the everyday disappointments of a middle-class, middle-aged man as he contemplates the direction of his life.
+A: likewise,
+B: furthermore,
+C: in contrast,
+D: in other words,
+
+#103|Violin tuning|easy|95|18|11|33|C
+P: Tuning an instrument like a violin requires a few steps. ______ use a tuning fork or other instrument to adjust a single string based on a reference note. Then, coordinate the tuning of the other strings by playing two notes at a time.
+A: Next,
+B: In the end,
+C: To begin,
+D: By way of contrast,
+
+#104|Mowing|easy|82|17|11|27|C
+P: Mowing a lawn seems like a necessity for many homeowners. ______ not mowing a lawn can be beneficial. As explained by ecological scientist Alexandra Contosta, leaving some areas unmowed or infrequently mowed allows important pollinators such as bees to thrive.
+A: In addition,
+B: As a result,
+C: Still,
+D: What's more,
+
+#105|Elizabeth Costello|easy|68|22|14|37|A
+P: Naming a work of fiction after its principal character was a common practice in the eighteenth and nineteenth centuries but has become a rare convention in the present day. ______ there are fairly recent examples of this practice, such as J.M. Coetzee's 2003 novel Elizabeth Costello.
+A: However,
+B: In addition,
+C: By analogy,
+D: Until then,
+
+#106|Nocturnal insects|easy|55|28|17|46|A
+P: Nocturnal insects enjoy special advantages for a variety of reasons. Predators that may be active during the day could be more likely to be sleeping at night. ______ as Cristen Hemingway Jaynes notes, some insects feed upon plants that bloom at night.
+A: In addition,
+B: Contrastingly,
+C: In summary,
+D: That being said,
+
+#107|Architects and fashion|easy|87|20|13|32|D
+P: Several famous architects have collaborated with fashion brands. For instance, architect Ma Yansong contributed his sense of form to a line of Fendi handbags. ______ architect Oki Sato designed various items in partnership with the brand Louis Vuitton.
+A: In other words,
+B: In particular,
+C: Regardless,
+D: Similarly,
+
+#108|Cruz Foam|medium|80|30|20|48|C
+P: Engineer John Felts co-founded the sustainable materials Cruz Foam to create quality alternatives to single-use plastics. So far, the company's signature invention is a packing foam that incorporates discarded shrimp shells. The choice seems strange; ______ shrimp shells biodegrade easily and are rich in chitin, a polymer that gives packing foam necessary strength and structure.
+A: in addition,
+B: hence,
+C: however,
+D: increasingly,
+
+#109|Schottische|medium|68|31|20|49|B
+P: Hailing from Bohemia (a region mostly consisting of territory in the modern Czech Republic), the dance known as the Schottische requires its participants to complete a pattern of steps and hops. ______ this dynamism explains some of the Schottische's adaptability to other dance traditions—such as US-based jazz—reliant on successions of lively movements.
+A: All the same,
+B: Ultimately,
+C: Nonetheless,
+D: Separately,
+
+#110|Locke|medium|67|28|17|47|A
+P: For the Enlightenment philosopher John Locke, the mind of an infant could be understood as a tabula rasa ("blank slate") awaiting basic information. ______ under Locke's conception of knowledge and experience, a child's identity would be formed largely through guidance absorbed over time and would be free of any influences independent of these inputs.
+A: Hence,
+B: Before then,
+C: In summary,
+D: By way of contradiction,
+
+#111|Nielsen|medium|79|34|22|55|C
+P: To spur higher rates of participation in its surveys, the media and television assessment company Nielsen often sends prospective participants direct monetary incentives. Mailed Nielsen survey forms often include a few dollars in cash. ______ recipients who feel that this money is sufficient compensation for their time are more likely to complete the survey.
+A: In other words,
+B: On the contrary,
+C: Accordingly,
+D: Nonetheless,
+
+#112|Redwood stumps|easy|71|26|14|46|B
+P: Several massive, centuries-old redwood trees were cut down in northern California in the early 1900s. ______ the stumps of 23 of these trees have furnished earth and environmental scientists with useful evidence. In 2022, researchers from the United States Geological Survey investigated these gigantic tree stumps to better understand a 1906 earthquake that impacted several of the redwoods.
+A: Before then,
+B: More recently,
+C: Similarly,
+D: For example,
+
+#113|Kongo and Igbo|hard|37|43|29|66|C
+P: Historically, some African civilizations such as the Kongo Kingdom (1301-1665) revolved around hereditary heads of state and centralized government. However, sophisticated political structures also developed from less hierarchical approaches. The Igbo clans of West Africa represent one instance of a loose federation; ______ the landlocked villages of the Congo Basin represented a decentralized model very different from the seaside Kongo Kingdom’s.
+A: by contrast,
+B: for example,
+C: similarly,
+D: as a result,
+
+#114|Big Bounce|easy|81|23|15|38|A
+P: Recently, physicists have been intrigued by a theory known as the "Big Bounce," which indicates that the universe emerged in a five-dimensional space and that time has no single origin. ______ the older theory of the "Big Bang" remains more popular among these experts.
+A: Even so,
+B: Consequently,
+C: In other words,
+D: Likewise,
+
+#115|Harrison Bergeron|easy|72|22|15|36|A
+P: Equality has frequently been construed as a fundamental principle of justice and progress. ______ Kurt Vonnegut's futuristic satire "Harrison Bergeron" imagines how pursuing equality—in a corrupted form—can cause suffering.
+A: However,
+B: Similarly,
+C: For instance,
+D: Likewise
+
+#116|Nuragic people|easy|84|24|16|39|C
+P: The Italian island of Sardinia was once inhabited by the Nuragic people, whose civilization flourished around 1800 B.C.E. This group did not leave written records of any sort. Historians, ______ have an abundance of other evidence concerning Nuragic customs, culture, and architecture, from the meticulously-detailed metal figurines that Nuragic artisans crafted to the Nuragic stone structures that dot Sardinia’s landscape today.
+A: then,
+B: likewise,
+C: though,
+D: lastly,
+
+#117|Neoclassical architecture|medium|60|30|19|48|D
+P: Neoclassical architecture in the early US represents a broad-based movement but is associated with a few major innovators. Perhaps most famously, president Thomas Jefferson designed significant Neoclassical works. ______ churches, houses, and assembly halls by architect Benjamin Henry Latrobe—who collaborated with Jefferson—also played a guiding role.
+A: More plausibly,
+B: In other words,
+C: For instance,
+D: In addition,
+
+#118|Better Call Saul|easy|74|22|15|35|A
+P: Some television shows use black-and-white footage for a character's memories and color footage for recent events in a character's life. ______ the award-winning drama Better Call Saul portrays its protagonist's memories in color and his more recent conflicts in black-and-white.
+A: By contrast,
+B: Therefore,
+C: Additionally,
+D: Next,
+
+#119|P-3 Orion|easy|70|21|13|35|B
+P: Aeronautic technologies have evolved considerably over the past fifty years. ______ several of the technologies that surveillance planes use to detect submersibles have changed relatively little. One such plane, the P-3 Orion, first took to the skies in 1962 and to this day continues to spot underwater objects in high-stakes scenarios.
+A: Additionally,
+B: Still,
+C: Furthermore,
+D: Before then,
+
+#120|IceCube|medium|87|27|18|45|A
+P: Rather than detecting visible light signatures, the IceCube Observatory specializes in detecting neutrinos, interstellar particles that are normally invisible but that can help scientists to produce images of galaxies and nebulae. The Observatory is situated at the South Pole; ______ the Observatory’s array of neutrino-detecting sensors runs underneath the solid ice of the terrain.
+A: there,
+B: granted,
+C: conversely,
+D: nevertheless,
+
+#121|Polynesian contact|easy|81|30|18|49|B
+P: Scholars have cited the exchange of specific types of goods to support the theory that Polynesian explorers reached South America before Spanish and Portuguese explorers did. Excavations of Polynesian settlements have revealed the remains of sweet potatoes, which were likely imported from the Americas. ______ the presence of chicken bones in excavations of South American sites suggests trade with Polynesians, who could have introduced chickens to parts of the continent.
+A: In general,
+B: Similarly,
+C: Regardless,
+D: In other words,
+
+#122|Forest biomass|hard|83|36|25|53|C
+P: Determining the total biomass of a forest is a matter of determining which measurements actually correlate with biomass and which, in contrast, at first seem useful but are actually uninformative. As plant biologists Marie Antoine and Steve Sillett explain, assessing individual trees’ near-the-ground diameters to estimate a forest’s total biomass is a questionable method; ______ evaluating the heights of individual tall trees provides useful inferences of biomass.
+A: more broadly,
+B: in addition,
+C: instead,
+D: by this logic,
+
+#123|Only in Spain|easy|61|24|14|43|C
+P: Nellie Bennett's memoir Only in Spain records its author's desire to immerse herself in the challenges of Spain's flamenco dancing scene. ______ Bennett acknowledges that she is a cultural outsider. She is not Spanish but Australian, and she took up flamenco as a reprieve from her normal routines.
+A: In other words,
+B: Likewise,
+C: Still,
+D: For this very reason,
+
+#124|Superconductors|hard|74|29|20|45|D
+P: Superconductors are substances that enable the flow of electricity with maximum efficiency and minimal resistance, but many of these materials (which include metal compounds such as copper oxide) only exhibit their superconducting properties at extremely low temperatures. ______ material scientists and engineers are searching for ways to create superconductors that are not so situation specific.
+A: By contrast,
+B: In theory,
+C: As noted,
+D: Accordingly,
+
+#125|Glen Rose Formation|easy|87|23|15|38|C
+P: Areas that were once covered by oceans but now are dry often abound in fossil deposits. ______ paleontologists have focused their energies on sites like the Glenrose Formation in Central Texas, which was underwater during the Cretaceous Period and is now the location of many marine life fossils.
+A: Nevertheless,
+B: Oddly enough,
+C: For this reason,
+D: In contrast,
+
+#126|Marshmallow planet|medium|43|32|21|50|A
+P: Much attention has been paid to the most stunningly dense bodies scattered throughout the universe, from black holes to neutron stars. ______ incredibly low-density celestial objects such as TOI-3757 b, a "marshmallow planet" that would (hypothetically at least) float in water, have recently garnered interest among astronomers.
+A: Nonetheless,
+B: Repeatedly,
+C: More specifically,
+D: As a result,
+
+#127|Kuala Lumpur|medium|64|35|22|56|A
+P: Kuala Lumpur began its existence in 1857 as a river outpost for a few dozen tin miners. The home of 1400-foot skyscrapers and Malaysia’s capital, the Kuala Lumpur of today does not bear many obvious physical signs of such humble origins. It does hold onto its past, ______ by virtue of its name: “Kuala Lumpur” means “muddy river basin” in Malay.
+A: nonetheless,
+B: in addition,
+C: by this logic,
+D: in summary,
+
+#128|Machu Picchu|easy|84|23|14|39|A
+P: Machu Picchu, an architectural marvel of the vanished Inca Empire, has garnered much attention for its position high in the Andes Mountains. ______ it is not by any means the Inca site located at the greatest height above sea level. The remains of Cusco, the Inca capital, can be found 3,000 feet above Machu Picchu.
+A: Nonetheless,
+B: In consequence,
+C: For example,
+D: Next,
