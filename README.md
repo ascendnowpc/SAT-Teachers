@@ -1,4 +1,4 @@
-# SAT Teachers
+# SAT Teachers - Sneha
 
 Platform for Ascend Now's 1:1 SAT tutoring — a tagged question bank, a live teacher-driven
 question loop during Zoom sessions, and an evidence-backed session report for the parent.
